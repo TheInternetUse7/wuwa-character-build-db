@@ -14,6 +14,18 @@
         "slug": "aemeath"
       },
       {
+        "element": "Fusion",
+        "name": "Anna",
+        "rarity_stars": 5,
+        "slug": "anna"
+      },
+      {
+        "element": "Unknown",
+        "name": "April",
+        "rarity_stars": 5,
+        "slug": "april"
+      },
+      {
         "element": "Electro",
         "name": "Augusta",
         "rarity_stars": 5,
@@ -36,6 +48,12 @@
         "name": "Buling",
         "rarity_stars": 4,
         "slug": "buling"
+      },
+      {
+        "element": "Unknown",
+        "name": "Cairn",
+        "rarity_stars": 5,
+        "slug": "cairn"
       },
       {
         "element": "Electro",
@@ -116,6 +134,12 @@
         "slug": "galbrena"
       },
       {
+        "element": "Unknown",
+        "name": "Gordia",
+        "rarity_stars": 5,
+        "slug": "gordia"
+      },
+      {
         "element": "Glacio",
         "name": "Hiyuki",
         "rarity_stars": 5,
@@ -132,6 +156,12 @@
         "name": "Iuno",
         "rarity_stars": 5,
         "slug": "iuno"
+      },
+      {
+        "element": "Unknown",
+        "name": "Iya",
+        "rarity_stars": 5,
+        "slug": "iya"
       },
       {
         "element": "Aero",
@@ -168,6 +198,12 @@
         "name": "Lingyang",
         "rarity_stars": 5,
         "slug": "lingyang"
+      },
+      {
+        "element": "Spectro",
+        "name": "Lucielle",
+        "rarity_stars": 5,
+        "slug": "lucielle"
       },
       {
         "element": "Glacio",
@@ -288,6 +324,12 @@
         "name": "Sigrika",
         "rarity_stars": 5,
         "slug": "sigrika"
+      },
+      {
+        "element": "Unknown",
+        "name": "Simulsys",
+        "rarity_stars": 5,
+        "slug": "simulsys"
       },
       {
         "element": "Glacio",
