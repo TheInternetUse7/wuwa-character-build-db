@@ -1,0 +1,109 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 0,
+      "source": "Basic"
+    },
+    {
+      "damage": 1293055,
+      "source": "Heavy"
+    },
+    {
+      "damage": 139439,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 16262,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 18404,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "The False Sovereign",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Electro DMG",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Crown of Valor",
+          "Void Thunder"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Heavy Attack DMG Bonus (8.6%)",
+        "weapon": "Thunderflare Dominion",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Augusta",
+        "slug": "augusta"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 1467160,
+          "S1": 1716410,
+          "S2": 2147249,
+          "S3": 2527396,
+          "S4": 2663161,
+          "S5": 2663161,
+          "S6": 3618003
+        },
+        "dps": {
+          "S0": 117278,
+          "S1": 137202,
+          "S2": 171642,
+          "S3": 202030,
+          "S4": 212882,
+          "S5": 212882,
+          "S6": 289208
+        },
+        "time_seconds": 12.51
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "echo_set": "Crown of Valor, Sierra Gale",
+          "main_echo": "Lady of the Sea",
+          "slot": 1,
+          "weapon": "Moongazer's Sigil"
+        },
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Stellar Symphony"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "augusta"
+}

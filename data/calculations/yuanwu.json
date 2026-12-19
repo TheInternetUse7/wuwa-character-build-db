@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 0,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 57878,
+      "source": "Skill"
+    },
+    {
+      "damage": 47263,
+      "source": "Liberation"
+    },
+    {
+      "damage": 5858,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 8317,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Tempest Mephis",
+        "echo_main_stats": {
+          "cost_1": [
+            "DEF%",
+            "DEF%"
+          ],
+          "cost_3": [
+            "Electro DMG",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Void Thunder"
+        ],
+        "substats": "(34.17%), CRIT Rate (42%), CRIT DMG (84%), Energy Regen (28%)",
+        "weapon": "Amity Accord",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Yuanwu",
+        "slug": "yuanwu"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 78379,
+          "S1": 78379,
+          "S2": 78379,
+          "S3": 97058,
+          "S4": 97058,
+          "S5": 103122,
+          "S6": 115310
+        },
+        "dps": {
+          "S0": 26470,
+          "S1": 26470,
+          "S2": 26470,
+          "S3": 32779,
+          "S4": 32779,
+          "S5": 34827,
+          "S6": 38943
+        },
+        "time_seconds": 2.96
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "yuanwu"
+}

@@ -1,0 +1,238 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 400508,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 0,
+      "source": "Skill"
+    },
+    {
+      "damage": 120582,
+      "source": "Liberation"
+    },
+    {
+      "damage": 0,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 13768,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Electro DMG",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "Energy Regen (9.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Basic Attack DMG Bonus (17.2%)",
+        "weapon": "Unspoken Rue",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Suoming",
+        "slug": "suoming"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 400508,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 0,
+          "source": "Skill"
+        },
+        {
+          "damage": 120582,
+          "source": "Liberation"
+        },
+        {
+          "damage": 0,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 13768,
+          "source": "Echo"
+        }
+      ],
+      "name": "Unison",
+      "result": {
+        "damage": {
+          "S0": 583215,
+          "S1": 647961,
+          "S2": 733033,
+          "S3": 862035,
+          "S4": 927795,
+          "S5": 965748,
+          "S6": 1188066
+        },
+        "dps": {
+          "S0": 68857,
+          "S1": 76501,
+          "S2": 86545,
+          "S3": 101775,
+          "S4": 109539,
+          "S5": 114020,
+          "S6": 140268
+        },
+        "time_seconds": 8.47
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Hsin",
+            "slug": "hsin"
+          },
+          "echo_set": "Heart of Sworn Vigil",
+          "main_echo": "Reminiscence: Suhsin the Inevitable",
+          "slot": 1,
+          "weapon": "Blooming Jadehaven"
+        },
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Stellar Symphony"
+        }
+      ]
+    },
+    {
+      "assumptions": {
+        "echo_main": "Reminiscence: Suhsin the Inevitable",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Heart of Sworn Vigil"
+        ],
+        "substats": "Energy Regen (9.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Basic Attack DMG Bonus (17.2%)",
+        "weapon": "Unspoken Rue",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Suoming",
+        "slug": "suoming"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 1604398,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 0,
+          "source": "Skill"
+        },
+        {
+          "damage": 142871,
+          "source": "Liberation"
+        },
+        {
+          "damage": 0,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 69031,
+          "source": "Echo"
+        }
+      ],
+      "name": "DPS",
+      "result": {
+        "damage": {
+          "S0": 1816300,
+          "S1": 1855874,
+          "S2": 2048395,
+          "S3": 2483135,
+          "S4": 2645870,
+          "S5": 2716880,
+          "S6": 4428185
+        },
+        "dps": {
+          "S0": 132770,
+          "S1": 135663,
+          "S2": 149736,
+          "S3": 181516,
+          "S4": 193412,
+          "S5": 198602,
+          "S6": 323698
+        },
+        "time_seconds": 13.68
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "echo_set": "Pact of Neonlight Leap",
+          "main_echo": "Hyvatia",
+          "slot": 1,
+          "weapon": "Spectrum Blaster"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "suoming"
+}

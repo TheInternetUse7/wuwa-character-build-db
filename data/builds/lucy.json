@@ -1,276 +1,305 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 34,
-      "crit_dmg": "150%",
-      "crit_rate": "6.12%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 94,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 882,
       "max_energy": 150
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Grants Lucy an easily activated Basic and Heavy DMG Bonus increase. This is a 1-piece set with only 1 Main Echo possible that also grants Lucy additional CRIT Rate, making it the overall best blend of stats she can have paired alongside 2 2-piece sets. These sets include:",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Only Echo for the Shadow of Shattered Dreams set, simple summon Echo that grants an extra 15% CRIT Rate to Lucy or Rebecca.",
-            "echo_name": "Reminiscence - Nightmare: Adam Smasher"
-          }
+    "level_90": {
+      "atk": 425,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1149,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 11025,
+      "max_energy": 150
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 476,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 13,
+      "def": 1149,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 11025,
+      "max_energy": 150
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [
+        [
+          "Rite of Gilded Revelation",
+          "Pact of Neonlight Leap",
+          "Eternal Radiance",
+          "Celestial Light"
         ],
-        "percentage_performance": "100.00%",
-        "set_name": "Shadow of Shattered Dreams"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
+        [
+          "Endless Resonance",
+          "Reel of Spliced Memories"
         ],
-        "cost_3": [
-          "Spectro DMG",
-          "Spectro DMG ≥ ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
+        [
+          "Moonlit Clouds",
+          "Empyrean Anthem",
+          "Tidebreaking Courage"
         ]
+      ],
+      "bonuses": {
+        "five_piece": null,
+        "three_piece": null,
+        "two_piece": "Inflicting Hack - Shifting on the target grants 35% Basic Attack DMG Bonus and Heavy Attack DMG Bonus for 15s."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Grants Lucy an easily activated Basic and Heavy DMG Bonus increase. This is a 1-piece set with only 1 Main Echo possible that also grants Lucy additional CRIT Rate, making it the overall best blend of stats she can have paired alongside 2 2-piece sets. These sets include:",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/echo-sets/shadow-of-shattered-dreams.webp",
+      "main_echoes": [
+        {
+          "commentary": "Only Echo for the Shadow of Shattered Dreams set, simple summon Echo that grants an extra 15% CRIT Rate to Lucy or Rebecca.",
+          "id": "6000201",
+          "name": "Reminiscence - Nightmare: Adam Smasher",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "6.84%",
+                "182.40%",
+                "11.40%"
+              ],
+              "3": [
+                "7.98%",
+                "212.80%",
+                "13.30%"
+              ],
+              "4": [
+                "9.12%",
+                "243.20%",
+                "15.20%"
+              ],
+              "5": [
+                "10.26%",
+                "273.60%",
+                "17.10%"
+              ]
+            },
+            "template": "Cast Echo Skill to deal 16 instances of Physical DMG equal to {0} of ATK to enemies within range.\n\nWhen Lucy or Rebecca has this Echo equipped in the main slot, their Crit. Rate is increased by 15% and they unlock special Echo Skills.\n\nIf equipped by Lucy:\n\n- Press the Echo Skill button to deal Spectro DMG equal to {1} of ATK to nearby enemies.\n\n- Hold the Echo Skill button to deal Spectro DMG equal to {1} of ATK to nearby enemies and enter a special moving state, increasing Lucy's movement speed while slowing nearby enemies.\n\nIf equipped by Rebecca:\n\n- Cast Echo Skill to fire missiles, dealing 16 instances of Electro DMG equal to {2} of ATK to enemies.\n\nCD: 20s"
+          },
+          "slug": "reminiscence-nightmare-adam-smasher",
+          "sonata_groups": [
+            31
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 31,
+      "set_name": "Shadow of Shattered Dreams",
+      "set_slug": "shadow-of-shattered-dreams",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "Heavy DMG%",
-        "ATK"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Spectro DMG",
+        "Spectro DMG ≥ ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Lucy's Signature is a huge stat-stick for her that grants her big Spectro DMG Bonus, Heavy DMG Amplification and Heavy DMG DEF Ignore bonuses, making it far stronger than any other options she has access to. Strongly recommended pull if you plan to get Lucy.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Resonance Skill grants 20% Spectro DMG Bonus to the wielder for 14s, stacking up to 2 times. Inflicting Hack - Shifting grants {1} Heavy Attack DMG Amplification to the wielder for 14s, during which Heavy Attack DMG ignores {2} of the target's DEF.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG%",
-          "secondary_stat_val": 48.6,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Spectral Trigger"
-      },
-      {
-        "commentary_details": "Galbrena's Signaure grants Lucy a very easy to access Heavy DMG Amplification and DEF Ignore buff that can apply to the latter half of her rotation, where a majority of her damage is dealt. Only strong alternative to her Signature if available.",
-        "dupe_rank": "R1",
-        "percentage_performance": "88.30%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Upon dealing Echo Skill DMG, gain {1} Heavy Attack DMG Amplification for 6s. Upon dealing Heavy Attack DMG, gain {1} Echo Skill DMG Amplification for 6s. DMG Amplification on each attack is capped at {1}. While both effects are active, dealing damage ignores {2} of the target's DEF.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Lux & Umbra"
-      },
-      {
-        "commentary_details": "Rebecca's Signature is best used on her instead of Lucy, but if you somehow acquire it and don't want to use it on Rebecca, Lucy can increase party-wide ATK using it. Generally not recommended but theoretically possible.",
-        "dupe_rank": "R1",
-        "percentage_performance": "83.60%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Intro Skill grants {1} Basic Attack DMG Bonus to the wielder for 14s. Inflicting Hack - Shifting grants {0} Basic Attack DMG Bonus to the wielder for 14s, and increases the ATK of Resonators in the team by {1} for 30s. Effects of the same name do not stack.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG%",
-          "secondary_stat_val": 72,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Skull Thrasher"
-      },
-      {
-        "commentary_details": "Strongest permanently available option for all Pistol main damage dealers, granting universal ATK, CRIT and DMG Bonus buffs to any character upon dealing Tune Break damage. Overall a good choice if you time your Tune Break Skill casts in a team with Shorekeeper (or in WhiWa), falls behind significantly with Mornye though.",
-        "dupe_rank": "R1",
-        "percentage_performance": "83.40%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. When a Resonator in the team casts a Tune Break skill, it grants {1} All-Attribute DMG Bonus to the wielder for 14s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Phasic Homogenizer"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT Rate stat-stick for Lucy, who barely benefits from this weapon's Basic DMG-increasing effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "79.10%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Intro Skill or hitting the target with Basic Attack increases the wielder's Basic Attack DMG by {1} for 4s. Each time the wielder inflicts Tune Rupture - Shifting or Tune Strain - Shifting during Basic Attacks, all DMG dealt by Resonators in the team is increased by {2} for 30s, up to 3 stacks. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Spectrum Blaster"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT DMG stat-stick for Lucy, who barely benefits from this weapon's Skill DMG-increasing effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "78.80%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Every time Intro Skill or Resonance Liberation is cast, Resonance Skill DMG Bonus increases by {1} for 5s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 72,
-          "source": "Rate-up"
-        },
-        "weapon_name": "The Last Dance"
-      },
-      {
-        "commentary_details": "Fallback permanent option if Phasic Homogenizer isn't available. Its passive effect is barely beneficial to Lucy teams, however the stats it gives may help with meeting Energy Regen requirements if necessary.",
-        "dupe_rank": "R1",
-        "percentage_performance": "78.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When Outro Skill is released, increases the switched-in Resonator's ATK by {1}, stacking up to 1 time(s). This effect lasts for 14s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Static Mist"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT Rate stat-stick for Lucy, who does not benefit from this weapon's Aero Erosion-related effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "76.70%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Inflicting Aero Erosion on the target gives {1} Aero DMG Bonus for 10s. Hitting targets with Aero Erosion reduces their Aero RES by {2} for 20s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Woodland Aria"
-      },
-      {
-        "commentary_details": "This Battle Pass exclusive is the best 4-star choice for Lucy thanks to its ability to increase her ATK and Heavy DMG while still granting CRIT buffs. Does not compare to any 5-star choice though.",
-        "dupe_rank": "R5",
-        "percentage_performance": "74.20%",
-        "weapon_base_info": {
-          "effect_description": "Dealing Basic Attack or Heavy Attack DMG increases ATK by {0} and grants {0} Heavy Attack DMG Bonus for 7s, stacking up to 4 times. This effect can be triggered 1 time every 1s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.3,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Solar Flame"
-      },
-      {
-        "commentary_details": "Another fallback option that's even weaker than Static Mist while still helping to alleviate Energy Regen requirements. A low Base ATK and no CRIT-increasing effect makes this weapon much less preferred than 5-star choices.",
-        "dupe_rank": "R5",
-        "percentage_performance": "66.90%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Relativistic Jet"
-      },
-      {
-        "commentary_details": "Best no-gacha option if necessary, granting some extra ATK when no damage is taken by the character equipping it. Upgrade to 5-star options as soon as possible though.",
-        "dupe_rank": "R5",
-        "percentage_performance": "65.00%",
-        "weapon_base_info": {
-          "effect_description": "When the Resonator takes no damage, increases ATK by {0} every 5s, stacking up to 2 time(s). This effect lasts for 8s. When the Resonator takes damage, reduces the number of stacks by 1 and restores their HP by {1}.",
-          "primary_stat_val": 387,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Synthesis"
-        },
-        "weapon_name": "Pistols#26"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Lucy"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Heavy DMG%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Spectro",
-      "name": "Lucy",
-      "rarity_stars": 5,
-      "slug": "lucy",
-      "updates": {
-        "last_major_build_patch": "3.6",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.6",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Pistols"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > Heavy DMG% > ATK "
+    }
+  },
+  "element": "Spectro",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15500,
+      "note": null,
+      "raw": "15500+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1100,
+      "note": null,
+      "raw": "1100+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2200,
+      "min": 2100,
+      "note": null,
+      "raw": "2100-2200+",
+      "stat": "ATK"
+    },
+    {
+      "max": null,
+      "min": 65,
+      "note": "(Before Adam Smasher)",
+      "raw": "65%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": null,
+      "min": 210,
+      "note": null,
+      "raw": "210%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": null,
+      "min": 125,
+      "note": "Suitable for Mornye, Shorekeeper and Verina team variants. With Mornye, Lucy can get away with 121%, but Lucy will be short on Energy if some attacks miss.",
+      "raw": "125%",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 70,
+      "min": 40,
+      "note": null,
+      "raw": "40-70%+",
+      "stat": "Spectro DMG Bonus"
+    }
+  ],
+  "game_id": "1511",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/lucy.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "CRIT Rate",
+      "unit": "pct",
+      "value": 8
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Lucy",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lucy_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lucy_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lucy_icon.webp",
+    "introduction": null,
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "lucy"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "rebecca"
-        },
-        "slot_3": {
-          "alternatives": [
-            "the-shorekeeper",
-            "verina"
-          ],
-          "character_name": "mornye"
-        },
-        "team_name": "Best Team",
-        "team_notes": "Shorekeeper may prove stronger in Whimpering Wastes as building Off-Tune multiple times on the same enemy (the reason why Mornye is ran) will almost never happen in that gamemode."
+        "embed_url": "https://www.youtube.com/embed/https://youtu.be/aMk9CdXmiPg",
+        "url": "https://youtu.be/aMk9CdXmiPg"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Has a lower damage ceiling than every modern release before her (about equivalent to a late 2.x character).",
+      "Pretty Signature weapon-dependent to perform at a standard modern level.",
+      "Second Inherent Skill (which can boost her damage a decent amount) will almost never activate aside from very specific conditions (Killing an almost-dead Matrix boss, Tower of Adversity 2-4).",
+      "The Hack mechanic is exclusive to the Edgerunners collab characters, and is a variation of Tune Rupture unable to benefit from standard Tune Rupture temporary buffs in endgame content, impacting long-term use in such scenarios.",
+      "Collab character - will likely never rerun beyond her first banner. If you don't have her right now, you've most likely missed out forever."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lucy_full.webp",
-      "youtube_guide_embed_url": "",
-      "youtube_guide_full_url": "https://youtu.be/aMk9CdXmiPg"
-    },
-    "minor_fortes": [
+    "pros": [
+      "Accessible - has a free best-in-slot buffer and can use multiple generalist Supports to great effect, all of them not needing their Signature to perform near maximum level.",
+      "High Sequence value; S1 increases her Whimpering Wastes potential substantially, plus S2-S3 can increase her longevity across all game modes by a lot."
+    ]
+  },
+  "prydwen_id": "cuid_8343ee63160c6a34fbd62607b8c2ce95",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+8%",
-        "stat_name": "CRIT Rate"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Has a lower damage ceiling than every modern release before her (about equivalent to a late 2.x character).",
-        "Pretty Signature weapon-dependent to perform at a standard modern level.",
-        "Second Inherent Skill (which can boost her damage a decent amount) will almost never activate aside from very specific conditions (Killing an almost-dead Matrix boss, Tower of Adversity 2-4).",
-        "The Hack mechanic is exclusive to the Edgerunners collab characters, and is a variation of Tune Rupture unable to benefit from standard Tune Rupture temporary buffs in endgame content, impacting long-term use in such scenarios.",
-        "Collab character - will likely never rerun beyond her first banner. If you don't have her right now, you've most likely missed out forever."
-      ],
-      "pros": [
-        "Accessible - has a free best-in-slot buffer and can use multiple generalist Supports to great effect, all of them not needing their Signature to perform near maximum level.",
-        "High Sequence value; S1 increases her Whimpering Wastes potential substantially, plus S2-S3 can increase her longevity across all game modes by a lot."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "dps",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": true,
+          "expert_column": null,
+          "marks": [
+            "expert"
+          ],
+          "rating": 9,
+          "sequence_display": null,
           "tags": [
             "Hack",
             "Expert +1",
@@ -278,106 +307,130 @@
           ],
           "tier": "T1"
         },
+        "value": {
+          "marks": null,
+          "rating": 7,
+          "role": "dps",
+          "tags": [
+            "Hack",
+            "Partner (Rebecca)"
+          ],
+          "tier": "T2"
+        },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": [
+            "down"
+          ],
+          "rating": 6,
+          "sequence_display": null,
           "tags": [
             "Hack",
             "Partner (Rebecca)"
           ],
           "tier": "T3"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T1.5"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T3"
-        }
       }
+    ]
+  },
+  "release_version": "3.4",
+  "resonance_chain": [
+    {
+      "description": "Lucy is now immune to interruptions while casting Resonance Skill - Payload, Resonance Skill - Pulse Inteference, Heavy Attack - Dual Threading, and Heavy Attack - Multi-Threading\n\nCasting Intro Skill - Outdated Hallucination increases ATK by 20% for 14s.\n\nWhen a Resonator in the team defeats a target affected by Spoofing Program with direct damage, Lucy records the effect triggered and activates the corresponding Quick Action on that Resonator for 6s. The record expires when Lucy is knocked out.\n\nQuick Action: When activated, inflict the recorded Spoofing Program effects on targets within 3m from the active Resonator in the team, effective once only on each target.\n\nThe following Spoofing Program effects can be recorded: Spoofing Program: Cyberware Malfunction, Spoofing Program: Breach Protocol, Spoofing Program: Cripple Movement, Spoofing Program: Weapon Glitch, and Spoofing Program: Cyberpsychosis. When applying Spoofing Program effects via Quick Action, only the continuous status effects are applied.",
+      "label": "S1",
+      "name": "The Moon, a Ticket, and a Dream",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15500+",
-      "DEF: 1100+",
-      "ATK: 2100-2200+",
-      "CRIT Rate: 65%+ (Before Adam Smasher)",
-      "CRIT DMG: 210%+",
-      "Energy Regen: 125%Suitable for Mornye, Shorekeeper and Verina team variants. With Mornye, Lucy can get away with 121%, but Lucy will be short on Energy if some attacks miss.",
-      "Spectro DMG Bonus: 40-70%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "While casting Resonance Liberation - Netrunner and Resonance Liberation - Old Net Deep Dive, Lucy's starting RAM is increased to 32.\n\nAfter casting Resonance Skill - Pulse Interference, deal 1 additional instance of Spectro DMG equal to 450% of Lucy's ATK, considered Heavy Attack DMG.\n\nWhen this instance of damage hits the target, apply all of the following Spoofing Program effects: Spoofing Program: Cyberware Malfunction,\n\nSpoofing Program: Breach Protocol, Spoofing Program: Cripple Movement, Spoofing Program: Weapon Glitch, and Spoofing Program: Cyberpsychosis. Only the continuous status effects are applied.\n\nForte Circuit - Depths of Blackwall is enhanced: When casting Heavy Attack - Multi-threading, if Lucy has SQL, the DMG Multiplier increase is raised from 270% to 560%.",
+      "label": "S2",
+      "name": "The Blackwall, the Past, the Escape",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "The Override DMG Multiplier of Resonance Liberation - Netrunner and Resonance Liberation - Old Net Deep Dive is increased by 50%, and their Crit. DMG is increased by 100%.\n\nThe DMG Multiplier of Spoofing Program: Cripple Movement is increased by 65%.\n\nThe DMG Multiplier of Hack Response - Data Crash is increased by 65%.",
+      "label": "S3",
+      "name": "Cyberpunk",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "When Resonators in the team inflict Hack - Shifting, Resonators in the team gain 20% All-Attribute DMG Bonus for 20s.",
+      "label": "S4",
+      "name": "No Living Legends in Night City",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "The stack limit of Optical Illusion obtainable via Inherent Skill - Ghost Cyberware is increased to 2.\n\nInherent Skill - Ghost Cyberware is now enhanced: When Lucy's HP falls below 50%, she immediately gains 1 stack of Optical Illusion upon being hit. This effect has a Cooldown of 180s. When Optical Illusion is triggered, Lucy gains a Shield equal to 150% of ATK for 10s.",
+      "label": "S5",
+      "name": "A Broken Path to Hell",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "Targets with Hack - Shifting or in the Hack - Interfered state take 40% increased Heavy Attack DMG from Lucy.\n\nTargets with Hack - Shifting or in the Hack - Interfered state take 60% increased Hack DMG from Lucy.\n\nThe Stagnation triggered by Hack Response - Data Crash now lasts for 1.5s.",
+      "label": "S6",
+      "name": "I Really Want to Stay At Your House",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Lucy is now immune to interruptions while casting Resonance Skill - Payload, Resonance Skill - Pulse Inteference, Heavy Attack - Dual Threading, and Heavy Attack - Multi-ThreadingCasting Intro Skill - Outdated Hallucination increases ATK by 20% for 14s.When a Resonator in the team defeats a target affected by Spoofing Program with direct damage, Lucy records the effect triggered and activates the corresponding Quick Action on that Resonator for 6s. The record expires when Lucy is knocked out.Quick Action: When activated, inflict the recorded Spoofing Program effects on targets within 3m from the active Resonator in the team, effective once only on each target.The following Spoofing Program effects can be recorded: Spoofing Program: Cyberware Malfunction, Spoofing Program: Breach Protocol, Spoofing Program: Cripple Movement, Spoofing Program: Weapon Glitch, and Spoofing Program: Cyberpsychosis. When applying Spoofing Program effects via Quick Action, only the continuous status effects are applied.",
-        "name": "The Moon, a Ticket, and a Dream",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Lucy is a 5-star Spectro Pistols DPS from the Cyberpunk: Edgerunners collab who relies on a mechanic called Hack (a variant of Tune Rupture) and a special Ultimate that applies various debuffs and damage to enemies. Lucy's rotation goal will be to empower that Ultimate to deal as much damage and apply as many debuffs as possible, while also dealing some Hack damage to her targets. Her kit is intrinsically tied to her best Support, Rebecca, from the same collab, as they rely on each other to enhance their damage and make for the best team they can get."
+        ]
       },
       {
-        "description": "While casting Resonance Liberation - Netrunner and Resonance Liberation - Old Net Deep Dive, Lucy's starting RAM is increased to 32.After casting Resonance Skill - Pulse Interference, deal 1 additional instance of Spectro DMG equal to 450% of Lucy's ATK, considered Heavy Attack DMG.When this instance of damage hits the target, apply all of the following Spoofing Program effects: Spoofing Program: Cyberware Malfunction,Spoofing Program: Breach Protocol, Spoofing Program: Cripple Movement, Spoofing Program: Weapon Glitch, and Spoofing Program: Cyberpsychosis. Only the continuous status effects are applied.Forte Circuit - Depths of Blackwall is enhanced: When casting Heavy Attack - Multi-threading, if Lucy has SQL, the DMG Multiplier increase is raised from 270% to 560%.",
-        "name": "The Blackwall, the Past, the Escape",
-        "node": "S2"
+        "heading": "Key Mechanics",
+        "paragraphs": [
+          "Lucy's main rotation focus lies in her Forte resources, being TCP and Root Access. First, she wants to charge up TCP to cast an enhanced Skill called \"Deadlock\" that then enables her to accumulate Root Access via newly acquired Basic Attacks. At full Root Access, she can then cast a special Heavy Attack called Dual Threading, automatically followed by Multi-threading. At this point, her Ultimate is enhanced, and she is free to cast it and switch out.",
+          "Lucy's Ultimate is, however, very unique. It freezes all enemies in time for its duration and allows you to select 7 different programs that will debuff or deal damage to enemies depending on the program. Until S2, where all programs are always selectable, the first 5 programs are always the best ones to pick for a mix of damage and damage enhancements.",
+          "Lastly, Lucy has a unique Tune Break response, called Hack. This is functionally the same thing as Tune Rupture; the damage multipliers function in the exact same way; they're just under a different name. Lucy will apply Hack - Shifting through various attacks on targets that, upon casting a Tune Break Skill, will receive additional Hack damage, empowering your overall damage per Tune Break Skill cast."
+        ]
       },
       {
-        "description": "The Override DMG Multiplier of Resonance Liberation - Netrunner and Resonance Liberation - Old Net Deep Dive is increased by 50%, and their Crit. DMG is increased by 100%.The DMG Multiplier of Spoofing Program: Cripple Movement is increased by 65%.The DMG Multiplier of Hack Response - Data Crash is increased by 65%.",
-        "name": "Cyberpunk",
-        "node": "S3"
+        "heading": "Rotation & Passives",
+        "paragraphs": [
+          "Lucy's rotation has her casting her Skills 1 and 2 (\"Payload\" and \"Pulse Interference\") following her Intro in order to regenerate TCP passively while she is on-field after the casts and immediately activating her Signature Weapon's passives. Afterwards, Lucy has enough TCP to cast her enhanced Skill with the help of 3 Basic Attacks. Finally, a full Basic Attack chain is enough to restore her Root Access fully, at which point she can cast her full Forte Heavy Attack, Ultimate, and swap out. No other attacks are useful in her rotation, and dodging isn't ideal as it'll lose time overall, so overall Lucy is unfortunately quite prone to interruption.",
+          "When it comes to her passives, they only help her consistency slightly in the case of her Inherent Skill 1 (even still, it's quite useless), and her Inherent Skill 2 grants a nichely accessed damage-increasing mark debuff to enemies that can be granted to her and Rebecca when a boss enemy is defeated. This is particularly useful in early Matrix rounds, but may also see small benefits in Tower of Adversity 2-4, giving Lucy's team a small extra advantage in those areas."
+        ]
       },
       {
-        "description": "When Resonators in the team inflict Hack - Shifting, Resonators in the team gain 20% All-Attribute DMG Bonus for 20s.",
-        "name": "No Living Legends in Night City",
-        "node": "S4"
-      },
-      {
-        "description": "The stack limit of Optical Illusion obtainable via Inherent Skill - Ghost Cyberware is increased to 2.Inherent Skill - Ghost Cyberware is now enhanced: When Lucy's HP falls below 50%, she immediately gains 1 stack of Optical Illusion upon being hit. This effect has a Cooldown of 180s. When Optical Illusion is triggered, Lucy gains a Shield equal to 150% of ATK for 10s.",
-        "name": "A Broken Path to Hell",
-        "node": "S5"
-      },
-      {
-        "description": "Targets with Hack - Shifting or in the Hack - Interfered state take 40% increased Heavy Attack DMG from Lucy.Targets with Hack - Shifting or in the Hack - Interfered state take 60% increased Hack DMG from Lucy.The Stagnation triggered by Hack Response - Data Crash now lasts for 1.5s.",
-        "name": "I Really Want to Stay At Your House",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "As a stand-alone modern mid-3.x DPS release, Lucy's own damage ceiling isn't impressive compared to all the DPS powerhouses released before her. Aemeath, Luuk, Sigrika, Hiyuki all significantly outperform her, as her own damage ceiling can be compared to that of Augusta or Phrolova, even in her best team with Rebecca and Mornye/Shorekeeper. All in all, while Lucy is easy to access teams-wise since she's using a free buffer and generalist Supports, her damage ceiling is unimpressive for a modern release, but still usable. Those who enjoy Lucy as a character from Cyberpunk: Edgerunners may be satisfied with how she turned out, as she is easily serviceable, but as a modern release, for meta-only players with no attachment to Lucy, she is forgettable. Targeting the other modern 3.x teams instead may prove to be a stronger choice if meta performance is your only deciding factor.",
+          "In conclusion, while Lucy doesn't bring much that's new meta-wise to the table, and her long-term use cases don't look great at S0 due to Hack being different from Tune Rupture, she is still quite a serviceable DPS character up to the late 2.x versions' standard which can help fill out your roster, or let you play a really cool Cyberpunk: Edgerunners character. And we think that's awesome."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Lucy is a 5-star Spectro Pistols DPS from the Cyberpunk: Edgerunners collab who relies on a mechanic called Hack (a variant of Tune Rupture) and a special Ultimate that applies various debuffs and damage to enemies. Lucy's rotation goal will be to empower that Ultimate to deal as much damage and apply as many debuffs as possible, while also dealing some Hack damage to her targets. Her kit is intrinsically tied to her best Support, Rebecca, from the same collab, as they rely on each other to enhance their damage and make for the best team they can get."
-          ]
-        },
-        {
-          "heading": "Key Mechanics",
-          "paragraphs": [
-            "Lucy's main rotation focus lies in her Forte resources, being TCP and Root Access. First, she wants to charge up TCP to cast an enhanced Skill called \"Deadlock\" that then enables her to accumulate Root Access via newly acquired Basic Attacks. At full Root Access, she can then cast a special Heavy Attack called Dual Threading, automatically followed by Multi-threading. At this point, her Ultimate is enhanced, and she is free to cast it and switch out.",
-            "Lucy's Ultimate is, however, very unique. It freezes all enemies in time for its duration and allows you to select 7 different programs that will debuff or deal damage to enemies depending on the program. Until S2,  where all programs are always selectable, the first 5 programs are always the best ones to pick for a mix of damage and damage enhancements.",
-            "Lastly, Lucy has a unique Tune Break response, called Hack. This is functionally the same thing as Tune Rupture; the damage multipliers function in the exact same way; they're just under a different name. Lucy will apply Hack - Shifting through various attacks on targets that, upon casting a Tune Break Skill, will receive additional Hack damage, empowering your overall damage per Tune Break Skill cast."
-          ]
-        },
-        {
-          "heading": "Rotation & Passives",
-          "paragraphs": [
-            "Lucy's rotation has her casting her Skills 1 and 2 (\"Payload\" and \"Pulse Interference\") following her Intro in order to regenerate TCP passively while she is on-field after the casts and immediately activating her Signature Weapon's passives. Afterwards, Lucy has enough TCP to cast her enhanced Skill with the help of 3 Basic Attacks. Finally, a full Basic Attack chain is enough to restore her Root Access fully, at which point she can cast her full Forte Heavy Attack, Ultimate, and swap out. No other attacks are useful in her rotation, and dodging isn't ideal as it'll lose time overall, so overall Lucy is unfortunately quite prone to interruption.",
-            "When it comes to her passives, they only help her consistency slightly in the case of her Inherent Skill 1 (even still, it's quite useless), and her Inherent Skill 2 grants a nichely accessed damage-increasing mark debuff to enemies that can be granted to her and Rebecca when a boss enemy is defeated. This is particularly useful in early Matrix rounds, but may also see small benefits in Tower of Adversity 2-4, giving Lucy's team a small extra advantage in those areas."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "As a stand-alone modern mid-3.x DPS release, Lucy's own damage ceiling isn't impressive compared to all the DPS powerhouses released before her. Aemeath, Luuk, Sigrika, Hiyuki all significantly outperform her, as her own damage ceiling can be compared to that of Augusta or Phrolova, even in her best team with Rebecca and Mornye/Shorekeeper. All in all, while Lucy is easy to access teams-wise since she's using a free buffer and generalist Supports, her damage ceiling is unimpressive for a modern release, but still usable. Those who enjoy Lucy as a character from Cyberpunk: Edgerunners may be satisfied with how she turned out, as she is easily serviceable, but as a modern release, for meta-only players with no attachment to Lucy, she is forgettable. Targeting the other modern 3.x teams instead may prove to be a stronger choice if meta performance is your only deciding factor.",
-            "In conclusion, while Lucy doesn't bring much that's new meta-wise to the table, and her long-term use cases don't look great at S0 due to Hack being different from Tune Rupture, she is still quite a serviceable DPS character up to the late 2.x versions' standard which can help fill out your roster, or let you play a really cool Cyberpunk: Edgerunners character. And we think that's awesome."
-          ]
-        }
-      ],
-      "summary": "Lucy is a 5-star Spectro Pistols DPS from the Cyberpunk: Edgerunners collab who relies on a mechanic called Hack (a variant of Tune Rupture) and a special Ultimate that applies various debuffs and damage to enemies. Lucy's rotation goal will be to empower that Ultimate to deal as much damage and apply as many debuffs as possible, while also dealing some Hack damage to her targets. Her kit is intrinsically tied to her best Support, Rebecca, from the same collab, as they rely on each other to enhance their damage and make for the best team they can get."
-    },
+    "summary": "Lucy is a 5-star Spectro Pistols DPS from the Cyberpunk: Edgerunners collab who relies on a mechanic called Hack (a variant of Tune Rupture) and a special Ultimate that applies various debuffs and damage to enemies. Lucy's rotation goal will be to empower that Ultimate to deal as much damage and apply as many debuffs as possible, while also dealing some Hack damage to her targets. Her kit is intrinsically tied to her best Support, Rebecca, from the same collab, as they rely on each other to enhance their damage and make for the best team they can get."
+  },
+  "rotations": {
+    "overview": "The focus of Lucy's rotation is to build towards her Forte Heavy Attack by quickly building TCP and Root Access to then access her enhanced Ultimate at the end of her rotation. It's possible to optimize this and the uptime on her Ultimate's debuffs, as follows:",
     "rotations": [
       {
-        "rotation_name": "Opener \"Rotation\"",
+        "description": "Summon Adam Smasher at any point in her rotation.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "Lucy wants to act as the very first character in your team rotation. This is because before coming back to her, in her best teams, over 25 seconds of rotation time will need to be expended before her Ultimate needs to be used again. Hence, she can use it immediately and get all of her debuffs up:\n\nThe first 5 Programs, starting from the top, are always optimal to utilize for maximum damage and damage-increasing debuffs. At S2, using all 7 Programs becomes possible, but this only brings small amounts of utility.",
+        "name": "Opener \"Rotation\"",
         "steps": [
           "Ultimate (First 5 Programs) (Swap)"
         ]
       },
       {
-        "rotation_name": "Loop Rotation",
+        "description": "Following her immediate Ultimate cast, when it's finally Lucy's turn to Intro in after both of her teammates' buffs have been set up through their own rotations, Lucy rotates like so:",
+        "name": "Loop Rotation",
         "steps": [
           "Intro",
           "Skill: Payload",
@@ -397,7 +450,20 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "In Quickswap, her first and second Skill are able to be used at vastly different times. You may keep this in mind when crafting rotations around this mechanic.",
+          "Additionally, her base form Heavy Attacks have decent damage and Off-Tune Buildup, which could be useful if you have time to spare in your team's rotation. They may also work towards building up her Skill: Deadlock, so her on-field rotation (the part where she can't Quickswap as she is being Outro buffed by Rebecca) only includes the cast of this Skill and what follows after it."
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "Forte and Skill matter substantially less than Liberation and Basic. Intro can be skipped when levelling to save on resources at a minimal damage loss.",
       "order": [
         "Res. Liberation",
@@ -405,650 +471,1272 @@
         "Forte Circuit",
         "Res. Skill",
         "Intro Skill"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackPerform up to 4 consecutive attacks, dealing Spectro DMG.Hold Normal Attack right after Basic Attack Stage 1 to continuously attack the targets, dealing Spectro DMG. Hold this skill for a certain amount of time to cast Heavy Attack Stage 1.Hold Normal Attack shortly after Basic Attack Stage 3 lands to cast Heavy Attack Stage 2.Heavy AttackConsume STA to lash out against the enemies with Monowire, dealing Spectro DMG.Hold Normal Attack after Heavy Attack Stage 1 lands to cast Heavy Attack Stage 2, dealing Spectro DMG.Press Normal Attack shortly after casting Heavy Attack Stage 1 to cast Basic Attack Stage 3.Mid-air AttackConsume STA to perform a Plunging Attack, dealing Spectro DMG.Press Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.Dodge CounterPress Normal Attack shortly after a successful Dodge to attack the target, dealing Spectro DMG.Press Normal Attack shortly after casting this skill to cast Basic Attack Stage 4.Hold Normal Attack shortly after this skill lands to cast Heavy Attack Stage 2.Basic Attack - Thread ShreddingWhen in Algorithm Compaction, Lucy's Basic Attack is replaced with Basic Attack - Thread Shredding.Perform up to 4 consecutive attacks, dealing Spectro DMG, considered Heavy Attack DMG.Heavy Attack - Single ThreadingWhen in Algorithm Compaction, Lucy's Heavy Attack is replaced with Heavy Attack - Single Threading.Consume STA to attack the target, dealing Spectro DMG.Press Normal Attack shortly after casting this skill while airborne to cast Mid-air Attack - Algorithm Compaction.Press Normal Attack shortly after casting this skill while on the ground to cast Basic Attack - Thread Shredding Stage 2.Heavy Attack - Dual ThreadingWhen in Algorithm Compaction and Root Access reaches 100 points, Heavy Attack - Single Threading is replaced with Heavy Attack - Dual Threading.Consume STA and all Root Access to attack the target, dealing Spectro DMG.Press Normal Attack shortly after casting this skill while airborne to cast Heavy Attack - Multi-threading.Press Normal Attack shortly after casting this skill while on the ground to cast Basic Attack - Thread Shredding Stage 2.Heavy Attack - Multi-threadingConsume STA to attack the target, dealing Spectro DMG and inflicting Hack - Shifting on the target. SQL can be consumed for a 270% increase in this attack's DMG Multiplier.Press Normal Attack shortly after casting this skill to cast Basic Attack - Thread Shredding Stage 2.Mid-air Attack - Algorithm CompactionWhen in Algorithm Compaction, Mid-air Attack is replaced with Mid-air Attack - Algorithm Compaction.Consume STA to perform a Plunging Attack, dealing Spectro DMG.Press Normal Attack shortly after casting this skill to cast Basic Attack - Thread Shredding Stage 2.Dodge Counter - Algorithm CompactionWhen in Algorithm Compaction, Dodge Counter is replaced with Dodge Counter - Algorithm Compaction.Press Normal Attack shortly after a successful Dodge to attack the target, dealing Spectro DMG.Press Normal Attack shortly after casting this skill to cast Basic Attack - Thread Shredding Stage 3.",
-        "multipliers": [
-          {
-            "Lv1": "6.11%+24.44%",
-            "Lv10": "12.15%+48.59%",
-            "Lv2": "6.62%+26.45%",
-            "Lv3": "7.12%+28.45%",
-            "Lv4": "7.82%+31.26%",
-            "Lv5": "8.32%+33.26%",
-            "Lv6": "8.90%+35.57%",
-            "Lv7": "9.70%+38.77%",
-            "Lv8": "10.50%+41.98%",
-            "Lv9": "11.30%+45.19%",
-            "Name": "Basic Attack Stage 1 DMG"
-          },
-          {
-            "Lv1": "10.39%+10.09%*2",
-            "Lv10": "20.66%+20.05%*2",
-            "Lv2": "11.24%+10.91%*2",
-            "Lv3": "12.10%+11.74%*2",
-            "Lv4": "13.29%+12.90%*2",
-            "Lv5": "14.14%+13.72%*2",
-            "Lv6": "15.12%+14.67%*2",
-            "Lv7": "16.48%+16.00%*2",
-            "Lv8": "17.84%+17.32%*2",
-            "Lv9": "19.21%+18.64%*2",
-            "Name": "Basic Attack Stage 2 DMG"
-          },
-          {
-            "Lv1": "18.14%+18.14%+24.18%",
-            "Lv10": "36.06%+36.06%+48.08%",
-            "Lv2": "19.63%+19.63%+26.17%",
-            "Lv3": "21.11%+21.11%+28.15%",
-            "Lv4": "23.20%+23.20%+30.93%",
-            "Lv5": "24.68%+24.68%+32.91%",
-            "Lv6": "26.39%+26.39%+35.19%",
-            "Lv7": "28.77%+28.77%+38.36%",
-            "Lv8": "31.15%+31.15%+41.53%",
-            "Lv9": "33.53%+33.53%+44.71%",
-            "Name": "Basic Attack Stage 3 DMG"
-          },
-          {
-            "Lv1": "15.60%+7.80%*3+19.50%+19.50%",
-            "Lv10": "31.02%+15.51%*3+38.77%+38.77%",
-            "Lv2": "16.88%+8.44%*3+21.10%+21.10%",
-            "Lv3": "18.16%+9.08%*3+22.70%+22.70%",
-            "Lv4": "19.95%+9.98%*3+24.94%+24.94%",
-            "Lv5": "21.23%+10.62%*3+26.54%+26.54%",
-            "Lv6": "22.70%+11.35%*3+28.38%+28.38%",
-            "Lv7": "24.75%+12.38%*3+30.94%+30.94%",
-            "Lv8": "26.80%+13.40%*3+33.50%+33.50%",
-            "Lv9": "28.84%+14.42%*3+36.05%+36.05%",
-            "Name": "Basic Attack Stage 4 DMG"
-          },
-          {
-            "Lv1": "11.12%+11.12%+14.82%",
-            "Lv10": "22.10%+22.10%+29.47%",
-            "Lv2": "12.03%+12.03%+16.04%",
-            "Lv3": "12.94%+12.94%+17.26%",
-            "Lv4": "14.22%+14.22%+18.96%",
-            "Lv5": "15.13%+15.13%+20.17%",
-            "Lv6": "16.18%+16.18%+21.57%",
-            "Lv7": "17.64%+17.64%+23.51%",
-            "Lv8": "19.10%+19.10%+25.46%",
-            "Lv9": "20.55%+20.55%+27.40%",
-            "Name": "Heavy Attack 1 DMG"
-          },
-          {
-            "Lv1": "28.60%*2+9.54%*3+28.60%+28.60%",
-            "Lv10": "56.86%*2+18.96%*3+56.86%+56.86%",
-            "Lv2": "30.95%*2+10.32%*3+30.95%+30.95%",
-            "Lv3": "33.30%*2+11.10%*3+33.30%+33.30%",
-            "Lv4": "36.58%*2+12.20%*3+36.58%+36.58%",
-            "Lv5": "38.92%*2+12.98%*3+38.92%+38.92%",
-            "Lv6": "41.62%*2+13.88%*3+41.62%+41.62%",
-            "Lv7": "45.37%*2+15.13%*3+45.37%+45.37%",
-            "Lv8": "49.13%*2+16.38%*3+49.13%+49.13%",
-            "Lv9": "52.88%*2+17.63%*3+52.88%+52.88%",
-            "Name": "Heavy Attack 2 DMG"
-          },
-          {
-            "Lv1": "29.25%+29.25%",
-            "Lv10": "58.16%+58.16%",
-            "Lv2": "31.65%+31.65%",
-            "Lv3": "34.05%+34.05%",
-            "Lv4": "37.41%+37.41%",
-            "Lv5": "39.81%+39.81%",
-            "Lv6": "42.57%+42.57%",
-            "Lv7": "46.40%+46.40%",
-            "Lv8": "50.24%+50.24%",
-            "Lv9": "54.08%+54.08%",
-            "Name": "Plunging Attack DMG"
-          },
-          {
-            "Lv1": "29.84%+39.78%+29.84%",
-            "Lv10": "59.32%+79.09%+59.32%",
-            "Lv2": "32.29%+43.05%+32.29%",
-            "Lv3": "34.73%+46.31%+34.73%",
-            "Lv4": "38.16%+50.88%+38.16%",
-            "Lv5": "40.60%+54.14%+40.60%",
-            "Lv6": "43.42%+57.89%+43.42%",
-            "Lv7": "47.33%+63.11%+47.33%",
-            "Lv8": "51.25%+68.33%+51.25%",
-            "Lv9": "55.16%+73.55%+55.16%",
-            "Name": "Dodge Counter DMG"
-          },
-          {
-            "Lv1": "31.50%+31.50%",
-            "Lv10": "62.63%+62.63%",
-            "Lv2": "34.09%+34.09%",
-            "Lv3": "36.67%+36.67%",
-            "Lv4": "40.29%+40.29%",
-            "Lv5": "42.87%+42.87%",
-            "Lv6": "45.84%+45.84%",
-            "Lv7": "49.97%+49.97%",
-            "Lv8": "54.11%+54.11%",
-            "Lv9": "58.24%+58.24%",
-            "Name": "Mid-air Attack - Algorithm Compaction"
-          },
-          {
-            "Lv1": "19.60%+19.60%+19.60%+19.60%+19.60%",
-            "Lv10": "38.97%+38.97%+38.97%+38.97%+38.97%",
-            "Lv2": "21.21%+21.21%+21.21%+21.21%+21.21%",
-            "Lv3": "22.82%+22.82%+22.82%+22.82%+22.82%",
-            "Lv4": "25.07%+25.07%+25.07%+25.07%+25.07%",
-            "Lv5": "26.68%+26.68%+26.68%+26.68%+26.68%",
-            "Lv6": "28.52%+28.52%+28.52%+28.52%+28.52%",
-            "Lv7": "31.10%+31.10%+31.10%+31.10%+31.10%",
-            "Lv8": "33.67%+33.67%+33.67%+33.67%+33.67%",
-            "Lv9": "36.24%+36.24%+36.24%+36.24%+36.24%",
-            "Name": "Dodge Counter - Algorithm Compaction"
-          },
-          {
-            "Lv1": "9.80%+9.80%+9.80%+9.80%",
-            "Lv10": "19.49%+19.49%+19.49%+19.49%",
-            "Lv2": "10.61%+10.61%+10.61%+10.61%",
-            "Lv3": "11.41%+11.41%+11.41%+11.41%",
-            "Lv4": "12.54%+12.54%+12.54%+12.54%",
-            "Lv5": "13.34%+13.34%+13.34%+13.34%",
-            "Lv6": "14.26%+14.26%+14.26%+14.26%",
-            "Lv7": "15.55%+15.55%+15.55%+15.55%",
-            "Lv8": "16.84%+16.84%+16.84%+16.84%",
-            "Lv9": "18.12%+18.12%+18.12%+18.12%",
-            "Name": "Basic Attack - Thread Shredding Stage 1 DMG"
-          },
-          {
-            "Lv1": "11.20%+11.20%+11.20%+11.20%+11.20%",
-            "Lv10": "22.27%+22.27%+22.27%+22.27%+22.27%",
-            "Lv2": "12.12%+12.12%+12.12%+12.12%+12.12%",
-            "Lv3": "13.04%+13.04%+13.04%+13.04%+13.04%",
-            "Lv4": "14.33%+14.33%+14.33%+14.33%+14.33%",
-            "Lv5": "15.25%+15.25%+15.25%+15.25%+15.25%",
-            "Lv6": "16.30%+16.30%+16.30%+16.30%+16.30%",
-            "Lv7": "17.77%+17.77%+17.77%+17.77%+17.77%",
-            "Lv8": "19.24%+19.24%+19.24%+19.24%+19.24%",
-            "Lv9": "20.71%+20.71%+20.71%+20.71%+20.71%",
-            "Name": "Basic Attack - Thread Shredding Stage 2 DMG"
-          },
-          {
-            "Lv1": "14.14%+14.14%+14.14%+14.14%+14.14%",
-            "Lv10": "28.12%+28.12%+28.12%+28.12%+28.12%",
-            "Lv2": "15.30%+15.30%+15.30%+15.30%+15.30%",
-            "Lv3": "16.46%+16.46%+16.46%+16.46%+16.46%",
-            "Lv4": "18.09%+18.09%+18.09%+18.09%+18.09%",
-            "Lv5": "19.25%+19.25%+19.25%+19.25%+19.25%",
-            "Lv6": "20.58%+20.58%+20.58%+20.58%+20.58%",
-            "Lv7": "22.44%+22.44%+22.44%+22.44%+22.44%",
-            "Lv8": "24.29%+24.29%+24.29%+24.29%+24.29%",
-            "Lv9": "26.15%+26.15%+26.15%+26.15%+26.15%",
-            "Name": "Basic Attack - Thread Shredding Stage 3 DMG"
-          },
-          {
-            "Lv1": "12.60%+12.60%+12.60%+12.60%+12.60%",
-            "Lv10": "25.06%+25.06%+25.06%+25.06%+25.06%",
-            "Lv2": "13.64%+13.64%+13.64%+13.64%+13.64%",
-            "Lv3": "14.67%+14.67%+14.67%+14.67%+14.67%",
-            "Lv4": "16.12%+16.12%+16.12%+16.12%+16.12%",
-            "Lv5": "17.15%+17.15%+17.15%+17.15%+17.15%",
-            "Lv6": "18.34%+18.34%+18.34%+18.34%+18.34%",
-            "Lv7": "19.99%+19.99%+19.99%+19.99%+19.99%",
-            "Lv8": "21.65%+21.65%+21.65%+21.65%+21.65%",
-            "Lv9": "23.30%+23.30%+23.30%+23.30%+23.30%",
-            "Name": "Basic Attack - Thread Shredding Stage 4 DMG"
-          },
-          {
-            "Lv1": "11.76%+11.76%+11.76%+11.76%+11.76%",
-            "Lv10": "23.39%+23.39%+23.39%+23.39%+23.39%",
-            "Lv2": "12.73%+12.73%+12.73%+12.73%+12.73%",
-            "Lv3": "13.69%+13.69%+13.69%+13.69%+13.69%",
-            "Lv4": "15.04%+15.04%+15.04%+15.04%+15.04%",
-            "Lv5": "16.01%+16.01%+16.01%+16.01%+16.01%",
-            "Lv6": "17.12%+17.12%+17.12%+17.12%+17.12%",
-            "Lv7": "18.66%+18.66%+18.66%+18.66%+18.66%",
-            "Lv8": "20.20%+20.20%+20.20%+20.20%+20.20%",
-            "Lv9": "21.75%+21.75%+21.75%+21.75%+21.75%",
-            "Name": "Heavy Attack - Single Threading DMG"
-          },
-          {
-            "Lv1": "16.80%+16.80%+16.80%+16.80%+16.80%",
-            "Lv10": "33.41%+33.41%+33.41%+33.41%+33.41%",
-            "Lv2": "18.18%+18.18%+18.18%+18.18%+18.18%",
-            "Lv3": "19.56%+19.56%+19.56%+19.56%+19.56%",
-            "Lv4": "21.49%+21.49%+21.49%+21.49%+21.49%",
-            "Lv5": "22.87%+22.87%+22.87%+22.87%+22.87%",
-            "Lv6": "24.45%+24.45%+24.45%+24.45%+24.45%",
-            "Lv7": "26.65%+26.65%+26.65%+26.65%+26.65%",
-            "Lv8": "28.86%+28.86%+28.86%+28.86%+28.86%",
-            "Lv9": "31.06%+31.06%+31.06%+31.06%+31.06%",
-            "Name": "Heavy Attack - Dual Threading DMG"
-          },
-          {
-            "Lv1": "30.00%+30.00%*3",
-            "Lv10": "59.65%+59.65%*3",
-            "Lv2": "32.46%+32.46%*3",
-            "Lv3": "34.92%+34.92%*3",
-            "Lv4": "38.37%+38.37%*3",
-            "Lv5": "40.83%+40.83%*3",
-            "Lv6": "43.66%+43.66%*3",
-            "Lv7": "47.59%+47.59%*3",
-            "Lv8": "51.53%+51.53%*3",
-            "Lv9": "55.47%+55.47%*3",
-            "Name": "Heavy Attack - Multithreading DMG"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-air Attack STA Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Heavy Attack Stage 1 STA Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Heavy Attack Stage 2 STA Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Heavy Attack - Single Threading STA Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Heavy Attack - Dual Threading STA Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Heavy Attack - Multithreading STA Cost"
-          },
-          {
-            "Lv1": "8",
-            "Lv10": "8",
-            "Lv2": "8",
-            "Lv3": "8",
-            "Lv4": "8",
-            "Lv5": "8",
-            "Lv6": "8",
-            "Lv7": "8",
-            "Lv8": "8",
-            "Lv9": "8",
-            "Name": "Heavy Attack - Dual Threading Concerto Regen"
-          },
-          {
-            "Lv1": "8",
-            "Lv10": "8",
-            "Lv2": "8",
-            "Lv3": "8",
-            "Lv4": "8",
-            "Lv5": "8",
-            "Lv6": "8",
-            "Lv7": "8",
-            "Lv8": "8",
-            "Lv9": "8",
-            "Name": "Heavy Attack - Multi-Threading Concerto Regen"
-          }
-        ],
-        "name": "Basic Attack - Locked Thread",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Resonance Skill - PayloadCast Resonance Skill - Payload to charge forward, dealing Spectro DMG and inflicting Hack - Shifting. Upon hitting the target, a follow-up attack is automatically triggered, dealing Spectro DMG and activating Resonance Skill - Pulse Interference. If no target is hit during the charge, reduce the skill CD by 70%. If the charge is interrupted or not successfully cast, the skill CD is not reduced.Press Normal Attack shortly after the follow-up attack to cast Basic Attack Stage 2.Hold Normal Attack shortly after follow-up attack lands to cast Heavy Attack Stage 2.Resonance Skill - Pulse InterferenceCast Resonance Skill - Pulse Interference to cut through the target, dealing Spectro DMG and briefly Stagnating the target, before granting Digital Handshake.Digital Handshake: When Lucy is not in Algorithm Compaction and is the active Resonator in the team, she gains TCP every second. This effect is removed when TCP reaches 100 points or when Resonance Liberation - Netrunner or Resonance Liberation - Old Net Deep Dive is cast.Press Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.Resonance Skill - DeadlockWhen TCP reaches 100 points or Lucy is in Algorithm Compaction, Resonance Skill - Payload and Resonance Skill - Pulse Interference are replaced with Resonance Skill - Deadlock.Cast Resonance Skill - Deadlock to attack the target, dealing Spectro DMG and inflicting Hack - Shifting, considered Heavy Attack DMG.Press Normal Attack shortly after casting this skill to cast Basic Attack - Thread Shredding Stage 2.Reset the CD of Resonance Skill - Deadlock after casting Resonance Liberation - Netrunner or Resonance Liberation - Old Net Deep Dive.",
-        "multipliers": [
-          {
-            "Lv1": "10.08%+5.04%",
-            "Lv10": "20.05%+10.03%",
-            "Lv2": "10.91%+5.46%",
-            "Lv3": "11.74%+5.87%",
-            "Lv4": "12.90%+6.45%",
-            "Lv5": "13.72%+6.86%",
-            "Lv6": "14.67%+7.34%",
-            "Lv7": "15.99%+8.00%",
-            "Lv8": "17.32%+8.66%",
-            "Lv9": "18.64%+9.32%",
-            "Name": "Resonance Skill - Payload Charge DMG"
-          },
-          {
-            "Lv1": "20.16%+5.04%+10.08%",
-            "Lv10": "40.09%+10.03%+20.05%",
-            "Lv2": "21.82%+5.46%+10.91%",
-            "Lv3": "23.47%+5.87%+11.74%",
-            "Lv4": "25.79%+6.45%+12.90%",
-            "Lv5": "27.44%+6.86%+13.72%",
-            "Lv6": "29.34%+7.34%+14.67%",
-            "Lv7": "31.98%+8.00%+15.99%",
-            "Lv8": "34.63%+8.66%+17.32%",
-            "Lv9": "37.27%+9.32%+18.64%",
-            "Name": "Resonance Skill - Payload Follow-Up Attack DMG"
-          },
-          {
-            "Lv1": "15.52%*2+31.04%*3+31.04%",
-            "Lv10": "30.86%*2+61.72%*3+61.72%",
-            "Lv2": "16.80%*2+33.59%*3+33.59%",
-            "Lv3": "18.07%*2+36.14%*3+36.14%",
-            "Lv4": "19.85%*2+39.70%*3+39.70%",
-            "Lv5": "21.12%*2+42.24%*3+42.24%",
-            "Lv6": "22.59%*2+45.17%*3+45.17%",
-            "Lv7": "24.62%*2+49.24%*3+49.24%",
-            "Lv8": "26.66%*2+53.32%*3+53.32%",
-            "Lv9": "28.70%*2+57.39%*3+57.39%",
-            "Name": "Resonance Skill - Pulse Interference DMG"
-          },
-          {
-            "Lv1": "26.00%+104.00%",
-            "Lv10": "51.70%+206.77%",
-            "Lv2": "28.14%+112.53%",
-            "Lv3": "30.27%+121.06%",
-            "Lv4": "33.25%+133.00%",
-            "Lv5": "35.39%+141.53%",
-            "Lv6": "37.84%+151.34%",
-            "Lv7": "41.25%+164.98%",
-            "Lv8": "44.66%+178.62%",
-            "Lv9": "48.07%+192.27%",
-            "Name": "Resonance Skill - Deadlock DMG"
-          },
-          {
-            "Lv1": "15s",
-            "Lv10": "15s",
-            "Lv2": "15s",
-            "Lv3": "15s",
-            "Lv4": "15s",
-            "Lv5": "15s",
-            "Lv6": "15s",
-            "Lv7": "15s",
-            "Lv8": "15s",
-            "Lv9": "15s",
-            "Name": "Resonance Skill - Payload Cooldown"
-          },
-          {
-            "Lv1": "14s",
-            "Lv10": "14s",
-            "Lv2": "14s",
-            "Lv3": "14s",
-            "Lv4": "14s",
-            "Lv5": "14s",
-            "Lv6": "14s",
-            "Lv7": "14s",
-            "Lv8": "14s",
-            "Lv9": "14s",
-            "Name": "Resonance Skill - Deadlock Cooldown"
-          }
-        ],
-        "name": "Protocol Breach",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Resonance Liberation - NetrunnerLucy deep dives into cyberspace and pulls up the Protocol Interface for 10s. While the Protocol Interface is active, choose up to 7 different Spoofing Program effects, each requiring different RAM costs. Lucy starts with 24 points of RAM.While in the Protocol Interface, Lucy marks targets within a certain range in her view. Marked targets will be applied with all Spoofing Program effects selected afterwards. Adjust Lucy's view to mark more targets. When no target is in view, no Spoofing Program can be applied.While in the Protocol Interface, when either the duration expires or when Normal Attack is held down, Override is triggered, which deals Spectro DMG to all marked targets before closing the Protocol Interface, considered Heavy Attack DMG. When RAM runs out or is insufficient to activate any Spoofing Programs, press Normal Attack to trigger Override on all marked targets.Can be cast in mid-air close to the ground.Spoofing Program: PingRequires 2 RAM. Extends field of view. Lucy marks and deals Spectro DMG to all nearby targets within the effective range without having to adjust the view, considered Heavy Attack DMG.Spoofing Program: Cyberware MalfunctionRequires 4 RAM. Marked targets take 5% more DMG for 30s.Spoofing Program: Breach ProtocolRequires 4 RAM. Marked targets' DEF is reduced by 5% for 30s.Spoofing Program: Synapse BurnoutRequires 5 RAM. Deals Spectro DMG to all marked targets within a certain range, considered Heavy Attack DMG.Spoofing Program: Cripple MovementRequires 6 RAM. Deals Hack DMG to all marked targets and reduces their ATK by 5% for 30s.Spoofing Program: Weapon GlitchRequires 5 RAM. Causes all marked targets' attacks to have a chance to be nullified for 30s.Spoofing Program: CyberpsychosisRequires 6 RAM. Convert all marked targets to neutral units and reduce their Vibration Strength. Only effective against Common Class enemies.Resonance Liberation - Old Net Deep DiveWhen in Algorithm Compaction, after Heavy Attack - Multi-threading is cast, Resonance Liberation - Netrunner is replaced with Resonance Liberation - Old Net Deep Dive. Lucy gains all effects of Resonance Liberation - Netrunner, and the DMG Multiplier of Override is greatly increased.After casting Resonance Liberation - Old Net Deep Dive, or when Lucy exits the Algorithm Compaction state, Resonance Liberation - Old Net Deep Dive is replaced with Resonance Liberation - Netrunner.Can be cast in mid-air close to the ground.",
-        "multipliers": [
-          {
-            "Lv1": "450.00%",
-            "Lv10": "894.65%",
-            "Lv2": "486.90%",
-            "Lv3": "523.80%",
-            "Lv4": "575.46%",
-            "Lv5": "612.36%",
-            "Lv6": "654.80%",
-            "Lv7": "713.84%",
-            "Lv8": "772.88%",
-            "Lv9": "831.92%",
-            "Name": "Resonance Liberation - Netrunner: Override DMG"
-          },
-          {
-            "Lv1": "40.00%",
-            "Lv10": "79.53%",
-            "Lv2": "43.28%",
-            "Lv3": "46.56%",
-            "Lv4": "51.16%",
-            "Lv5": "54.44%",
-            "Lv6": "58.21%",
-            "Lv7": "63.46%",
-            "Lv8": "68.70%",
-            "Lv9": "73.95%",
-            "Name": "Spoofing Program: Ping DMG"
-          },
-          {
-            "Lv1": "40.00%",
-            "Lv10": "79.53%",
-            "Lv2": "43.28%",
-            "Lv3": "46.56%",
-            "Lv4": "51.16%",
-            "Lv5": "54.44%",
-            "Lv6": "58.21%",
-            "Lv7": "63.46%",
-            "Lv8": "68.70%",
-            "Lv9": "73.95%",
-            "Name": "Spoofing Program: Synapse Burnout DMG"
-          },
-          {
-            "Lv1": "458.64% Tune AMP",
-            "Lv10": "911.83% Tune AMP",
-            "Lv2": "496.25% Tune AMP",
-            "Lv3": "533.86% Tune AMP",
-            "Lv4": "586.51% Tune AMP",
-            "Lv5": "624.12% Tune AMP",
-            "Lv6": "667.37% Tune AMP",
-            "Lv7": "727.55% Tune AMP",
-            "Lv8": "787.72% Tune AMP",
-            "Lv9": "847.89% Tune AMP",
-            "Name": "Spoofing Program: Cripple Movement DMG"
-          },
-          {
-            "Lv1": "900.00%",
-            "Lv10": "1789.29%",
-            "Lv2": "973.80%",
-            "Lv3": "1047.60%",
-            "Lv4": "1150.92%",
-            "Lv5": "1224.72%",
-            "Lv6": "1309.59%",
-            "Lv7": "1427.67%",
-            "Lv8": "1545.75%",
-            "Lv9": "1663.83%",
-            "Name": "Resonance Liberation - Old Net Deep Dive: Override DMG"
-          },
-          {
-            "Lv1": "25s",
-            "Lv10": "25s",
-            "Lv2": "25s",
-            "Lv3": "25s",
-            "Lv4": "25s",
-            "Lv5": "25s",
-            "Lv6": "25s",
-            "Lv7": "25s",
-            "Lv8": "25s",
-            "Lv9": "25s",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Resonance Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Netrunner",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Cloud PortalWhen not in Algorithm Compaction, Lucy gains TCP upon hitting a target. At 100 points of TCP, Resonance Skill - Payload and Resonance Skill - Pulse Interference are replaced with Resonance Skill - Deadlock.Casting Resonance Liberation - Netrunner or Resonance Liberation - Old Net Deep Dive clears all TCP.Algorithm CompactionAfter casting Resonance Skill - Deadlock, Lucy enters Algorithm Compaction and gains 1 stack of SQL. Her Basic Attack is replaced with Basic Attack - Thread Shredding, and Heavy Attack is replaced with Heavy Attack - Single Threading. Lucy's Spectro DMG Bonus is increased by 65% for 8s.While in Algorithm Compaction, casting Resonance Skill - Deadlock again will not grant SQL and Spectro DMG Bonus repetitively.When in Algorithm Compaction, Lucy gains Root Access upon hitting a target with attacks including Basic Attack - Thread Shredding and Heavy Attack - Single Threading. Reaching 100 points of Root Access replaces Heavy Attack - Single Threading with Heavy Attack - Dual Threading. Press or hold Normal Attack shortly after casting Heavy Attack - Dual Threading to cast Heavy Attack - Multi-threading.When casting Heavy Attack - Multi-threading, if Lucy has SQL, increase this attack's DMG Multiplier by 270% and remove SQL.When casting Heavy Attack - Multi-threading, if Lucy does not have SQL, she loses 20% of current HP. If Lucy's HP is below 1%, no HP is consumed.After casting Heavy Attack - Multi-threading, Resonance Liberation - Netrunner is replaced with Resonance Liberation - Old Net Deep Dive.After casting Resonance Liberation, or if no attacks are performed within 8s after casting Heavy Attack - Multi-threading, Lucy exits the Algorithm Compaction state.Hack Response - Data CrashLucy deals Spectro DMG to a target inflicted with Hack - Interfered and applies the same target with Data Crash, considered Hack DMG.Data Crash: After the target deals damage, Stagnate the target for 0.5s.TCPLucy holds up to 100 points of TCP.Lucy gains TCP when she deals damage through Basic Attack, Heavy Attack, Mid-air Attack, Dodge Counter.Lucy gains TCP when she deals damage through Resonance Skill - Payload and Resonance Skill - Pulse Interference.After casting Intro Skill - Outdated Hallucination, casting the next Resonance Skill - Pulse Interference additionally grants 20 points of TCP.Root AccessLucy holds up to 100 points of Root Access.Lucy gains Root Access when she deals damage through Basic Attack - Thread Shredding, Heavy Attack - Single Threading, Heavy Attack - Dual Threading , Heavy Attack - Multi-Threading, Mid-air Attack - Algorithm Compaction, Dodge Counter - Algorithm Compaction.",
-        "multipliers": [
-          {
-            "Lv1": "550.37%+34.40%*4 Tune AMP",
-            "Lv10": "1094.19%+68.39%*4 Tune AMP",
-            "Lv2": "595.50%+37.22%*4 Tune AMP",
-            "Lv3": "640.63%+40.04%*4 Tune AMP",
-            "Lv4": "703.82%+43.99%*4 Tune AMP",
-            "Lv5": "748.95%+46.81%*4 Tune AMP",
-            "Lv6": "800.85%+50.06%*4 Tune AMP",
-            "Lv7": "873.05%+54.57%*4 Tune AMP",
-            "Lv8": "945.26%+59.08%*4 Tune AMP",
-            "Lv9": "1017.47%+63.60%*4 Tune AMP",
-            "Name": "Hack Response - Data Crash"
-          }
-        ],
-        "name": "Depths of Blackwall",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "When Lucy is the active Resonator in the team, if she takes no damage for 8s, she gains 1 stack of Optical Illusion. Max 1 stack by default.Optical Illusion: When attacked, reduce this instance of DMG by 100%. If Lucy is hit or launched from the attack, she immediately recovers and triggers a successful Dodge if she's on the ground. After this effect is triggered, remove 1 stack of Optical Illusion.",
-        "multipliers": [],
-        "name": "Ghost Cyberware",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "When Resonance Skill - Payload, Resonance Skill - Pulse Interference, or Resonance Skill - Deadlock hits an Overlord Class or Calamity Class enemy, Lucy applies Botnet Mark on them for 2 min. While Botnet Mark is active, when a Resonator in the team defeats that target with direct damage, Lucy gains the Network Backdoor effect. If Rebecca is in the team, she gains the same effect.Network Backdoor: Grants 10% All DMG Amplification and 10% additional Hack DMG Multiplier. This effect lasts for 2 min and stacks up to 2 times. Gaining this effect again resets its duration. At 2 stacks, additionally increases All DMG Amplification by 5% and Hack DMG Multiplier by 5%. When Lucy is downed, she can no longer gain Network Backdoor, and any existing Network Backdoor effects become invalid.",
-        "multipliers": [],
-        "name": "Function Cracking",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Attack the target, dealing Spectro DMG and granting Resonators in the team Involuntary Sharing, allowing them to see targets behind obstacles for 25s. Additionally, Involuntary Sharing is enhanced on Rebecca, allowing her to lock onto targets behind obstacles. If Rebecca's turret is on the field, its Overload effect is activated, increasing its DMG dealt for 4s.If Lucy is not in Algorithm Compaction after casting this skill, press Normal Attack within a certain time to cast Basic Attack Stage 2.If Lucy is in Algorithm Compaction after casting this skill, press Normal Attack within a certain time to cast Basic Attack - Thread Shredding Stage 2.After casting this skill, the next Resonance Skill - Pulse Interference additionally grants 20 points of TCP.",
-        "multipliers": [
-          {
-            "Lv1": "34.78%+34.78%",
-            "Lv10": "69.14%+69.14%",
-            "Lv2": "37.63%+37.63%",
-            "Lv3": "40.48%+40.48%",
-            "Lv4": "44.48%+44.48%",
-            "Lv5": "47.33%+47.33%",
-            "Lv6": "50.61%+50.61%",
-            "Lv7": "55.17%+55.17%",
-            "Lv8": "59.73%+59.73%",
-            "Lv9": "64.29%+64.29%",
-            "Name": "Intro Skill - Outdated Hallucination"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Outdated Hallucination",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "The incoming Resonator gains 25% Basic Attack DMG Amplification for 14s or until they are switched out.Grants all Resonators in the team Countermeasure Program for 25s.While the effect is active, when an active Resonator in the team other than Lucy inflicts Hack - Shifting, that Resonator gains 20% All DMG Amplification.While the effect is active, when a Resonator in the team other than Lucy is attacked, Lucy grants them 30% DMG Reduction for 3s and Stagnates their attacker for 1s. This effect can only trigger up to 1 time while Countermeasure Program is active. Obtaining Countermeasure Program again resets the effective charge.When the All DMG Amplification is effective, switching to another Resonator ends the Countermeasure Program early.",
-        "multipliers": [],
-        "name": "Countermeasure Program",
-        "skill_type": "Outro Skill"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "When the target's Off-Tune Level is full, Lucy can cast Tune Break on the target.Responding to Hack - Interfered: when Resonators in the team trigger Tune Break on the target and cause them to be affected by Hack - Interfered, Lucy applies Hack Response - Data Crash on the target. Each target can be inflicted with this effect up to 1 time every 8s.",
-        "multipliers": [],
-        "name": "Data Crash",
-        "skill_type": "Forte Circuit"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "rebecca"
-        ],
-        "commentary": "Lucy's best partner by far, Rebecca has a kit that's intrinsically tied to Lucy as her own kit mentions Rebecca by name several times throughout. Able to provide a variety of unique buffs, personal damage, and significant Hack synergy, Lucy and Rebecca pair seamlessly together in a way where she is the only character strong enough to have Lucy reveal her true potential - no alternative comes close."
-      },
-      {
-        "characters": [
-          "mornye",
-          "the-shorekeeper",
-          "verina"
-        ],
-        "commentary": "Lucy can use a variety of generalist Supports for her team's third slot, Mornye being ideal to put the highest emphasis possible on Hack damage via her ability to increase the team's Off-Tune Buildup Rate. However, Shorekeeper is a very close second that can serve almost exactly as effectively thanks to her CRIT buffs (and even see better results in Whimpering Wastes where building off-tune multiple times on the same enemy will almost never happen), and Verina is the generalist fallback permanently accessible option that will not be as strong, but make for a capable team overall still."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [],
-      "skill_upgrades": []
-    },
-    "voice_actors": {
-      "cn": "",
-      "eng": "",
-      "jpn": "",
-      "kr": ""
+      ],
+      "role": null
     }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Spectro DMG.\n\nHold Normal Attack right after Basic Attack Stage 1 to continuously attack the targets, dealing Spectro DMG. Hold this skill for a certain amount of time to cast Heavy Attack Stage 1.\n\nHold Normal Attack shortly after Basic Attack Stage 3 lands to cast Heavy Attack Stage 2.\n\nHeavy Attack\n\nConsume STA to lash out against the enemies with Monowire, dealing Spectro DMG.\n\nHold Normal Attack after Heavy Attack Stage 1 lands to cast Heavy Attack Stage 2, dealing Spectro DMG.\n\nPress Normal Attack shortly after casting Heavy Attack Stage 1 to cast Basic Attack Stage 3.\n\nMid-air Attack\n\nConsume STA to perform a Plunging Attack, dealing Spectro DMG.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.\n\nDodge Counter\n\nPress Normal Attack shortly after a successful Dodge to attack the target, dealing Spectro DMG.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack Stage 4.\n\nHold Normal Attack shortly after this skill lands to cast Heavy Attack Stage 2.\n\nBasic Attack - Thread Shredding\n\nWhen in Algorithm Compaction, Lucy's Basic Attack is replaced with Basic Attack - Thread Shredding.\n\nPerform up to 4 consecutive attacks, dealing Spectro DMG, considered Heavy Attack DMG.\n\nHeavy Attack - Single Threading\n\nWhen in Algorithm Compaction, Lucy's Heavy Attack is replaced with Heavy Attack - Single Threading.\n\nConsume STA to attack the target, dealing Spectro DMG.\n\nPress Normal Attack shortly after casting this skill while airborne to cast Mid-air Attack - Algorithm Compaction.\n\nPress Normal Attack shortly after casting this skill while on the ground to cast Basic Attack - Thread Shredding Stage 2.\n\nHeavy Attack - Dual Threading\n\nWhen in Algorithm Compaction and Root Access reaches 100 points, Heavy Attack - Single Threading is replaced with Heavy Attack - Dual Threading.\n\nConsume STA and all Root Access to attack the target, dealing Spectro DMG.\n\nPress Normal Attack shortly after casting this skill while airborne to cast Heavy Attack - Multi-threading.\n\nPress Normal Attack shortly after casting this skill while on the ground to cast Basic Attack - Thread Shredding Stage 2.\n\nHeavy Attack - Multi-threading\n\nConsume STA to attack the target, dealing Spectro DMG and inflicting Hack - Shifting on the target. SQL can be consumed for a 270% increase in this attack's DMG Multiplier.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack - Thread Shredding Stage 2.\n\nMid-air Attack - Algorithm Compaction\n\nWhen in Algorithm Compaction, Mid-air Attack is replaced with Mid-air Attack - Algorithm Compaction.\n\nConsume STA to perform a Plunging Attack, dealing Spectro DMG.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack - Thread Shredding Stage 2.\n\nDodge Counter - Algorithm Compaction\n\nWhen in Algorithm Compaction, Dodge Counter is replaced with Dodge Counter - Algorithm Compaction.\n\nPress Normal Attack shortly after a successful Dodge to attack the target, dealing Spectro DMG.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack - Thread Shredding Stage 3.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "6.11%+24.44%",
+            "10": "12.15%+48.59%",
+            "2": "6.62%+26.45%",
+            "3": "7.12%+28.45%",
+            "4": "7.82%+31.26%",
+            "5": "8.32%+33.26%",
+            "6": "8.90%+35.57%",
+            "7": "9.70%+38.77%",
+            "8": "10.50%+41.98%",
+            "9": "11.30%+45.19%"
+          },
+          "name": "Basic Attack Stage 1 DMG"
+        },
+        {
+          "levels": {
+            "1": "10.39%+10.09%*2",
+            "10": "20.66%+20.05%*2",
+            "2": "11.24%+10.91%*2",
+            "3": "12.10%+11.74%*2",
+            "4": "13.29%+12.90%*2",
+            "5": "14.14%+13.72%*2",
+            "6": "15.12%+14.67%*2",
+            "7": "16.48%+16.00%*2",
+            "8": "17.84%+17.32%*2",
+            "9": "19.21%+18.64%*2"
+          },
+          "name": "Basic Attack Stage 2 DMG"
+        },
+        {
+          "levels": {
+            "1": "18.14%+18.14%+24.18%",
+            "10": "36.06%+36.06%+48.08%",
+            "2": "19.63%+19.63%+26.17%",
+            "3": "21.11%+21.11%+28.15%",
+            "4": "23.20%+23.20%+30.93%",
+            "5": "24.68%+24.68%+32.91%",
+            "6": "26.39%+26.39%+35.19%",
+            "7": "28.77%+28.77%+38.36%",
+            "8": "31.15%+31.15%+41.53%",
+            "9": "33.53%+33.53%+44.71%"
+          },
+          "name": "Basic Attack Stage 3 DMG"
+        },
+        {
+          "levels": {
+            "1": "15.60%+7.80%*3+19.50%+19.50%",
+            "10": "31.02%+15.51%*3+38.77%+38.77%",
+            "2": "16.88%+8.44%*3+21.10%+21.10%",
+            "3": "18.16%+9.08%*3+22.70%+22.70%",
+            "4": "19.95%+9.98%*3+24.94%+24.94%",
+            "5": "21.23%+10.62%*3+26.54%+26.54%",
+            "6": "22.70%+11.35%*3+28.38%+28.38%",
+            "7": "24.75%+12.38%*3+30.94%+30.94%",
+            "8": "26.80%+13.40%*3+33.50%+33.50%",
+            "9": "28.84%+14.42%*3+36.05%+36.05%"
+          },
+          "name": "Basic Attack Stage 4 DMG"
+        },
+        {
+          "levels": {
+            "1": "11.12%+11.12%+14.82%",
+            "10": "22.10%+22.10%+29.47%",
+            "2": "12.03%+12.03%+16.04%",
+            "3": "12.94%+12.94%+17.26%",
+            "4": "14.22%+14.22%+18.96%",
+            "5": "15.13%+15.13%+20.17%",
+            "6": "16.18%+16.18%+21.57%",
+            "7": "17.64%+17.64%+23.51%",
+            "8": "19.10%+19.10%+25.46%",
+            "9": "20.55%+20.55%+27.40%"
+          },
+          "name": "Heavy Attack 1 DMG"
+        },
+        {
+          "levels": {
+            "1": "28.60%*2+9.54%*3+28.60%+28.60%",
+            "10": "56.86%*2+18.96%*3+56.86%+56.86%",
+            "2": "30.95%*2+10.32%*3+30.95%+30.95%",
+            "3": "33.30%*2+11.10%*3+33.30%+33.30%",
+            "4": "36.58%*2+12.20%*3+36.58%+36.58%",
+            "5": "38.92%*2+12.98%*3+38.92%+38.92%",
+            "6": "41.62%*2+13.88%*3+41.62%+41.62%",
+            "7": "45.37%*2+15.13%*3+45.37%+45.37%",
+            "8": "49.13%*2+16.38%*3+49.13%+49.13%",
+            "9": "52.88%*2+17.63%*3+52.88%+52.88%"
+          },
+          "name": "Heavy Attack 2 DMG"
+        },
+        {
+          "levels": {
+            "1": "29.25%+29.25%",
+            "10": "58.16%+58.16%",
+            "2": "31.65%+31.65%",
+            "3": "34.05%+34.05%",
+            "4": "37.41%+37.41%",
+            "5": "39.81%+39.81%",
+            "6": "42.57%+42.57%",
+            "7": "46.40%+46.40%",
+            "8": "50.24%+50.24%",
+            "9": "54.08%+54.08%"
+          },
+          "name": "Plunging Attack DMG"
+        },
+        {
+          "levels": {
+            "1": "29.84%+39.78%+29.84%",
+            "10": "59.32%+79.09%+59.32%",
+            "2": "32.29%+43.05%+32.29%",
+            "3": "34.73%+46.31%+34.73%",
+            "4": "38.16%+50.88%+38.16%",
+            "5": "40.60%+54.14%+40.60%",
+            "6": "43.42%+57.89%+43.42%",
+            "7": "47.33%+63.11%+47.33%",
+            "8": "51.25%+68.33%+51.25%",
+            "9": "55.16%+73.55%+55.16%"
+          },
+          "name": "Dodge Counter DMG"
+        },
+        {
+          "levels": {
+            "1": "31.50%+31.50%",
+            "10": "62.63%+62.63%",
+            "2": "34.09%+34.09%",
+            "3": "36.67%+36.67%",
+            "4": "40.29%+40.29%",
+            "5": "42.87%+42.87%",
+            "6": "45.84%+45.84%",
+            "7": "49.97%+49.97%",
+            "8": "54.11%+54.11%",
+            "9": "58.24%+58.24%"
+          },
+          "name": "Mid-air Attack - Algorithm Compaction"
+        },
+        {
+          "levels": {
+            "1": "19.60%+19.60%+19.60%+19.60%+19.60%",
+            "10": "38.97%+38.97%+38.97%+38.97%+38.97%",
+            "2": "21.21%+21.21%+21.21%+21.21%+21.21%",
+            "3": "22.82%+22.82%+22.82%+22.82%+22.82%",
+            "4": "25.07%+25.07%+25.07%+25.07%+25.07%",
+            "5": "26.68%+26.68%+26.68%+26.68%+26.68%",
+            "6": "28.52%+28.52%+28.52%+28.52%+28.52%",
+            "7": "31.10%+31.10%+31.10%+31.10%+31.10%",
+            "8": "33.67%+33.67%+33.67%+33.67%+33.67%",
+            "9": "36.24%+36.24%+36.24%+36.24%+36.24%"
+          },
+          "name": "Dodge Counter - Algorithm Compaction"
+        },
+        {
+          "levels": {
+            "1": "9.80%+9.80%+9.80%+9.80%",
+            "10": "19.49%+19.49%+19.49%+19.49%",
+            "2": "10.61%+10.61%+10.61%+10.61%",
+            "3": "11.41%+11.41%+11.41%+11.41%",
+            "4": "12.54%+12.54%+12.54%+12.54%",
+            "5": "13.34%+13.34%+13.34%+13.34%",
+            "6": "14.26%+14.26%+14.26%+14.26%",
+            "7": "15.55%+15.55%+15.55%+15.55%",
+            "8": "16.84%+16.84%+16.84%+16.84%",
+            "9": "18.12%+18.12%+18.12%+18.12%"
+          },
+          "name": "Basic Attack - Thread Shredding Stage 1 DMG"
+        },
+        {
+          "levels": {
+            "1": "11.20%+11.20%+11.20%+11.20%+11.20%",
+            "10": "22.27%+22.27%+22.27%+22.27%+22.27%",
+            "2": "12.12%+12.12%+12.12%+12.12%+12.12%",
+            "3": "13.04%+13.04%+13.04%+13.04%+13.04%",
+            "4": "14.33%+14.33%+14.33%+14.33%+14.33%",
+            "5": "15.25%+15.25%+15.25%+15.25%+15.25%",
+            "6": "16.30%+16.30%+16.30%+16.30%+16.30%",
+            "7": "17.77%+17.77%+17.77%+17.77%+17.77%",
+            "8": "19.24%+19.24%+19.24%+19.24%+19.24%",
+            "9": "20.71%+20.71%+20.71%+20.71%+20.71%"
+          },
+          "name": "Basic Attack - Thread Shredding Stage 2 DMG"
+        },
+        {
+          "levels": {
+            "1": "14.14%+14.14%+14.14%+14.14%+14.14%",
+            "10": "28.12%+28.12%+28.12%+28.12%+28.12%",
+            "2": "15.30%+15.30%+15.30%+15.30%+15.30%",
+            "3": "16.46%+16.46%+16.46%+16.46%+16.46%",
+            "4": "18.09%+18.09%+18.09%+18.09%+18.09%",
+            "5": "19.25%+19.25%+19.25%+19.25%+19.25%",
+            "6": "20.58%+20.58%+20.58%+20.58%+20.58%",
+            "7": "22.44%+22.44%+22.44%+22.44%+22.44%",
+            "8": "24.29%+24.29%+24.29%+24.29%+24.29%",
+            "9": "26.15%+26.15%+26.15%+26.15%+26.15%"
+          },
+          "name": "Basic Attack - Thread Shredding Stage 3 DMG"
+        },
+        {
+          "levels": {
+            "1": "12.60%+12.60%+12.60%+12.60%+12.60%",
+            "10": "25.06%+25.06%+25.06%+25.06%+25.06%",
+            "2": "13.64%+13.64%+13.64%+13.64%+13.64%",
+            "3": "14.67%+14.67%+14.67%+14.67%+14.67%",
+            "4": "16.12%+16.12%+16.12%+16.12%+16.12%",
+            "5": "17.15%+17.15%+17.15%+17.15%+17.15%",
+            "6": "18.34%+18.34%+18.34%+18.34%+18.34%",
+            "7": "19.99%+19.99%+19.99%+19.99%+19.99%",
+            "8": "21.65%+21.65%+21.65%+21.65%+21.65%",
+            "9": "23.30%+23.30%+23.30%+23.30%+23.30%"
+          },
+          "name": "Basic Attack - Thread Shredding Stage 4 DMG"
+        },
+        {
+          "levels": {
+            "1": "11.76%+11.76%+11.76%+11.76%+11.76%",
+            "10": "23.39%+23.39%+23.39%+23.39%+23.39%",
+            "2": "12.73%+12.73%+12.73%+12.73%+12.73%",
+            "3": "13.69%+13.69%+13.69%+13.69%+13.69%",
+            "4": "15.04%+15.04%+15.04%+15.04%+15.04%",
+            "5": "16.01%+16.01%+16.01%+16.01%+16.01%",
+            "6": "17.12%+17.12%+17.12%+17.12%+17.12%",
+            "7": "18.66%+18.66%+18.66%+18.66%+18.66%",
+            "8": "20.20%+20.20%+20.20%+20.20%+20.20%",
+            "9": "21.75%+21.75%+21.75%+21.75%+21.75%"
+          },
+          "name": "Heavy Attack - Single Threading DMG"
+        },
+        {
+          "levels": {
+            "1": "16.80%+16.80%+16.80%+16.80%+16.80%",
+            "10": "33.41%+33.41%+33.41%+33.41%+33.41%",
+            "2": "18.18%+18.18%+18.18%+18.18%+18.18%",
+            "3": "19.56%+19.56%+19.56%+19.56%+19.56%",
+            "4": "21.49%+21.49%+21.49%+21.49%+21.49%",
+            "5": "22.87%+22.87%+22.87%+22.87%+22.87%",
+            "6": "24.45%+24.45%+24.45%+24.45%+24.45%",
+            "7": "26.65%+26.65%+26.65%+26.65%+26.65%",
+            "8": "28.86%+28.86%+28.86%+28.86%+28.86%",
+            "9": "31.06%+31.06%+31.06%+31.06%+31.06%"
+          },
+          "name": "Heavy Attack - Dual Threading DMG"
+        },
+        {
+          "levels": {
+            "1": "30.00%+30.00%*3",
+            "10": "59.65%+59.65%*3",
+            "2": "32.46%+32.46%*3",
+            "3": "34.92%+34.92%*3",
+            "4": "38.37%+38.37%*3",
+            "5": "40.83%+40.83%*3",
+            "6": "43.66%+43.66%*3",
+            "7": "47.59%+47.59%*3",
+            "8": "51.53%+51.53%*3",
+            "9": "55.47%+55.47%*3"
+          },
+          "name": "Heavy Attack - Multithreading DMG"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-air Attack STA Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Heavy Attack Stage 1 STA Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Heavy Attack Stage 2 STA Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Heavy Attack - Single Threading STA Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Heavy Attack - Dual Threading STA Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Heavy Attack - Multithreading STA Cost"
+        },
+        {
+          "levels": {
+            "1": "8",
+            "10": "8",
+            "2": "8",
+            "3": "8",
+            "4": "8",
+            "5": "8",
+            "6": "8",
+            "7": "8",
+            "8": "8",
+            "9": "8"
+          },
+          "name": "Heavy Attack - Dual Threading Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "8",
+            "10": "8",
+            "2": "8",
+            "3": "8",
+            "4": "8",
+            "5": "8",
+            "6": "8",
+            "7": "8",
+            "8": "8",
+            "9": "8"
+          },
+          "name": "Heavy Attack - Multi-Threading Concerto Regen"
+        }
+      ],
+      "name": "Basic Attack - Locked Thread",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Resonance Skill - Payload\n\nCast Resonance Skill - Payload to charge forward, dealing Spectro DMG and inflicting Hack - Shifting. Upon hitting the target, a follow-up attack is automatically triggered, dealing Spectro DMG and activating Resonance Skill - Pulse Interference. If no target is hit during the charge, reduce the skill CD by 70%. If the charge is interrupted or not successfully cast, the skill CD is not reduced.\n\nPress Normal Attack shortly after the follow-up attack to cast Basic Attack Stage 2.\n\nHold Normal Attack shortly after follow-up attack lands to cast Heavy Attack Stage 2.\n\nResonance Skill - Pulse Interference\n\nCast Resonance Skill - Pulse Interference to cut through the target, dealing Spectro DMG and briefly Stagnating the target, before granting Digital Handshake.\n\nDigital Handshake: When Lucy is not in Algorithm Compaction and is the active Resonator in the team, she gains TCP every second. This effect is removed when TCP reaches 100 points or when Resonance Liberation - Netrunner or Resonance Liberation - Old Net Deep Dive is cast.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.\n\nResonance Skill - Deadlock\n\nWhen TCP reaches 100 points or Lucy is in Algorithm Compaction, Resonance Skill - Payload and Resonance Skill - Pulse Interference are replaced with Resonance Skill - Deadlock.\n\nCast Resonance Skill - Deadlock to attack the target, dealing Spectro DMG and inflicting Hack - Shifting, considered Heavy Attack DMG.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack - Thread Shredding Stage 2.\n\nReset the CD of Resonance Skill - Deadlock after casting Resonance Liberation - Netrunner or Resonance Liberation - Old Net Deep Dive.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "10.08%+5.04%",
+            "10": "20.05%+10.03%",
+            "2": "10.91%+5.46%",
+            "3": "11.74%+5.87%",
+            "4": "12.90%+6.45%",
+            "5": "13.72%+6.86%",
+            "6": "14.67%+7.34%",
+            "7": "15.99%+8.00%",
+            "8": "17.32%+8.66%",
+            "9": "18.64%+9.32%"
+          },
+          "name": "Resonance Skill - Payload Charge DMG"
+        },
+        {
+          "levels": {
+            "1": "20.16%+5.04%+10.08%",
+            "10": "40.09%+10.03%+20.05%",
+            "2": "21.82%+5.46%+10.91%",
+            "3": "23.47%+5.87%+11.74%",
+            "4": "25.79%+6.45%+12.90%",
+            "5": "27.44%+6.86%+13.72%",
+            "6": "29.34%+7.34%+14.67%",
+            "7": "31.98%+8.00%+15.99%",
+            "8": "34.63%+8.66%+17.32%",
+            "9": "37.27%+9.32%+18.64%"
+          },
+          "name": "Resonance Skill - Payload Follow-Up Attack DMG"
+        },
+        {
+          "levels": {
+            "1": "15.52%*2+31.04%*3+31.04%",
+            "10": "30.86%*2+61.72%*3+61.72%",
+            "2": "16.80%*2+33.59%*3+33.59%",
+            "3": "18.07%*2+36.14%*3+36.14%",
+            "4": "19.85%*2+39.70%*3+39.70%",
+            "5": "21.12%*2+42.24%*3+42.24%",
+            "6": "22.59%*2+45.17%*3+45.17%",
+            "7": "24.62%*2+49.24%*3+49.24%",
+            "8": "26.66%*2+53.32%*3+53.32%",
+            "9": "28.70%*2+57.39%*3+57.39%"
+          },
+          "name": "Resonance Skill - Pulse Interference DMG"
+        },
+        {
+          "levels": {
+            "1": "26.00%+104.00%",
+            "10": "51.70%+206.77%",
+            "2": "28.14%+112.53%",
+            "3": "30.27%+121.06%",
+            "4": "33.25%+133.00%",
+            "5": "35.39%+141.53%",
+            "6": "37.84%+151.34%",
+            "7": "41.25%+164.98%",
+            "8": "44.66%+178.62%",
+            "9": "48.07%+192.27%"
+          },
+          "name": "Resonance Skill - Deadlock DMG"
+        },
+        {
+          "levels": {
+            "1": "15s",
+            "10": "15s",
+            "2": "15s",
+            "3": "15s",
+            "4": "15s",
+            "5": "15s",
+            "6": "15s",
+            "7": "15s",
+            "8": "15s",
+            "9": "15s"
+          },
+          "name": "Resonance Skill - Payload Cooldown"
+        },
+        {
+          "levels": {
+            "1": "14s",
+            "10": "14s",
+            "2": "14s",
+            "3": "14s",
+            "4": "14s",
+            "5": "14s",
+            "6": "14s",
+            "7": "14s",
+            "8": "14s",
+            "9": "14s"
+          },
+          "name": "Resonance Skill - Deadlock Cooldown"
+        }
+      ],
+      "name": "Protocol Breach",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Resonance Liberation - Netrunner\n\nLucy deep dives into cyberspace and pulls up the Protocol Interface for 10s. While the Protocol Interface is active, choose up to 7 different Spoofing Program effects, each requiring different RAM costs. Lucy starts with 24 points of RAM.\n\nWhile in the Protocol Interface, Lucy marks targets within a certain range in her view. Marked targets will be applied with all Spoofing Program effects selected afterwards. Adjust Lucy's view to mark more targets. When no target is in view, no Spoofing Program can be applied.\n\nWhile in the Protocol Interface, when either the duration expires or when Normal Attack is held down, Override is triggered, which deals Spectro DMG to all marked targets before closing the Protocol Interface, considered Heavy Attack DMG. When RAM runs out or is insufficient to activate any Spoofing Programs, press Normal Attack to trigger Override on all marked targets.\n\nCan be cast in mid-air close to the ground.\n\nSpoofing Program: Ping\n\nRequires 2 RAM. Extends field of view. Lucy marks and deals Spectro DMG to all nearby targets within the effective range without having to adjust the view, considered Heavy Attack DMG.\n\nSpoofing Program: Cyberware Malfunction\n\nRequires 4 RAM. Marked targets take 5% more DMG for 30s.\n\nSpoofing Program: Breach Protocol\n\nRequires 4 RAM. Marked targets' DEF is reduced by 5% for 30s.\n\nSpoofing Program: Synapse Burnout\n\nRequires 5 RAM. Deals Spectro DMG to all marked targets within a certain range, considered Heavy Attack DMG.\n\nSpoofing Program: Cripple Movement\n\nRequires 6 RAM. Deals Hack DMG to all marked targets and reduces their ATK by 5% for 30s.\n\nSpoofing Program: Weapon Glitch\n\nRequires 5 RAM. Causes all marked targets' attacks to have a chance to be nullified for 30s.\n\nSpoofing Program: Cyberpsychosis\n\nRequires 6 RAM. Convert all marked targets to neutral units and reduce their Vibration Strength. Only effective against Common Class enemies.\n\nResonance Liberation - Old Net Deep Dive\n\nWhen in Algorithm Compaction, after Heavy Attack - Multi-threading is cast, Resonance Liberation - Netrunner is replaced with Resonance Liberation - Old Net Deep Dive. Lucy gains all effects of Resonance Liberation - Netrunner, and the DMG Multiplier of Override is greatly increased.\n\nAfter casting Resonance Liberation - Old Net Deep Dive, or when Lucy exits the Algorithm Compaction state, Resonance Liberation - Old Net Deep Dive is replaced with Resonance Liberation - Netrunner.\n\nCan be cast in mid-air close to the ground.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "450.00%",
+            "10": "894.65%",
+            "2": "486.90%",
+            "3": "523.80%",
+            "4": "575.46%",
+            "5": "612.36%",
+            "6": "654.80%",
+            "7": "713.84%",
+            "8": "772.88%",
+            "9": "831.92%"
+          },
+          "name": "Resonance Liberation - Netrunner: Override DMG"
+        },
+        {
+          "levels": {
+            "1": "40.00%",
+            "10": "79.53%",
+            "2": "43.28%",
+            "3": "46.56%",
+            "4": "51.16%",
+            "5": "54.44%",
+            "6": "58.21%",
+            "7": "63.46%",
+            "8": "68.70%",
+            "9": "73.95%"
+          },
+          "name": "Spoofing Program: Ping DMG"
+        },
+        {
+          "levels": {
+            "1": "40.00%",
+            "10": "79.53%",
+            "2": "43.28%",
+            "3": "46.56%",
+            "4": "51.16%",
+            "5": "54.44%",
+            "6": "58.21%",
+            "7": "63.46%",
+            "8": "68.70%",
+            "9": "73.95%"
+          },
+          "name": "Spoofing Program: Synapse Burnout DMG"
+        },
+        {
+          "levels": {
+            "1": "458.64% Tune AMP",
+            "10": "911.83% Tune AMP",
+            "2": "496.25% Tune AMP",
+            "3": "533.86% Tune AMP",
+            "4": "586.51% Tune AMP",
+            "5": "624.12% Tune AMP",
+            "6": "667.37% Tune AMP",
+            "7": "727.55% Tune AMP",
+            "8": "787.72% Tune AMP",
+            "9": "847.89% Tune AMP"
+          },
+          "name": "Spoofing Program: Cripple Movement DMG"
+        },
+        {
+          "levels": {
+            "1": "900.00%",
+            "10": "1789.29%",
+            "2": "973.80%",
+            "3": "1047.60%",
+            "4": "1150.92%",
+            "5": "1224.72%",
+            "6": "1309.59%",
+            "7": "1427.67%",
+            "8": "1545.75%",
+            "9": "1663.83%"
+          },
+          "name": "Resonance Liberation - Old Net Deep Dive: Override DMG"
+        },
+        {
+          "levels": {
+            "1": "25s",
+            "10": "25s",
+            "2": "25s",
+            "3": "25s",
+            "4": "25s",
+            "5": "25s",
+            "6": "25s",
+            "7": "25s",
+            "8": "25s",
+            "9": "25s"
+          },
+          "name": "Cooldown"
+        },
+        {
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Resonance Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Netrunner",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Cloud Portal\n\nWhen not in Algorithm Compaction, Lucy gains TCP upon hitting a target. At 100 points of TCP, Resonance Skill - Payload and Resonance Skill - Pulse Interference are replaced with Resonance Skill - Deadlock.\n\nCasting Resonance Liberation - Netrunner or Resonance Liberation - Old Net Deep Dive clears all TCP.\n\nAlgorithm Compaction\n\nAfter casting Resonance Skill - Deadlock, Lucy enters Algorithm Compaction and gains 1 stack of SQL. Her Basic Attack is replaced with Basic Attack - Thread Shredding, and Heavy Attack is replaced with Heavy Attack - Single Threading. Lucy's Spectro DMG Bonus is increased by 65% for 8s.\n\nWhile in Algorithm Compaction, casting Resonance Skill - Deadlock again will not grant SQL and Spectro DMG Bonus repetitively.\n\nWhen in Algorithm Compaction, Lucy gains Root Access upon hitting a target with attacks including Basic Attack - Thread Shredding and Heavy Attack - Single Threading. Reaching 100 points of Root Access replaces Heavy Attack - Single Threading with Heavy Attack - Dual Threading. Press or hold Normal Attack shortly after casting Heavy Attack - Dual Threading to cast Heavy Attack - Multi-threading.\n\nWhen casting Heavy Attack - Multi-threading, if Lucy has SQL, increase this attack's DMG Multiplier by 270% and remove SQL.\n\nWhen casting Heavy Attack - Multi-threading, if Lucy does not have SQL, she loses 20% of current HP. If Lucy's HP is below 1%, no HP is consumed.\n\nAfter casting Heavy Attack - Multi-threading, Resonance Liberation - Netrunner is replaced with Resonance Liberation - Old Net Deep Dive.\n\nAfter casting Resonance Liberation, or if no attacks are performed within 8s after casting Heavy Attack - Multi-threading, Lucy exits the Algorithm Compaction state.\n\nHack Response - Data Crash\n\nLucy deals Spectro DMG to a target inflicted with Hack - Interfered and applies the same target with Data Crash, considered Hack DMG.\n\nData Crash: After the target deals damage, Stagnate the target for 0.5s.\n\nTCP\n\nLucy holds up to 100 points of TCP.\n\nLucy gains TCP when she deals damage through Basic Attack, Heavy Attack, Mid-air Attack, Dodge Counter.\n\nLucy gains TCP when she deals damage through Resonance Skill - Payload and Resonance Skill - Pulse Interference.\n\nAfter casting Intro Skill - Outdated Hallucination, casting the next Resonance Skill - Pulse Interference additionally grants 20 points of TCP.\n\nRoot Access\n\nLucy holds up to 100 points of Root Access.\n\nLucy gains Root Access when she deals damage through Basic Attack - Thread Shredding, Heavy Attack - Single Threading, Heavy Attack - Dual Threading , Heavy Attack - Multi-Threading, Mid-air Attack - Algorithm Compaction, Dodge Counter - Algorithm Compaction.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "550.37%+34.40%*4 Tune AMP",
+            "10": "1094.19%+68.39%*4 Tune AMP",
+            "2": "595.50%+37.22%*4 Tune AMP",
+            "3": "640.63%+40.04%*4 Tune AMP",
+            "4": "703.82%+43.99%*4 Tune AMP",
+            "5": "748.95%+46.81%*4 Tune AMP",
+            "6": "800.85%+50.06%*4 Tune AMP",
+            "7": "873.05%+54.57%*4 Tune AMP",
+            "8": "945.26%+59.08%*4 Tune AMP",
+            "9": "1017.47%+63.60%*4 Tune AMP"
+          },
+          "name": "Hack Response - Data Crash"
+        }
+      ],
+      "name": "Depths of Blackwall",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "When Lucy is the active Resonator in the team, if she takes no damage for 8s, she gains 1 stack of Optical Illusion. Max 1 stack by default.\n\nOptical Illusion: When attacked, reduce this instance of DMG by 100%. If Lucy is hit or launched from the attack, she immediately recovers and triggers a successful Dodge if she's on the ground. After this effect is triggered, remove 1 stack of Optical Illusion.",
+      "multipliers": [],
+      "name": "Ghost Cyberware",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "When Resonance Skill - Payload, Resonance Skill - Pulse Interference, or Resonance Skill - Deadlock hits an Overlord Class or Calamity Class enemy, Lucy applies Botnet Mark on them for 2 min. While Botnet Mark is active, when a Resonator in the team defeats that target with direct damage, Lucy gains the Network Backdoor effect. If Rebecca is in the team, she gains the same effect.\n\nNetwork Backdoor: Grants 10% All DMG Amplification and 10% additional Hack DMG Multiplier. This effect lasts for 2 min and stacks up to 2 times. Gaining this effect again resets its duration. At 2 stacks, additionally increases All DMG Amplification by 5% and Hack DMG Multiplier by 5%. When Lucy is downed, she can no longer gain Network Backdoor, and any existing Network Backdoor effects become invalid.",
+      "multipliers": [],
+      "name": "Function Cracking",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Attack the target, dealing Spectro DMG and granting Resonators in the team Involuntary Sharing, allowing them to see targets behind obstacles for 25s. Additionally, Involuntary Sharing is enhanced on Rebecca, allowing her to lock onto targets behind obstacles. If Rebecca's turret is on the field, its Overload effect is activated, increasing its DMG dealt for 4s.\n\nIf Lucy is not in Algorithm Compaction after casting this skill, press Normal Attack within a certain time to cast Basic Attack Stage 2.\n\nIf Lucy is in Algorithm Compaction after casting this skill, press Normal Attack within a certain time to cast Basic Attack - Thread Shredding Stage 2.\n\nAfter casting this skill, the next Resonance Skill - Pulse Interference additionally grants 20 points of TCP.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "34.78%+34.78%",
+            "10": "69.14%+69.14%",
+            "2": "37.63%+37.63%",
+            "3": "40.48%+40.48%",
+            "4": "44.48%+44.48%",
+            "5": "47.33%+47.33%",
+            "6": "50.61%+50.61%",
+            "7": "55.17%+55.17%",
+            "8": "59.73%+59.73%",
+            "9": "64.29%+64.29%"
+          },
+          "name": "Intro Skill - Outdated Hallucination"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Outdated Hallucination",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "The incoming Resonator gains 25% Basic Attack DMG Amplification for 14s or until they are switched out.\n\nGrants all Resonators in the team Countermeasure Program for 25s.\n\nWhile the effect is active, when an active Resonator in the team other than Lucy inflicts Hack - Shifting, that Resonator gains 20% All DMG Amplification.\n\nWhile the effect is active, when a Resonator in the team other than Lucy is attacked, Lucy grants them 30% DMG Reduction for 3s and Stagnates their attacker for 1s. This effect can only trigger up to 1 time while Countermeasure Program is active. Obtaining Countermeasure Program again resets the effective charge.\n\nWhen the All DMG Amplification is effective, switching to another Resonator ends the Countermeasure Program early.",
+      "multipliers": [],
+      "name": "Countermeasure Program",
+      "type": "Outro Skill"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "When the target's Off-Tune Level is full, Lucy can cast Tune Break on the target.\n\nResponding to Hack - Interfered: when Resonators in the team trigger Tune Break on the target and cause them to be affected by Hack - Interfered, Lucy applies Hack Response - Data Crash on the target. Each target can be inflicted with this effect up to 1 time every 8s.",
+      "multipliers": [],
+      "name": "Data Crash",
+      "type": "Forte Circuit"
+    }
+  ],
+  "slug": "lucy",
+  "source": {
+    "last_major_build_patch": "3.6",
+    "last_review_patch": "3.6",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/lucy"
   },
-  "status": "success"
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Rebecca",
+          "slug": "rebecca"
+        }
+      ],
+      "commentary": "Lucy's best partner by far, Rebecca has a kit that's intrinsically tied to Lucy as her own kit mentions Rebecca by name several times throughout. Able to provide a variety of unique buffs, personal damage, and significant Hack synergy, Lucy and Rebecca pair seamlessly together in a way where she is the only character strong enough to have Lucy reveal her true potential - no alternative comes close."
+    },
+    {
+      "characters": [
+        {
+          "name": "Mornye",
+          "slug": "mornye"
+        },
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        },
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "Lucy can use a variety of generalist Supports for her team's third slot, Mornye being ideal to put the highest emphasis possible on Hack damage via her ability to increase the team's Off-Tune Buildup Rate. However, Shorekeeper is a very close second that can serve almost exactly as effectively thanks to her CRIT buffs (and even see better results in Whimpering Wastes where building off-tune multiple times on the same enemy will almost never happen), and Verina is the generalist fallback permanently accessible option that will not be as strong, but make for a capable team overall still."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "Shorekeeper may prove stronger in Whimpering Wastes as building Off-Tune multiple times on the same enemy (the reason why Mornye is ran) will almost never happen in that gamemode.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lucy",
+            "slug": "lucy"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rebecca",
+            "slug": "rebecca"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    }
+  ],
+  "unit_id": "52",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [],
+    "shell_credits": null,
+    "skill_upgrades": []
+  },
+  "voice_actors": {
+    "cn": null,
+    "en": null,
+    "jp": null,
+    "kr": null
+  },
+  "weapon_type": "Pistols",
+  "weapons": [
+    {
+      "commentary": "Lucy's Signature is a huge stat-stick for her that grants her big Spectro DMG Bonus, Heavy DMG Amplification and Heavy DMG DEF Ignore bonuses, making it far stronger than any other options she has access to. Strongly recommended pull if you plan to get Lucy.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "30%",
+            "37.5%",
+            "45%",
+            "52.5%",
+            "60%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Resonance Skill grants 20% Spectro DMG Bonus to the wielder for 14s, stacking up to 2 times. Inflicting Hack - Shifting grants 30% Heavy Attack DMG Amplification to the wielder for 14s, during which Heavy Attack DMG ignores 10% of the target's DEF.",
+        "template": "Increases ATK by {0}. Casting Resonance Skill grants 20% Spectro DMG Bonus to the wielder for 14s, stacking up to 2 times. Inflicting Hack - Shifting grants {1} Heavy Attack DMG Amplification to the wielder for 14s, during which Heavy Attack DMG ignores {2} of the target's DEF."
+      },
+      "id": "21030056",
+      "name": "Spectral Trigger",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "spectral-trigger",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG%",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Galbrena's Signaure grants Lucy a very easy to access Heavy DMG Amplification and DEF Ignore buff that can apply to the latter half of her rotation, where a majority of her damage is dealt. Only strong alternative to her Signature if available.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Upon dealing Echo Skill DMG, gain 24% Heavy Attack DMG Amplification for 6s. Upon dealing Heavy Attack DMG, gain 24% Echo Skill DMG Amplification for 6s. DMG Amplification on each attack is capped at 24%. While both effects are active, dealing damage ignores 8% of the target's DEF.",
+        "template": "ATK is increased by {0}. Upon dealing Echo Skill DMG, gain {1} Heavy Attack DMG Amplification for 6s. Upon dealing Heavy Attack DMG, gain {1} Echo Skill DMG Amplification for 6s. DMG Amplification on each attack is capped at {1}. While both effects are active, dealing damage ignores {2} of the target's DEF."
+      },
+      "id": "21030036",
+      "name": "Lux & Umbra",
+      "performance": [
+        {
+          "pct": 88.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "lux-umbra",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Rebecca's Signature is best used on her instead of Lucy, but if you somehow acquire it and don't want to use it on Rebecca, Lucy can increase party-wide ATK using it. Generally not recommended but theoretically possible.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Intro Skill grants 24% Basic Attack DMG Bonus to the wielder for 14s. Inflicting Hack - Shifting grants 12% Basic Attack DMG Bonus to the wielder for 14s, and increases the ATK of Resonators in the team by 24% for 30s. Effects of the same name do not stack.",
+        "template": "Increases ATK by {0}. Casting Intro Skill grants {1} Basic Attack DMG Bonus to the wielder for 14s. Inflicting Hack - Shifting grants {0} Basic Attack DMG Bonus to the wielder for 14s, and increases the ATK of Resonators in the team by {1} for 30s. Effects of the same name do not stack."
+      },
+      "id": "21030066",
+      "name": "Skull Thrasher",
+      "performance": [
+        {
+          "pct": 83.6,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "skull-thrasher",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG%",
+        "secondary_stat_value": 72
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Strongest permanently available option for all Pistol main damage dealers, granting universal ATK, CRIT and DMG Bonus buffs to any character upon dealing Tune Break damage. Overall a good choice if you time your Tune Break Skill casts in a team with Shorekeeper (or in WhiWa), falls behind significantly with Mornye though.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "20%",
+            "22.5%",
+            "25%",
+            "27.5%",
+            "30%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. When a Resonator in the team casts a Tune Break skill, it grants 20% All-Attribute DMG Bonus to the wielder for 14s.",
+        "template": "Increases ATK by {0}. When a Resonator in the team casts a Tune Break skill, it grants {1} All-Attribute DMG Bonus to the wielder for 14s."
+      },
+      "id": "21030045",
+      "name": "Phasic Homogenizer",
+      "performance": [
+        {
+          "pct": 83.4,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "phasic-homogenizer",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Simple ATK and CRIT Rate stat-stick for Lucy, who barely benefits from this weapon's Basic DMG-increasing effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "36%",
+            "45%",
+            "54%",
+            "63%",
+            "72%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Intro Skill or hitting the target with Basic Attack increases the wielder's Basic Attack DMG by 36% for 4s. Each time the wielder inflicts Tune Rupture - Shifting or Tune Strain - Shifting during Basic Attacks, all DMG dealt by Resonators in the team is increased by 8% for 30s, up to 3 stacks. Effects of the same name cannot be stacked.",
+        "template": "Increases ATK by {0}. Casting Intro Skill or hitting the target with Basic Attack increases the wielder's Basic Attack DMG by {1} for 4s. Each time the wielder inflicts Tune Rupture - Shifting or Tune Strain - Shifting during Basic Attacks, all DMG dealt by Resonators in the team is increased by {2} for 30s, up to 3 stacks. Effects of the same name cannot be stacked."
+      },
+      "id": "21030046",
+      "name": "Spectrum Blaster",
+      "performance": [
+        {
+          "pct": 79.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "spectrum-blaster",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Simple ATK and CRIT DMG stat-stick for Lucy, who barely benefits from this weapon's Skill DMG-increasing effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "48%",
+            "60%",
+            "72%",
+            "84%",
+            "96%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Every time Intro Skill or Resonance Liberation is cast, Resonance Skill DMG Bonus increases by 48% for 5s.",
+        "template": "Increases ATK by {0}. Every time Intro Skill or Resonance Liberation is cast, Resonance Skill DMG Bonus increases by {1} for 5s."
+      },
+      "id": "21030016",
+      "name": "The Last Dance",
+      "performance": [
+        {
+          "pct": 78.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "the-last-dance",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 72
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Fallback permanent option if Phasic Homogenizer isn't available. Its passive effect is barely beneficial to Lucy teams, however the stats it gives may help with meeting Energy Regen requirements if necessary.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When Outro Skill is released, increases the switched-in Resonator's ATK by 10%, stacking up to 1 time(s). This effect lasts for 14s.",
+        "template": "Increases Energy Regen by {0}. When Outro Skill is released, increases the switched-in Resonator's ATK by {1}, stacking up to 1 time(s). This effect lasts for 14s."
+      },
+      "id": "21030015",
+      "name": "Static Mist",
+      "performance": [
+        {
+          "pct": 78.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "static-mist",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Simple ATK and CRIT Rate stat-stick for Lucy, who does not benefit from this weapon's Aero Erosion-related effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ],
+          [
+            "10%",
+            "11.5%",
+            "13%",
+            "14.5%",
+            "16%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Inflicting Aero Erosion on the target gives 24% Aero DMG Bonus for 10s. Hitting targets with Aero Erosion reduces their Aero RES by 10% for 20s. Effects of the same name cannot be stacked.",
+        "template": "ATK is increased by {0}. Inflicting Aero Erosion on the target gives {1} Aero DMG Bonus for 10s. Hitting targets with Aero Erosion reduces their Aero RES by {2} for 20s. Effects of the same name cannot be stacked."
+      },
+      "id": "21030026",
+      "name": "Woodland Aria",
+      "performance": [
+        {
+          "pct": 76.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "woodland-aria",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "This Battle Pass exclusive is the best 4-star choice for Lucy thanks to its ability to increase her ATK and Heavy DMG while still granting CRIT buffs. Does not compare to any 5-star choice though.",
+      "effect": {
+        "refinement_values": [
+          [
+            "2.2%",
+            "3.4%",
+            "4.7%",
+            "5.9%",
+            "7.2%"
+          ]
+        ],
+        "rendered": "Dealing Basic Attack or Heavy Attack DMG increases ATK by 7.2% and grants 7.2% Heavy Attack DMG Bonus for 7s, stacking up to 4 times. This effect can be triggered 1 time every 1s.",
+        "template": "Dealing Basic Attack or Heavy Attack DMG increases ATK by {0} and grants {0} Heavy Attack DMG Bonus for 7s, stacking up to 4 times. This effect can be triggered 1 time every 1s."
+      },
+      "id": "21030104",
+      "name": "Solar Flame",
+      "performance": [
+        {
+          "pct": 74.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "solar-flame",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.3
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Another fallback option that's even weaker than Static Mist while still helping to alleviate Energy Regen requirements. A low Base ATK and no CRIT-increasing effect makes this weapon much less preferred than 5-star choices.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21030084",
+      "name": "Relativistic Jet",
+      "performance": [
+        {
+          "pct": 66.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "relativistic-jet",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Best no-gacha option if necessary, granting some extra ATK when no damage is taken by the character equipping it. Upgrade to 5-star options as soon as possible though.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6%",
+            "7.5%",
+            "9%",
+            "10.5%",
+            "12%"
+          ],
+          [
+            "5%",
+            "6.25%",
+            "7.5%",
+            "8.75%",
+            "10%"
+          ]
+        ],
+        "rendered": "When the Resonator takes no damage, increases ATK by 12% every 5s, stacking up to 2 time(s). This effect lasts for 8s. When the Resonator takes damage, reduces the number of stacks by 1 and restores their HP by 10%.",
+        "template": "When the Resonator takes no damage, increases ATK by {0} every 5s, stacking up to 2 time(s). This effect lasts for 8s. When the Resonator takes damage, reduces the number of stacks by 1 and restores their HP by {1}."
+      },
+      "id": "21030034",
+      "name": "Pistols#26",
+      "performance": [
+        {
+          "pct": 65.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "pistols-26",
+      "source": "Synthesis",
+      "stats": {
+        "base_atk": 387,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Pistols"
+    }
+  ]
 }

@@ -1,380 +1,428 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 33,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 103,
-      "elemental_dmg_bonus": "1.12%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 866,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Havoc DMG% boost and up to an additional 30% Havoc DMG% after you land 4 Basic or Heavy Attacks for a grand total of 40% additional Havoc damage after fully ramped.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "One of the strongest burst damage Echoes in the game that also generates a sizeable chunk of Resonance Energy. What makes this Echo strong is that its damage is delivered in a massive 360 degree area around the target it fixates on and is immediately swap cancellable the second it's used with 0 downsides. When using this Echo, always use it and immediately switch out so it deals it's damage and finishes its animation while the caster of the Echo is off the field. Due to this fact this Echo is normally used outside of characters burst windows.",
-            "echo_name": "Dreamless"
-          }
-        ],
-        "percentage_performance": "1",
-        "set_name": "Havoc Eclipse"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Havoc DMG",
-          "Havoc DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
+    "level_90": {
+      "atk": 413,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1259,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10825,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 462.56,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1259,
+      "elemental_dmg_bonus_pct": 12,
+      "healing_bonus_pct": 0,
+      "hp": 10825,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": "Sun-sinking Eclipse",
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Basic Attack or Heavy Attack, Havoc DMG increases by 7.5%, stacking up to four times for 15s.",
+        "three_piece": null,
+        "two_piece": "Havoc DMG increases by 10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Offers a 10% unconditional Havoc DMG% boost and up to an additional 30% Havoc DMG% after you land 4 Basic or Heavy Attacks for a grand total of 40% additional Havoc damage after fully ramped.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_6.webp",
+      "main_echoes": [
+        {
+          "commentary": "One of the strongest burst damage Echoes in the game that also generates a sizeable chunk of Resonance Energy. What makes this Echo strong is that its damage is delivered in a massive 360 degree area around the target it fixates on and is immediately swap cancellable the second it's used with 0 downsides. When using this Echo, always use it and immediately switch out so it deals it's damage and finishes its animation while the caster of the Echo is off the field. Due to this fact this Echo is normally used outside of characters burst windows.",
+          "id": "340000070",
+          "name": "Dreamless",
+          "rarity": 3,
+          "skill": {
+            "scaling": {
+              "1": [
+                "33.80%",
+                "169.00%",
+                "41.90%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "2": [
+                "38.87%",
+                "194.35%",
+                "48.19%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "3": [
+                "43.94%",
+                "219.70%",
+                "54.47%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "4": [
+                "49.01%",
+                "245.05%",
+                "60.76%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "5": [
+                "54.08%",
+                "270.40%",
+                "67.04%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ]
+            },
+            "template": "Transform into Dreamless and perform 6 consecutive attacks. The first 5 attacks deal {0} Havoc DMG each, and the last attack deal {1} Havoc DMG. The DMG of this Echo Skill is increased by 50% during the first 5s after Rover-Havoc casts Resonance Liberation.\n\nCD: 20s."
+          },
+          "slug": "dreamless",
+          "sonata_groups": [
+            6
+          ]
+        }
+      ],
+      "performance_pct": 1.0,
+      "set_id": 6,
+      "set_name": "Havoc Eclipse",
+      "set_slug": "havoc-eclipse",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK",
-        "Basic DMG%",
-        "Liberation DMG%"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Havoc DMG",
+        "Havoc DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Camellya's signature weapon is usable by all Basic Attack focused Sword wielding characters, but clearly designed with her in mind due to a lot of its power locked behind spending Concerto mid-rotation - something only Camellya can do. Offers a decent amount of ATK%, CRIT RATE% and Basic Attack DMG for all characters but a huge Basic Attack DMG bonus after spending Concerto. ",
-        "dupe_rank": "R1",
-        "percentage_performance": "104.84%",
-        "weapon_base_info": {
-          "effect_description": "Increase ATK by {0}. When dealing Basic Attack DMG, the wielder gains {1} Basic Attack DMG Bonus for 14s. This effect can be triggered once per second, stacking up to 3 times. When the wielder's Concerto Energy is consumed, gain {2} Basic DMG Bonus for 10s. This effect can be triggered once per second and ends when the wielder is switched off the field.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Gacha"
-        },
-        "weapon_name": "Red Spring"
-      },
-      {
-        "commentary_details": "Changli's signature weapon that's not only fantastic for her but also usable on all damage-focused Sword users who have a large portion of their damage originating from Resonance Skill damage. Offers a huge main stat of CRIT DMG% granting excellent scaling, 12% permanent ATK% and up to 56% increased Resonance Skill DMG% which should be at or close to full power during the bulk of your rotation when opening with one or two resonance skills.",
-        "dupe_rank": "R1",
-        "percentage_performance": "104.15%",
-        "weapon_base_info": {
-          "effect_description": "ATK increased by {0}. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives {1} additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Gacha"
-        },
-        "weapon_name": "Blazing Brilliance"
-      },
-      {
-        "commentary_details": "Outstanding Sword choice, offering significantly higher base damage due to its 5â rarity, as well as a stackable ATK% buff almost every character can effortlessly get 1 stack of (but with 2 also being easily achievable by most when played correctly). Additionally has a good amount of Energy Regen, which on most characters will allow one sub-stat of Energy Regen to be allocated elsewhere to increase damage even further. Best Sword choice across the board with only S5 4â Swords having a chance to compete with it.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When Resonance Skill is released, increases ATK by {1}, stacking up to 2 time(s). This effect lasts for 10s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Emerald of Genesis"
-      },
-      {
-        "commentary_details": "An amazing, completely free 4* option for characters who have extended field times, providing a rare CRIT Rate boost and loads of ATK. However, due to the nature of its buffs stacking up over time, this sword will deminish a lot in power if the wielder swaps out in less than 10 seconds. ",
-        "dupe_rank": "R5",
-        "percentage_performance": "91.24%",
-        "weapon_base_info": {
-          "effect_description": "Gain 1 stack of Hiss when dealing damage to the target, with 1 stack generated every 1s. Hiss: each stack increases the wielder's ATK by {0} for 3s, stacking up to 10 times. Switching off the wielder clears all stacks. Gaining 10 stacks increases the wielder's Crit. Rate by {1}.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Event"
-        },
-        "weapon_name": "Somnoire Anchor"
-      },
-      {
-        "commentary_details": "Exceptional all-around generic Sword gaining its bonus close to unconditionally as most Resonators almost always aim to make use of their Intro skill and very few characters spend more than 15 seconds on field during their duration.",
-        "dupe_rank": "R5",
-        "percentage_performance": "85.25%",
-        "weapon_base_info": {
-          "effect_description": "When Intro Skill is released, increases ATK by {0}, lasting for {1}.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Commando of Conviction"
-      },
-      {
-        "commentary_details": "Sword option for Heavy and Basic ATK users with an easy to trigger passive - with the only downside being its 10 second time limit. For characters that use their Skill multiple times per rotation, this downside is a non-issue but for Main DPS characters who take up a lot of field time and don't use their skill often this sword can lose value. ",
-        "dupe_rank": "R5",
-        "percentage_performance": "83.60%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, increases Basic Attack DMG and Heavy Attack DMG by {0}, stacking up to 1 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s.",
-          "primary_stat_val": 387,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Lumingloss"
-      },
-      {
-        "commentary_details": "Often inferior to Commando of Conviction for DPS, this sword is still a great F2P 4* option for characters who need the energy boost. Realistically however, only consider this option over Commando of Conviction if you have energy problems on your character. ",
-        "dupe_rank": "R5",
-        "percentage_performance": "83.09%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Endless Collapse"
-      },
-      {
-        "commentary_details": "Powerful sword for Resonators spending minimal time on the field - the shorter the better. Best for Hybrid characters executing their rotation fast and infrequently, but less powerful on Main DPS characters that aim to spend extended time on field.",
-        "dupe_rank": "R5",
-        "percentage_performance": "79.48%",
-        "weapon_base_info": {
-          "effect_description": "Equipped Resonator gains 6 stack(s) of Oath upon entering the battlefield. Each stack increases ATK by {0}, up to 6 stacks. This effect can be triggered 1 time(s) every 12s. Oath reduces by 1 stack(s) every 2s. Equipped Resonator gains an additional <b>6</b> stack(s) of Oath upon defeating an enemy.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Lunar Cutter"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Rover (Havoc)"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Basic DMG%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Liberation DMG%"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Havoc",
-      "name": "Rover (Havoc)",
-      "rarity_stars": 5,
-      "slug": "rover-havoc",
-      "updates": {
-        "last_major_build_patch": "3.8",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.8",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Sword"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK > Basic DMG% > Liberation DMG%"
+    }
+  },
+  "element": "Havoc",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15000,
+      "note": null,
+      "raw": "15000+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1250,
+      "note": null,
+      "raw": "1250+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2200,
+      "min": 1800,
+      "note": null,
+      "raw": "1800-2200+",
+      "stat": "ATK"
+    },
+    {
+      "max": 75,
+      "min": 60,
+      "note": "(Before S6 buff)",
+      "raw": "60-75%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 210,
+      "note": null,
+      "raw": "210-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": null,
+      "min": 140,
+      "note": "This requirement applies across Phrolova+Cantarella, Danjin+Shorekeeper and Roccia+Shorekeeper.",
+      "raw": "140%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 70,
+      "min": 40,
+      "note": null,
+      "raw": "40-70%+",
+      "stat": "Havoc DMG Bonus"
+    }
+  ],
+  "game_id": "1502",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/rover-havoc.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "Havoc DMG",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Rover (Havoc)",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/rover_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/rover-havoc_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/rover_icon.webp",
+    "introduction": "Awakened with an unknown past, Rover embarks on a journey to uncover the truths. As secrets are unveiled, Rover establishes deeper connections with the world.",
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "rover-havoc"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "roccia"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Best Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phrolova"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "rover-havoc"
-        },
-        "slot_3": {
-          "alternatives": [
-            "cantarella"
-          ],
-          "character_name": "danjin"
-        },
-        "team_name": "Phrolova Team",
-        "team_notes": "Team order depends on the third teammate: with Danjin, Danjin buffs Havoc Rover and Phrolova buffs Danjin, while with Cantarella, Cantarella buffs Phrolova and Phrolova buffs Havoc Rover."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "rover-havoc"
-        },
-        "slot_2": {
-          "alternatives": [
-            "sanhua"
-          ],
-          "character_name": "danjin"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "F2P Team",
-        "team_notes": "Danjin will perform slightly stronger than Sanhua, but feel free to use Sanhua if you don't want to invest into Danjin."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "rover-havoc"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "cantarella"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Cantarella Alternative",
-        "team_notes": "Only use this team if you really want the extra heals â the above teams will yield better results otherwise."
+        "embed_url": "https://www.youtube.com/embed/UrnsviS6EFw",
+        "url": "https://www.youtube.com/watch?v=UrnsviS6EFw"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Very clunky rotation that's prone to interruption by enemies and has very limited range, not to mention they pretty much can't hit airborne enemies;",
+      "Very low damage ceiling compared to most other characters in the game while already being super inconsistent;",
+      "Lots of setup time required to enter their main damage window unless you Quickswap (this only gives them access to damage per rotation increases at significant rotation time costs at best);",
+      "Literally outclassed as a DPS by another form of Rover, being Electro. Other Rover forms fill better niche use cases as well. Absolutely zero reason to use this character under any circumstance at this point."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/rover-havoc_full.webp",
-      "youtube_guide_embed_url": "https://www.youtube.com/embed/UrnsviS6EFw",
-      "youtube_guide_full_url": "https://www.youtube.com/watch?v=UrnsviS6EFw"
-    },
-    "minor_fortes": [
+    "pros": [
+      "They and their Sequences are free! Rejoice!"
+    ]
+  },
+  "prydwen_id": "cmoxpqega00cfoau0r8n0vday",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+12%",
-        "stat_name": "Havoc DMG"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Very clunky rotation that's prone to interruption by enemies and has very limited range, not to mention they pretty much can't hit airborne enemies;",
-        "Very low damage ceiling compared to most other characters in the game while already being super inconsistent;",
-        "Lots of setup time required to enter their main damage window unless you Quickswap (this only gives them access to damage per rotation increases at significant rotation time costs at best);",
-        "Literally outclassed as a DPS by another form of Rover, being Electro. Other Rover forms fill better niche use cases as well. Absolutely zero reason to use this character under any circumstance at this point."
-      ],
-      "pros": [
-        "They and their Sequences are free! Rejoice!"
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "dps",
         "tower_of_adversity": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
           "tags": [],
+          "tier": "T4"
+        },
+        "value": {
+          "marks": null,
+          "rating": 5,
+          "role": "dps",
+          "tags": [
+            "Free"
+          ],
           "tier": "T4"
         },
         "whimpering_wastes": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
           "tags": [],
           "tier": "T4"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T3"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Resonance Skill DMG Bonus is increased by 30%.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15000+",
-      "DEF: 1250+",
-      "ATK: 1800-2200+",
-      "CRIT Rate: 60-75%+ (Before S6 buff)",
-      "CRIT DMG: 210-260%+",
-      "Energy Regen: 140%+This requirement applies across Phrolova+Cantarella, Danjin+Shorekeeper and Roccia+Shorekeeper.",
-      "Havoc DMG Bonus: 40-70%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Reset Resonance Skill's Cooldown when Rover enters the Dark Surge state by casting Heavy Attack Devastation.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "In the Dark Surge state, Basic Attack V restores HP equal to 10% of total HP lost on hit.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "Heavy Attack Devastation and Resonance Liberation Deadening Abyss reduces enemy Havoc RES by 10% for 20s on hit.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "In the Dark Surge state, Basic Attack V deals an additional Havoc DMG equal to 50% of Basic Attack V damage.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "In the Dark Surge state, Rover's Crit. Rate is increased by 25%.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Resonance Skill DMG Bonus is increased by 30%.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Havoc Rover is a 5-star... Havoc DPS (who could've guessed!) who essentially focuses on building up to a Forte stance that they enter via a Heavy Attack, to then cast some enhanced Basic Attacks and Skills to deal the bulk of their damage before switching out."
+        ]
       },
       {
-        "description": "Reset Resonance Skill's Cooldown when Rover enters the Dark Surge state by casting Heavy Attack Devastation.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "Havoc Rover has 2 forms, their base form and Dark Surge form. They want to switch to Dark Surge as quickly as possible to deal most of their damage, but to do that, they need to restore the full 100 points of their Forte gauge to full via their regular Basic Attacks, Skills, and Intro. Assuming all attacks hit the enemy, 3 Basic Attacks alongside an Intro and a Skill are enough to restore their Forte to full. 2 Intros and a Skill also work.",
+          "Once this is done, they can cast a special Heavy Attack called \"Devastation\" which makes them enter the Dark Surge state. This state grants them 20% Havoc DMG Bonus and 25% CRIT Rate at S6.",
+          "It works by gradually consuming the Forte you've accumulated, at a rate of 10 points per second. However, the new Skill they gain access to in this form, called Lifetaker, can also restore this Forte gauge by 20 points. In other words, if at least 2s into the Dark Surge state, they cast Lifetaker, that means their Dark Surge state can last for an additional 2s, for a total of 12s.",
+          "Their Ultimate deals a surprisingly large amount of damage in a large AoE with a very short cooldown of 16s. It also shreds enemy Havoc RES by 10% for 20s via S4, the same as their Heavy Attack Devastation.",
+          "Finally, their Intro sends them up into the air, so a Mid-air Attack is required to come down from it. Their Outro creates a simple area of damage, not much else to add there. The rest of their Sequences aren't impactful, aside from their S2 which is basically required in order to execute proper rotations since without it, you won't have access to their Skill in their Dark Surge state, which is practically required for proper Concerto Energy generation (as it gives 15 Concerto on cast). In other words: Don't consider using Havoc Rover before S2. Luckily, all their Sequences are free, so having them at S6 is expected.",
+          "In short, their rotation involves a Forte buildup phase of either an Intro, Mid-air Attack, 3 Basics and a Skill, or 2 Intros, a Mid-air Attack, and a Skill. After that, by entering Dark Surge state through their Devastation Heavy Attack to access their big damage window, they'll cast 2 to 3 Basic Attack strings (depending on how much on-field time you want to spend on-field), another Skill, and their Ultimate and Echo before switching out."
+        ]
       },
       {
-        "description": "In the Dark Surge state, Basic Attack V restores HP equal to 10% of total HP lost on hit.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "Heavy Attack Devastation and Resonance Liberation Deadening Abyss reduces enemy Havoc RES by 10% for 20s on hit.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "In the Dark Surge state, Basic Attack V deals an additional Havoc DMG equal to 50% of Basic Attack V damage.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "In the Dark Surge state, Rover's Crit. Rate is increased by 25%.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Havoc Rover used to be one of the better F2P-accessible damage dealers. Having no dedicated Signature weapon, a very straightforward Echo build, and fully free Sequences on top of accessible teammates made them a really justifiable early game damage dealer for beginner accounts, until stronger limited damage dealers could form more powerful, but more expensive teams.",
+          "However, this completely changed with the release of Electro Rover in version 3.4. Unfortunately for them, Havoc Rover was outdone by their Electro version as a damage dealer, even though their primary use is intended as a Hybrid for Electro Flare teams. The problem with Havoc Rover is that their damage is inconsistent, as they have a severe attack range problem. That, and a lack of raw damage numbers, on top of a really high rotation time, really don't help their case.",
+          "Not to mention, if you want cheaper alternatives to Havoc and Electro Rover, their Aero form is perfect for supporting Aero damage dealers of all kinds with a lower-investment build, since their Signature weapon is freely accessible.",
+          "In conclusion, Havoc Rover is generally not a worthwhile investment for basically any account in Wuthering Waves. Electro Rover is a better DPS, Aero Rover is a better cheap investment, Spectro Rover also has more use cases in Spectro Frazzle teams specifically. Generally avoid investing into them, and if you've already built them, chances are you've got a better use of Rover on your account by now."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Havoc Rover is a 5-star... Havoc DPS (who could've guessed!) who essentially focuses on building up to a Forte stance that they enter via a Heavy Attack, to then cast some enhanced Basic Attacks and Skills to deal the bulk of their damage before switching out."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "Havoc Rover has 2 forms, their base form and Dark Surge form. They want to switch to Dark Surge as quickly as possible to deal most of their damage, but to do that, they need to restore the full 100 points of their Forte gauge to full via their regular Basic Attacks, Skills, and Intro. Assuming all attacks hit the enemy, 3 Basic Attacks alongside an Intro and a Skill are enough to restore their Forte to full. 2 Intros and a Skill also work.",
-            "Once this is done, they can cast a special Heavy Attack called \"Devastation\" which makes them enter the Dark Surge state. This state grants them 20% Havoc DMG Bonus and 25% CRIT Rate at S6.",
-            "It works by gradually consuming the Forte you've accumulated, at a rate of 10 points per second. However, the new Skill they gain access to in this form, called Lifetaker, can also restore this Forte gauge by 20 points. In other words, if at least 2s into the Dark Surge state, they cast Lifetaker, that means their Dark Surge state can last for an additional 2s, for a total of 12s.",
-            "Their Ultimate deals a surprisingly large amount of damage in a large AoE with a very short cooldown of 16s. It also shreds enemy Havoc RES by 10% for 20s via S4, the same as their Heavy Attack Devastation.",
-            "Finally, their Intro sends them up into the air, so a Mid-air Attack is required to come down from it. Their Outro creates a simple area of damage, not much else to add there. The rest of their Sequences aren't impactful, aside from their S2 which is basically required in order to execute proper rotations since without it, you won't have access to their Skill in their Dark Surge state, which is practically required for proper Concerto Energy generation (as it gives 15 Concerto on cast). In other words: Don't consider using Havoc Rover before S2. Luckily, all their Sequences are free, so having them at S6 is expected.",
-            "In short, their rotation involves a Forte buildup phase of either an Intro, Mid-air Attack, 3 Basics and a Skill, or 2 Intros, a Mid-air Attack, and a Skill. After that, by entering Dark Surge state through their Devastation Heavy Attack to access their big damage window, they'll cast 2 to 3 Basic Attack strings (depending on how much on-field time you want to spend on-field), another Skill, and their Ultimate and Echo before switching out."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Havoc Rover used to be one of the better F2P-accessible damage dealers. Having no dedicated Signature weapon, a very straightforward Echo build, and fully free Sequences on top of accessible teammates made them a really justifiable early game damage dealer for beginner accounts, until stronger limited damage dealers could form more powerful, but more expensive teams.",
-            "However, this completely changed with the release of Electro Rover in version 3.4. Unfortunately for them, Havoc Rover was outdone by their Electro version as a damage dealer, even though their primary use is intended as a Hybrid for Electro Flare teams. The problem with Havoc Rover is that their damage is inconsistent, as they have a severe attack range problem. That, and a lack of raw damage numbers, on top of a really high rotation time, really don't help their case.",
-            "Not to mention, if you want cheaper alternatives to Havoc and Electro Rover, their Aero form is perfect for supporting Aero damage dealers of all kinds with a lower-investment build, since their Signature weapon is freely accessible.",
-            "In conclusion, Havoc Rover is generally not a worthwhile investment for basically any account in Wuthering Waves. Electro Rover is a better DPS, Aero Rover is a better cheap investment, Spectro Rover also has more use cases in Spectro Frazzle teams specifically. Generally avoid investing into them, and if you've already built them, chances are you've got a better use of Rover on your account by now."
-          ]
-        }
-      ],
-      "summary": "Havoc Rover is a 5-star... Havoc DPS (who could've guessed!) who essentially focuses on building up to a Forte stance that they enter via a Heavy Attack, to then cast some enhanced Basic Attacks and Skills to deal the bulk of their damage before switching out."
-    },
+    "summary": "Havoc Rover is a 5-star... Havoc DPS (who could've guessed!) who essentially focuses on building up to a Forte stance that they enter via a Heavy Attack, to then cast some enhanced Basic Attacks and Skills to deal the bulk of their damage before switching out."
+  },
+  "rotations": {
+    "overview": "Havoc Rover's main rotation goal is to enter Dark Surge as quickly as possible to then deal as much damage as possible within that time frame.",
     "rotations": [
       {
-        "rotation_name": "Standard Rotation",
+        "description": "Timings for Nightmare: Crownless casts are written directly in the rotations themselves.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "Easiest rotation to perform that saves a decent amount of rotation time, hence why both of Havoc Rover's Skills are cut short. It's possible to let the second part of those Skills hit at the cost of increased rotation time.\n\nIf you let both parts of the first Skill connect, it's slightly more optimal to move the first Echo Skill cast to the end (Dash out of the first one, chain it into another and swap, to benefit from a 20% DMG increase effect on it).",
+        "name": "Standard Rotation",
         "steps": [
           "Intro",
           "Basic: Mid-air Attack",
@@ -404,7 +452,8 @@
         ]
       },
       {
-        "rotation_name": "Double Intro Rotation",
+        "description": "If Havoc Rover has access to multiple Intros per rotation, their initial Forte buildup becomes much quicker, and they get to access Dark Surge state almost immediately. This creates a much faster rotation as such:\n\n→ Build another Outro (typically from your secondary buffer) here.\n\nAgain, like the Standard Rotation, if your team rotation is too short using this, it's possible to cast 2 Echoes at the end of the rotation by chaining them together with a Dash Cancel first, Swap Cancel second.\n\nSince this rotation is much faster generally, you can also take your time to cast an extra full Basic string in Dark Surge state if you have a lot of time to spare.",
+        "name": "Double Intro Rotation",
         "steps": [
           "Intro",
           "Basic: Mid-air Attack",
@@ -430,7 +479,12 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": []
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Res. Liberation",
@@ -438,644 +492,1228 @@
         "Res. Skill",
         "Basic Attack",
         "Intro Skill"
-      ]
+      ],
+      "role": "Quick Swap"
     },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackRover-Havoc performs up to 5 consecutive attacks, dealing Havoc DMG.Heavy AttackRover-Havoc consumes Stamina to attack, dealing Havoc DMG. Use Basic Attack after casting Heavy Attack to cast Basic Attack IV.Mid-air AttackRover-Havoc consumes Stamina to cast a Mid-Air Plunging Attack, dealing Havoc DMG.Dodge CounterUse Basic Attack after a successful Dodge to attack the target, dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "28.50%",
-            "Lv10": "56.67%",
-            "Lv2": "30.84%",
-            "Lv3": "33.18%",
-            "Lv4": "36.45%",
-            "Lv5": "38.79%",
-            "Lv6": "41.48%",
-            "Lv7": "45.21%",
-            "Lv8": "48.95%",
-            "Lv9": "52.69%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "28.50%*2",
-            "Lv10": "56.67%*2",
-            "Lv2": "30.84%*2",
-            "Lv3": "33.18%*2",
-            "Lv4": "36.45%*2",
-            "Lv5": "38.79%*2",
-            "Lv6": "41.48%*2",
-            "Lv7": "45.21%*2",
-            "Lv8": "48.95%*2",
-            "Lv9": "52.69%*2",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "42.75%",
-            "Lv10": "85.00%",
-            "Lv2": "46.26%",
-            "Lv3": "49.77%",
-            "Lv4": "54.67%",
-            "Lv5": "58.18%",
-            "Lv6": "62.21%",
-            "Lv7": "67.82%",
-            "Lv8": "73.43%",
-            "Lv9": "79.04%",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "20.27%*3",
-            "Lv10": "40.30%*3",
-            "Lv2": "21.93%*3",
-            "Lv3": "23.60%*3",
-            "Lv4": "25.92%*3",
-            "Lv5": "27.58%*3",
-            "Lv6": "29.50%*3",
-            "Lv7": "32.15%*3",
-            "Lv8": "34.81%*3",
-            "Lv9": "37.47%*3",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "47.50%*2",
-            "Lv10": "94.44%*2",
-            "Lv2": "51.40%*2",
-            "Lv3": "55.29%*2",
-            "Lv4": "60.75%*2",
-            "Lv5": "64.64%*2",
-            "Lv6": "69.12%*2",
-            "Lv7": "75.35%*2",
-            "Lv8": "81.59%*2",
-            "Lv9": "87.82%*2",
-            "Name": "Part 5 Damage"
-          },
-          {
-            "Lv1": "48.00%",
-            "Lv10": "95.43%",
-            "Lv2": "51.94%",
-            "Lv3": "55.88%",
-            "Lv4": "61.39%",
-            "Lv5": "65.32%",
-            "Lv6": "69.85%",
-            "Lv7": "76.15%",
-            "Lv8": "82.44%",
-            "Lv9": "88.74%",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "58.90%",
-            "Lv10": "117.10%",
-            "Lv2": "63.73%",
-            "Lv3": "68.56%",
-            "Lv4": "75.33%",
-            "Lv5": "80.16%",
-            "Lv6": "85.71%",
-            "Lv7": "93.44%",
-            "Lv8": "101.17%",
-            "Lv9": "108.89%",
-            "Name": "Mid-Air Attack Damage"
-          },
-          {
-            "Lv1": "90.25%",
-            "Lv10": "179.43%",
-            "Lv2": "97.66%",
-            "Lv3": "105.06%",
-            "Lv4": "115.42%",
-            "Lv5": "122.82%",
-            "Lv6": "131.33%",
-            "Lv7": "143.17%",
-            "Lv8": "155.01%",
-            "Lv9": "166.85%",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack Stamina Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-Air Attack Stamina Cost"
-          }
-        ],
-        "name": "Tuneslayer",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Transforms sound into feathers, dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "144.00%*2",
-            "Lv10": "286.29%*2",
-            "Lv2": "155.81%*2",
-            "Lv3": "167.62%*2",
-            "Lv4": "184.15%*2",
-            "Lv5": "195.96%*2",
-            "Lv6": "209.54%*2",
-            "Lv7": "228.43%*2",
-            "Lv8": "247.32%*2",
-            "Lv9": "266.22%*2",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "12",
-            "Lv10": "12",
-            "Lv2": "12",
-            "Lv3": "12",
-            "Lv4": "12",
-            "Lv5": "12",
-            "Lv6": "12",
-            "Lv7": "12",
-            "Lv8": "12",
-            "Lv9": "12",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Wingblade",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Gather the echoes between Rover's palms to attack a target, dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "765.00%",
-            "Lv10": "1520.90%",
-            "Lv2": "827.73%",
-            "Lv3": "890.46%",
-            "Lv4": "978.29%",
-            "Lv5": "1041.02%",
-            "Lv6": "1113.16%",
-            "Lv7": "1213.52%",
-            "Lv8": "1313.89%",
-            "Lv9": "1414.26%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "16",
-            "Lv10": "16",
-            "Lv2": "16",
-            "Lv3": "16",
-            "Lv4": "16",
-            "Lv5": "16",
-            "Lv6": "16",
-            "Lv7": "16",
-            "Lv8": "16",
-            "Lv9": "16",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Deadening Abyss",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "DevastationWhen \"Umbra\" is full, hold Basic Attack to cast Devastation to attack the target, dealing Havoc DMG, considered as Heavy Attack damage.Dark SurgeAfter casting Devastation, Rover enters the Dark Surge state. In this state:\nBasic Attack is replaced with Enhanced Basic Attack, which performs up to 5 consecutive attacks, dealing Havoc DMG.Heavy Attack is replaced with Enhanced Heavy Attack.Use Basic Attack after casting Enhanced Heavy Attack to cast Heavy Attack Thwackblade to attack the target, dealing Havoc DMG, considered as Heavy Attack damage.Use Basic Attack after casting Heavy Attack Thwackblade to cast Enhanced Basic Attack 3 to attack the target, dealing Havoc DMG.Resonance Skill Wingblade is replaced with Resonance Skill Lifetaker, transforming sounds into blades to attack the target, dealing Havoc DMG.UmbraRover can hold up to 100 points of Umbra.Normal Attack Tuneslayer recovers Umbra on hit. Resonance Skill Wingblade recovers Umbra when cast. Resonance Skill Lifetaker recovers Umbra when cast. Intro Skill Instant of Annihilation recovers Umbra when cast.",
-        "multipliers": [
-          {
-            "Lv1": "114.75%",
-            "Lv10": "228.14%",
-            "Lv2": "124.16%",
-            "Lv3": "133.57%",
-            "Lv4": "146.75%",
-            "Lv5": "156.16%",
-            "Lv6": "166.98%",
-            "Lv7": "182.03%",
-            "Lv8": "197.09%",
-            "Lv9": "212.14%",
-            "Name": "Devastation Damage"
-          },
-          {
-            "Lv1": "28.35%",
-            "Lv10": "56.37%",
-            "Lv2": "30.68%",
-            "Lv3": "33.00%",
-            "Lv4": "36.26%",
-            "Lv5": "38.58%",
-            "Lv6": "41.26%",
-            "Lv7": "44.98%",
-            "Lv8": "48.70%",
-            "Lv9": "52.42%",
-            "Name": "Umbra: Basic Attack Part 1 Damage"
-          },
-          {
-            "Lv1": "47.25%",
-            "Lv10": "93.94%",
-            "Lv2": "51.13%",
-            "Lv3": "55.00%",
-            "Lv4": "60.43%",
-            "Lv5": "64.30%",
-            "Lv6": "68.76%",
-            "Lv7": "74.96%",
-            "Lv8": "81.16%",
-            "Lv9": "87.36%",
-            "Name": "Umbra: Basic Attack Part 2 Damage"
-          },
-          {
-            "Lv1": "78.30%",
-            "Lv10": "155.67%",
-            "Lv2": "84.73%",
-            "Lv3": "91.15%",
-            "Lv4": "100.14%",
-            "Lv5": "106.56%",
-            "Lv6": "113.94%",
-            "Lv7": "124.21%",
-            "Lv8": "134.49%",
-            "Lv9": "144.76%",
-            "Name": "Umbra: Basic Attack Part 3 Damage"
-          },
-          {
-            "Lv1": "18.68%*3+56.03%",
-            "Lv10": "37.13%*3+111.39%",
-            "Lv2": "20.21%*3+60.62%",
-            "Lv3": "21.74%*3+65.22%",
-            "Lv4": "23.89%*3+71.65%",
-            "Lv5": "25.42%*3+76.24%",
-            "Lv6": "27.18%*3+81.53%",
-            "Lv7": "29.63%*3+88.88%",
-            "Lv8": "32.08%*3+96.23%",
-            "Lv9": "34.53%*3+103.58%",
-            "Name": "Umbra: Basic Attack Part 4 Damage"
-          },
-          {
-            "Lv1": "14.35%*4+57.38%",
-            "Lv10": "28.52%*4+114.07%",
-            "Lv2": "15.52%*4+62.08%",
-            "Lv3": "16.70%*4+66.79%",
-            "Lv4": "18.35%*4+73.38%",
-            "Lv5": "19.52%*4+78.08%",
-            "Lv6": "20.88%*4+83.49%",
-            "Lv7": "22.76%*4+91.02%",
-            "Lv8": "24.64%*4+98.55%",
-            "Lv9": "26.52%*4+106.07%",
-            "Name": "Umbra: Basic Attack Part 5 Damage"
-          },
-          {
-            "Lv1": "64.80%",
-            "Lv10": "128.83%",
-            "Lv2": "70.12%",
-            "Lv3": "75.43%",
-            "Lv4": "82.87%",
-            "Lv5": "88.18%",
-            "Lv6": "94.30%",
-            "Lv7": "102.80%",
-            "Lv8": "111.30%",
-            "Lv9": "119.80%",
-            "Name": "Umbra: Heavy Attack Damage"
-          },
-          {
-            "Lv1": "63.70%+5.00%*4",
-            "Lv10": "126.65%+9.95%*4",
-            "Lv2": "68.93%+5.41%*4",
-            "Lv3": "74.15%+5.82%*4",
-            "Lv4": "81.46%+6.40%*4",
-            "Lv5": "86.69%+6.81%*4",
-            "Lv6": "92.69%+7.28%*4",
-            "Lv7": "101.05%+7.94%*4",
-            "Lv8": "109.41%+8.59%*4",
-            "Lv9": "117.77%+9.25%*4",
-            "Name": "Umbra: Thwackblade Damage"
-          },
-          {
-            "Lv1": "62.00%",
-            "Lv10": "123.27%",
-            "Lv2": "67.09%",
-            "Lv3": "72.17%",
-            "Lv4": "79.29%",
-            "Lv5": "84.37%",
-            "Lv6": "90.22%",
-            "Lv7": "98.36%",
-            "Lv8": "106.49%",
-            "Lv9": "114.62%",
-            "Name": "Umbra: Plunging Attack Damage"
-          },
-          {
-            "Lv1": "159.30%",
-            "Lv10": "316.71%",
-            "Lv2": "172.37%",
-            "Lv3": "185.43%",
-            "Lv4": "203.72%",
-            "Lv5": "216.78%",
-            "Lv6": "231.80%",
-            "Lv7": "252.70%",
-            "Lv8": "273.60%",
-            "Lv9": "294.50%",
-            "Name": "Umbra: Dodge Counter Damage"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Umbra: Heavy Attack Stamina Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Umbra: Plunging Stamina Cost"
-          },
-          {
-            "Lv1": "139.00%*2+5.00%*4",
-            "Lv10": "276.35%*2+9.95%*4",
-            "Lv2": "150.40%*2+5.41%*4",
-            "Lv3": "161.80%*2+5.82%*4",
-            "Lv4": "177.76%*2+6.40%*4",
-            "Lv5": "189.16%*2+6.81%*4",
-            "Lv6": "202.26%*2+7.28%*4",
-            "Lv7": "220.50%*2+7.94%*4",
-            "Lv8": "238.74%*2+8.59%*4",
-            "Lv9": "256.97%*2+9.25%*4",
-            "Name": "Umbra: Lifetaker Damage"
-          },
-          {
-            "Lv1": "12",
-            "Lv10": "12",
-            "Lv2": "12",
-            "Lv3": "12",
-            "Lv4": "12",
-            "Lv5": "12",
-            "Lv6": "12",
-            "Lv7": "12",
-            "Lv8": "12",
-            "Lv9": "12",
-            "Name": "Umbra: Lifetaker Cooldown"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Lifetaker Con. Energy Regen"
-          }
-        ],
-        "name": "Umbra Eclipse",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "In the Dark Surge state, Havoc DMG Bonus is increased by 20%.",
-        "multipliers": [],
-        "name": "Metamorph",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "While in the Dark Surge state, Basic Attack recovers 1 Resonance Energy when it hits a target, and this effect can be triggered once per second.",
-        "multipliers": [],
-        "name": "Bleak Crescendo",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Attack the target, dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "100.00%",
-            "Lv10": "198.81%",
-            "Lv2": "108.20%",
-            "Lv3": "116.40%",
-            "Lv4": "127.88%",
-            "Lv5": "136.08%",
-            "Lv6": "145.51%",
-            "Lv7": "158.63%",
-            "Lv8": "171.75%",
-            "Lv9": "184.87%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Instant of Annihilation",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Summons a Havoc Field to attack a target, dealing 143.3% Havoc DMG to targets within range every 2s for 6s.",
-        "multipliers": [],
-        "name": "Soundweaver",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "roccia"
-        ],
-        "commentary": "Havoc Rover's best buffer. Granting an amazing 20% Havoc and 25% Basic Attack DMG Amplify on Outro while retaining good personal damage and amazing grouping abilities that Havoc Rover very much benefits from when it comes to their Ultimate and Echo skills, the pair is extremely natural."
-      },
-      {
-        "characters": [
-          "phrolova"
-        ],
-        "commentary": "While Havoc Rover doesn't provide anything to Phrolova herself, and they don't tend to do much Heavy Attack damage so they aren't the best recipient of Phrolova's Outro buff, they are able to fill in for a lot of field time while doing great damage and generating lots of Resonance Energy. This makes Havoc Rover one of the highest damage dealers to pair with Phrolova and makes for a great alternative option in Phrolova teams."
-      },
-      {
-        "characters": [
-          "danjin"
-        ],
-        "commentary": "Maybe surprising to some, but she's Havoc Rover's best buffer after Roccia, very close to her in strength. Use Danjin with short, low-damage rotations in favour of her 23% Havoc DMG Amplify on Outro that greatly benefits Havoc Rover due to having more than one damage type. This makes for an extremely strong F2P pair!"
-      },
-      {
-        "characters": [
-          "sanhua"
-        ],
-        "commentary": "If you don't want to invest into Danjin but you do have Sanhua, as she's top tier in other teams, she's Havoc Rover's 3rd best option. Following not too far behind Danjin, she has an extremely short rotation time and a 38% Basic ATK DMG Amplify on her Outro that Havoc Rover makes good use of."
-      },
-      {
-        "characters": [
-          "cantarella"
-        ],
-        "commentary": "Cantarella is a good alternative for Havoc Rover as she offers a 20% Havoc DMG and 25% Skill DMG Amplify on her Outro that they appreciate. Cantarella also has good personal damage and extra heals for added comfort. However, this option is less recommended, as Danjin and Sanhua rotate faster than Cantarella and don't face any Energy Regen problems your team may have to build around, so only use Cantarella if you want the extra heals or like the character. She remains a competitive option though."
-      },
-      {
-        "characters": [
-          "verina"
-        ],
-        "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
-      },
-      {
-        "characters": [
-          "the-shorekeeper"
-        ],
-        "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+    {
+      "commentary": "",
+      "order": [
+        "Forte Circuit",
+        "Res. Liberation",
+        "Res. Skill",
+        "Basic Attack",
+        "Intro Skill"
+      ],
+      "role": "Hyper Carry"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nRover-Havoc performs up to 5 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack\n\nRover-Havoc consumes Stamina to attack, dealing Havoc DMG. Use Basic Attack after casting Heavy Attack to cast Basic Attack IV.\n\nMid-air Attack\n\nRover-Havoc consumes Stamina to cast a Mid-Air Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Havoc DMG.",
+      "multipliers": [
         {
-          "material_name": "Pecok Flower",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "28.50%",
+            "10": "56.67%",
+            "2": "30.84%",
+            "3": "33.18%",
+            "4": "36.45%",
+            "5": "38.79%",
+            "6": "41.48%",
+            "7": "45.21%",
+            "8": "48.95%",
+            "9": "52.69%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Mysterious Code",
-          "quantity": 5,
-          "rarity": "specialty"
+          "levels": {
+            "1": "28.50%*2",
+            "10": "56.67%*2",
+            "2": "30.84%*2",
+            "3": "33.18%*2",
+            "4": "36.45%*2",
+            "5": "38.79%*2",
+            "6": "41.48%*2",
+            "7": "45.21%*2",
+            "8": "48.95%*2",
+            "9": "52.69%*2"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "42.75%",
+            "10": "85.00%",
+            "2": "46.26%",
+            "3": "49.77%",
+            "4": "54.67%",
+            "5": "58.18%",
+            "6": "62.21%",
+            "7": "67.82%",
+            "8": "73.43%",
+            "9": "79.04%"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "20.27%*3",
+            "10": "40.30%*3",
+            "2": "21.93%*3",
+            "3": "23.60%*3",
+            "4": "25.92%*3",
+            "5": "27.58%*3",
+            "6": "29.50%*3",
+            "7": "32.15%*3",
+            "8": "34.81%*3",
+            "9": "37.47%*3"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "47.50%*2",
+            "10": "94.44%*2",
+            "2": "51.40%*2",
+            "3": "55.29%*2",
+            "4": "60.75%*2",
+            "5": "64.64%*2",
+            "6": "69.12%*2",
+            "7": "75.35%*2",
+            "8": "81.59%*2",
+            "9": "87.82%*2"
+          },
+          "name": "Part 5 Damage"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "48.00%",
+            "10": "95.43%",
+            "2": "51.94%",
+            "3": "55.88%",
+            "4": "61.39%",
+            "5": "65.32%",
+            "6": "69.85%",
+            "7": "76.15%",
+            "8": "82.44%",
+            "9": "88.74%"
+          },
+          "name": "Heavy Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "58.90%",
+            "10": "117.10%",
+            "2": "63.73%",
+            "3": "68.56%",
+            "4": "75.33%",
+            "5": "80.16%",
+            "6": "85.71%",
+            "7": "93.44%",
+            "8": "101.17%",
+            "9": "108.89%"
+          },
+          "name": "Mid-Air Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "90.25%",
+            "10": "179.43%",
+            "2": "97.66%",
+            "3": "105.06%",
+            "4": "115.42%",
+            "5": "122.82%",
+            "6": "131.33%",
+            "7": "143.17%",
+            "8": "155.01%",
+            "9": "166.85%"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack Stamina Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-Air Attack Stamina Cost"
         }
       ],
-      "skill_upgrades": [
+      "name": "Tuneslayer",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Transforms sound into feathers, dealing Havoc DMG.",
+      "multipliers": [
         {
-          "material_name": "Unwarranted Feather",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "144.00%*2",
+            "10": "286.29%*2",
+            "2": "155.81%*2",
+            "3": "167.62%*2",
+            "4": "184.15%*2",
+            "5": "195.96%*2",
+            "6": "209.54%*2",
+            "7": "228.43%*2",
+            "8": "247.32%*2",
+            "9": "266.22%*2"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "12",
+            "10": "12",
+            "2": "12",
+            "3": "12",
+            "4": "12",
+            "5": "12",
+            "6": "12",
+            "7": "12",
+            "8": "12",
+            "9": "12"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Wingblade",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Gather the echoes between Rover's palms to attack a target, dealing Havoc DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "765.00%",
+            "10": "1520.90%",
+            "2": "827.73%",
+            "3": "890.46%",
+            "4": "978.29%",
+            "5": "1041.02%",
+            "6": "1113.16%",
+            "7": "1213.52%",
+            "8": "1313.89%",
+            "9": "1414.26%"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "16",
+            "10": "16",
+            "2": "16",
+            "3": "16",
+            "4": "16",
+            "5": "16",
+            "6": "16",
+            "7": "16",
+            "8": "16",
+            "9": "16"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Res. Energy Cost"
         },
         {
-          "material_name": "Inert Metallic Drip",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Deadening Abyss",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Devastation\n\nWhen \"Umbra\" is full, hold Basic Attack to cast Devastation to attack the target, dealing Havoc DMG, considered as Heavy Attack damage.\n\nDark Surge\n\nAfter casting Devastation, Rover enters the Dark Surge state. In this state:\nBasic Attack is replaced with Enhanced Basic Attack, which performs up to 5 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack is replaced with Enhanced Heavy Attack.\n\nUse Basic Attack after casting Enhanced Heavy Attack to cast Heavy Attack Thwackblade to attack the target, dealing Havoc DMG, considered as Heavy Attack damage.\n\nUse Basic Attack after casting Heavy Attack Thwackblade to cast Enhanced Basic Attack 3 to attack the target, dealing Havoc DMG.\n\nResonance Skill Wingblade is replaced with Resonance Skill Lifetaker, transforming sounds into blades to attack the target, dealing Havoc DMG.\n\nUmbra\n\nRover can hold up to 100 points of Umbra.\n\nNormal Attack Tuneslayer recovers Umbra on hit. Resonance Skill Wingblade recovers Umbra when cast. Resonance Skill Lifetaker recovers Umbra when cast. Intro Skill Instant of Annihilation recovers Umbra when cast.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "114.75%",
+            "10": "228.14%",
+            "2": "124.16%",
+            "3": "133.57%",
+            "4": "146.75%",
+            "5": "156.16%",
+            "6": "166.98%",
+            "7": "182.03%",
+            "8": "197.09%",
+            "9": "212.14%"
+          },
+          "name": "Devastation Damage"
         },
         {
-          "material_name": "Reactive Metallic Drip",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "28.35%",
+            "10": "56.37%",
+            "2": "30.68%",
+            "3": "33.00%",
+            "4": "36.26%",
+            "5": "38.58%",
+            "6": "41.26%",
+            "7": "44.98%",
+            "8": "48.70%",
+            "9": "52.42%"
+          },
+          "name": "Umbra: Basic Attack Part 1 Damage"
         },
         {
-          "material_name": "Polarized Metallic Drip",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "47.25%",
+            "10": "93.94%",
+            "2": "51.13%",
+            "3": "55.00%",
+            "4": "60.43%",
+            "5": "64.30%",
+            "6": "68.76%",
+            "7": "74.96%",
+            "8": "81.16%",
+            "9": "87.36%"
+          },
+          "name": "Umbra: Basic Attack Part 2 Damage"
         },
         {
-          "material_name": "Heterized Metallic Drip",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "78.30%",
+            "10": "155.67%",
+            "2": "84.73%",
+            "3": "91.15%",
+            "4": "100.14%",
+            "5": "106.56%",
+            "6": "113.94%",
+            "7": "124.21%",
+            "8": "134.49%",
+            "9": "144.76%"
+          },
+          "name": "Umbra: Basic Attack Part 3 Damage"
+        },
+        {
+          "levels": {
+            "1": "18.68%*3+56.03%",
+            "10": "37.13%*3+111.39%",
+            "2": "20.21%*3+60.62%",
+            "3": "21.74%*3+65.22%",
+            "4": "23.89%*3+71.65%",
+            "5": "25.42%*3+76.24%",
+            "6": "27.18%*3+81.53%",
+            "7": "29.63%*3+88.88%",
+            "8": "32.08%*3+96.23%",
+            "9": "34.53%*3+103.58%"
+          },
+          "name": "Umbra: Basic Attack Part 4 Damage"
+        },
+        {
+          "levels": {
+            "1": "14.35%*4+57.38%",
+            "10": "28.52%*4+114.07%",
+            "2": "15.52%*4+62.08%",
+            "3": "16.70%*4+66.79%",
+            "4": "18.35%*4+73.38%",
+            "5": "19.52%*4+78.08%",
+            "6": "20.88%*4+83.49%",
+            "7": "22.76%*4+91.02%",
+            "8": "24.64%*4+98.55%",
+            "9": "26.52%*4+106.07%"
+          },
+          "name": "Umbra: Basic Attack Part 5 Damage"
+        },
+        {
+          "levels": {
+            "1": "64.80%",
+            "10": "128.83%",
+            "2": "70.12%",
+            "3": "75.43%",
+            "4": "82.87%",
+            "5": "88.18%",
+            "6": "94.30%",
+            "7": "102.80%",
+            "8": "111.30%",
+            "9": "119.80%"
+          },
+          "name": "Umbra: Heavy Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "63.70%+5.00%*4",
+            "10": "126.65%+9.95%*4",
+            "2": "68.93%+5.41%*4",
+            "3": "74.15%+5.82%*4",
+            "4": "81.46%+6.40%*4",
+            "5": "86.69%+6.81%*4",
+            "6": "92.69%+7.28%*4",
+            "7": "101.05%+7.94%*4",
+            "8": "109.41%+8.59%*4",
+            "9": "117.77%+9.25%*4"
+          },
+          "name": "Umbra: Thwackblade Damage"
+        },
+        {
+          "levels": {
+            "1": "62.00%",
+            "10": "123.27%",
+            "2": "67.09%",
+            "3": "72.17%",
+            "4": "79.29%",
+            "5": "84.37%",
+            "6": "90.22%",
+            "7": "98.36%",
+            "8": "106.49%",
+            "9": "114.62%"
+          },
+          "name": "Umbra: Plunging Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "159.30%",
+            "10": "316.71%",
+            "2": "172.37%",
+            "3": "185.43%",
+            "4": "203.72%",
+            "5": "216.78%",
+            "6": "231.80%",
+            "7": "252.70%",
+            "8": "273.60%",
+            "9": "294.50%"
+          },
+          "name": "Umbra: Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Umbra: Heavy Attack Stamina Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Umbra: Plunging Stamina Cost"
+        },
+        {
+          "levels": {
+            "1": "139.00%*2+5.00%*4",
+            "10": "276.35%*2+9.95%*4",
+            "2": "150.40%*2+5.41%*4",
+            "3": "161.80%*2+5.82%*4",
+            "4": "177.76%*2+6.40%*4",
+            "5": "189.16%*2+6.81%*4",
+            "6": "202.26%*2+7.28%*4",
+            "7": "220.50%*2+7.94%*4",
+            "8": "238.74%*2+8.59%*4",
+            "9": "256.97%*2+9.25%*4"
+          },
+          "name": "Umbra: Lifetaker Damage"
+        },
+        {
+          "levels": {
+            "1": "12",
+            "10": "12",
+            "2": "12",
+            "3": "12",
+            "4": "12",
+            "5": "12",
+            "6": "12",
+            "7": "12",
+            "8": "12",
+            "9": "12"
+          },
+          "name": "Umbra: Lifetaker Cooldown"
+        },
+        {
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Lifetaker Con. Energy Regen"
+        }
+      ],
+      "name": "Umbra Eclipse",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "In the Dark Surge state, Havoc DMG Bonus is increased by 20%.",
+      "multipliers": [],
+      "name": "Metamorph",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "While in the Dark Surge state, Basic Attack recovers 1 Resonance Energy when it hits a target, and this effect can be triggered once per second.",
+      "multipliers": [],
+      "name": "Bleak Crescendo",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Attack the target, dealing Havoc DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "100.00%",
+            "10": "198.81%",
+            "2": "108.20%",
+            "3": "116.40%",
+            "4": "127.88%",
+            "5": "136.08%",
+            "6": "145.51%",
+            "7": "158.63%",
+            "8": "171.75%",
+            "9": "184.87%"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Instant of Annihilation",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Summons a Havoc Field to attack a target, dealing 143.3% Havoc DMG to targets within range every 2s for 6s.",
+      "multipliers": [],
+      "name": "Soundweaver",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "rover-havoc",
+  "source": {
+    "last_major_build_patch": "3.8",
+    "last_review_patch": "3.8",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/rover-havoc"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Roccia",
+          "slug": "roccia"
+        }
+      ],
+      "commentary": "Havoc Rover's best buffer. Granting an amazing 20% Havoc and 25% Basic Attack DMG Amplify on Outro while retaining good personal damage and amazing grouping abilities that Havoc Rover very much benefits from when it comes to their Ultimate and Echo skills, the pair is extremely natural."
+    },
+    {
+      "characters": [
+        {
+          "name": "Phrolova",
+          "slug": "phrolova"
+        }
+      ],
+      "commentary": "While Havoc Rover doesn't provide anything to Phrolova herself, and they don't tend to do much Heavy Attack damage so they aren't the best recipient of Phrolova's Outro buff, they are able to fill in for a lot of field time while doing great damage and generating lots of Resonance Energy. This makes Havoc Rover one of the highest damage dealers to pair with Phrolova and makes for a great alternative option in Phrolova teams."
+    },
+    {
+      "characters": [
+        {
+          "name": "Danjin",
+          "slug": "danjin"
+        }
+      ],
+      "commentary": "Maybe surprising to some, but she's Havoc Rover's best buffer after Roccia, very close to her in strength. Use Danjin with short, low-damage rotations in favour of her 23% Havoc DMG Amplify on Outro that greatly benefits Havoc Rover due to having more than one damage type. This makes for an extremely strong F2P pair!"
+    },
+    {
+      "characters": [
+        {
+          "name": "Sanhua",
+          "slug": "sanhua"
+        }
+      ],
+      "commentary": "If you don't want to invest into Danjin but you do have Sanhua, as she's top tier in other teams, she's Havoc Rover's 3rd best option. Following not too far behind Danjin, she has an extremely short rotation time and a 38% Basic ATK DMG Amplify on her Outro that Havoc Rover makes good use of."
+    },
+    {
+      "characters": [
+        {
+          "name": "Cantarella",
+          "slug": "cantarella"
+        }
+      ],
+      "commentary": "Cantarella is a good alternative for Havoc Rover as she offers a 20% Havoc DMG and 25% Skill DMG Amplify on her Outro that they appreciate. Cantarella also has good personal damage and extra heals for added comfort. However, this option is less recommended, as Danjin and Sanhua rotate faster than Cantarella and don't face any Energy Regen problems your team may have to build around, so only use Cantarella if you want the extra heals or like the character. She remains a competitive option though."
+    },
+    {
+      "characters": [
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        }
+      ],
+      "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Havoc)",
+            "slug": "rover-havoc"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Roccia",
+            "slug": "roccia"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Du QingQing / Ma Yang",
-      "eng": "Jane Jackson / Chase Brown",
-      "jpn": "Tanaka Minami / Toshiki Masuda",
-      "kr": "Song Ha Rim / Kim Sin Woo"
+    {
+      "name": "Phrolova Team",
+      "notes": "Team order depends on the third teammate: with Danjin, Danjin buffs Havoc Rover and Phrolova buffs Danjin, while with Cantarella, Cantarella buffs Phrolova and Phrolova buffs Havoc Rover.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Havoc)",
+            "slug": "rover-havoc"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Cantarella",
+              "slug": "cantarella"
+            }
+          ],
+          "character": {
+            "name": "Danjin",
+            "slug": "danjin"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "F2P Team",
+      "notes": "Danjin will perform slightly stronger than Sanhua, but feel free to use Sanhua if you don't want to invest into Danjin.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Havoc)",
+            "slug": "rover-havoc"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Sanhua",
+              "slug": "sanhua"
+            }
+          ],
+          "character": {
+            "name": "Danjin",
+            "slug": "danjin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Cantarella Alternative",
+      "notes": "Only use this team if you really want the extra heals — the above teams will yield better results otherwise.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Havoc)",
+            "slug": "rover-havoc"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Cantarella",
+            "slug": "cantarella"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "2",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Pecok Flower",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Mysterious Code",
+        "quantity": 5
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Unwarranted Feather",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Inert Metallic Drip",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Reactive Metallic Drip",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Polarized Metallic Drip",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Heterized Metallic Drip",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Du QingQing / Ma Yang",
+    "en": "Jane Jackson / Chase Brown",
+    "jp": "Tanaka Minami / Toshiki Masuda",
+    "kr": "Song Ha Rim / Kim Sin Woo"
+  },
+  "weapon_type": "Sword",
+  "weapons": [
+    {
+      "commentary": "Camellya's signature weapon is usable by all Basic Attack focused Sword wielding characters, but clearly designed with her in mind due to a lot of its power locked behind spending Concerto mid-rotation - something only Camellya can do. Offers a decent amount of ATK%, CRIT RATE% and Basic Attack DMG for all characters but a huge Basic Attack DMG bonus after spending Concerto.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "40%",
+            "50%",
+            "60%",
+            "70%",
+            "80%"
+          ]
+        ],
+        "rendered": "Increase ATK by 12%. When dealing Basic Attack DMG, the wielder gains 10% Basic Attack DMG Bonus for 14s. This effect can be triggered once per second, stacking up to 3 times. When the wielder's Concerto Energy is consumed, gain 40% Basic DMG Bonus for 10s. This effect can be triggered once per second and ends when the wielder is switched off the field.",
+        "template": "Increase ATK by {0}. When dealing Basic Attack DMG, the wielder gains {1} Basic Attack DMG Bonus for 14s. This effect can be triggered once per second, stacking up to 3 times. When the wielder's Concerto Energy is consumed, gain {2} Basic DMG Bonus for 10s. This effect can be triggered once per second and ends when the wielder is switched off the field."
+      },
+      "id": "21020026",
+      "name": "Red Spring",
+      "performance": [
+        {
+          "pct": 104.84,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "red-spring",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Changli's signature weapon that's not only fantastic for her but also usable on all damage-focused Sword users who have a large portion of their damage originating from Resonance Skill damage. Offers a huge main stat of CRIT DMG% granting excellent scaling, 12% permanent ATK% and up to 56% increased Resonance Skill DMG% which should be at or close to full power during the bulk of your rotation when opening with one or two resonance skills.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "ATK increased by 12%. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives 4% additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack.",
+        "template": "ATK increased by {0}. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives {1} additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack."
+      },
+      "id": "21020016",
+      "name": "Blazing Brilliance",
+      "performance": [
+        {
+          "pct": 104.15,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "blazing-brilliance",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Outstanding Sword choice, offering significantly higher base damage due to its 5★ rarity, as well as a stackable ATK% buff almost every character can effortlessly get 1 stack of (but with 2 also being easily achievable by most when played correctly). Additionally has a good amount of Energy Regen, which on most characters will allow one sub-stat of Energy Regen to be allocated elsewhere to increase damage even further. Best Sword choice across the board with only S5 4★ Swords having a chance to compete with it.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "6%",
+            "7.5%",
+            "9%",
+            "10.5%",
+            "12%"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When Resonance Skill is released, increases ATK by 6%, stacking up to 2 time(s). This effect lasts for 10s.",
+        "template": "Increases Energy Regen by {0}. When Resonance Skill is released, increases ATK by {1}, stacking up to 2 time(s). This effect lasts for 10s."
+      },
+      "id": "21020015",
+      "name": "Emerald of Genesis",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "emerald-of-genesis",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "An amazing, completely free 4* option for characters who have extended field times, providing a rare CRIT Rate boost and loads of ATK. However, due to the nature of its buffs stacking up over time, this sword will deminish a lot in power if the wielder swaps out in less than 10 seconds.",
+      "effect": {
+        "refinement_values": [
+          [
+            "2%",
+            "2.5%",
+            "3%",
+            "3.5%",
+            "4%"
+          ],
+          [
+            "6%",
+            "7.5%",
+            "9%",
+            "10.5%",
+            "12%"
+          ]
+        ],
+        "rendered": "Gain 1 stack of Hiss when dealing damage to the target, with 1 stack generated every 1s. Hiss: each stack increases the wielder's ATK by 4% for 3s, stacking up to 10 times. Switching off the wielder clears all stacks. Gaining 10 stacks increases the wielder's Crit. Rate by 12%.",
+        "template": "Gain 1 stack of Hiss when dealing damage to the target, with 1 stack generated every 1s. Hiss: each stack increases the wielder's ATK by {0} for 3s, stacking up to 10 times. Switching off the wielder clears all stacks. Gaining 10 stacks increases the wielder's Crit. Rate by {1}."
+      },
+      "id": "21020017",
+      "name": "Somnoire Anchor",
+      "performance": [
+        {
+          "pct": 91.24,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "somnoire-anchor",
+      "source": "Event",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Exceptional all-around generic Sword gaining its bonus close to unconditionally as most Resonators almost always aim to make use of their Intro skill and very few characters spend more than 15 seconds on field during their duration.",
+      "effect": {
+        "refinement_values": [
+          [
+            "15%",
+            "18.75%",
+            "22.5%",
+            "26.25%",
+            "30%"
+          ],
+          [
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ]
+        ],
+        "rendered": "When Intro Skill is released, increases ATK by 30%, lasting for 15.",
+        "template": "When Intro Skill is released, increases ATK by {0}, lasting for {1}."
+      },
+      "id": "21020044",
+      "name": "Commando of Conviction",
+      "performance": [
+        {
+          "pct": 85.25,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "commando-of-conviction",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Sword option for Heavy and Basic ATK users with an easy to trigger passive - with the only downside being its 10 second time limit. For characters that use their Skill multiple times per rotation, this downside is a non-issue but for Main DPS characters who take up a lot of field time and don't use their skill often this sword can lose value.",
+      "effect": {
+        "refinement_values": [
+          [
+            "20%",
+            "31%",
+            "42%",
+            "53%",
+            "64%"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, increases Basic Attack DMG and Heavy Attack DMG by 64%, stacking up to 1 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s.",
+        "template": "When Resonance Skill is released, increases Basic Attack DMG and Heavy Attack DMG by {0}, stacking up to 1 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s."
+      },
+      "id": "21020074",
+      "name": "Lumingloss",
+      "performance": [
+        {
+          "pct": 83.6,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "lumingloss",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 387,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Often inferior to Commando of Conviction for DPS, this sword is still a great F2P 4* option for characters who need the energy boost. Realistically however, only consider this option over Commando of Conviction if you have energy problems on your character.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21020084",
+      "name": "Endless Collapse",
+      "performance": [
+        {
+          "pct": 83.09,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "endless-collapse",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Powerful sword for Resonators spending minimal time on the field - the shorter the better. Best for Hybrid characters executing their rotation fast and infrequently, but less powerful on Main DPS characters that aim to spend extended time on field.",
+      "effect": {
+        "refinement_values": [
+          [
+            "2%",
+            "2.5%",
+            "3%",
+            "3.5%",
+            "4%"
+          ]
+        ],
+        "rendered": "Equipped Resonator gains 6 stack(s) of Oath upon entering the battlefield. Each stack increases ATK by 4%, up to 6 stacks. This effect can be triggered 1 time(s) every 12s. Oath reduces by 1 stack(s) every 2s. Equipped Resonator gains an additional 6 stack(s) of Oath upon defeating an enemy.",
+        "template": "Equipped Resonator gains 6 stack(s) of Oath upon entering the battlefield. Each stack increases ATK by {0}, up to 6 stacks. This effect can be triggered 1 time(s) every 12s. Oath reduces by 1 stack(s) every 2s. Equipped Resonator gains an additional 6 stack(s) of Oath upon defeating an enemy."
+      },
+      "id": "21020064",
+      "name": "Lunar Cutter",
+      "performance": [
+        {
+          "pct": 79.48,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "lunar-cutter",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Sword"
+    }
+  ]
 }

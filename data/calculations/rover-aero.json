@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 5732,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 77859,
+      "source": "Skill"
+    },
+    {
+      "damage": 21860,
+      "source": "Liberation"
+    },
+    {
+      "damage": 7666,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 2537,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Fallacy of No Return",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Aero DMG",
+            "Aero DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Rejuvenating Glow"
+        ],
+        "substats": "ATK (45%), CRIT Rate (42%), CRIT DMG (84%)",
+        "weapon": "Bloodpact's Pledge",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Rover (Aero)",
+        "slug": "rover-aero"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 115655,
+          "S1": 115655,
+          "S2": 115655,
+          "S3": 125347,
+          "S4": 131872,
+          "S5": 136632,
+          "S6": 150580
+        },
+        "dps": {
+          "S0": 19408,
+          "S1": 19408,
+          "S2": 19408,
+          "S3": 21035,
+          "S4": 22130,
+          "S5": 22929,
+          "S6": 25269
+        },
+        "time_seconds": 5.96
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "rover-aero"
+}

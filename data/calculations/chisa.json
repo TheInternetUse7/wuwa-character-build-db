@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 6168,
+      "source": "Basic"
+    },
+    {
+      "damage": 9764,
+      "source": "Heavy"
+    },
+    {
+      "damage": 9254,
+      "source": "Skill"
+    },
+    {
+      "damage": 192455,
+      "source": "Liberation"
+    },
+    {
+      "damage": 5918,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 4211,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Fallacy of No Return",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Havoc DMG",
+            "Havoc DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Rejuvenating Glow"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Liberation DMG Bonus (8.6%)",
+        "weapon": "Kumokiri",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Chisa",
+        "slug": "chisa"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 229467,
+          "S1": 271662,
+          "S2": 366520,
+          "S3": 463940,
+          "S4": 463940,
+          "S5": 500448,
+          "S6": 642753
+        },
+        "dps": {
+          "S0": 31826,
+          "S1": 37678,
+          "S2": 50835,
+          "S3": 64347,
+          "S4": 64347,
+          "S5": 69410,
+          "S6": 89147
+        },
+        "time_seconds": 7.21
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Aemeath",
+            "slug": "aemeath"
+          },
+          "echo_set": "Trailblazing Star",
+          "main_echo": "Sigillum",
+          "slot": 1,
+          "weapon": "Everbright Polestar"
+        },
+        {
+          "character": {
+            "name": "Denia",
+            "slug": "denia"
+          },
+          "echo_set": "Chromatic Foam",
+          "main_echo": "Reminiscence: Denia",
+          "slot": 2,
+          "weapon": "Forged Dwarf Star"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "chisa"
+}

@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 143664,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 45821,
+      "source": "Skill"
+    },
+    {
+      "damage": 44546,
+      "source": "Liberation"
+    },
+    {
+      "damage": 10587,
+      "source": "Intro"
+    },
+    {
+      "damage": 39258,
+      "source": "Outro"
+    },
+    {
+      "damage": 21566,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Inferno Rider",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Fusion DMG",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Molten Rift"
+        ],
+        "substats": "ATK (45%), CRIT Rate (42%), CRIT DMG (84%)",
+        "weapon": "Cosmic Ripples",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Encore",
+        "slug": "encore"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 371313,
+          "S1": 385301,
+          "S2": 397612,
+          "S3": 397612,
+          "S4": 427552,
+          "S5": 431585,
+          "S6": 461546
+        },
+        "dps": {
+          "S0": 31763,
+          "S1": 32960,
+          "S2": 34013,
+          "S3": 34013,
+          "S4": 36574,
+          "S5": 36919,
+          "S6": 39482
+        },
+        "time_seconds": 11.69
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "encore"
+}

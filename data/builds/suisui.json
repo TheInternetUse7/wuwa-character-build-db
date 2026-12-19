@@ -1,346 +1,447 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
-      "atk": 0,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
-      "def": 0,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "0%",
-      "hp": 0,
-      "max_energy": 0
+  "base_stats": {
+    "available": false,
+    "level_1": null,
+    "level_90": null,
+    "level_90_with_minor_fortes": null
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon inflicting Havoc Bane, gain Xuanling's Feather, which grants a 20% increase in Crit. Rate and 35% increase in Heavy Attack DMG Bonus to the Resonator, lasting 15s. Upon inflicting Glacio Chafe, gain Chongming's Feather, which grants a 0.1% increase in ATK to Resonators in the team for every 1% of the Resonator's Energy Regen, up to 25%, lasting 10s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen +10%"
+      },
+      "commentary": "Allows Suisui to buff the whole team's ATK by 25% constantly thanks to her Glacio Chafe application and Energy Regen scaling. Best overall set as it gives the best uptime on the ATK buff.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/echo-sets/song-of-feathered-trace.webp",
+      "main_echoes": [
+        {
+          "commentary": "Gives Suisui 10% Healing Bonus when equipped in the main slot. Simple Summon Echo that deals a tiny bit of damage in spite of its lackluster stat increase (provides a tiny bit more healing but generally not important).",
+          "id": "6000216",
+          "name": "Forbidden Bastion",
+          "rarity": 1,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "158.40%"
+              ],
+              "3": [
+                "184.80%"
+              ],
+              "4": [
+                "211.20%"
+              ],
+              "5": [
+                "237.60%"
+              ]
+            },
+            "template": "Use Echo Skill to summon Forbidden Bastion to bash over enemies, dealing {0} Glacio DMG.\n\nResonators with this Echo equipped in the main slot gain 10% Healing Bonus.\n\nCD: 20s"
+          },
+          "slug": "forbidden-bastion",
+          "sonata_groups": [
+            32,
+            33,
+            34
+          ]
+        }
+      ],
+      "performance_pct": 1.0,
+      "set_id": 32,
+      "set_name": "Song of Feathered Trace",
+      "set_slug": "song-of-feathered-trace",
+      "set_type": "standard",
+      "type": "best"
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Allows Suisui to buff the whole team's ATK by 25% constantly thanks to her Glacio Chafe application and Energy Regen scaling. Best overall set as it gives the best uptime on the ATK buff.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Gives Suisui 10% Healing Bonus when equipped in the main slot. Simple Summon Echo that deals a tiny bit of damage in spite of its lackluster stat increase (provides a tiny bit more healing but generally not important).",
-            "echo_name": "Forbidden Bastion"
-          }
-        ],
-        "percentage_performance": "1",
-        "set_name": "Song of Feathered Trace"
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon healing allies, increase ATK of the entire team by 15%, lasting 30s.",
+        "three_piece": null,
+        "two_piece": "Healing increases by 10%."
       },
-      {
-        "commentary": "Offers a 10% unconditional Healing% boost and an most importantly a 15% ATK% boost for the entire team, lasting 30 seconds whenever you heal yourself or any of your allies. This bonus is easy to keep active 100% of the time and is a good party-wide damage increase.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Allows Rejuvenating Glow to provide as many total buffs as Song of Feathered Trace on cast, giving an extra 10% ATK to the team and an extra 10% Energy Regen to the wearer. It can easily be summoned before Suisui's Outro to have roughly the same effects as Suisui's Signature set, however the buffs will have lower uptime in longer team rotations which can make this set situationally worse (but by very small margins). ",
-            "echo_name": "Fallacy of No Return"
-          }
-        ],
-        "percentage_performance": "2",
-        "set_name": "Rejuvenating Glow"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "HP%",
-          "HP%"
-        ],
-        "cost_3": [
-          "Energy Regen",
-          "Energy Regen / HP%"
-        ],
-        "cost_4": [
-          "CRIT DMG"
-        ]
-      },
-      "substats_priority": [
-        "Energy Regen (Until 260%)",
-        "CRIT DMG",
+      "commentary": "Offers a 10% unconditional Healing% boost and an most importantly a 15% ATK% boost for the entire team, lasting 30 seconds whenever you heal yourself or any of your allies. This bonus is easy to keep active 100% of the time and is a good party-wide damage increase.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_7.webp",
+      "main_echoes": [
+        {
+          "commentary": "Allows Rejuvenating Glow to provide as many total buffs as Song of Feathered Trace on cast, giving an extra 10% ATK to the team and an extra 10% Energy Regen to the wearer. It can easily be summoned before Suisui's Outro to have roughly the same effects as Suisui's Signature set, however the buffs will have lower uptime in longer team rotations which can make this set situationally worse (but by very small margins).",
+          "id": "6000060",
+          "name": "Fallacy of No Return",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "2": [
+                "11.4%",
+                "1.14%",
+                "14.25%"
+              ],
+              "3": [
+                "12.88%",
+                "1.29%",
+                "16.11%"
+              ],
+              "4": [
+                "14.37%",
+                "1.44%",
+                "17.97%"
+              ],
+              "5": [
+                "15.86%",
+                "1.58%",
+                "19.82%"
+              ]
+            },
+            "template": "Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to {0} of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for 20s.\n\nHold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to {1} of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to {2} of max HP.\n\nCD: 20s."
+          },
+          "slug": "fallacy-of-no-return",
+          "sonata_groups": [
+            7
+          ]
+        }
+      ],
+      "performance_pct": 2.0,
+      "set_id": 7,
+      "set_name": "Rejuvenating Glow",
+      "set_slug": "rejuvenating-glow",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "HP% main stat on slot 3 can only be done with a 5-star high Energy Regen weapon and high substat rolls - not achievable for most people. Double Energy Regen main stat is always fine to stick to.",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "HP%",
-        "CRIT Rate",
-        "Basic DMG%",
-        "HP"
+        "HP%"
+      ],
+      "cost_3": [
+        "Energy Regen",
+        "Energy Regen / HP%"
+      ],
+      "cost_4": [
+        "CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Suisui's best in slot Signature weapon grants the whole team a 20% ATK buff, decent increase to the party's overall damage output, as well as a lot of Energy Regen which she needs to access her full buffs.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases Max HP by {0}. Casting Resonance Liberation restores {1} points of Concerto Energy, triggered once every 20s. Inflicting Glacio Chafe grants Snow Taint for 6s. Applying healing grants Ripples for 6s. If the wielder has done both while on the field, the next Outro Skill grants both effects for 6s. When the wielder has both Snow Taint and Ripples, the ATK of all nearby Resonators in the team is increased by {2}. Effects of the same name do not stack.",
-          "primary_stat_val": 412,
-          "rarity": 5,
-          "secondary_stat_name": "Energy Regen",
-          "secondary_stat_val": 77,
-          "source": ""
-        },
-        "weapon_name": "Firstlight's Herald"
-      },
-      {
-        "commentary_details": "Shorekeeper's Signature weapon provides Suisui with enough Energy Regen to easily max out her passives, but otherwise is quite redundant on her since the team-wide ATK-increasing passive doesn't get activated.",
-        "dupe_rank": "R1",
-        "percentage_performance": "2",
-        "weapon_base_info": {
-          "effect_description": "Increase HP by {0}. Restore {1} Concerto Energy when casting Resonance Liberation. This effect can be triggered 1 time(s) every 20s. When casting Resonance Skill that heals, increase nearby party members' ATK by {2} for 30s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 412,
-          "rarity": 5,
-          "secondary_stat_name": "Energy Regen",
-          "secondary_stat_val": 77,
-          "source": "Gacha"
-        },
-        "weapon_name": "Stellar Symphony"
-      },
-      {
-        "commentary_details": "Best overall weapon in terms of cost-efficiency, provides Suisui with the Concerto and Energy Regen needed to have her operate at a baseline while sacrificing minimal team damage and remaining accessible at a low cost.",
-        "dupe_rank": "R5",
-        "percentage_performance": "3",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, restores Concerto Energy by {0}. This effect can be triggered 1 time every 20s.",
-          "primary_stat_val": 337,
-          "rarity": 4,
-          "secondary_stat_name": "Energy Reg.",
-          "secondary_stat_val": 51.8,
-          "source": ""
-        },
-        "weapon_name": "Variation"
-      },
-      {
-        "commentary_details": "Last resort option if Suisui has none of the options above available to her. Grants the same Energy Regen stats with a bit of Healing Bonus instead of Concerto Energy - not ideal as it slows down her rotations significantly, but acceptable until one of the options above can be accessed.",
-        "dupe_rank": "R5",
-        "percentage_performance": "4",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Liberation increases the Resonator's Healing Bonus by {0} for 15s.",
-          "primary_stat_val": 338,
-          "rarity": 4,
-          "secondary_stat_name": "Energy Regen",
-          "secondary_stat_val": 51.8,
-          "source": "Event"
-        },
-        "weapon_name": "Call of the Abyss"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Suisui"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until 260%",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "HP%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Basic DMG%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "HP"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Glacio",
-      "name": "Suisui",
-      "rarity_stars": 5,
-      "slug": "suisui",
-      "updates": {
-        "last_major_build_patch": "3.8",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.8",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Rectifier"
+      "raw": "Energy Regen (Until 260%) > CRIT DMG > HP% > CRIT Rate > Basic DMG% > HP"
+    }
+  },
+  "element": "Glacio",
+  "endgame_stat_notes": [
+    "Keep in mind that even when optimized, Suisui deals very low personal damage, meaning investing in her damage is fully skippable. Energy Regen requirements are by far the most important stat shown."
+  ],
+  "endgame_stat_targets": [
+    {
+      "max": 40000,
+      "min": 35000,
+      "note": null,
+      "raw": "35000-40000+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1100,
+      "note": null,
+      "raw": "1100+",
+      "stat": "DEF"
+    },
+    {
+      "max": 1200,
+      "min": 1100,
+      "note": null,
+      "raw": "1100-1200+",
+      "stat": "ATK"
+    },
+    {
+      "max": null,
+      "min": 20,
+      "note": null,
+      "raw": "20%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": null,
+      "min": 250,
+      "note": null,
+      "raw": "250%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": null,
+      "min": 260,
+      "note": "This is the amount of Energy Regen that is required to get the maximum potential out of Suisui's buffs.",
+      "raw": "260%",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": null,
+      "min": 0,
+      "note": null,
+      "raw": "0%+",
+      "stat": "Glacio DMG Bonus"
+    }
+  ],
+  "game_id": "57",
+  "is_new": false,
+  "links": {
+    "calculations": null
+  },
+  "minor_fortes": [
+    {
+      "stat": "Healing Bonus%",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "HP%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Suisui",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/suisui_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/suisui_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/suisui_icon.webp",
+    "introduction": null,
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "yangyang-xuanling"
-        },
-        "slot_2": {
-          "alternatives": [
-            "rebecca",
-            "phrolova"
-          ],
-          "character_name": "chisa"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "suisui"
-        },
-        "team_name": "Best Team",
-        "team_notes": "Phrolova may display the strongest results in Whimpering Wastes."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "hiyuki"
-        },
-        "slot_2": {
-          "alternatives": [
-            "lynae"
-          ],
-          "character_name": "lucilla"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "suisui"
-        },
-        "team_name": "Hiyuki Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "aemeath"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "denia"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "suisui"
-        },
-        "team_name": "Aemeath Fusion Burst Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "hsin"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "rover-electro"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "suisui"
-        },
-        "team_name": "Hsin Flare Team",
-        "team_notes": ""
+        "embed_url": "https://www.youtube.com/embed/vMn2bYf7zTU",
+        "url": "vMn2bYf7zTU"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Needs a Concerto weapon for her rotation to not be slow and clunky;",
+      "Full buffs only activate under the extremely specific condition of direct Negative Status consumption, making it difficult to increase her team flexibility, as even if her S1 tries to accomplish that, it doesn't really help her in practice;",
+      "Very low headroom for Quickswap, while not impossible. Needs an Intro to get her rotation started quickly, wants to stay on field to do full attack chains (with few swap windows in them), some of her buffs expire on swap and take a while to be able to take effect;",
+      "Low sequence value in general, one of the lowest in the modern era, basically no room for vertical investment."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/suisui_full.webp",
-      "youtube_guide_embed_url": "",
-      "youtube_guide_full_url": "vMn2bYf7zTU"
-    },
-    "minor_fortes": [
+    "pros": [
+      "The best Support for a ton of Negative Status characters, a currently really strong meta archetype;",
+      "Easy rotation, almost no complexity to it;",
+      "Built-in grouping for multi-wave content;",
+      "F2P-friendly, fully operational at S0R0 with a low-end build that only meets her Energy Regen requirements (Variation is a perfectly fine replacement for her Signature Rectifier, like a lot of other supports)."
+    ]
+  },
+  "prydwen_id": "cmqfhxo0r001907phun72yyur",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+12%",
-        "stat_name": "Healing Bonus%"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "HP%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Needs a Concerto weapon for her rotation to not be slow and clunky;",
-        "Full buffs only activate under the extremely specific condition of direct Negative Status consumption, making it difficult to increase her team flexibility, as even if her S1 tries to accomplish that, it doesn't really help her in practice;",
-        "Very low headroom for Quickswap, while not impossible. Needs an Intro to get her rotation started quickly, wants to stay on field to do full attack chains (with few swap windows in them), some of her buffs expire on swap and take a while to be able to take effect;",
-        "Low sequence value in general, one of the lowest in the modern era, basically no room for vertical investment."
-      ],
-      "pros": [
-        "The best Support for a ton of Negative Status characters, a currently really strong meta archetype;",
-        "Easy rotation, almost no complexity to it;",
-        "Built-in grouping for multi-wave content;",
-        "F2P-friendly, fully operational at S0R0 with a low-end build that only meets her Energy Regen requirements (Variation is a perfectly fine replacement for her Signature Rectifier, like a lot of other supports)."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "support",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 11,
+          "sequence_display": null,
+          "tags": [
+            "Chafe"
+          ],
+          "tier": "T0"
+        },
+        "value": {
+          "marks": null,
+          "rating": 11,
+          "role": "support",
           "tags": [
             "Chafe"
           ],
           "tier": "T0"
         },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 11,
+          "sequence_display": null,
           "tags": [
             "Chafe"
           ],
           "tier": "T0"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T0"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T0"
-        }
       }
+    ]
+  },
+  "release_version": "3.5",
+  "resonance_chain": [
+    {
+      "description": "Resonators with Undulating Mist also gain ATK increase after inflicting Negative Status or dealing Negative Status DMG.\n\nThe duration of Reflecting Shadows obtained through the third Plume Step is extended by 100%.\n\nBasic Attack - Drizzle Stance, Heavy Attack - Drizzle Stance, Plunging Attack - Illuminating Dew and Plunging Attack - Swallow's Cut are immune to interruption.",
+      "label": "S1",
+      "name": "Mountains Washed Into Paintings",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 35000-40000+",
-      "DEF: 1100+",
-      "ATK: 1100-1200+",
-      "CRIT Rate: 20%+",
-      "CRIT DMG: 250%+",
-      "Energy Regen: 260%This is the amount of Energy Regen that is required to get the maximum potential out of Suisui's buffs.",
-      "Glacio DMG Bonus: 0%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "All nearby Resonators in the team within the Ceaseless Landscape have their Crit. DMG increased by 50% for 30s after performing the following actions:\n\nInflicting Spectro Frazzle, Fusion Burst, Glacio Chafe, Aero Erosion, and Electro Flare, or dealing the corresponding Negative Status DMG.\n\nConsuming Havoc Bane stacks on the target.\n\nWhen the active Resonator is not in the Ceaseless Landscape, this Crit. DMG bonus effect is disabled.",
+      "label": "S2",
+      "name": "Clouds Pour Like Molten Gold",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "Press Normal Attack shortly after casting Resonance Skill - Drizzle Stance to cast Basic Attack - Drizzle Stance Stage 4.\n\nCasting Resonance Skill - Drizzle Stance grants Kingfisher. Switching to another Resonator ends this effect. Casting Basic Attack - Drizzle Stance Stage 4 consumes Kingfisher to restore 20 points of Concerto Energy and 350 points of Floral Epistle. Kingfisher can be consumed up to once every 25s.",
+      "label": "S3",
+      "name": "Sparse Curtains Invite Evening Glow",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "Healing provided by Enrichment and Spring's Birth are increased by 50%.",
+      "label": "S4",
+      "name": "Autumn Mountains in Choir Sing",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "The DMG Multipliers of Basic Attack - Drizzle Stance and Heavy Attack - Drizzle Stance are increased by 100%.",
+      "label": "S5",
+      "name": "I Long To Ride The Eastern Wind",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "The Crit. DMG of Intro Skill - Tinkling Jade and Resonance Skill - Awakening Spring is increased by 500%.",
+      "label": "S6",
+      "name": "Staying True To This Splendid Realm",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Resonators with Undulating Mist also gain ATK increase after inflicting Negative Status or dealing Negative Status DMG.The duration of Reflecting Shadows obtained through the third Plume Step is extended by 100%.Basic Attack - Drizzle Stance, Heavy Attack - Drizzle Stance, Plunging Attack - Illuminating Dew and Plunging Attack - Swallow's Cut are immune to interruption.",
-        "name": "Mountains Washed Into Paintings",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Suisui is a 5-star Glacio Rectifier Support whose primary role is to buff Negative Status consumers in various ways (currently, that scope extends to a few fairly obvious synergies that characterize her meta niche). She's akin to a Mornye-type healer/buffer Support with low personal damage and a decently fast rotation with specific use cases for certain team archetypes."
+        ]
       },
       {
-        "description": "All nearby Resonators in the team within the Ceaseless Landscape have their Crit. DMG increased by 50% for 30s after performing the following actions:Inflicting Spectro Frazzle, Fusion Burst, Glacio Chafe, Aero Erosion, and Electro Flare, or dealing the corresponding Negative Status DMG.Consuming Havoc Bane stacks on the target.When the active Resonator is not in the Ceaseless Landscape, this Crit. DMG bonus effect is disabled.",
-        "name": "Clouds Pour Like Molten Gold",
-        "node": "S2"
+        "heading": "Key Mechanics",
+        "paragraphs": [
+          "Suisui has 2 stances she can alternate between throughout her rotation: Zephyr and Drizzle. However, the Zephyr stance will only really be used in her Opener rotation, since Intro makes her immediately start in Drizzle.",
+          "Each stance has its own unique set of attacks and Forte gauges. The Zephyr stance, when full, allows you to cast a special Skill to switch to Drizzle stance (useful without an Intro available). Meanwhile, the Drizzle stance allows you to build up several buffs by filling up Suisui's Forte bar with Floral Epistle points that she consumes upon casting her Outro.",
+          "Suisui's typical rotation has you hence entering Drizzle stance as quickly as possible (either via Zephyr form basics into Skill or via her Intro directly), to then fill up her Floral Epistle gauge to deploy her full buffs upon casting her Outro. However, her Ultimate serves as an additional buffing tool that she will definitely want to deploy every rotation, considering it allows her to increase the stack cap of all Negative Statuses but Havoc Bane by 3 (almost exactly like Chisa), while consuming Havoc Bane gives a small DEF Ignore and Havoc RES Shred boost."
+        ]
       },
       {
-        "description": "Press Normal Attack shortly after casting Resonance Skill - Drizzle Stance to cast Basic Attack - Drizzle Stance Stage 4.Casting Resonance Skill - Drizzle Stance grants Kingfisher. Switching to another Resonator ends this effect. Casting Basic Attack - Drizzle Stance Stage 4 consumes Kingfisher to restore 20 points of Concerto Energy and 350 points of Floral Epistle. Kingfisher can be consumed up to once every 25s.",
-        "name": "Sparse Curtains Invite Evening Glow",
-        "node": "S3"
+        "heading": "Who Does She Buff & How?",
+        "paragraphs": [
+          "Suisui's buffs are largely concentrated in her Outro and Ultimate. However, her Echo Set and Signature weapon all contribute to the buffing total as well for the following array of buffs:",
+          "For any Negative Status but Havoc Bane: Stack cap increased by 3;",
+          "For Havoc Bane consumers: 6% DEF Ignore, 12% Havoc RES Shred;",
+          "12% general DMG Bonus and 25% general DMG Amplification on Outro;",
+          "50% ATK for Negative Status-consuming Hypercarries via her Outro effects (this expires on swap);",
+          "Throughout attacks in her kit: 5 total stacks of Glacio Chafe application per rotation;",
+          "25% ATK and an extra 20% via her Echo Set and Signature weapon if owned.",
+          "As you can tell, that makes for some pretty massive buffs for Negative Status consumers, with Negative Status characters in general being able to benefit from most buffs as well."
+        ]
       },
       {
-        "description": "Healing provided by Enrichment and  Spring's Birth are increased by 50%.",
-        "name": "Autumn Mountains in Choir Sing",
-        "node": "S4"
-      },
-      {
-        "description": "The DMG Multipliers of Basic Attack - Drizzle Stance and Heavy Attack - Drizzle Stance are increased by 100%.",
-        "name": "I Long To Ride The Eastern Wind ",
-        "node": "S5"
-      },
-      {
-        "description": "The Crit. DMG of Intro Skill - Tinkling Jade and Resonance Skill - Awakening Spring is increased by 500%.",
-        "name": "Staying True To This Splendid Realm ",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Suisui is quite the restrictive buffer in the sense that she requires characters on her team to consume Negative Statuses to use the full extent of her buffs; particularly a Hypercarry DPS is ideal for this. However, only a 50% ATK buff is specifically locked behind Negative Status consumption, and overall this buff can be forfeited in the one other team Suisui is a good replacement for: Aemeath Fusion Burst.",
+          "Suisui is generally quite a good pull for Negative Status characters, particularly Hiyuki, Yangyang: Xuanling and Hsin, since she applies Glacio Chafe for Hiyuki on top of giving the full extent of her buffs, like she does for Yangyang: Xuanling and Hsin (in Electro Flare mode). While she can generally be used for Negative Status teams, her niche is carved out for her, and she's best in slot in some of the strongest meta teams right now, making her quite the strong meta contender.",
+          "In conclusion, Suisui's buff conditions may be quite strict, but in spite of them she proves quite generally useful for Negative Status teams at large and serves as a much-needed replacement to Chisa in important meta teams as well as the final touch needed to complete Yangyang: Xuanling's best team, earning her a top meta spot as of today."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Suisui is a 5-star Glacio Rectifier Support whose primary role is to buff Negative Status consumers in various ways (currently, that scope extends to a few fairly obvious synergies that characterize her meta niche). She's akin to a Mornye-type healer/buffer Support with low personal damage and a decently fast rotation with specific use cases for certain team archetypes."
-          ]
-        },
-        {
-          "heading": "Key Mechanics",
-          "paragraphs": [
-            "Suisui has 2 stances she can alternate between throughout her rotation: Zephyr and Drizzle. However, the Zephyr stance will only really be used in her Opener rotation, since Intro makes her immediately start in Drizzle.",
-            "Each stance has its own unique set of attacks and Forte gauges. The Zephyr stance, when full, allows you to cast a special Skill to switch to Drizzle stance (useful without an Intro available). Meanwhile, the Drizzle stance allows you to build up several buffs by filling up Suisui's Forte bar with Floral Epistle points that she consumes upon casting her Outro.",
-            "Suisui's typical rotation has you hence entering Drizzle stance as quickly as possible (either via Zephyr form basics into Skill or via her Intro directly), to then fill up her Floral Epistle gauge to deploy her full buffs upon casting her Outro. However, her Ultimate serves as an additional buffing tool that she will definitely want to deploy every rotation, considering it allows her to increase the stack cap of all Negative Statuses but Havoc Bane by 3 (almost exactly like Chisa), while consuming Havoc Bane gives a small DEF Ignore and Havoc RES Shred boost."
-          ]
-        },
-        {
-          "heading": "Who Does She Buff & How?",
-          "paragraphs": [
-            "Suisui's buffs are largely concentrated in her Outro and Ultimate. However, her Echo Set and Signature weapon all contribute to the buffing total as well for the following array of buffs:",
-            "For any Negative Status but Havoc Bane: Stack cap increased by 3;",
-            "For Havoc Bane consumers: 6% DEF Ignore, 12% Havoc RES Shred;",
-            "12% general DMG Bonus and 25% general DMG Amplification on Outro;",
-            "50% ATK for Negative Status-consuming Hypercarries via her Outro effects (this expires on swap);",
-            "Throughout attacks in her kit: 5 total stacks of Glacio Chafe application per rotation;",
-            "25% ATK and an extra 20% via her Echo Set and Signature weapon if owned.",
-            "As you can tell, that makes for some pretty massive buffs for Negative Status consumers, with Negative Status characters in general being able to benefit from most buffs as well."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Suisui is quite the restrictive buffer in the sense that she requires characters on her team to consume Negative Statuses to use the full extent of her buffs; particularly a Hypercarry DPS is ideal for this. However, only a 50% ATK buff is specifically locked behind Negative Status consumption, and overall this buff can be forfeited in the one other team Suisui is a good replacement for: Aemeath Fusion Burst.",
-            "Suisui is generally quite a good pull for Negative Status characters, particularly Hiyuki, Yangyang: Xuanling and Hsin, since she applies Glacio Chafe for Hiyuki on top of giving the full extent of her buffs, like she does for Yangyang: Xuanling and Hsin (in Electro Flare mode). While she can generally be used for Negative Status teams, her niche is carved out for her, and she's best in slot in some of the strongest meta teams right now, making her quite the strong meta contender.",
-            "In conclusion, Suisui's buff conditions may be quite strict, but in spite of them she proves quite generally useful for Negative Status teams at large and serves as a much-needed replacement to Chisa in important meta teams as well as the final touch needed to complete Yangyang: Xuanling's best team, earning her a top meta spot as of today."
-          ]
-        }
-      ],
-      "summary": "Suisui is a 5-star Glacio Rectifier Support whose primary role is to buff Negative Status consumers in various ways (currently, that scope extends to a few fairly obvious synergies that characterize her meta niche). She's akin to a Mornye-type healer/buffer Support with low personal damage and a decently fast rotation with specific use cases for certain team archetypes."
-    },
+    "summary": "Suisui is a 5-star Glacio Rectifier Support whose primary role is to buff Negative Status consumers in various ways (currently, that scope extends to a few fairly obvious synergies that characterize her meta niche). She's akin to a Mornye-type healer/buffer Support with low personal damage and a decently fast rotation with specific use cases for certain team archetypes."
+  },
+  "rotations": {
+    "overview": "Suisui's rotation focuses on her accumulating Floral Epistle as quickly as possible before accessing her Outro. To do this, simply rotate like so depending on if an Intro is available or not:",
     "rotations": [
       {
-        "rotation_name": "Opener Rotation",
+        "description": "Summon Forbidden Bastion at any point in her rotation.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "Used when an Intro is not readily available for Suisui to use, typically once per fight.",
+        "name": "Opener Rotation",
         "steps": [
           "Basic: Zephyr 1",
           "Basic: Zephyr 2",
@@ -356,7 +457,8 @@
         ]
       },
       {
-        "rotation_name": "Loop Rotation",
+        "description": "Used whenever an Intro is available.\n\nFaster, but more inconsistent of these rotations involve replacing Basic: Drizzle 1234 by Heavy: Drizzle, Skill: Drizzle, and Heavy: Drizzle. Heavy Attacks need to fully connect and the Heavy Attack input needs to be fully held throughout the animation (or Swap Cancelled) for these rotations to work. Additionally, Heavy Attacks may not connect on low enemies (that are too close to ground level). If your Basic Attacks don't fully connect against enemies and you lack Forte, Heavy: Drizzle is a good way to generate what's missing.\n\nIn these instances, using a Basic 1234 variant instead is recommended, as Suisui's Drizzle Basic 3 and Heavy: Drizzle are both excellent Swap Cancel windows. Additional Swap windows exist in the Opener through her Zephyr Basics and opening Forte Skill.",
+        "name": "Loop Rotation",
         "steps": [
           "Intro",
           "Skill: Drizzle",
@@ -369,7 +471,8 @@
         ]
       },
       {
-        "rotation_name": "S3+ Rotation",
+        "description": "At S3 and above, after Intro (Loop rotation) or Skill: Awakening Spring (Opener rotation), execute the following inputs:\n\nPrior inputs are executed as normal.",
+        "name": "S3+ Rotation",
         "steps": [
           "Skill: Drizzle",
           "Basic 4 (Cancel animation endlag via Ultimate)",
@@ -378,7 +481,12 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": []
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "Anything but Intro can be skipped when levelling to save out on resources at a minimal damage loss.",
       "order": [
         "Intro Skill",
@@ -386,489 +494,874 @@
         "Res. Skill",
         "Res. Liberation",
         "Basic Attack"
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack - Zephyr Stance\n\nPress repeatedly or hold Normal Attack to perform up to 4 consecutive attacks, dealing Glacio DMG and restoring Cloud Breath on hit.\n\nMid-air Attack - Zephyr Stance\n\nConsume STA to perform Plunging Attack, dealing Glacio DMG.\n\nDodge Counter - Zephyr Stance\n\nPress Normal Attack shortly after a successful Dodge to attack the target, dealing Glacio DMG and restoring Cloud Breath on hit.\n\nPress Normal Attack shortly after casting this skill to perform Basic Attack - Zephyr Stance Stage 4.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "31.76%",
+            "10": "63.15%",
+            "2": "34.37%",
+            "3": "36.97%",
+            "4": "40.62%",
+            "5": "43.22%",
+            "6": "46.22%",
+            "7": "50.39%",
+            "8": "54.55%",
+            "9": "58.72%"
+          },
+          "name": "Basic Attack - Zephyr Stance Stage 1 DMG"
+        },
+        {
+          "levels": {
+            "1": "30.68%+30.68%",
+            "10": "61.00%+61.00%",
+            "2": "33.20%+33.20%",
+            "3": "35.72%+35.72%",
+            "4": "39.24%+39.24%",
+            "5": "41.75%+41.75%",
+            "6": "44.65%+44.65%",
+            "7": "48.67%+48.67%",
+            "8": "52.70%+52.70%",
+            "9": "56.72%+56.72%"
+          },
+          "name": "Basic Attack - Zephyr Stance Stage 2 DMG"
+        },
+        {
+          "levels": {
+            "1": "21.03%+21.03%+28.04%",
+            "10": "41.80%+41.80%+55.74%",
+            "2": "22.75%+22.75%+30.34%",
+            "3": "24.48%+24.48%+32.63%",
+            "4": "26.89%+26.89%+35.85%",
+            "5": "28.61%+28.61%+38.15%",
+            "6": "30.60%+30.60%+40.79%",
+            "7": "33.36%+33.36%+44.47%",
+            "8": "36.11%+36.11%+48.15%",
+            "9": "38.87%+38.87%+51.83%"
+          },
+          "name": "Basic Attack - Zephyr Stance Stage 3 DMG"
+        },
+        {
+          "levels": {
+            "1": "40.00%+8.00%*5",
+            "10": "79.53%+15.91%*5",
+            "2": "43.28%+8.66%*5",
+            "3": "46.56%+9.32%*5",
+            "4": "51.16%+10.24%*5",
+            "5": "54.44%+10.89%*5",
+            "6": "58.21%+11.65%*5",
+            "7": "63.46%+12.70%*5",
+            "8": "68.70%+13.74%*5",
+            "9": "73.95%+14.79%*5"
+          },
+          "name": "Basic Attack - Zephyr Stance Stage 4 DMG"
+        },
+        {
+          "levels": {
+            "1": "35.57%",
+            "10": "70.72%",
+            "2": "38.49%",
+            "3": "41.41%",
+            "4": "45.49%",
+            "5": "48.41%",
+            "6": "51.76%",
+            "7": "56.43%",
+            "8": "61.09%",
+            "9": "65.76%"
+          },
+          "name": "Mid-air Attack - Zephyr Stance DMG"
+        },
+        {
+          "levels": {
+            "1": "25.76%+25.76%+34.34%",
+            "10": "51.20%+51.20%+68.27%",
+            "2": "27.87%+27.87%+37.16%",
+            "3": "29.98%+29.98%+39.97%",
+            "4": "32.94%+32.94%+43.91%",
+            "5": "35.05%+35.05%+46.73%",
+            "6": "37.48%+37.48%+49.97%",
+            "7": "40.86%+40.86%+54.47%",
+            "8": "44.23%+44.23%+58.98%",
+            "9": "47.61%+47.61%+63.48%"
+          },
+          "name": "Dodge Counter - Zephyr Stance DMG"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-air Attack - Zephyr Stance STA Cost"
+        }
+      ],
+      "name": "Unraveled Spring",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Resonance Skill - Zephyr Stance\n\nWhile in Zephyr Stance and Cloud Breath is not full, press Resonance Skill to have Suisui thrust forward, dealing Glacio DMG. If Suisui is the active Resonator while casting the skill, restore Cloud Breath.\n\nCan be cast in mid-air close to the ground.\n\nThis skill shares a Cooldown with Resonance Skill - Drizzle Stance.\n\nAwakening Spring\n\nWhile in Zephyr Stance and at full Cloud Breath, Resonance Skill - Zephyr Stance is replaced with Awakening Spring. Casting this skill consumes all Cloud Breath, pulls in nearby targets, and sends Suisui into Drizzle Stance, dealing Glacio DMG and inflicting Glacio Chafe on the target 1 time on hit.\n\nEnrichment\n\nCasting Awakening Spring or Intro Skill - Tinkling Jade grants all nearby Resonators in the team 1 stack of Enrichment. This effect can be triggered once every 25s. Incoming Resonators receive healing from Suisui at the cost of Enrichment.\n\nResonance Skill - Drizzle Stance\n\nWhile in Drizzle Stance, Resonance Skill - Zephyr Stance is replaced with Resonance Skill - Drizzle Stance.\n\nPress Resonance Skill to have Suisui thrust forward, dealing Glacio DMG. If Suisui is the active Resonator while casting the skill, restore Floral Epistle.\n\nCan be cast in mid-air close to the ground.\n\nThis skill shares a Cooldown with Resonance Skill - Zephyr Stance.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "12.00%*6",
+            "10": "23.86%*6",
+            "2": "12.99%*6",
+            "3": "13.97%*6",
+            "4": "15.35%*6",
+            "5": "16.33%*6",
+            "6": "17.47%*6",
+            "7": "19.04%*6",
+            "8": "20.61%*6",
+            "9": "22.19%*6"
+          },
+          "name": "Resonance Skill - Zephyr Stance DMG"
+        },
+        {
+          "levels": {
+            "1": "14.40%",
+            "10": "28.63%",
+            "2": "15.59%",
+            "3": "16.77%",
+            "4": "18.42%",
+            "5": "19.60%",
+            "6": "20.96%",
+            "7": "22.85%",
+            "8": "24.74%",
+            "9": "26.63%"
+          },
+          "name": "Awakening Spring DMG"
+        },
+        {
+          "levels": {
+            "1": "6.00%*6+36.00%",
+            "10": "11.93%*6+71.58%",
+            "2": "6.50%*6+38.96%",
+            "3": "6.99%*6+41.91%",
+            "4": "7.68%*6+46.04%",
+            "5": "8.17%*6+48.99%",
+            "6": "8.74%*6+52.39%",
+            "7": "9.52%*6+57.11%",
+            "8": "10.31%*6+61.83%",
+            "9": "11.10%*6+66.56%"
+          },
+          "name": "Resonance Skill - Drizzle Stance DMG"
+        },
+        {
+          "levels": {
+            "1": "330+1.62%",
+            "10": "627+3.42%",
+            "2": "369+1.69%",
+            "3": "412+1.75%",
+            "4": "462+1.85%",
+            "5": "521+1.98%",
+            "6": "577+2.11%",
+            "7": "587+2.36%",
+            "8": "600+2.63%",
+            "9": "610+2.93%"
+          },
+          "name": "Enrichment Healing"
+        },
+        {
+          "levels": {
+            "1": "6",
+            "10": "6",
+            "2": "6",
+            "3": "6",
+            "4": "6",
+            "5": "6",
+            "6": "6",
+            "7": "6",
+            "8": "6",
+            "9": "6"
+          },
+          "name": "Resonance Skill - Zephyr Stance/Resonance Skill - Drizzle Stance Cooldown"
+        },
+        {
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Awakening Spring Cooldown"
+        }
+      ],
+      "name": "Vernal Screen",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Casting the skill deploys Ceaseless Landscape that lasts for 30s. When Ceaseless Landscape is active, Suisui enters the Roaming Transcendent state when casting Outro Skill - Rippling Waters.\n\nCeaseless Landscape grants all nearby Resonators in the team the following enhancements:\n\nInflicting a target with Spectro Frazzle, Fusion Burst, Glacio Chafe, and Aero Erosion, or dealing the corresponding Negative Status DMG increases the max stack limit of the corresponding Negative Status the target can receive by 3 for 15s. This effect does not stack.\n\nInflicting a target with Electro Flare or dealing the corresponding Negative Status DMG increases the max stack limits of Electro Flare and Electro Rage the target can receive by 3 for 15s. This effect does not stack.\n\nConsuming Havoc Bane stacks on the target after landing a skill allows the Resonator's Havoc DMG to ignore the target's DEF by 6% and Havoc RES by 12% for 30s. This effect does not stack.\n\nCan be cast in mid-air close to the ground.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Cooldown"
+        },
+        {
+          "levels": {
+            "1": "175",
+            "10": "175",
+            "2": "175",
+            "3": "175",
+            "4": "175",
+            "5": "175",
+            "6": "175",
+            "7": "175",
+            "8": "175",
+            "9": "175"
+          },
+          "name": "Resonance Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "550+2.71%",
+            "10": "1045+5.70%",
+            "2": "616+2.82%",
+            "3": "687+2.93%",
+            "4": "770+3.09%",
+            "5": "869+3.31%",
+            "6": "962+3.53%",
+            "7": "979+3.93%",
+            "8": "1001+4.39%",
+            "9": "1017+4.88%"
+          },
+          "name": "Healing per Plume Step"
+        }
+      ],
+      "name": "Song of Thoroughfare",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Zephyr Stance\n\nSuisui is in Zephyr Stance by default. When in Zephyr Stance, Suisui can obtain Cloud Breath through certain skills.\n\nDrizzle Stance\n\nEntering Drizzle Stance clears all Floral Epistle.\nDuring Drizzle Stance:\n\nSuisui unlocks new combat moves and restores Floral Epistle through certain skills.\n\nSuisui gains increased resistance to interruption.\n\nPress Normal Attack within a certain time after triggering a successful Dodge via Dodge skills to cast Basic Attack - Drizzle Stance Stage 1.\n\nAfter entering Drizzle Stance for 15s, Suisui ends Drizzle Stance and clears all Floral Epistle upon exiting the state.\n\nDodge - Parting Mist\n\nWhile performing attacks on the ground, press Dodge to cast Dodge - Parting Mist at the cost of STA.\n\nWhen in Zephyr Stance, triggering a successful Dodge while casting Dodge - Parting Mist restores Cloud Breath. Press Normal Attack shortly after triggering the Dodge to cast Dodge Counter - Zephyr Stance.\n\nWhen in Drizzle Stance, triggering a successful Dodge while casting Dodge - Parting Mist restores Floral Epistle, and does not reset the cycle of Basic Attack - Drizzle Stance within a certain period.\n\nBasic Attack - Drizzle Stance\n\nWhen in Drizzle Stance, Basic Attack - Zephyr Stance is replaced with Basic Attack - Drizzle Stance.\n\nPress Normal Attack repeatedly to perform up to 4 consecutive attacks, dealing Glacio DMG and restoring Floral Epistle on hit.\n\nWhen casting Basic Attack - Drizzle Stance Stage 3, continuously pull in nearby targets.\n\nBasic Attack - Drizzle Stance Stage 4 inflicts Glacio Chafe 1 time on the target on hit.\n\nHeavy Attack - Drizzle Stance\n\nConsume STA to attack the target, dealing Glacio DMG and restoring Floral Epistle on hit.\n\nIlluminating Dew\n\nWhen in Drizzle Stance, keep holding Normal Attack after casting Heavy Attack - Drizzle Stance to cast this skill.\n\nConsume STA to perform Plunging Attack, dealing Glacio DMG.\n\nSwallow's Cut\n\nWhen in Drizzle Stance, cast this skill in one of the following ways:\n\nRelease the Normal Attack button while casting Heavy Attack - Drizzle Stance.\n\nPress Normal Attack while Suisui is mid-air.\n\nConsume STA to perform Plunging Attack, dealing Glacio DMG.\n\nCloud Breath\n\nMax 120 points.\n\nWhen in Zephyr Stance:\n\nBasic Attack - Zephyr Stance and Dodge Counter - Zephyr Stance restore Cloud Breath on hit.\n\nCasting Resonance Skill - Zephyr Stance restores 40 points of Cloud Breath when Suisui is the active Resonator in the team.\n\nTriggering a successful Dodge while casting Dodge - Parting Mist restores 35 points of Cloud Breath.\n\nFloral Epistle\n\nMax 600 points.\n\nWhen in Drizzle Stance:\n\nBasic Attack - Drizzle Stance and Heavy Attack - Drizzle Stance restore Floral Epistle on hit.\n\nCasting Resonance Skill - Drizzle Stance restores 100 points of Floral Epistle when Suisui is the active Resonator in the team.\n\nTriggering a successful Dodge while casting Dodge - Parting Mist restores 102 points of Floral Epistle.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "9.84%*2+9.84%*2",
+            "10": "19.57%*2+19.57%*2",
+            "2": "10.65%*2+10.65%*2",
+            "3": "11.46%*2+11.46%*2",
+            "4": "12.59%*2+12.59%*2",
+            "5": "13.40%*2+13.40%*2",
+            "6": "14.32%*2+14.32%*2",
+            "7": "15.61%*2+15.61%*2",
+            "8": "16.91%*2+16.91%*2",
+            "9": "18.20%*2+18.20%*2"
+          },
+          "name": "Basic Attack - Drizzle Stance Stage 1 DMG"
+        },
+        {
+          "levels": {
+            "1": "16.00%+8.00%*2+8.00%*2+16.00%+16.00%",
+            "10": "31.81%+15.91%*2+15.91%*2+31.81%+31.81%",
+            "2": "17.32%+8.66%*2+8.66%*2+17.32%+17.32%",
+            "3": "18.63%+9.32%*2+9.32%*2+18.63%+18.63%",
+            "4": "20.47%+10.24%*2+10.24%*2+20.47%+20.47%",
+            "5": "21.78%+10.89%*2+10.89%*2+21.78%+21.78%",
+            "6": "23.29%+11.65%*2+11.65%*2+23.29%+23.29%",
+            "7": "25.39%+12.70%*2+12.70%*2+25.39%+25.39%",
+            "8": "27.48%+13.74%*2+13.74%*2+27.48%+27.48%",
+            "9": "29.58%+14.79%*2+14.79%*2+29.58%+29.58%"
+          },
+          "name": "Basic Attack - Drizzle Stance Stage 2 DMG"
+        },
+        {
+          "levels": {
+            "1": "6.92%*3+6.92%*3+6.92%*3+6.92%*3",
+            "10": "13.76%*3+13.76%*3+13.76%*3+13.76%*3",
+            "2": "7.49%*3+7.49%*3+7.49%*3+7.49%*3",
+            "3": "8.06%*3+8.06%*3+8.06%*3+8.06%*3",
+            "4": "8.85%*3+8.85%*3+8.85%*3+8.85%*3",
+            "5": "9.42%*3+9.42%*3+9.42%*3+9.42%*3",
+            "6": "10.07%*3+10.07%*3+10.07%*3+10.07%*3",
+            "7": "10.98%*3+10.98%*3+10.98%*3+10.98%*3",
+            "8": "11.89%*3+11.89%*3+11.89%*3+11.89%*3",
+            "9": "12.80%*3+12.80%*3+12.80%*3+12.80%*3"
+          },
+          "name": "Basic Attack - Drizzle Stance Stage 3 DMG"
+        },
+        {
+          "levels": {
+            "1": "80.00%",
+            "10": "159.05%",
+            "2": "86.56%",
+            "3": "93.12%",
+            "4": "102.31%",
+            "5": "108.87%",
+            "6": "116.41%",
+            "7": "126.91%",
+            "8": "137.40%",
+            "9": "147.90%"
+          },
+          "name": "Basic Attack - Drizzle Stance Stage 4 DMG"
+        },
+        {
+          "levels": {
+            "1": "6.00%*10+60.00%",
+            "10": "11.93%*10+119.29%",
+            "2": "6.50%*10+64.92%",
+            "3": "6.99%*10+69.84%",
+            "4": "7.68%*10+76.73%",
+            "5": "8.17%*10+81.65%",
+            "6": "8.74%*10+87.31%",
+            "7": "9.52%*10+95.18%",
+            "8": "10.31%*10+103.05%",
+            "9": "11.10%*10+110.93%"
+          },
+          "name": "Heavy Attack - Drizzle Stance"
+        },
+        {
+          "levels": {
+            "1": "52.80%",
+            "10": "104.98%",
+            "2": "57.13%",
+            "3": "61.46%",
+            "4": "67.53%",
+            "5": "71.86%",
+            "6": "76.83%",
+            "7": "83.76%",
+            "8": "90.69%",
+            "9": "97.62%"
+          },
+          "name": "Illuminating Dew DMG"
+        },
+        {
+          "levels": {
+            "1": "54.15%",
+            "10": "107.65%",
+            "2": "58.59%",
+            "3": "63.03%",
+            "4": "69.24%",
+            "5": "73.68%",
+            "6": "78.79%",
+            "7": "85.89%",
+            "8": "93.00%",
+            "9": "100.10%"
+          },
+          "name": "Swallow's Cut DMG"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Heavy Attack - Drizzle Stance STA Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Illuminating Dew STA Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Swallow's Cut STA Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Dodge - Parting Mist STA Cost"
+        }
+      ],
+      "name": "Lambent Gold",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "Consuming Enrichment grants the Resonator 10 stacks of Spring's Birth, up to 10 stacks. When the Resonator with Spring's Birth is not at full HP, restore their HP by 62 + 0.34% of Suisui's Max HP at the cost of 1 stack of Spring's Birth every 2s.\n\nWhen Resonance Skill - Awakening Spring and Intro Skill - Tinkling Jade hit a target, they additionally restore 18 points of Concerto Energy and 13 points of Resonance Energy, and increase the attack's Crit. Rate by 80% and Glacio DMG by 240%. This effect can be triggered up to once every 25s.",
+      "multipliers": [],
+      "name": "Sky Over Water",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "When a Resonator other than Suisui takes a fatal blow, they will not be knocked out but will instead regain 50% of Suisui's current HP, while Suisui herself loses the same amount of HP. Suisui's HP will not go below 1 from this effect. This effect can be triggered once every 10 minutes.",
+      "multipliers": [],
+      "name": "Glimmering Gold",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Attack the target, dealing Glacio DMG, and inflict Glacio Chafe 1 time on the target.\n\nWhile casting this skill, consume all Cloud Breath to pull in nearby targets and enter Drizzle Stance.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "14.40%",
+            "10": "28.63%",
+            "2": "15.59%",
+            "3": "16.77%",
+            "4": "18.42%",
+            "5": "19.60%",
+            "6": "20.96%",
+            "7": "22.85%",
+            "8": "24.74%",
+            "9": "26.63%"
+          },
+          "name": "Skill DMG"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Tinkling Jade",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Resonators in the team gain 25% All DMG Amplification for 30s.\n\nSuisui enters Roaming Transcendent when Ceaseless Landscape is active.\n\nSuisui exits Drizzle Stance and consumes all Floral Epistle and unlocks the following effects based on the amount of Floral Epistle consumed:\n\n0 Floral Epistle consumed:\n\nAll nearby Resonators in the team gain Reflecting Shadows for 6s. Resonators with Reflecting Shadows have increased resistance to interruption.\n\nAt least 200 Floral Epistle consumed:\n\nIf Ceaseless Landscape is active, Suisui may perform Plume Step for the first time within a certain time into her Transcendent Dance while in Roaming Transcendent.\n\nAt least 400 Floral Epistle consumed:\n\nDuring this Roaming Transcendent state, the active Resonator within the Ceaseless Landscape deals more DMG if they have Reflecting Shadows. For every 1% of Suisui's Energy Regen over 200%, the Resonator deals 0.2% more DMG, up to 12%.\n\nIf Ceaseless Landscape is active, Suisui may perform the second Plume Step within a certain time into her Transcendent Dance while in Roaming Transcendent.\n\nAt least 600 Floral Epistle consumed:\n\nWhen Suisui performs the first Plume Step, all nearby active Resonators in the team within the Ceaseless Landscape gain the following effects for the duration of this Roaming Transcendent:\n\nWhen they cast Outro Skill, Suisui grants the incoming Resonator Undulating Mist. When Resonators with Undulating Mist consume Negative Status or Electro Rage stacks on the target, they gain an ATK increase: For every 0.12% of Suisui's Energy Regen over 200%, the Resonator's ATK is increased by 0.1% for 6s, up to 50%. Undulating Mist lasts for 14s or until the Resonator is switched off the field. When Undulating Mist is removed, the ATK increase effect is also removed.\n\nIf Ceaseless Landscape is active, Suisui may perform the third Plume Step within a certain time into her Transcendent Dance while in Roaming Transcendent.\n\nRoaming Transcendent\n\nLasts for 30s.\n\nDuring Roaming Transcendent, Suisui will merge with Ceaseless Landscape and start a Transcendent Dance, during which she will perform Plume Steps at intervals based on the amount of Floral Epistle consumed when Outro Skill - Rippling Waters is cast.\n\nWhen Suisui is the active Resonator in the team, she stops the Transcendent Dance.\n\nWhen Ceaseless Landscape isn't active, she will exit the Roaming Transcendent state.\n\nPlume Step\n\nPerforming Plume Step grants Reflecting Shadows to all nearby Resonators in the team for 6s, inflicts 1 stack of Glacio Chafe on all enemies within the Ceaseless Landscape, and heals the nearby active Resonators in the team within the Ceaseless Landscape.",
+      "multipliers": [],
+      "name": "Rippling Waters",
+      "type": "Outro Skill"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
+      "multipliers": [],
+      "name": "Tune Break: Rectifier",
+      "type": "Forte Circuit"
+    }
+  ],
+  "slug": "suisui",
+  "source": {
+    "last_major_build_patch": "3.8",
+    "last_review_patch": "3.8",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/suisui"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Yangyang Xuanling",
+          "slug": "yangyang-xuanling"
+        },
+        {
+          "name": "Hiyuki",
+          "slug": "hiyuki"
+        },
+        {
+          "name": "Hsin",
+          "slug": "hsin"
+        },
+        {
+          "name": "Aemeath",
+          "slug": "aemeath"
+        }
+      ],
+      "commentary": "Suisui is the best Support for 3 of the best Negative Status damage dealers in the game right now, Yangyang: Xuanling, Hiyuki and Hsin (outside of Quickswap for the latter), as they are capable of taking full advantage of her buffs. Still, Aemeath in her Fusion Burst team can take good leverage out of the majority of her buffs, making Suisui a viable alternative to another one of the strongest Negative Status teams in the game."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "Phrolova may display the strongest results in Whimpering Wastes.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Yangyang Xuanling",
+            "slug": "yangyang-xuanling"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Rebecca",
+              "slug": "rebecca"
+            },
+            {
+              "name": "Phrolova",
+              "slug": "phrolova"
+            }
+          ],
+          "character": {
+            "name": "Chisa",
+            "slug": "chisa"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "slot": 3
+        }
       ]
     },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic Attack - Zephyr StancePress repeatedly or hold Normal Attack to perform up to 4 consecutive attacks, dealing Glacio DMG and restoring Cloud Breath on hit.Mid-air Attack - Zephyr StanceConsume STA to perform Plunging Attack, dealing Glacio DMG.Dodge Counter - Zephyr StancePress Normal Attack shortly after a successful Dodge to attack the target, dealing Glacio DMG and restoring Cloud Breath on hit.Press Normal Attack shortly after casting this skill to perform Basic Attack - Zephyr Stance Stage 4.",
-        "multipliers": [
-          {
-            "Lv1": "31.76%",
-            "Lv10": "63.15%",
-            "Lv2": "34.37%",
-            "Lv3": "36.97%",
-            "Lv4": "40.62%",
-            "Lv5": "43.22%",
-            "Lv6": "46.22%",
-            "Lv7": "50.39%",
-            "Lv8": "54.55%",
-            "Lv9": "58.72%",
-            "Name": "Basic Attack - Zephyr Stance Stage 1 DMG"
+    {
+      "name": "Hiyuki Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Hiyuki",
+            "slug": "hiyuki"
           },
-          {
-            "Lv1": "30.68%+30.68%",
-            "Lv10": "61.00%+61.00%",
-            "Lv2": "33.20%+33.20%",
-            "Lv3": "35.72%+35.72%",
-            "Lv4": "39.24%+39.24%",
-            "Lv5": "41.75%+41.75%",
-            "Lv6": "44.65%+44.65%",
-            "Lv7": "48.67%+48.67%",
-            "Lv8": "52.70%+52.70%",
-            "Lv9": "56.72%+56.72%",
-            "Name": "Basic Attack - Zephyr Stance Stage 2 DMG"
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Lynae",
+              "slug": "lynae"
+            }
+          ],
+          "character": {
+            "name": "Lucilla",
+            "slug": "lucilla"
           },
-          {
-            "Lv1": "21.03%+21.03%+28.04%",
-            "Lv10": "41.80%+41.80%+55.74%",
-            "Lv2": "22.75%+22.75%+30.34%",
-            "Lv3": "24.48%+24.48%+32.63%",
-            "Lv4": "26.89%+26.89%+35.85%",
-            "Lv5": "28.61%+28.61%+38.15%",
-            "Lv6": "30.60%+30.60%+40.79%",
-            "Lv7": "33.36%+33.36%+44.47%",
-            "Lv8": "36.11%+36.11%+48.15%",
-            "Lv9": "38.87%+38.87%+51.83%",
-            "Name": "Basic Attack - Zephyr Stance Stage 3 DMG"
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
           },
-          {
-            "Lv1": "40.00%+8.00%*5",
-            "Lv10": "79.53%+15.91%*5",
-            "Lv2": "43.28%+8.66%*5",
-            "Lv3": "46.56%+9.32%*5",
-            "Lv4": "51.16%+10.24%*5",
-            "Lv5": "54.44%+10.89%*5",
-            "Lv6": "58.21%+11.65%*5",
-            "Lv7": "63.46%+12.70%*5",
-            "Lv8": "68.70%+13.74%*5",
-            "Lv9": "73.95%+14.79%*5",
-            "Name": "Basic Attack - Zephyr Stance Stage 4 DMG"
-          },
-          {
-            "Lv1": "35.57%",
-            "Lv10": "70.72%",
-            "Lv2": "38.49%",
-            "Lv3": "41.41%",
-            "Lv4": "45.49%",
-            "Lv5": "48.41%",
-            "Lv6": "51.76%",
-            "Lv7": "56.43%",
-            "Lv8": "61.09%",
-            "Lv9": "65.76%",
-            "Name": "Mid-air Attack - Zephyr Stance DMG"
-          },
-          {
-            "Lv1": "25.76%+25.76%+34.34%",
-            "Lv10": "51.20%+51.20%+68.27%",
-            "Lv2": "27.87%+27.87%+37.16%",
-            "Lv3": "29.98%+29.98%+39.97%",
-            "Lv4": "32.94%+32.94%+43.91%",
-            "Lv5": "35.05%+35.05%+46.73%",
-            "Lv6": "37.48%+37.48%+49.97%",
-            "Lv7": "40.86%+40.86%+54.47%",
-            "Lv8": "44.23%+44.23%+58.98%",
-            "Lv9": "47.61%+47.61%+63.48%",
-            "Name": "Dodge Counter - Zephyr Stance DMG"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-air Attack - Zephyr Stance STA Cost"
-          }
-        ],
-        "name": "Unraveled Spring ",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Resonance Skill - Zephyr StanceWhile in Zephyr Stance and Cloud Breath is not full, press Resonance Skill to have Suisui thrust forward, dealing Glacio DMG. If Suisui is the active Resonator while casting the skill, restore Cloud Breath.Can be cast in mid-air close to the ground.This skill shares a Cooldown with Resonance Skill - Drizzle Stance.Awakening SpringWhile in Zephyr Stance and at full Cloud Breath, Resonance Skill - Zephyr Stance is replaced with Awakening Spring. Casting this skill consumes all Cloud Breath, pulls in nearby targets, and sends Suisui into Drizzle Stance, dealing Glacio DMG and inflicting Glacio Chafe on the target 1 time on hit.EnrichmentCasting Awakening Spring or Intro Skill - Tinkling Jade grants all nearby Resonators in the team 1 stack of Enrichment. This effect can be triggered once every 25s. Incoming Resonators receive healing from Suisui at the cost of Enrichment.Resonance Skill - Drizzle StanceWhile in Drizzle Stance, Resonance Skill - Zephyr Stance is replaced with Resonance Skill - Drizzle Stance.Press Resonance Skill to have Suisui thrust forward, dealing Glacio DMG. If Suisui is the active Resonator while casting the skill, restore Floral Epistle.Can be cast in mid-air close to the ground.This skill shares a Cooldown with Resonance Skill - Zephyr Stance.",
-        "multipliers": [
-          {
-            "Lv1": "12.00%*6",
-            "Lv10": "23.86%*6",
-            "Lv2": "12.99%*6",
-            "Lv3": "13.97%*6",
-            "Lv4": "15.35%*6",
-            "Lv5": "16.33%*6",
-            "Lv6": "17.47%*6",
-            "Lv7": "19.04%*6",
-            "Lv8": "20.61%*6",
-            "Lv9": "22.19%*6",
-            "Name": "Resonance Skill - Zephyr Stance DMG"
-          },
-          {
-            "Lv1": "14.40%",
-            "Lv10": "28.63%",
-            "Lv2": "15.59%",
-            "Lv3": "16.77%",
-            "Lv4": "18.42%",
-            "Lv5": "19.60%",
-            "Lv6": "20.96%",
-            "Lv7": "22.85%",
-            "Lv8": "24.74%",
-            "Lv9": "26.63%",
-            "Name": "Awakening Spring DMG"
-          },
-          {
-            "Lv1": "6.00%*6+36.00%",
-            "Lv10": "11.93%*6+71.58%",
-            "Lv2": "6.50%*6+38.96%",
-            "Lv3": "6.99%*6+41.91%",
-            "Lv4": "7.68%*6+46.04%",
-            "Lv5": "8.17%*6+48.99%",
-            "Lv6": "8.74%*6+52.39%",
-            "Lv7": "9.52%*6+57.11%",
-            "Lv8": "10.31%*6+61.83%",
-            "Lv9": "11.10%*6+66.56%",
-            "Name": "Resonance Skill - Drizzle Stance DMG"
-          },
-          {
-            "Lv1": "330+1.62%",
-            "Lv10": "627+3.42%",
-            "Lv2": "369+1.69%",
-            "Lv3": "412+1.75%",
-            "Lv4": "462+1.85%",
-            "Lv5": "521+1.98%",
-            "Lv6": "577+2.11%",
-            "Lv7": "587+2.36%",
-            "Lv8": "600+2.63%",
-            "Lv9": "610+2.93%",
-            "Name": "Enrichment Healing"
-          },
-          {
-            "Lv1": "6",
-            "Lv10": "6",
-            "Lv2": "6",
-            "Lv3": "6",
-            "Lv4": "6",
-            "Lv5": "6",
-            "Lv6": "6",
-            "Lv7": "6",
-            "Lv8": "6",
-            "Lv9": "6",
-            "Name": "Resonance Skill - Zephyr Stance/Resonance Skill - Drizzle Stance Cooldown"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Awakening Spring Cooldown"
-          }
-        ],
-        "name": "Vernal Screen",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Casting the skill deploys Ceaseless Landscape that lasts for 30s. When Ceaseless Landscape is active, Suisui enters the Roaming Transcendent state when casting Outro Skill - Rippling Waters.Ceaseless Landscape grants all nearby Resonators in the team the following enhancements:Inflicting a target with Spectro Frazzle, Fusion Burst, Glacio Chafe, and Aero Erosion, or dealing the corresponding Negative Status DMG increases the max stack limit of the corresponding Negative Status the target can receive by 3 for 15s. This effect does not stack.Inflicting a target with Electro Flare or dealing the corresponding Negative Status DMG increases the max stack limits of Electro Flare and Electro Rage the target can receive by 3 for 15s. This effect does not stack.Consuming Havoc Bane stacks on the target after landing a skill allows the Resonator's Havoc DMG to ignore the target's DEF by 6% and Havoc RES by 12% for 30s. This effect does not stack.Can be cast in mid-air close to the ground.",
-        "multipliers": [
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "175",
-            "Lv10": "175",
-            "Lv2": "175",
-            "Lv3": "175",
-            "Lv4": "175",
-            "Lv5": "175",
-            "Lv6": "175",
-            "Lv7": "175",
-            "Lv8": "175",
-            "Lv9": "175",
-            "Name": "Resonance Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Concerto Regen"
-          },
-          {
-            "Lv1": "550+2.71%",
-            "Lv10": "1045+5.70%",
-            "Lv2": "616+2.82%",
-            "Lv3": "687+2.93%",
-            "Lv4": "770+3.09%",
-            "Lv5": "869+3.31%",
-            "Lv6": "962+3.53%",
-            "Lv7": "979+3.93%",
-            "Lv8": "1001+4.39%",
-            "Lv9": "1017+4.88%",
-            "Name": "Healing per Plume Step"
-          }
-        ],
-        "name": "Song of Thoroughfare ",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit ",
-        "description": "Zephyr StanceSuisui is in Zephyr Stance by default. When in Zephyr Stance, Suisui can obtain Cloud Breath through certain skills.Drizzle StanceEntering Drizzle Stance clears all Floral Epistle.During Drizzle Stance:Suisui unlocks new combat moves and restores Floral Epistle through certain skills.Suisui gains increased resistance to interruption.Press Normal Attack within a certain time after triggering a successful Dodge via Dodge skills to cast Basic Attack - Drizzle Stance Stage 1.After entering Drizzle Stance for 15s, Suisui ends Drizzle Stance and clears all Floral Epistle upon exiting the state.Dodge - Parting MistWhile performing attacks on the ground, press Dodge to cast Dodge - Parting Mist at the cost of STA.When in Zephyr Stance, triggering a successful Dodge while casting Dodge - Parting Mist restores Cloud Breath. Press Normal Attack shortly after triggering the Dodge to cast Dodge Counter - Zephyr Stance.When in Drizzle Stance, triggering a successful Dodge while casting Dodge - Parting Mist restores Floral Epistle, and does not reset the cycle of Basic Attack - Drizzle Stance within a certain period.Basic Attack - Drizzle StanceWhen in Drizzle Stance, Basic Attack - Zephyr Stance is replaced with Basic Attack - Drizzle Stance.Press Normal Attack repeatedly to perform up to 4 consecutive attacks, dealing Glacio DMG and restoring Floral Epistle on hit.When casting Basic Attack - Drizzle Stance Stage 3,  continuously pull in nearby targets.Basic Attack - Drizzle Stance Stage 4 inflicts Glacio Chafe 1 time on the target on hit.Heavy Attack - Drizzle StanceConsume STA to attack the target, dealing Glacio DMG and restoring Floral Epistle on hit.Illuminating DewWhen in Drizzle Stance, keep holding Normal Attack after casting Heavy Attack - Drizzle Stance to cast this skill.Consume STA to perform Plunging Attack, dealing Glacio DMG.Swallow's CutWhen in Drizzle Stance, cast this skill in one of the following ways:Release the Normal Attack button while casting Heavy Attack - Drizzle Stance.Press Normal Attack while Suisui is mid-air.Consume STA to perform Plunging Attack, dealing Glacio DMG.Cloud BreathMax 120 points.When in Zephyr Stance: Basic Attack - Zephyr Stance and Dodge Counter - Zephyr Stance restore Cloud Breath on hit.Casting Resonance Skill - Zephyr Stance restores 40 points of Cloud Breath when Suisui is the active Resonator in the team.Triggering a successful Dodge while casting Dodge - Parting Mist restores 35 points of Cloud Breath.Floral EpistleMax 600 points.When in Drizzle Stance:Basic Attack - Drizzle Stance and Heavy Attack - Drizzle Stance restore Floral Epistle on hit.Casting Resonance Skill - Drizzle Stance restores 100 points of Floral Epistle when Suisui is the active Resonator in the team.Triggering a successful Dodge while casting Dodge - Parting Mist restores 102 points of Floral Epistle.",
-        "multipliers": [
-          {
-            "Lv1": "9.84%*2+9.84%*2",
-            "Lv10": "19.57%*2+19.57%*2",
-            "Lv2": "10.65%*2+10.65%*2",
-            "Lv3": "11.46%*2+11.46%*2",
-            "Lv4": "12.59%*2+12.59%*2",
-            "Lv5": "13.40%*2+13.40%*2",
-            "Lv6": "14.32%*2+14.32%*2",
-            "Lv7": "15.61%*2+15.61%*2",
-            "Lv8": "16.91%*2+16.91%*2",
-            "Lv9": "18.20%*2+18.20%*2",
-            "Name": "Basic Attack - Drizzle Stance Stage 1 DMG"
-          },
-          {
-            "Lv1": "16.00%+8.00%*2+8.00%*2+16.00%+16.00%",
-            "Lv10": "31.81%+15.91%*2+15.91%*2+31.81%+31.81%",
-            "Lv2": "17.32%+8.66%*2+8.66%*2+17.32%+17.32%",
-            "Lv3": "18.63%+9.32%*2+9.32%*2+18.63%+18.63%",
-            "Lv4": "20.47%+10.24%*2+10.24%*2+20.47%+20.47%",
-            "Lv5": "21.78%+10.89%*2+10.89%*2+21.78%+21.78%",
-            "Lv6": "23.29%+11.65%*2+11.65%*2+23.29%+23.29%",
-            "Lv7": "25.39%+12.70%*2+12.70%*2+25.39%+25.39%",
-            "Lv8": "27.48%+13.74%*2+13.74%*2+27.48%+27.48%",
-            "Lv9": "29.58%+14.79%*2+14.79%*2+29.58%+29.58%",
-            "Name": "Basic Attack - Drizzle Stance Stage 2 DMG"
-          },
-          {
-            "Lv1": "6.92%*3+6.92%*3+6.92%*3+6.92%*3",
-            "Lv10": "13.76%*3+13.76%*3+13.76%*3+13.76%*3",
-            "Lv2": "7.49%*3+7.49%*3+7.49%*3+7.49%*3",
-            "Lv3": "8.06%*3+8.06%*3+8.06%*3+8.06%*3",
-            "Lv4": "8.85%*3+8.85%*3+8.85%*3+8.85%*3",
-            "Lv5": "9.42%*3+9.42%*3+9.42%*3+9.42%*3",
-            "Lv6": "10.07%*3+10.07%*3+10.07%*3+10.07%*3",
-            "Lv7": "10.98%*3+10.98%*3+10.98%*3+10.98%*3",
-            "Lv8": "11.89%*3+11.89%*3+11.89%*3+11.89%*3",
-            "Lv9": "12.80%*3+12.80%*3+12.80%*3+12.80%*3",
-            "Name": "Basic Attack - Drizzle Stance Stage 3 DMG"
-          },
-          {
-            "Lv1": "80.00%",
-            "Lv10": "159.05%",
-            "Lv2": "86.56%",
-            "Lv3": "93.12%",
-            "Lv4": "102.31%",
-            "Lv5": "108.87%",
-            "Lv6": "116.41%",
-            "Lv7": "126.91%",
-            "Lv8": "137.40%",
-            "Lv9": "147.90%",
-            "Name": "Basic Attack - Drizzle Stance Stage 4 DMG"
-          },
-          {
-            "Lv1": "6.00%*10+60.00%",
-            "Lv10": "11.93%*10+119.29%",
-            "Lv2": "6.50%*10+64.92%",
-            "Lv3": "6.99%*10+69.84%",
-            "Lv4": "7.68%*10+76.73%",
-            "Lv5": "8.17%*10+81.65%",
-            "Lv6": "8.74%*10+87.31%",
-            "Lv7": "9.52%*10+95.18%",
-            "Lv8": "10.31%*10+103.05%",
-            "Lv9": "11.10%*10+110.93%",
-            "Name": "Heavy Attack - Drizzle Stance"
-          },
-          {
-            "Lv1": "52.80%",
-            "Lv10": "104.98%",
-            "Lv2": "57.13%",
-            "Lv3": "61.46%",
-            "Lv4": "67.53%",
-            "Lv5": "71.86%",
-            "Lv6": "76.83%",
-            "Lv7": "83.76%",
-            "Lv8": "90.69%",
-            "Lv9": "97.62%",
-            "Name": "Illuminating Dew DMG"
-          },
-          {
-            "Lv1": "54.15%",
-            "Lv10": "107.65%",
-            "Lv2": "58.59%",
-            "Lv3": "63.03%",
-            "Lv4": "69.24%",
-            "Lv5": "73.68%",
-            "Lv6": "78.79%",
-            "Lv7": "85.89%",
-            "Lv8": "93.00%",
-            "Lv9": "100.10%",
-            "Name": "Swallow's Cut DMG"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Heavy Attack - Drizzle Stance STA Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Illuminating Dew STA Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Swallow's Cut STA Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Dodge - Parting Mist STA Cost"
-          }
-        ],
-        "name": "Lambent Gold ",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "Consuming Enrichment grants the Resonator 10 stacks of Spring's Birth, up to 10 stacks. When the Resonator with Spring's Birth is not at full HP, restore their HP by 62 + 0.34% of Suisui's Max HP at the cost of 1 stack of Spring's Birth every 2s.When Resonance Skill - Awakening Spring and Intro Skill - Tinkling Jade hit a target, they additionally restore 18 points of Concerto Energy and 13 points of Resonance Energy, and increase the attack's Crit. Rate by 80% and Glacio DMG by 240%. This effect can be triggered up to once every 25s.",
-        "multipliers": [],
-        "name": "Sky Over Water ",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "When a Resonator other than Suisui takes a fatal blow, they will not be knocked out but will instead regain 50% of Suisui's current HP, while Suisui herself loses the same amount of HP. Suisui's HP will not go below 1 from this effect. This effect can be triggered once every 10 minutes.",
-        "multipliers": [],
-        "name": "Glimmering Gold",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Attack the target, dealing Glacio DMG, and inflict Glacio Chafe 1 time on the target.While casting this skill, consume all Cloud Breath to pull in nearby targets and enter Drizzle Stance.",
-        "multipliers": [
-          {
-            "Lv1": "14.40%",
-            "Lv10": "28.63%",
-            "Lv2": "15.59%",
-            "Lv3": "16.77%",
-            "Lv4": "18.42%",
-            "Lv5": "19.60%",
-            "Lv6": "20.96%",
-            "Lv7": "22.85%",
-            "Lv8": "24.74%",
-            "Lv9": "26.63%",
-            "Name": "Skill DMG"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Tinkling Jade ",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Resonators in the team gain 25% All DMG Amplification for 30s.Suisui enters Roaming Transcendent when Ceaseless Landscape is active.Suisui exits Drizzle Stance and consumes all Floral Epistle and unlocks the following effects based on the amount of Floral Epistle consumed:0 Floral Epistle consumed:All nearby Resonators in the team gain Reflecting Shadows for 6s. Resonators with Reflecting Shadows have increased resistance to interruption.At least 200 Floral Epistle consumed:If Ceaseless Landscape is active, Suisui may perform Plume Step for the first time within a certain time into her Transcendent Dance while in Roaming Transcendent.At least 400 Floral Epistle consumed:During this Roaming Transcendent state, the active Resonator within the Ceaseless Landscape deals more DMG if they have Reflecting Shadows. For every 1% of Suisui's Energy Regen over 200%, the Resonator deals 0.2% more DMG, up to 12%.If Ceaseless Landscape is active, Suisui may perform the second Plume Step within a certain time into her Transcendent Dance while in Roaming Transcendent.At least 600 Floral Epistle consumed:When Suisui performs the first Plume Step, all nearby active Resonators in the team within the Ceaseless Landscape gain the following effects for the duration of this Roaming Transcendent:When they cast Outro Skill, Suisui grants the incoming Resonator Undulating Mist. When Resonators with Undulating Mist consume Negative Status or Electro Rage stacks on the target, they gain an ATK increase: For every 0.12% of Suisui's Energy Regen over 200%, the Resonator's ATK is increased by 0.1% for 6s, up to 50%. Undulating Mist lasts for 14s or until the Resonator is switched off the field. When Undulating Mist is removed, the ATK increase effect is also removed.If Ceaseless Landscape is active, Suisui may perform the third Plume Step within a certain time into her Transcendent Dance while in Roaming Transcendent.Roaming TranscendentLasts for 30s.During Roaming Transcendent, Suisui will merge with Ceaseless Landscape and start a Transcendent Dance, during which she will perform Plume Steps at intervals based on the amount of Floral Epistle consumed when Outro Skill - Rippling Waters is cast.When Suisui is the active Resonator in the team, she stops the Transcendent Dance.When Ceaseless Landscape isn't active, she will exit the Roaming Transcendent state.Plume StepPerforming Plume Step grants Reflecting Shadows to all nearby Resonators in the team for 6s, inflicts 1 stack of Glacio Chafe on all enemies within the Ceaseless Landscape, and heals the nearby active Resonators in the team within the Ceaseless Landscape.",
-        "multipliers": [],
-        "name": "Rippling Waters",
-        "skill_type": "Outro Skill"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "When the target's Off-Tune Level is full, the Resonator may cast Tune Break on the target.",
-        "multipliers": [],
-        "name": "Tune Break: Rectifier ",
-        "skill_type": "Forte Circuit"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "yangyang-xuanling",
-          "hiyuki",
-          "hsin",
-          "aemeath"
-        ],
-        "commentary": "Suisui is the best Support for 3 of the best Negative Status damage dealers in the game right now, Yangyang: Xuanling, Hiyuki and Hsin (outside of Quickswap for the latter), as they are capable of taking full advantage of her buffs. Still, Aemeath in her Fusion Burst team can take good leverage out of the majority of her buffs, making Suisui a viable alternative to another one of the strongest Negative Status teams in the game."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [],
-      "skill_upgrades": []
+          "slot": 3
+        }
+      ]
     },
-    "voice_actors": {
-      "cn": "",
-      "eng": "",
-      "jpn": "",
-      "kr": ""
+    {
+      "name": "Aemeath Fusion Burst Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Aemeath",
+            "slug": "aemeath"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Denia",
+            "slug": "denia"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Hsin Flare Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Hsin",
+            "slug": "hsin"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Electro)",
+            "slug": "rover-electro"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "57",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [],
+    "shell_credits": null,
+    "skill_upgrades": []
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": null,
+    "en": null,
+    "jp": null,
+    "kr": null
+  },
+  "weapon_type": "Rectifier",
+  "weapons": [
+    {
+      "commentary": "Suisui's best in slot Signature weapon grants the whole team a 20% ATK buff, decent increase to the party's overall damage output, as well as a lot of Energy Regen which she needs to access her full buffs.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          [
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+          ]
+        ],
+        "rendered": "Increases Max HP by 12%. Casting Resonance Liberation restores 8 points of Concerto Energy, triggered once every 20s. Inflicting Glacio Chafe grants Snow Taint for 6s. Applying healing grants Ripples for 6s. If the wielder has done both while on the field, the next Outro Skill grants both effects for 6s. When the wielder has both Snow Taint and Ripples, the ATK of all nearby Resonators in the team is increased by 20%. Effects of the same name do not stack.",
+        "template": "Increases Max HP by {0}. Casting Resonance Liberation restores {1} points of Concerto Energy, triggered once every 20s. Inflicting Glacio Chafe grants Snow Taint for 6s. Applying healing grants Ripples for 6s. If the wielder has done both while on the field, the next Outro Skill grants both effects for 6s. When the wielder has both Snow Taint and Ripples, the ATK of all nearby Resonators in the team is increased by {2}. Effects of the same name do not stack."
+      },
+      "id": "21050096",
+      "name": "Firstlight's Herald",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "firstlight-s-herald",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "Energy Regen",
+        "secondary_stat_value": 77
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Shorekeeper's Signature weapon provides Suisui with enough Energy Regen to easily max out her passives, but otherwise is quite redundant on her since the team-wide ATK-increasing passive doesn't get activated.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          [
+            "14%",
+            "17.5%",
+            "21%",
+            "24.5%",
+            "28%"
+          ]
+        ],
+        "rendered": "Increase HP by 12%. Restore 8 Concerto Energy when casting Resonance Liberation. This effect can be triggered 1 time(s) every 20s. When casting Resonance Skill that heals, increase nearby party members' ATK by 14% for 30s. Effects of the same name cannot be stacked.",
+        "template": "Increase HP by {0}. Restore {1} Concerto Energy when casting Resonance Liberation. This effect can be triggered 1 time(s) every 20s. When casting Resonance Skill that heals, increase nearby party members' ATK by {2} for 30s. Effects of the same name cannot be stacked."
+      },
+      "id": "21050036",
+      "name": "Stellar Symphony",
+      "performance": [
+        {
+          "pct": 2.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "stellar-symphony",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "Energy Regen",
+        "secondary_stat_value": 77
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Best overall weapon in terms of cost-efficiency, provides Suisui with the Concerto and Energy Regen needed to have her operate at a baseline while sacrificing minimal team damage and remaining accessible at a low cost.",
+      "effect": {
+        "refinement_values": [
+          [
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, restores Concerto Energy by 16. This effect can be triggered 1 time every 20s.",
+        "template": "When Resonance Skill is released, restores Concerto Energy by {0}. This effect can be triggered 1 time every 20s."
+      },
+      "id": "21050024",
+      "name": "Variation",
+      "performance": [
+        {
+          "pct": 3.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "variation",
+      "source": null,
+      "stats": {
+        "base_atk": 337,
+        "secondary_stat": "Energy Reg.",
+        "secondary_stat_value": 51.8
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Last resort option if Suisui has none of the options above available to her. Grants the same Energy Regen stats with a bit of Healing Bonus instead of Concerto Energy - not ideal as it slows down her rotations significantly, but acceptable until one of the options above can be accessed.",
+      "effect": {
+        "refinement_values": [
+          [
+            "16%",
+            "20%",
+            "24%",
+            "28%",
+            "32%"
+          ]
+        ],
+        "rendered": "Casting Resonance Liberation increases the Resonator's Healing Bonus by 32% for 15s.",
+        "template": "Casting Resonance Liberation increases the Resonator's Healing Bonus by {0} for 15s."
+      },
+      "id": "21050017",
+      "name": "Call of the Abyss",
+      "performance": [
+        {
+          "pct": 4.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "call-of-the-abyss",
+      "source": "Event",
+      "stats": {
+        "base_atk": 338,
+        "secondary_stat": "Energy Regen",
+        "secondary_stat_value": 51.8
+      },
+      "type": "Rectifier"
+    }
+  ]
 }

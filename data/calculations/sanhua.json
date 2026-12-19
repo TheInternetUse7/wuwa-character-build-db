@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 0,
+      "source": "Basic"
+    },
+    {
+      "damage": 44010,
+      "source": "Heavy"
+    },
+    {
+      "damage": 77486,
+      "source": "Skill"
+    },
+    {
+      "damage": 45411,
+      "source": "Liberation"
+    },
+    {
+      "damage": 7480,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 16692,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Glacio DMG",
+            "Glacio DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "Energy Regen (9.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Skill DMG Bonus (17.2%)",
+        "weapon": "Emerald Sentence",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Sanhua",
+        "slug": "sanhua"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 110183,
+          "S1": 110183,
+          "S2": 110183,
+          "S3": 124367,
+          "S4": 135771,
+          "S5": 173599,
+          "S6": 191079
+        },
+        "dps": {
+          "S0": 32793,
+          "S1": 32793,
+          "S2": 32793,
+          "S3": 37014,
+          "S4": 40408,
+          "S5": 51666,
+          "S6": 56869
+        },
+        "time_seconds": 3.4
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Suoming",
+            "slug": "suoming"
+          },
+          "echo_set": "Heart of Sworn Vigil",
+          "main_echo": "Reminiscence: Suhsin the Inevitable",
+          "slot": 1,
+          "weapon": "Unspoken Rue"
+        },
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Stellar Symphony"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "sanhua"
+}

@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 1379899,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 0,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 44656,
+      "source": "Intro"
+    },
+    {
+      "damage": 102416,
+      "source": "Outro"
+    },
+    {
+      "damage": 25568,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Twin Nova: Nebulous Cannon",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Spectro DMG",
+            "Spectro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Rite of Gilded Revelation"
+        ],
+        "substats": "Energy Regen (27.5%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (17.2%), Basic Attack DMG Bonus (8.6%)",
+        "weapon": "Daybreaker's Spine",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Luuk Herssen",
+        "slug": "luuk-herssen"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 1585587,
+          "S1": 1800505,
+          "S2": 2245613,
+          "S3": 2812378,
+          "S4": 2992839,
+          "S5": 3073784,
+          "S6": 4388094
+        },
+        "dps": {
+          "S0": 127869,
+          "S1": 145202,
+          "S2": 181097,
+          "S3": 225804,
+          "S4": 241357,
+          "S5": 247885,
+          "S6": 353878
+        },
+        "time_seconds": 12.4
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Denia",
+            "slug": "denia"
+          },
+          "echo_set": "Reel of Spliced Memories",
+          "main_echo": "Voidwing Moth",
+          "slot": 1,
+          "weapon": "Forged Dwarf Star"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "luuk-herssen"
+}

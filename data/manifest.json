@@ -1,0 +1,526 @@
+{
+  "api_version": "2.0.0",
+  "counts": {
+    "builds": 61,
+    "calculations": 54,
+    "catalogs": 3,
+    "characters": 68,
+    "tierlists": 3
+  },
+  "files": {
+    "builds/aalto.json": {
+      "bytes": 51535,
+      "sha256": "72727c512f3084b248a98eba105e8974ccb4e480a4624c52be91c12b85cccf66"
+    },
+    "builds/aemeath.json": {
+      "bytes": 85898,
+      "sha256": "a9eb8e3dddb2d68ba83d8bf9b625b97f454dab6cb4880929c840cd150242881b"
+    },
+    "builds/augusta.json": {
+      "bytes": 72470,
+      "sha256": "204a1759083866a0eb3b87d60adc245aff5a8bb676d7105272acf2c45cf5815a"
+    },
+    "builds/baizhi.json": {
+      "bytes": 48435,
+      "sha256": "770e36259591108b43ff0d36c5d654d3d8da23d993f8f1681b6e36aa2d4622a7"
+    },
+    "builds/brant.json": {
+      "bytes": 64636,
+      "sha256": "aa10d47a999dac21c13c29234bf710d016c1893b930537914d9a909c7a06d41b"
+    },
+    "builds/buling.json": {
+      "bytes": 56098,
+      "sha256": "975eb5ea6a4e74333e88c4a537b78a6a392cbfb48161443dc2b382c457949890"
+    },
+    "builds/calcharo.json": {
+      "bytes": 62101,
+      "sha256": "512637e3648b7531618efb198ee7639e5fa498b00fabd62cbc5435600f54aa22"
+    },
+    "builds/camellya.json": {
+      "bytes": 66586,
+      "sha256": "35779392e72555390f3449a3785c89dd0399d97b7b320cc131be93c5b13bdaba"
+    },
+    "builds/cantarella.json": {
+      "bytes": 66578,
+      "sha256": "941e6d6bead6d8b512ec299ed6f4a11a10db499f4a183113560699d179ae6bdb"
+    },
+    "builds/carlotta.json": {
+      "bytes": 60418,
+      "sha256": "daf98e45393063d68c03542ac4d861ce830c6643ee7f1b64a5399ef6f4282970"
+    },
+    "builds/cartethyia.json": {
+      "bytes": 75529,
+      "sha256": "3548166d748b59612c168e664e83b10e497355cbbde3fa47adfd08a62e464374"
+    },
+    "builds/changli.json": {
+      "bytes": 67162,
+      "sha256": "e64deab5d61ee1a464253de9696a1f203d69d7db493675028f64e6c15ca348f8"
+    },
+    "builds/chisa.json": {
+      "bytes": 83929,
+      "sha256": "60d2978f79e9f5f5af21a3478c7e96da9f8c9c7172eb7316a24e38025b628ccc"
+    },
+    "builds/chixia.json": {
+      "bytes": 46684,
+      "sha256": "5452e9a7d7b3f5d8f9e3157872488ad73e55a22863eb998b4f82033de42b8628"
+    },
+    "builds/ciaccona.json": {
+      "bytes": 67489,
+      "sha256": "771da7c41679addc39e6efea0ad2e674a3ff9937132018974076fd4b45dad241"
+    },
+    "builds/danjin.json": {
+      "bytes": 66446,
+      "sha256": "5fbcc7cdb7fc438e5c26c2e61f76a40d657fe2f4d33aa38d56e49fe7aa139b87"
+    },
+    "builds/denia.json": {
+      "bytes": 77768,
+      "sha256": "ccce3e2f6a5cc26e695f4fdaedb7cb5d5c127a62fd712ac7c1e20e80fd329409"
+    },
+    "builds/encore.json": {
+      "bytes": 64731,
+      "sha256": "9767fd5d4815e949aa5fd1029a318a72198afb204947d4a7c702fcaa8763d9b1"
+    },
+    "builds/galbrena.json": {
+      "bytes": 75792,
+      "sha256": "13c5d1569bb74bec5f1cc93a62fe1acf5e3af15cc085fabc2ee1dc8593c11250"
+    },
+    "builds/hiyuki.json": {
+      "bytes": 78023,
+      "sha256": "eeeb2057c0a0297cb656f1a53ffcd55150ecf56eb36ba702bcddd764455f4894"
+    },
+    "builds/hsin.json": {
+      "bytes": 97760,
+      "sha256": "0dbff0eb91c38f4864e81307a08e580d86e72b659508afd00847cb22b1334a98"
+    },
+    "builds/iuno.json": {
+      "bytes": 83585,
+      "sha256": "a2afa2f2d4614ecefe6b9a3a3452188410bbd01737a911331bca3f87c19feb14"
+    },
+    "builds/jianxin.json": {
+      "bytes": 62552,
+      "sha256": "39df68c8d4695d47c6b8826253b03d1c11a06275c94fe66926832c8d226ba5bf"
+    },
+    "builds/jingran.json": {
+      "bytes": 72363,
+      "sha256": "bf206a285f26d7708b9167052da51cccb6bd336295a4cc498f1476a149fee846"
+    },
+    "builds/jinhsi.json": {
+      "bytes": 79314,
+      "sha256": "6c2a448f8b01645f413615b5d3fb54c4756e092ff864b3573bd609aa9442f265"
+    },
+    "builds/jiyan.json": {
+      "bytes": 60259,
+      "sha256": "58040a382c9e54abc7f39955891f569fd2f2adf10c70b18520117ae2fd55c849"
+    },
+    "builds/lily.json": {
+      "bytes": 54683,
+      "sha256": "7ea3529ac0ad320e691b3f4f2aedd3e67e3da043a49636d8a3ba2f3ce9ac9152"
+    },
+    "builds/lingyang.json": {
+      "bytes": 60997,
+      "sha256": "5bddbe29a790f59478fe063e85007476919195268d02b217708df5ff876a1793"
+    },
+    "builds/lucilla.json": {
+      "bytes": 70156,
+      "sha256": "80cff0efa8297f7d2d6682577f824dc76ad74118b35da6e9323bf30d8508f79f"
+    },
+    "builds/lucy.json": {
+      "bytes": 75345,
+      "sha256": "1e2ddb0aaeead2ab0b901aacd536d305e40cb171ba909dca37d0478a73770e5a"
+    },
+    "builds/lumi.json": {
+      "bytes": 52530,
+      "sha256": "6c43f9f652de3ed39eaaa2f2a79288a9d1a54cc73344d6453eded781219052e2"
+    },
+    "builds/lupa.json": {
+      "bytes": 76194,
+      "sha256": "3e451082538995a989d8c237f9f915d96d04a7167997b88fbc27b4a4b14b4592"
+    },
+    "builds/luuk-herssen.json": {
+      "bytes": 66246,
+      "sha256": "db805a35ef8d22a56899b5e446d2b59844d648d1177acd995dabb03ea95d4d97"
+    },
+    "builds/lynae.json": {
+      "bytes": 74397,
+      "sha256": "867420870ff16568ea8b2351c0be416c0421d6d1c98f12b96640ebcc4da449e7"
+    },
+    "builds/mornye.json": {
+      "bytes": 64135,
+      "sha256": "23bc2e5dfe92cc8c368084e53d48786c3e736ed8efa6b387d459399e2c463758"
+    },
+    "builds/mortefi.json": {
+      "bytes": 58300,
+      "sha256": "f8f1227c4a641290d7d4c572a8438611da53bdde94139abfac0a7ab086a4c927"
+    },
+    "builds/phoebe.json": {
+      "bytes": 69118,
+      "sha256": "e9bb97dda471ce4907b056e5209a4c7645505f2c6ce53ed15e381fa3e0e4bd17"
+    },
+    "builds/phrolova.json": {
+      "bytes": 77657,
+      "sha256": "cf08fc6f5c0d3f3efbb62298ba3354732c0f78b5bf9db12bb4b32c8bc6a651e7"
+    },
+    "builds/qingxiao.json": {
+      "bytes": 64209,
+      "sha256": "7b7b4e55cf5276e205705e9a490a248d2e63644e4d04e685492e34426e984286"
+    },
+    "builds/qiuyuan.json": {
+      "bytes": 63976,
+      "sha256": "84db7fdb54e5a58135c701a833dd9f788de1825e87a5c1055d2124ad57c832e1"
+    },
+    "builds/rebecca.json": {
+      "bytes": 78269,
+      "sha256": "b7e2f89b411e2b6a64f10052d0f7993e84ed85a33ab0ef8310fcf71cc45266f7"
+    },
+    "builds/roccia.json": {
+      "bytes": 59613,
+      "sha256": "eafc923e5c1806ba7293983821835ebf7d0b9cfd4546723edd0d450a5b45d0bf"
+    },
+    "builds/rover-aero.json": {
+      "bytes": 48834,
+      "sha256": "f8152967ac7037c88d42898301d29066cff000e87d908150524d6825d9c78322"
+    },
+    "builds/rover-electro.json": {
+      "bytes": 68013,
+      "sha256": "51db197402ce7118e9f805c1695ec1995deb4d2591f75869d2994badd0c8441e"
+    },
+    "builds/rover-havoc.json": {
+      "bytes": 57054,
+      "sha256": "48fe1b56422a01826162ae0b35038125dd8a9a031631bf89997102b99a533bd7"
+    },
+    "builds/rover-spectro.json": {
+      "bytes": 57786,
+      "sha256": "a36002ad9f0cd27abb4d2edff68bd45590eed9dc786c7e37da78586542c5a954"
+    },
+    "builds/sanhua.json": {
+      "bytes": 58735,
+      "sha256": "46c2fbe1e08d6c49a03d869be893af57bbad9b70c966223fbc3e17b6ea66df90"
+    },
+    "builds/sigrika.json": {
+      "bytes": 58195,
+      "sha256": "791e686f744fbda4f9037ce62be796d9e981102810ac45ecca261c3aa1d1b748"
+    },
+    "builds/suisui.json": {
+      "bytes": 54753,
+      "sha256": "6fde0f21e8ab1b9e84b4b0552dc580ede90b676e795d25818ffd9cec0c7a1110"
+    },
+    "builds/suoming.json": {
+      "bytes": 79171,
+      "sha256": "fe49778f40ca2f52ef7a2a389fa82df8fd64b58af514fb160819b93ea6064d02"
+    },
+    "builds/taoqi.json": {
+      "bytes": 47483,
+      "sha256": "9540290aa949de580f607e6993508f86921c33007568660a0cb627b933069a5b"
+    },
+    "builds/the-shorekeeper.json": {
+      "bytes": 58751,
+      "sha256": "c821bf5ab0aa3ce7447aa5820184e60f032821f79bddb104d9d592d68dfac8bc"
+    },
+    "builds/verina.json": {
+      "bytes": 47094,
+      "sha256": "80e02bd2e30d8a61750ed9a8a39ab96bf71adf57c78f3f5f2606cfbd99a44871"
+    },
+    "builds/xiangli-yao.json": {
+      "bytes": 63570,
+      "sha256": "d5e5c1f722ae39af3fe83003c19a838149fc346c3e27d94da87a44a449db9e46"
+    },
+    "builds/yangyang-xuanling.json": {
+      "bytes": 69664,
+      "sha256": "7ecd54c8d38a5c600233c6dbcfc4daae6e376636ad6cd432897dfaf5d48cad41"
+    },
+    "builds/yangyang.json": {
+      "bytes": 49083,
+      "sha256": "37695841de0a8f3685e5fb9d76f6750ee3483cc5f92e5ac081429fbd5ebbe453"
+    },
+    "builds/yinlin.json": {
+      "bytes": 59809,
+      "sha256": "60110e9dd0362c9de762292aa5d497f991e97a3d62e6bf4a5ff4dc51889e9111"
+    },
+    "builds/youhu.json": {
+      "bytes": 54043,
+      "sha256": "4ad62880d3de182d1a898047e2bc3c0da5a9146ac077e7c1fb0c9d55036af4e5"
+    },
+    "builds/yuanwu.json": {
+      "bytes": 57786,
+      "sha256": "705a44ab61131e5e475bc468ccf608fcf5242cbd0f91558400ef0546e0cb5349"
+    },
+    "builds/zani.json": {
+      "bytes": 72126,
+      "sha256": "ade671e590474aca34413780aa4ba9848ee24b9e09858af490461929c42b27aa"
+    },
+    "builds/zhezhi.json": {
+      "bytes": 56564,
+      "sha256": "56fb435cddf319524a0ccb985ddbb36b7839332f966e5bdff54435e3d11487d0"
+    },
+    "calculations/aalto.json": {
+      "bytes": 1654,
+      "sha256": "cccba5a6b9d17291387012ac0f78c455a356ee1190cf9ab325568d81163cbf72"
+    },
+    "calculations/aemeath.json": {
+      "bytes": 5298,
+      "sha256": "67b1c775b5835feab76853926bddd55e9e88e6a51f9ce9526acc74ddd51ca3f3"
+    },
+    "calculations/augusta.json": {
+      "bytes": 2320,
+      "sha256": "1f046718c527ad7bcd7378e64686a5279337b0613ee9369e60642a63dbc0abe5"
+    },
+    "calculations/brant.json": {
+      "bytes": 2268,
+      "sha256": "8b5859200cfe2994f407629af6711a920d1e74e6c60a31848d01489f2cecf3ac"
+    },
+    "calculations/calcharo.json": {
+      "bytes": 1666,
+      "sha256": "a8f05aaa6cfe6c452c39fdcb2619027b230673ad01fd1e6105e8e812e56c9fcd"
+    },
+    "calculations/camellya.json": {
+      "bytes": 2248,
+      "sha256": "b894d945c4591590c17b7ef541a4d2061be5f9c6e256f481c46b7ff2f7bcad4a"
+    },
+    "calculations/cantarella.json": {
+      "bytes": 2276,
+      "sha256": "718b80ce80a72bd92e65aab1f44a13a36c165e776a2e2c5d4cda2db947f27a9c"
+    },
+    "calculations/carlotta.json": {
+      "bytes": 2253,
+      "sha256": "2b095afef2a37046283ae95944c3f6f2fead2912e4437fde61e0d9921520eeed"
+    },
+    "calculations/cartethyia.json": {
+      "bytes": 2352,
+      "sha256": "5926bf9cf84a7120072463d63b8e360fe3613fc8eca7c8470cb347d0be938bfb"
+    },
+    "calculations/changli.json": {
+      "bytes": 2250,
+      "sha256": "ba139270a533cac4330ca35e1d00fc8da07e3b795a537bf7d8da33fd7a5425d3"
+    },
+    "calculations/chisa.json": {
+      "bytes": 2236,
+      "sha256": "52a99df2809e115fd2585b4c553f78ba323ca1a080aa7849d3cc833e5fe18d48"
+    },
+    "calculations/chixia.json": {
+      "bytes": 1646,
+      "sha256": "c56b4f2450ba9a3b8e48c6e01e95d7a2533c2c7e813a0140a6c3c8d7639fade2"
+    },
+    "calculations/ciaccona.json": {
+      "bytes": 2350,
+      "sha256": "541b0b062453cd0bdf6b01bf60601ba09840b367ae412eea858b6780b5824583"
+    },
+    "calculations/danjin.json": {
+      "bytes": 1650,
+      "sha256": "7f0aea20ddbd304a7b68f8881db2c2133f0eeeaf386f9358540ac1fc5dfff082"
+    },
+    "calculations/denia.json": {
+      "bytes": 5260,
+      "sha256": "7bced954b12f17422bb350869d9a57712f6740f1798fa609e79e8ec66412799e"
+    },
+    "calculations/encore.json": {
+      "bytes": 1655,
+      "sha256": "05648a666ed7eb6e4c110d473ecb90a61e251c15334af11b6999de44e858944a"
+    },
+    "calculations/galbrena.json": {
+      "bytes": 2275,
+      "sha256": "02c401f2f2709e09ed79b0991c6a8538fdec72509c54679df7249b6154b763f9"
+    },
+    "calculations/hiyuki.json": {
+      "bytes": 2366,
+      "sha256": "f5ffe1a2305a7123ffa70e69738d6a1a25fd0c9b2647944fc46a7200bc403626"
+    },
+    "calculations/hsin.json": {
+      "bytes": 5271,
+      "sha256": "ef8f90f881a6414d5de32651a6daf915078cb1ab12312462ac679d32f7ce3152"
+    },
+    "calculations/iuno.json": {
+      "bytes": 4838,
+      "sha256": "4e12b5ef169bbb953a12528911dbf2ba1a84b78c60ca86cbeb4c7b6d528e876b"
+    },
+    "calculations/jianxin.json": {
+      "bytes": 516,
+      "sha256": "7dbdd93dafbb94681bab809c38e9a4fafc1dc37ac2825ea81b8275353bbb8019"
+    },
+    "calculations/jingran.json": {
+      "bytes": 2311,
+      "sha256": "e6f6914b92e053e3cffb4b575e50576fcc1b3cd7643f09cfb2c5e8fae1020383"
+    },
+    "calculations/jinhsi.json": {
+      "bytes": 2283,
+      "sha256": "d911ca76f5529a126f57e17481ee7c446795d1f4de7047b4abc5edb2d1b757e8"
+    },
+    "calculations/jiyan.json": {
+      "bytes": 2245,
+      "sha256": "325ab1edac109e9e391f83aeae5f5a9dd54d915dbd67c5fbfdeec6c84d913845"
+    },
+    "calculations/lingyang.json": {
+      "bytes": 1682,
+      "sha256": "f4c43f1e0fe42ef828b597644a3001073656e929f465608cf411291982baffd7"
+    },
+    "calculations/lucilla.json": {
+      "bytes": 5255,
+      "sha256": "52956fb03aa78a2b7268c2c79ef60781d0750f2500de5960feb81f339ef340d5"
+    },
+    "calculations/lucy.json": {
+      "bytes": 2390,
+      "sha256": "ed127662dab5af74dc05c1d0b7ae5d975267de6a3efbccac56777bbcfe95bf00"
+    },
+    "calculations/lumi.json": {
+      "bytes": 1663,
+      "sha256": "910096cae3675e4a8dee858f03a20eb91114771998742fe8e21418037c0d8edb"
+    },
+    "calculations/lupa.json": {
+      "bytes": 2242,
+      "sha256": "687a7c95550586367a43bd9b9947f2158e84a6b561f27de7502bba886a164ebe"
+    },
+    "calculations/luuk-herssen.json": {
+      "bytes": 2303,
+      "sha256": "94a9505fcdf38ad20aeeea2342c5b553affaedd9fb57e2432b63939247644930"
+    },
+    "calculations/lynae.json": {
+      "bytes": 2304,
+      "sha256": "848d5154003b1af7a5aadf27c3ef3ad832e173898405661aebeb1a986db47486"
+    },
+    "calculations/mortefi.json": {
+      "bytes": 2262,
+      "sha256": "356209ea33ffd8fc74a2b1b97f362fe6ba4da99618399bcb6fbc888eeb468bc6"
+    },
+    "calculations/phoebe.json": {
+      "bytes": 5360,
+      "sha256": "8a3598ee9c0cc99b2c011d4ecdaca7265676117086d9afc58e244948d991ce3f"
+    },
+    "calculations/phrolova.json": {
+      "bytes": 2321,
+      "sha256": "365b2191f6a6cc86d28e78eab1b9b75e8beb2fc07270632eaec6902b670b4f1b"
+    },
+    "calculations/qingxiao.json": {
+      "bytes": 2276,
+      "sha256": "9fb4639b6750937cd6c451149603fd3909bf3c1649faeabdd4ef5983ffa44bc9"
+    },
+    "calculations/qiuyuan.json": {
+      "bytes": 2233,
+      "sha256": "236f2b249f86d7d73208a3c53f22f43aee732e99d7a080dc6d5b7d8619e22c05"
+    },
+    "calculations/rebecca.json": {
+      "bytes": 2351,
+      "sha256": "0062426b14c134b16c5f3b8c78542454fdb05523a266fa87d343fe123859e4dd"
+    },
+    "calculations/roccia.json": {
+      "bytes": 2247,
+      "sha256": "b372463dce599a97594c73ea8c9b0edd322684904c4767276686626020ddc2ee"
+    },
+    "calculations/rover-aero.json": {
+      "bytes": 1661,
+      "sha256": "2c9b07c1780b2dc4167158bcab5bf4add68babe8fef6b9c487464eee1f0f5f2b"
+    },
+    "calculations/rover-electro.json": {
+      "bytes": 5384,
+      "sha256": "4647f2cf612efa0ee81440adadfc3a0511644dfb57a7b6d0e825d4e9e2c9d350"
+    },
+    "calculations/rover-havoc.json": {
+      "bytes": 1665,
+      "sha256": "95d90dd6677af6413072cf6a50cbba94c06d6a6a9b156d7c02fbcc10c2ef32c7"
+    },
+    "calculations/rover-spectro.json": {
+      "bytes": 1736,
+      "sha256": "39dcf7ab991aad429327cf4e3b11c5c5cceabaff3a9d72c7a6be81956175904e"
+    },
+    "calculations/sanhua.json": {
+      "bytes": 2283,
+      "sha256": "ff12458763feb19fd33978737fb8059c6271ba9ad3c082ff081553b07eba009e"
+    },
+    "calculations/sigrika.json": {
+      "bytes": 2225,
+      "sha256": "0244b7fdeef728d192f545116b0f0c3176e429b26188a599e83e000e44a50419"
+    },
+    "calculations/suoming.json": {
+      "bytes": 5101,
+      "sha256": "2ad2e72fb513cfab3c6dfa527338ca5364dae8c11e9bb3da22655c36bacfe01d"
+    },
+    "calculations/taoqi.json": {
+      "bytes": 1627,
+      "sha256": "68cdec6a0e26c6d5862be2a405c296749ccf8c312ad7e641489b0619d14302e7"
+    },
+    "calculations/the-shorekeeper.json": {
+      "bytes": 517,
+      "sha256": "934c403229c7eb4549a0c00b3d79a6d8a8c3ee6cb0006e2ede29e756aabb9e59"
+    },
+    "calculations/xiangli-yao.json": {
+      "bytes": 2288,
+      "sha256": "ad24d1cfad92401c90970a701588a99025b459d1a2e934fe338719666d8f0c35"
+    },
+    "calculations/yangyang-xuanling.json": {
+      "bytes": 2296,
+      "sha256": "b53bdb1c1c56a0dfe53431c09e2b22d22162fb4a6ed222880b0531938582f4ff"
+    },
+    "calculations/yangyang.json": {
+      "bytes": 1668,
+      "sha256": "39f329bddfca13243fc903bbd6858839bb20994a4d8e71db530a2a9415d8c016"
+    },
+    "calculations/yinlin.json": {
+      "bytes": 2011,
+      "sha256": "cfb876e2eb739ab92e3a3ba76bcad3216ed4c83a0dbc0a6dc69d7ab602b57706"
+    },
+    "calculations/yuanwu.json": {
+      "bytes": 1659,
+      "sha256": "ca12bfb7f52992e8460cc950e9d008c965ab033ce8f740566c878d85dc650205"
+    },
+    "calculations/zani.json": {
+      "bytes": 2270,
+      "sha256": "0b09c738c7e9928aa5b3b6d972e97373b0b3da8b61257bed8b55590d630066c9"
+    },
+    "calculations/zhezhi.json": {
+      "bytes": 2267,
+      "sha256": "2cc3d949e9edcdeb09fab4c18de8dc181a5459d47ab1547d36e64635cd2e7c61"
+    },
+    "catalogs/echo-sets.json": {
+      "bytes": 19729,
+      "sha256": "0cd62adfa8a0a2651850676cea5e5aef7a8bc633073af215b0e07ee8bb8f7e46"
+    },
+    "catalogs/echoes.json": {
+      "bytes": 47879,
+      "sha256": "cb29cf14f84c1b93b846914c6007daec207c91d385d6cbc18cf6f6ea376b774f"
+    },
+    "catalogs/weapons.json": {
+      "bytes": 82961,
+      "sha256": "b35946cd9d2ddca06a89b0ac6a4f5f66292fadfc1dba1caf841bdc57a87f6092"
+    },
+    "characters.json": {
+      "bytes": 57780,
+      "sha256": "6c938ed2b203f60c3e4a9bec3d6aba8c286294c40a0583593f741dad87308d1c"
+    },
+    "schemas/build.schema.json": {
+      "bytes": 22007,
+      "sha256": "042f753b1d46f9e40be2c5a5f0c3ae7472b7768a80c082b0b2a36f538f461396"
+    },
+    "schemas/calculations.schema.json": {
+      "bytes": 4681,
+      "sha256": "7fc6ef8e3913ae54010ba268a99f6e5528d81e3e45984cbc8da4cf1bfee73b7d"
+    },
+    "schemas/catalogs.schema.json": {
+      "bytes": 4672,
+      "sha256": "d197fb8260acbc288d0af1333e62bf904b5bd5b451f9de1e4f9bcec0acdc682b"
+    },
+    "schemas/characters.schema.json": {
+      "bytes": 2803,
+      "sha256": "7c46f48bd2905156c8242f985f5738984e0eb0a21d452de8b8f0818c719929aa"
+    },
+    "schemas/manifest.schema.json": {
+      "bytes": 1383,
+      "sha256": "02cc344268b5aad1e9add8e68ce573a9dfd75ff2157b11fe037cbee9c2fc9634"
+    },
+    "schemas/tierlists.schema.json": {
+      "bytes": 7047,
+      "sha256": "59b168421df4e421f79cfb4ac81a43c871af320a33f06b4b777f60a6e66e9490"
+    },
+    "tierlists/endgame.json": {
+      "bytes": 88131,
+      "sha256": "0d7ffcf575171206f5eb8f5290caec3629e79afe352460e3346b62284d731b55"
+    },
+    "tierlists/teams.json": {
+      "bytes": 55023,
+      "sha256": "951fd8669762f23cb4c2d48af39a05c084e401100ff3f9ad0150ada5e5cf0af2"
+    },
+    "tierlists/value.json": {
+      "bytes": 111224,
+      "sha256": "c432580b27609d214081f4ca8b93c553c19f8be97fd0d49e56d5b094d916f8a3"
+    }
+  },
+  "hash_scope": "standard",
+  "schema_version": 2
+}

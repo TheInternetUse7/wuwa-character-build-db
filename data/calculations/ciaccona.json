@@ -1,0 +1,112 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 76394,
+      "source": "Basic"
+    },
+    {
+      "damage": 64427,
+      "source": "Heavy"
+    },
+    {
+      "damage": 14872,
+      "source": "Skill"
+    },
+    {
+      "damage": 108620,
+      "source": "Liberation"
+    },
+    {
+      "damage": 16838,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 40068,
+      "source": "Echo"
+    },
+    {
+      "damage": 58074,
+      "source": "Aero Erosion"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Kelpie",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Aero DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Gusts of Welkin"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Liberation DMG Bonus (9.2%)",
+        "weapon": "Woodland Aria",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Ciaccona",
+        "slug": "ciaccona"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 379293,
+          "S1": 426003,
+          "S2": 452366,
+          "S3": 421421,
+          "S4": 482619,
+          "S5": 507606,
+          "S6": 606674
+        },
+        "dps": {
+          "S0": 84287,
+          "S1": 94667,
+          "S2": 100525,
+          "S3": 102785,
+          "S4": 117711,
+          "S5": 123806,
+          "S6": 134816
+        },
+        "time_seconds": 4.5
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Cartethyia",
+            "slug": "cartethyia"
+          },
+          "echo_set": "Windward Pilgrimage",
+          "main_echo": "Reminiscence: Fleurdelys",
+          "slot": 1,
+          "weapon": "Defier's Thorn"
+        },
+        {
+          "character": {
+            "name": "Chisa",
+            "slug": "chisa"
+          },
+          "echo_set": "Thread of Severed Fate",
+          "main_echo": "Reminiscence: Threnodian - Leviathan",
+          "slot": 2,
+          "weapon": "Kumokiri"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "ciaccona"
+}

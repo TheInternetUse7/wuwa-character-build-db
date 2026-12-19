@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 40500,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 17210,
+      "source": "Skill"
+    },
+    {
+      "damage": 53643,
+      "source": "Liberation"
+    },
+    {
+      "damage": 3897,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 12065,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Aero DMG",
+            "Aero DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "ATK (18%), CRIT Rate (42%), CRIT DMG (84%), Energy Regen (38.4%)",
+        "weapon": "Emerald of Genesis",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Yangyang",
+        "slug": "yangyang"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 80955,
+          "S1": 80955,
+          "S2": 80955,
+          "S3": 83704,
+          "S4": 90557,
+          "S5": 105929,
+          "S6": 108118
+        },
+        "dps": {
+          "S0": 16094,
+          "S1": 16094,
+          "S2": 16094,
+          "S3": 16641,
+          "S4": 18003,
+          "S5": 21059,
+          "S6": 21495
+        },
+        "time_seconds": 5.03
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "yangyang"
+}

@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 12329,
+      "source": "Basic"
+    },
+    {
+      "damage": 794408,
+      "source": "Heavy"
+    },
+    {
+      "damage": 76236,
+      "source": "Skill"
+    },
+    {
+      "damage": 154288,
+      "source": "Liberation"
+    },
+    {
+      "damage": 15169,
+      "source": "Intro"
+    },
+    {
+      "damage": 84112,
+      "source": "Outro"
+    },
+    {
+      "damage": 16582,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Capitaneus",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Spectro DMG",
+            "Spectro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Eternal Radiance"
+        ],
+        "substats": "Energy Regen (18.3%) ATK (25.8%), CRIT Rate (40.4%), CRIT DMG (80.7%), Heavy Attack DMG Bonus (8.6%)",
+        "weapon": "Blazing Justice",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Zani",
+        "slug": "zani"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 1172498,
+          "S1": 1422565,
+          "S2": 1665030,
+          "S3": 1817081,
+          "S4": 1964955,
+          "S5": 2019444,
+          "S6": 3212799
+        },
+        "dps": {
+          "S0": 92760,
+          "S1": 112544,
+          "S2": 131727,
+          "S3": 144547,
+          "S4": 155455,
+          "S5": 159766,
+          "S6": 194597
+        },
+        "time_seconds": 12.64
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "echo_set": "Moonlit Clouds",
+          "main_echo": "Impermanence Heron",
+          "slot": 1,
+          "weapon": "Luminous Hymn"
+        },
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Stellar Symphony"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "zani"
+}

@@ -1,0 +1,98 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 6906,
+      "source": "Basic"
+    },
+    {
+      "damage": 25751,
+      "source": "Heavy"
+    },
+    {
+      "damage": 257904,
+      "source": "Skill"
+    },
+    {
+      "damage": 54195,
+      "source": "Liberation"
+    },
+    {
+      "damage": 9087,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 25701,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Tempest Mephis",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Electro DMG",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Empyrean Anthem"
+        ],
+        "substats": "Energy Regen (18.3%) ATK (25.8%), CRIT Rate (24.2%), CRIT DMG (80.7%), Resonance Skill DMG Bonus (17.2%)",
+        "weapon": "Stringmaster",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Yinlin",
+        "slug": "yinlin"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 379545,
+          "S1": 392505,
+          "S2": 408022,
+          "S3": 532108,
+          "S4": 565554,
+          "S5": 595507,
+          "S6": 559556
+        },
+        "dps": {
+          "S0": 58753,
+          "S1": 60759,
+          "S2": 63161,
+          "S3": 82369,
+          "S4": 87546,
+          "S5": 92183,
+          "S6": 103646
+        },
+        "time_seconds": 6.46
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 1,
+          "weapon": "Stellar Symphony"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "yinlin"
+}

@@ -1,0 +1,35 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 2335,
+      "source": "Basic"
+    },
+    {
+      "damage": 1222,
+      "source": "Heavy"
+    },
+    {
+      "damage": 2017,
+      "source": "Skill"
+    },
+    {
+      "damage": 36251,
+      "source": "Liberation"
+    },
+    {
+      "damage": 0,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 5911,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [],
+  "schema_version": 2,
+  "slug": "the-shorekeeper"
+}

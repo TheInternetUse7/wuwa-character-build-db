@@ -1,389 +1,397 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 22,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 77,
-      "elemental_dmg_bonus": "1.12%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 805,
       "max_energy": 100
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
-            "echo_name": "Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "1",
-        "set_name": "Moonlit Clouds"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Glacio DMG",
-          "Glacio DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
+    "level_90": {
+      "atk": 275,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 941,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10063,
+      "max_energy": 100
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 308,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 941,
+      "elemental_dmg_bonus_pct": 12,
+      "healing_bonus_pct": 0,
+      "hp": 10063,
+      "max_energy": 100
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "main_echoes": [
+        {
+          "commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
+          "id": "330000030",
+          "name": "Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "194.10%",
+                "34.83%",
+                "25"
+              ],
+              "2": [
+                "223.22%",
+                "40.05%",
+                "25"
+              ],
+              "3": [
+                "252.33%",
+                "45.28%",
+                "25"
+              ],
+              "4": [
+                "281.45%",
+                "50.50%",
+                "25"
+              ],
+              "5": [
+                "310.56%",
+                "55.73%",
+                "25"
+              ]
+            },
+            "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
+          },
+          "slug": "impermanence-heron",
+          "sonata_groups": [
+            8
+          ]
+        }
+      ],
+      "performance_pct": 1.0,
+      "set_id": 8,
+      "set_name": "Moonlit Clouds",
+      "set_slug": "moonlit-clouds",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Glacio DMG",
+        "Glacio DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Best overall weapon on Sanhua when going by Team DPS by a very slight margin. Provides a 30% Heavy DMG Bonus if Echo is cast before her rotation starts (not accounted for here), but most importantly provides 20% Echo Skill DMG Bonus to all characters in the team upon Intro. Can improve Team DPS by a tiny margin in non-Echo teams (and a better one in Echo teams), making it the best weapon overall.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Casting Echo Skill within 10s after casting Intro Skill or Basic Attack grants 1 stack of Bamboo Cleaver, which grants {1} Heavy Attack DMG Bonus to the wielder. This effect can be triggered by Echoes of the same name once only, stacking up to 2 times, lasting for 12s. Casting Echo Skill at max stacks does not reset the duration. This effect can be triggered once every 10s and ends early if the wielder is switched off the field. Casting Intro Skill grants {2} Echo Skill DMG Bonus to all Resonators in the team for 30s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Emerald Sentence"
-      },
-      {
-        "commentary_details": "Best weapon for Sanhua when only looking at personal DMG. Good general ATK, CRIT DMG and Skill DMG stat-stick for her.",
-        "dupe_rank": "R1",
-        "percentage_performance": "102.50%",
-        "weapon_base_info": {
-          "effect_description": "ATK increased by {0}. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives {1} additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Gacha"
-        },
-        "weapon_name": "Blazing Brilliance"
-      },
-      {
-        "commentary_details": "ATK, CRIT Rate and DMG Bonus stat-stick for Sanhua, who does not benefit from this weapon's Havoc Bane-related effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "99.80%",
-        "weapon_base_info": {
-          "effect_description": "Grants {0} All-Attribute DMG Bonus. After inflicting Havoc Bane, the wielder gains {1} Heavy Attack DMG Amplification and their Heavy Attack DMG ignores {0} of the target's DEF, lasting for 8s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "Crit. Rate",
-          "secondary_stat_val": 24.3,
-          "source": ""
-        },
-        "weapon_name": "Azure Oath"
-      },
-      {
-        "commentary_details": "ATK, CRIT Rate and DMG Bonus stat-stick for Sanhua, who does not benefit from this weapon's Tune Rupture/Fusion Burst-related effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "99.80%",
-        "weapon_base_info": {
-          "effect_description": "Increases All-Attribute DMG Bonus by {0}. When inflicting Tune Rupture - Shifting or Fusion Burst, the wielder's Resonance Liberation DMG ignores {1} DEF and {2} Fusion RES on targets for 8s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Everbright Polestar"
-      },
-      {
-        "commentary_details": "ATK and CRIT Rate stat-stick for Sanhua, who does not benefit from this weapon's Unison/Concerto Consumption-related effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "99.10%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Upon gaining Unison, the wielder gains {1} Electro DMG Bonus for 30s.\nUpon gaining Unison, the wielder removes Yearning Mind and grants all Resonators in the team the Binding Mind effect: gain {2} Electro DMG Bonus for 30s. Effects of the same name cannot stack.\nWhen the wielder consumes Concerto Energy, they remove Binding Mind from all Resonators in the team and gain the Yearning Mind effect: the wielder additionally gains {3} Electro DMG Bonus for 14s. Switching to another Resonator ends this effect early.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": ""
-        },
-        "weapon_name": "Unspoken Rue"
-      },
-      {
-        "commentary_details": "ATK and CRIT Rate stat-stick for Sanhua, who does not benefit from this weapon's Glacio Chafe-related effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "99.10%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. When the wielder applies Glacio Chafe, Glacio DMG is Amplified by {1}, and Resonance Liberation DMG ignores {2} of the target's DEF. If the wielder is the active Resonator in the team, Glacio Chafe DMG dealt to all targets within a certain range is Amplified by {3} for 6s. This effect can be triggered up to 1 time every 0.1s. Only the strongest effect of the same name applies.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Frostburn"
-      },
-      {
-        "commentary_details": "ATK and CRIT Rate stat-stick for Sanhua, who does not benefit from this weapon's Basic DMG-related effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "99.10%",
-        "weapon_base_info": {
-          "effect_description": "Increase ATK by {0}. When dealing Basic Attack DMG, the wielder gains {1} Basic Attack DMG Bonus for 14s. This effect can be triggered once per second, stacking up to 3 times. When the wielder's Concerto Energy is consumed, gain {2} Basic DMG Bonus for 10s. This effect can be triggered once per second and ends when the wielder is switched off the field.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Gacha"
-        },
-        "weapon_name": "Red Spring"
-      },
-      {
-        "commentary_details": "ATK and CRIT Rate stat-stick for Sanhua, who does not benefit from this weapon's Tune Strain-related effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "98.90%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Inflicting Tune Strain - Shifting grants {1} Aero DMG Bonus for 2s, stacking up to 5 times. This effect can be triggered once every 0.5s. Upon reaching the max stack limit, gain the following effects:\n- This Aero DMG Bonus effect's duration is extended to 30s.\n- Aero DMG ignores {2} of the target's DEF during this effect.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": ""
-        },
-        "weapon_name": "Glint of Clouds"
-      },
-      {
-        "commentary_details": "Best permanent banner option, and most realistic one to use on Sanhua. Barely loses any value while remaining permanently accessible, just an ATK and CRIT Rate stat-stick that works decently on her despite the Energy Regen being useless most of the time due to Sanhua's very low Ultimate Energy cost.",
-        "dupe_rank": "R1",
-        "percentage_performance": "97.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When Resonance Skill is released, increases ATK by {1}, stacking up to 2 time(s). This effect lasts for 10s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Emerald of Genesis"
-      },
-      {
-        "commentary_details": "Best 4-star weapon, this Batlle Pass exclusive is a decent ATK, CRIT Rate and Liberation DMG stat-stick for Sanhua. Still far outclassed by any 5-star weapon due to much higher base ATK and CRIT stats.",
-        "dupe_rank": "R5",
-        "percentage_performance": "84.80%",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Liberation increases ATK by {0} and grants {1} Resonance Liberation DMG Bonus for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.3,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Feather Edge"
-      },
-      {
-        "commentary_details": "Best permanently accessible option, provides some ATK upon Intro. Plain ATK stat-stick otherwise. Can still be used on Sanhua due to her very low team damage contribution, should not result in drastic team damage losses, though upgrading to a 5-star can help a little bit.",
-        "dupe_rank": "R5",
-        "percentage_performance": "81.50%",
-        "weapon_base_info": {
-          "effect_description": "When Intro Skill is released, increases ATK by {0}, lasting for {1}.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Commando of Conviction"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Sanhua"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Glacio",
-      "name": "Sanhua",
-      "rarity_stars": 4,
-      "slug": "sanhua",
-      "updates": {
-        "last_major_build_patch": "3.7",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.7",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Sword"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK"
+    }
+  },
+  "element": "Glacio",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15000,
+      "note": null,
+      "raw": "15000+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1150,
+      "note": null,
+      "raw": "1150+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2200,
+      "min": 1800,
+      "note": null,
+      "raw": "1800-2200+",
+      "stat": "ATK"
+    },
+    {
+      "max": 80,
+      "min": 60,
+      "note": null,
+      "raw": "60-80%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 210,
+      "note": null,
+      "raw": "210-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": null,
+      "min": 100,
+      "note": "On Moonlit Clouds, her only meta set which also gives a lot of extra Energy, Sanhua requires no additional Energy Regen.",
+      "raw": "100%",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 60,
+      "min": 30,
+      "note": null,
+      "raw": "30-60%+",
+      "stat": "Glacio DMG Bonus"
+    }
+  ],
+  "game_id": "1102",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/sanhua.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "Glacio DMG",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Sanhua",
+  "notes": {
+    "build": null,
+    "calculations": "Rotation time after Sequences: Post S5: 2.84s.",
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/senhua_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/sanhua_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/senhua_icon.webp",
+    "introduction": "The bodyguard of Jinzhou's Magistrate, known for having an icy personality. Once regarded as the Asura of Calamity, Sanhua is now a taciturn guardian. She has learned to maintain inner calmness amidst the chaotic frequencies, and the things that once frightened her now fuel her determination.",
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "suoming, luuk-herssen, camellya"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "sanhua"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina",
-            "mornye"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Premium Teams",
-        "team_notes": "Suoming is a huge upgrade over other options, use her if available. Mornye is the best in slot in a team with Luuk only - privilege Shorekeeper/Verina otherwise."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "encore, rover-havoc"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "sanhua"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "F2P Teams",
-        "team_notes": ""
+        "embed_url": "https://www.youtube.com/embed/2WlnsfujK_A",
+        "url": "https://www.youtube.com/watch?v=2WlnsfujK_A"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Basic Attack damage dealers are few and far between, and aside from a select few most of them are really outdated and powercrept, so her synergies are either too old to perform or too account-dependent;",
+      "Personal damage is among the lowest of all Hybrid/buffer-type characters;",
+      "S5 is a big rotation time decrease, S6 provides added team buffs. A good amount of her value is locked behind her last 2 Sequence nodes."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/sanhua_full.webp",
-      "youtube_guide_embed_url": "https://www.youtube.com/embed/2WlnsfujK_A",
-      "youtube_guide_full_url": "https://www.youtube.com/watch?v=2WlnsfujK_A"
-    },
-    "minor_fortes": [
+    "pros": [
+      "The premier and only F2P Basic Attack buffer in the game. Fantastic with all Basic Attack damage dealers;",
+      "Has one of the fastest rotations in the game and is optimization/quickswap-friendly;",
+      "Requires next to no investment to perform in terms of build quality and weapon choice;",
+      "She's free!"
+    ]
+  },
+  "prydwen_id": "cmoxpqegg00choau04a328z76",
+  "rarity": 4,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+12%",
-        "stat_name": "Glacio DMG"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Basic Attack damage dealers are few and far between, and aside from a select few most of them are really outdated and powercrept, so her synergies are either too old to perform or too account-dependent;",
-        "Personal damage is among the lowest of all Hybrid/buffer-type characters;",
-        "S5 is a big rotation time decrease, S6 provides added team buffs. A good amount of her value is locked behind her last 2 Sequence nodes."
-      ],
-      "pros": [
-        "The premier and only F2P Basic Attack buffer in the game. Fantastic with all Basic Attack damage dealers;",
-        "Has one of the fastest rotations in the game and is optimization/quickswap-friendly;",
-        "Requires next to no investment to perform in terms of build quality and weapon choice;",
-        "She's free!"
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "hybrid",
         "tower_of_adversity": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 9,
+          "sequence_display": null,
           "tags": [
             "S0 -1"
           ],
           "tier": "T1"
         },
+        "value": {
+          "marks": null,
+          "rating": 8,
+          "role": "hybrid",
+          "tags": [
+            "Free",
+            "S0 -1"
+          ],
+          "tier": "T1.5"
+        },
         "whimpering_wastes": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 6,
+          "sequence_display": null,
           "tags": [],
           "tier": "T3"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T0.5"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T3"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Basic Attack V increases Sanhua's Crit. Rate by 15% for 10s.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15000+",
-      "DEF: 1150+",
-      "ATK: 1800-2200+",
-      "CRIT Rate: 60-80%+",
-      "CRIT DMG: 210-260%+",
-      "Energy Regen: 100%On Moonlit Clouds, her only meta set which also gives a lot of extra Energy, Sanhua requires no additional Energy Regen.",
-      "Glacio DMG Bonus: 30-60%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Stamina cost of Heavy Attack Detonate is reduced by 10. When Sanhua casts Resonance Skill Eternal Frost, her Anti-interruption is enhanced for 10s.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "Sanhua's damage dealt is increased by 35% against targets with HP below 70%.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "Resonance Liberation Glacial Gaze restores 10 Resonance Energy. DMG of the next Heavy Attack Detonate within 5s is increased by 120%.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "Crit. DMG of Forte Circuit Ice Burst is increased by 100%. Ice Creations (Ice Thorn, Ice Prism, and Glacier) will explode even if they are not detonated.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "After an Ice Prism or a Glacier is detonated, all team members' ATK is increased by 10% for 20s, stacking up to 2 times.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Basic Attack V increases Sanhua's Crit. Rate by 15% for 10s.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Sanhua is a 5-star Glacio Sword Hybrid buffer character specialized towards buffing Basic Attack damage dealers. She rotates in and out of the field remarkably quicker than most her peers, gives them a sufficient amount of buffs and lets the DPS she's paired with take the spotlight."
+        ]
       },
       {
-        "description": "Stamina cost of Heavy Attack Detonate is reduced by 10. When Sanhua casts Resonance Skill Eternal Frost, her Anti-interruption is enhanced for 10s.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "Sanhua's primary rotation goal is to create and detonate Ice Creations to generate her Concerto as quickly as possible. She generates the following Ice Creations through the following attacks:",
+          "Intro: 1 Ice Thorn per cast;",
+          "Skill: 1 Ice Prism per cast;",
+          "Ultimate: 1 Glacier per cast.",
+          "Each restores 15 Concerto and deals some amount of damage (we listed them in the order of lowest to highest damage above).",
+          "Sanhua detonates these Ice Creations through her Forte Heavy Attack, called Detonate. It can be activated any time, however it requires you to charge it up and time it with her Forte. A little arrow icon will appear when you hold down Basic Attack on Sanhua and you can release it to make it stop. A regular Heavy Attack is performed if instantly released or released in the grey area. If released in the blue area though, Sanhua performs Heavy: Detonate. Timing the release of the Basic Attack button correctly and quickly is essential to properly performing Sanhua rotations. This timing window is made bigger when Sanhua generates any Ice Creation, allowing for faster, more lenient timings.",
+          "Once the animation is complete, Heavy: Detonate will shatter all Ice Creations and generate a large amount of Concerto Energy. Paired with her Intro, Skill and Ultimate, at S5 (which has the hidden property of dealing Glacier damage twice, giving 15 extra Concerto), it gives Sanhua enough Concerto to get off her Outro. A second Heavy: Detonate will be needed at S4 and below, which will be more difficult to time than the first.",
+          "Other important aspects of Sanhua's kit are her Outro, which gives 38% Basic Attack DMG Amplification for 14s to the next character, expiring upon swap. This is what gives Sanhua her team synergies. Her S6 also provides 20% team-wide ATK."
+        ]
       },
       {
-        "description": "Sanhua's damage dealt is increased by 35% against targets with HP below 70%.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "Resonance Liberation Glacial Gaze restores 10 Resonance Energy. DMG of the next Heavy Attack Detonate within 5s is increased by 120%.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "Crit. DMG of Forte Circuit Ice Burst is increased by 100%. Ice Creations (Ice Thorn, Ice Prism, and Glacier) will explode even if they are not detonated.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "After an Ice Prism or a Glacier is detonated, all team members' ATK is increased by 10% for 20s, stacking up to 2 times.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Sanhua has been a staple F2P meta character since her release. Her and Mortefi are specialized towards amplifying a specific damage type by 38%, which is a pretty large amount for how dated the characters are, all things considered. Paired with the Moonlit Clouds Echo set and their S6, they're able to provide a good amount of buffs to any character of their corresponding damage types.",
+          "Recently, Sanhua has seen a resurgence in usability, because two key Basic Attack damage dealers have released: Luuk Herssen, and most importantly, Suoming. Suoming has everything Sanhua wants to shine as a buffer: that is, just dealing a lot of Basic Attack damage. Nothing else. Raw Basic Attack damage numbers are exactly what Sanhua buffs, and while Luuk is also a viable choice to use as Sanhua's Main DPS, he specializes in Tune Strain which Sanhua has no synergy with whatsoever, making her significantly outclassed by Denia and Lynae who have affinities with the archetype.",
+          "In terms of other team options though? Before Luuk, the Basic Attack damage archetype had not seen a non-overly specialized DPS (such as Cartethyia) come out since Camellya. Indeed, a lot of Sanhua's best teams are still confined to the long-since outdated 1.x version's meta, like Encore and Havoc Rover for example. She in fact finds better use cases in teams with modern DPS characters who have no better fully F2P teammate alternatives. Teams like Hiyuki Sanhua Verina have come to exist, simply because Sanhua gives small amounts of buffs and allows the DPS to take as much of the spotlight on-field as possible thanks to her lightning fast rotation. It gives her a tiny bit more staying power long-term, but her best use cases are still in Basic Attack damage teams by far.",
+          "In conclusion, Sanhua is a great choice for F2P Basic Attack buffing. Sanhua is never truly best in slot in any current team, however she's a very close second for a lot of Basic Attack DPS. She can allow players to skip pulling premium Supports for Basic Attack DPS characters while still performing well enough to clear endgame content with a proper build. This makes her a staple investment for many accounts looking to round out their endgame teams."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Sanhua is a 5-star Glacio Sword Hybrid buffer character specialized towards buffing Basic Attack damage dealers. She rotates in and out of the field remarkably quicker than most her peers, gives them a sufficient amount of buffs and lets the DPS she's paired with take the spotlight."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "Sanhua's primary rotation goal is to create and detonate Ice Creations to generate her Concerto as quickly as possible. She generates the following Ice Creations through the following attacks:",
-            "Intro: 1 Ice Thorn per cast;",
-            "Skill: 1 Ice Prism per cast;",
-            "Ultimate: 1 Glacier per cast.",
-            "Each restores 15 Concerto and deals some amount of damage (we listed them in the order of lowest to highest damage above).",
-            "Sanhua detonates these Ice Creations through her Forte Heavy Attack, called Detonate. It can be activated any time, however it requires you to charge it up and time it with her Forte. A little arrow icon will appear when you hold down Basic Attack on Sanhua and you can release it to make it stop. A regular Heavy Attack is performed if instantly released or released in the grey area. If released in the blue area though, Sanhua performs Heavy: Detonate. Timing the release of the Basic Attack button correctly and quickly is essential to properly performing Sanhua rotations. This timing window is made bigger when Sanhua generates any Ice Creation, allowing for faster, more lenient timings.",
-            "Once the animation is complete, Heavy: Detonate will shatter all Ice Creations and generate a large amount of Concerto Energy. Paired with her Intro, Skill and Ultimate, at S5 (which has the hidden property of dealing Glacier damage twice, giving 15 extra Concerto), it gives Sanhua enough Concerto to get off her Outro. A second Heavy: Detonate will be needed at S4 and below, which will be more difficult to time than the first.",
-            "Other important aspects of Sanhua's kit are her Outro, which gives 38% Basic Attack DMG Amplification for 14s to the next character, expiring upon swap. This is what gives Sanhua her team synergies. Her S6 also provides 20% team-wide ATK."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Sanhua has been a staple F2P meta character since her release. Her and Mortefi are specialized towards amplifying a specific damage type by 38%, which is a pretty large amount for how dated the characters are, all things considered. Paired with the Moonlit Clouds Echo set and their S6, they're able to provide a good amount of buffs to any character of their corresponding damage types.",
-            "Recently, Sanhua has seen a resurgence in usability, because two key Basic Attack damage dealers have released: Luuk Herssen, and most importantly, Suoming.  Suoming has everything Sanhua wants to shine as a buffer: that is, just dealing a lot of Basic Attack damage. Nothing else. Raw Basic Attack damage numbers are exactly what Sanhua buffs, and while Luuk is also a viable choice to use as Sanhua's Main DPS, he specializes in Tune Strain which Sanhua has no synergy with whatsoever, making her significantly outclassed by Denia and Lynae who have affinities with the archetype.",
-            "In terms of other team options though? Before Luuk, the Basic Attack damage archetype had not seen a non-overly specialized DPS (such as Cartethyia) come out since Camellya. Indeed, a lot of Sanhua's best teams are still confined to the long-since outdated 1.x version's meta, like Encore and Havoc Rover for example. She in fact finds better use cases in teams with modern DPS characters who have no better fully F2P teammate alternatives. Teams like Hiyuki Sanhua Verina have come to exist, simply because Sanhua gives small amounts of buffs and allows the DPS to take as much of the spotlight on-field as possible thanks to her lightning fast rotation. It gives her a tiny bit more staying power long-term, but her best use cases are still in Basic Attack damage teams by far.",
-            "In conclusion, Sanhua is a great choice for F2P Basic Attack buffing. Sanhua is never truly best in slot in any current team, however she's a very close second for a lot of Basic Attack DPS. She can allow players to skip pulling premium Supports for Basic Attack DPS characters while still performing well enough to clear endgame content with a proper build. This makes her a staple investment for many accounts looking to round out their endgame teams."
-          ]
-        }
-      ],
-      "summary": "Sanhua is a 5-star Glacio Sword Hybrid buffer character specialized towards buffing Basic Attack damage dealers. She rotates in and out of the field remarkably quicker than most her peers, gives them a sufficient amount of buffs and lets the DPS she's paired with take the spotlight."
-    },
+    "summary": "Sanhua is a 5-star Glacio Sword Hybrid buffer character specialized towards buffing Basic Attack damage dealers. She rotates in and out of the field remarkably quicker than most her peers, gives them a sufficient amount of buffs and lets the DPS she's paired with take the spotlight."
+  },
+  "rotations": {
+    "overview": "Sanhua's rotation goal is to generate and detonate all her Ice Creations as quickly as possible in order to generate full Concerto in the quickest amount of time.",
     "rotations": [
       {
-        "rotation_name": "Standard Rotation: S5+",
+        "description": "Swap Cancel Impermanence Heron right before her Outro at S5+ (written in the rotation itself), or Interrupt it via Dash and Ultimate before S5 (no Quickswap, written in the rotations themselves), or Swap Cancel it before the rotation starts before S5 (in Quickswap, not written).",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "At S5 and higher, Sanhua generates 15 more Concerto than normal from detonating her Ice Creations (as Glacier damage occurs twice). This allows us to use a rotation as short as this:",
+        "name": "Standard Rotation: S5+",
         "steps": [
           "Intro",
           "Skill (Cancel animation endlag via Ultimate)",
@@ -394,7 +402,13 @@
         ]
       },
       {
-        "rotation_name": "S0 Opener",
+        "description": "At S0, Sanhua is missing the 15 Concerto she needs to perform the above rotation, so extra attacks are in order. However, we can try to optimize a bit by interrupting the Impermanence Heron cast via a Dash into an Ultimate after the first Skill, or by Swap Cancelling it before Sanhua Intros in Quickswap loops.",
+        "name": "S0 Rotations",
+        "steps": []
+      },
+      {
+        "description": "Used in the very first team rotation, when Sanhua has no initial Concerto to begin with.\n\nWhere 15 Concerto is transferred into the next rotation, so you can rotate somewhat similarly to S5+:\n\nWhat matters most in this rotation is cancelling your Impermanence Heron cast quickly to ensure an efficient rotation. In Quickswap, it's also easy to Swap Cancel it before Sanhua's rotation starts (that is, before her Intro) to retain the damage and Energy generation from the cast. This saves you from doing any related inputs (you can just chain Skill into Ultimate like at S5+).",
+        "name": "S0 Opener",
         "steps": [
           "Intro",
           "Skill (Cancel animation endlag via Echo)",
@@ -416,7 +430,23 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "Sanhua's Heavy: Detonate is a great Swap Cancel window at S5+ and makes for a really easy rotation time save if you have a good window to cast it during your other characters' rotations (with a Skill and Ultimate preceding it) or if you have something productive to do during Sanhua's own on-field cast.",
+          "You can Swap Cancel the first Heavy: Detonate in all S0 rotations to execute other parts of your team's rotation during the cast, but it'll amount to the same rotation time as not doing so due to needing to charge subsequent Heavy: Detonates making it overall a skippable idea.",
+          "At S5+, with Sanhua and Verina in the same team, Sanhua can execute her Intro twice instead of Verina having to do any of them to save on a bit of rotation time due to her awkward Intro. In that case, just execute Sanhua's rotation as normal through the Intro given to her by your DPS, swap out of the Heavy: Detonate, and come back through the second Intro generated by Verina.",
+          "If Sanhua is switched into combat without an Intro, she starts from Basic 2. It's possible to rotate without an Intro by replacing it with Basic 2-3 instead at S5+.",
+          "Lastly, Sanhua has a tech you can execute on all non-mobile devices that involves charging her Forte gauge during her Intro and Skill animations. If you hold Basic Attack all throughout, execute the inputs, and then follow into an Ultimate, the Forte charge arrow will be located where you left it before the Ultimate cutscene started. This can allow you to save around a quarter of a second compared to normal if you want to learn this. On mobile devices, the Forte charge will reset during the Ultimate animation, so this trick is not considered viable for general use."
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Forte Circuit",
@@ -424,573 +454,1270 @@
         "Res. Skill",
         "Intro Skill",
         "Basic Attack"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackSanhua performs up to 5 consecutive attacks, dealing Glacio damage.Heavy AttackSanhua consumes Stamina to launch attacks, dealing Glacio damage.Mid-air AttackSanhua consumes Stamina to perform a Mid-Air Plunging Attack, dealing Glacio damage.Dodge CounterUse Basic Attack after a successful Dodge to attack the target, dealing Glacio damage.",
-        "multipliers": [
-          {
-            "Lv1": "24.50%",
-            "Lv10": "48.71%",
-            "Lv2": "26.51%",
-            "Lv3": "28.52%",
-            "Lv4": "31.34%",
-            "Lv5": "33.34%",
-            "Lv6": "35.65%",
-            "Lv7": "38.87%",
-            "Lv8": "42.08%",
-            "Lv9": "45.30%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "37.10%",
-            "Lv10": "73.76%",
-            "Lv2": "40.15%",
-            "Lv3": "43.19%",
-            "Lv4": "47.45%",
-            "Lv5": "50.49%",
-            "Lv6": "53.99%",
-            "Lv7": "58.86%",
-            "Lv8": "63.72%",
-            "Lv9": "68.59%",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "10.85%*4",
-            "Lv10": "21.58%*4",
-            "Lv2": "11.74%*4",
-            "Lv3": "12.63%*4",
-            "Lv4": "13.88%*4",
-            "Lv5": "14.77%*4",
-            "Lv6": "15.79%*4",
-            "Lv7": "17.22%*4",
-            "Lv8": "18.64%*4",
-            "Lv9": "20.06%*4",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "19.95%*2",
-            "Lv10": "39.67%*2",
-            "Lv2": "21.59%*2",
-            "Lv3": "23.23%*2",
-            "Lv4": "25.52%*2",
-            "Lv5": "27.15%*2",
-            "Lv6": "29.03%*2",
-            "Lv7": "31.65%*2",
-            "Lv8": "34.27%*2",
-            "Lv9": "36.89%*2",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "117.60%",
-            "Lv10": "233.81%",
-            "Lv2": "127.25%",
-            "Lv3": "136.89%",
-            "Lv4": "150.39%",
-            "Lv5": "160.04%",
-            "Lv6": "171.12%",
-            "Lv7": "186.55%",
-            "Lv8": "201.98%",
-            "Lv9": "217.41%",
-            "Name": "Part 5 Damage"
-          },
-          {
-            "Lv1": "11.20%*5",
-            "Lv10": "22.27%*5",
-            "Lv2": "12.12%*5",
-            "Lv3": "13.04%*5",
-            "Lv4": "14.33%*5",
-            "Lv5": "15.25%*5",
-            "Lv6": "16.30%*5",
-            "Lv7": "17.77%*5",
-            "Lv8": "19.24%*5",
-            "Lv9": "20.71%*5",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "43.40%",
-            "Lv10": "86.29%",
-            "Lv2": "46.96%",
-            "Lv3": "50.52%",
-            "Lv4": "55.50%",
-            "Lv5": "59.06%",
-            "Lv6": "63.16%",
-            "Lv7": "68.85%",
-            "Lv8": "74.54%",
-            "Lv9": "80.24%",
-            "Name": "Mid-air Attack Damage"
-          },
-          {
-            "Lv1": "84.00%",
-            "Lv10": "167.01%",
-            "Lv2": "90.89%",
-            "Lv3": "97.78%",
-            "Lv4": "107.42%",
-            "Lv5": "114.31%",
-            "Lv6": "122.23%",
-            "Lv7": "133.25%",
-            "Lv8": "144.27%",
-            "Lv9": "155.30%",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack Stamina Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-air Attack Stamina Cost"
-          }
-        ],
-        "name": "Frigid Light",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Sanhua sends an air blade to create 1 \"Ice Prism\" cross the ground, dealing Glacio damage.",
-        "multipliers": [
-          {
-            "Lv1": "181.00%",
-            "Lv10": "359.85%",
-            "Lv2": "195.85%",
-            "Lv3": "210.69%",
-            "Lv4": "231.47%",
-            "Lv5": "246.31%",
-            "Lv6": "263.38%",
-            "Lv7": "287.13%",
-            "Lv8": "310.87%",
-            "Lv9": "334.62%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Eternal Frost",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Sanhua deals Glacio damage and creates 1 \"Glacier\".",
-        "multipliers": [
-          {
-            "Lv1": "407.16%",
-            "Lv10": "809.48%",
-            "Lv2": "440.55%",
-            "Lv3": "473.94%",
-            "Lv4": "520.68%",
-            "Lv5": "554.07%",
-            "Lv6": "592.46%",
-            "Lv7": "645.88%",
-            "Lv8": "699.30%",
-            "Lv9": "752.72%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "16",
-            "Lv10": "16",
-            "Lv2": "16",
-            "Lv3": "16",
-            "Lv4": "16",
-            "Lv5": "16",
-            "Lv6": "16",
-            "Lv7": "16",
-            "Lv8": "16",
-            "Lv9": "16",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "100",
-            "Lv10": "100",
-            "Lv2": "100",
-            "Lv3": "100",
-            "Lv4": "100",
-            "Lv5": "100",
-            "Lv6": "100",
-            "Lv7": "100",
-            "Lv8": "100",
-            "Lv9": "100",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Glacial Gaze",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Heavy Attack: DetonateWhen holding Basic Attack, your cursor can move. If Basic Attack is released when cursor falls in the \"Frostbite\" area, Sanhua will cast a Heavy Attack Detonate to attack the target, dealing Glacio damage, considered as Heavy Attack damage.Ice BurstSanhua's Heavy Attack Detonate detonates all \"Ice Thorns\", \"Ice Prisms\" and \"Glaciers\" within her attack range, dealing Glacio damage. DMG done by Ice Burst is considered as Resonance Skill damage.Frostbite AreaThe \"Frostbite\" area expands with every 1 stack of \"Clarity\". \"Clarity\" stacks up to 2 times.Sanhua obtains 1 stack of \"Clarity\" upon performing Basic Attack V.Sanhua obtains 1 stack of \"Clarity\" upon casting Intro Skill Freezing Thorns.Sanhua obtains 1 stack of \"Clarity\" upon casting Resonance Skill Eternal Frost.Sanhua obtains 2 stack(s) of \"Clarity\" upon casting Resonance Liberation Glacial Gaze.Upon casting Heavy Attack Detonate, all \"Clarity\" is removed.",
-        "multipliers": [
-          {
-            "Lv1": "93.70%*2",
-            "Lv10": "186.29%*2",
-            "Lv2": "101.39%*2",
-            "Lv3": "109.07%*2",
-            "Lv4": "119.83%*2",
-            "Lv5": "127.51%*2",
-            "Lv6": "136.35%*2",
-            "Lv7": "148.64%*2",
-            "Lv8": "160.93%*2",
-            "Lv9": "173.23%*2",
-            "Name": "Burst Damage"
-          },
-          {
-            "Lv1": "70.00%",
-            "Lv10": "139.17%",
-            "Lv2": "75.74%",
-            "Lv3": "81.48%",
-            "Lv4": "89.52%",
-            "Lv5": "95.26%",
-            "Lv6": "101.86%",
-            "Lv7": "111.05%",
-            "Lv8": "120.23%",
-            "Lv9": "129.41%",
-            "Name": "Glacier Burst Damage"
-          },
-          {
-            "Lv1": "40.00%",
-            "Lv10": "79.53%",
-            "Lv2": "43.28%",
-            "Lv3": "46.56%",
-            "Lv4": "51.16%",
-            "Lv5": "54.44%",
-            "Lv6": "58.21%",
-            "Lv7": "63.46%",
-            "Lv8": "68.70%",
-            "Lv9": "73.95%",
-            "Name": "Ice Prism Burst Damage"
-          },
-          {
-            "Lv1": "30.00%",
-            "Lv10": "59.65%",
-            "Lv2": "32.46%",
-            "Lv3": "34.92%",
-            "Lv4": "38.37%",
-            "Lv5": "40.83%",
-            "Lv6": "43.66%",
-            "Lv7": "47.59%",
-            "Lv8": "51.53%",
-            "Lv9": "55.47%",
-            "Name": "Ice Thorn Burst Damage"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Clarity Duration"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Glacier Duration"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Ice Prism Duration"
-          },
-          {
-            "Lv1": "8",
-            "Lv10": "8",
-            "Lv2": "8",
-            "Lv3": "8",
-            "Lv4": "8",
-            "Lv5": "8",
-            "Lv6": "8",
-            "Lv7": "8",
-            "Lv8": "8",
-            "Lv9": "8",
-            "Name": "Ice Thorn Duration"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Burst Con. Energy Regen"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Glacier Burst Con. Damage Regen"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Ice Prism Burst Con. Damage Regen"
-          }
-        ],
-        "name": "Clarity of Mind ",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "Damage dealt by Sanhua's Resonance Skill increased by 20% for 8s after casting her Intro Skill.",
-        "multipliers": [],
-        "name": "Condensation",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "Damage dealt by Sanhua's Forte Circuit Ice Burst is increased by 20% for 8s after casting Basic Attack V.",
-        "multipliers": [],
-        "name": "Avalanche",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Sanhua swings her blade downward and creates 1 \"Ice Thorn\", dealing Glacio damage.",
-        "multipliers": [
-          {
-            "Lv1": "70.00%",
-            "Lv10": "139.17%",
-            "Lv2": "75.74%",
-            "Lv3": "81.48%",
-            "Lv4": "89.52%",
-            "Lv5": "95.26%",
-            "Lv6": "101.86%",
-            "Lv7": "111.05%",
-            "Lv8": "120.23%",
-            "Lv9": "129.41%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Freezing Thorns",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 38% Basic Attack DMG Deepen for 14s, or until the character is switched off field.",
-        "multipliers": [],
-        "name": "Silversnow",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "suoming",
-          "luuk-herssen",
-          "camellya"
-        ],
-        "commentary": "Sanhua's premium synergies. These limited Basic Attack Main DPS characters make great use of her buffs, Suoming being ideal thanks to her general scaling while Luuk is more reliant on Tune Strain. Camellya is a really old choice that can clear some low-difficulty endgames with enough effort."
-      },
-      {
-        "characters": [
-          "encore",
-          "rover-havoc"
-        ],
-        "commentary": "Sanhua's F2P synergies include the old reliable Encore, the best permanent banner DPS, and Havoc Rover if you really want to make use of DPS Rover. Neither of them fully rely on Basic Attack DMG but mostly do, so Sanhua works decently here, although these are really old F2P pairings so don't expect them to shatter your expectations in endgame."
-      },
-      {
-        "characters": [
-          "the-shorekeeper",
-          "verina",
-          "mornye"
-        ],
-        "commentary": "Sanhua's teams generally go alongside DPS characters that don't scale off any specialized mechanics, so Shorekeeper and Verina are the best generalist Support options most of the time. Luuk does scale off of Tune Strain though, which Mornye can help with if you want to use that team in specific."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nSanhua performs up to 5 consecutive attacks, dealing Glacio damage.\n\nHeavy Attack\n\nSanhua consumes Stamina to launch attacks, dealing Glacio damage.\n\nMid-air Attack\n\nSanhua consumes Stamina to perform a Mid-Air Plunging Attack, dealing Glacio damage.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio damage.",
+      "multipliers": [
         {
-          "material_name": "Wintry Bell",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "24.50%",
+            "10": "48.71%",
+            "2": "26.51%",
+            "3": "28.52%",
+            "4": "31.34%",
+            "5": "33.34%",
+            "6": "35.65%",
+            "7": "38.87%",
+            "8": "42.08%",
+            "9": "45.30%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Sound-Keeping Tacet Core",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "37.10%",
+            "10": "73.76%",
+            "2": "40.15%",
+            "3": "43.19%",
+            "4": "47.45%",
+            "5": "50.49%",
+            "6": "53.99%",
+            "7": "58.86%",
+            "8": "63.72%",
+            "9": "68.59%"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "10.85%*4",
+            "10": "21.58%*4",
+            "2": "11.74%*4",
+            "3": "12.63%*4",
+            "4": "13.88%*4",
+            "5": "14.77%*4",
+            "6": "15.79%*4",
+            "7": "17.22%*4",
+            "8": "18.64%*4",
+            "9": "20.06%*4"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "19.95%*2",
+            "10": "39.67%*2",
+            "2": "21.59%*2",
+            "3": "23.23%*2",
+            "4": "25.52%*2",
+            "5": "27.15%*2",
+            "6": "29.03%*2",
+            "7": "31.65%*2",
+            "8": "34.27%*2",
+            "9": "36.89%*2"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "117.60%",
+            "10": "233.81%",
+            "2": "127.25%",
+            "3": "136.89%",
+            "4": "150.39%",
+            "5": "160.04%",
+            "6": "171.12%",
+            "7": "186.55%",
+            "8": "201.98%",
+            "9": "217.41%"
+          },
+          "name": "Part 5 Damage"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "11.20%*5",
+            "10": "22.27%*5",
+            "2": "12.12%*5",
+            "3": "13.04%*5",
+            "4": "14.33%*5",
+            "5": "15.25%*5",
+            "6": "16.30%*5",
+            "7": "17.77%*5",
+            "8": "19.24%*5",
+            "9": "20.71%*5"
+          },
+          "name": "Heavy Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "43.40%",
+            "10": "86.29%",
+            "2": "46.96%",
+            "3": "50.52%",
+            "4": "55.50%",
+            "5": "59.06%",
+            "6": "63.16%",
+            "7": "68.85%",
+            "8": "74.54%",
+            "9": "80.24%"
+          },
+          "name": "Mid-air Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "84.00%",
+            "10": "167.01%",
+            "2": "90.89%",
+            "3": "97.78%",
+            "4": "107.42%",
+            "5": "114.31%",
+            "6": "122.23%",
+            "7": "133.25%",
+            "8": "144.27%",
+            "9": "155.30%"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack Stamina Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-air Attack Stamina Cost"
         }
       ],
-      "skill_upgrades": [
+      "name": "Frigid Light",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Sanhua sends an air blade to create 1 \"Ice Prism\" cross the ground, dealing Glacio damage.",
+      "multipliers": [
         {
-          "material_name": "Unending Destruction",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "181.00%",
+            "10": "359.85%",
+            "2": "195.85%",
+            "3": "210.69%",
+            "4": "231.47%",
+            "5": "246.31%",
+            "6": "263.38%",
+            "7": "287.13%",
+            "8": "310.87%",
+            "9": "334.62%"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Eternal Frost",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Sanhua deals Glacio damage and creates 1 \"Glacier\".",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "407.16%",
+            "10": "809.48%",
+            "2": "440.55%",
+            "3": "473.94%",
+            "4": "520.68%",
+            "5": "554.07%",
+            "6": "592.46%",
+            "7": "645.88%",
+            "8": "699.30%",
+            "9": "752.72%"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "16",
+            "10": "16",
+            "2": "16",
+            "3": "16",
+            "4": "16",
+            "5": "16",
+            "6": "16",
+            "7": "16",
+            "8": "16",
+            "9": "16"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "100",
+            "10": "100",
+            "2": "100",
+            "3": "100",
+            "4": "100",
+            "5": "100",
+            "6": "100",
+            "7": "100",
+            "8": "100",
+            "9": "100"
+          },
+          "name": "Res. Energy Cost"
         },
         {
-          "material_name": "Inert Metallic Drip",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Glacial Gaze",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Heavy Attack: Detonate\n\nWhen holding Basic Attack, your cursor can move. If Basic Attack is released when cursor falls in the \"Frostbite\" area, Sanhua will cast a Heavy Attack Detonate to attack the target, dealing Glacio damage, considered as Heavy Attack damage.\n\nIce Burst\n\nSanhua's Heavy Attack Detonate detonates all \"Ice Thorns\", \"Ice Prisms\" and \"Glaciers\" within her attack range, dealing Glacio damage. DMG done by Ice Burst is considered as Resonance Skill damage.\n\nFrostbite Area\n\nThe \"Frostbite\" area expands with every 1 stack of \"Clarity\". \"Clarity\" stacks up to 2 times.\n\nSanhua obtains 1 stack of \"Clarity\" upon performing Basic Attack V.\n\nSanhua obtains 1 stack of \"Clarity\" upon casting Intro Skill Freezing Thorns.\n\nSanhua obtains 1 stack of \"Clarity\" upon casting Resonance Skill Eternal Frost.\n\nSanhua obtains 2 stack(s) of \"Clarity\" upon casting Resonance Liberation Glacial Gaze.\n\nUpon casting Heavy Attack Detonate, all \"Clarity\" is removed.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "93.70%*2",
+            "10": "186.29%*2",
+            "2": "101.39%*2",
+            "3": "109.07%*2",
+            "4": "119.83%*2",
+            "5": "127.51%*2",
+            "6": "136.35%*2",
+            "7": "148.64%*2",
+            "8": "160.93%*2",
+            "9": "173.23%*2"
+          },
+          "name": "Burst Damage"
         },
         {
-          "material_name": "Reactive Metallic Drip",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "70.00%",
+            "10": "139.17%",
+            "2": "75.74%",
+            "3": "81.48%",
+            "4": "89.52%",
+            "5": "95.26%",
+            "6": "101.86%",
+            "7": "111.05%",
+            "8": "120.23%",
+            "9": "129.41%"
+          },
+          "name": "Glacier Burst Damage"
         },
         {
-          "material_name": "Polarized Metallic Drip",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "40.00%",
+            "10": "79.53%",
+            "2": "43.28%",
+            "3": "46.56%",
+            "4": "51.16%",
+            "5": "54.44%",
+            "6": "58.21%",
+            "7": "63.46%",
+            "8": "68.70%",
+            "9": "73.95%"
+          },
+          "name": "Ice Prism Burst Damage"
         },
         {
-          "material_name": "Heterized Metallic Drip",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "30.00%",
+            "10": "59.65%",
+            "2": "32.46%",
+            "3": "34.92%",
+            "4": "38.37%",
+            "5": "40.83%",
+            "6": "43.66%",
+            "7": "47.59%",
+            "8": "51.53%",
+            "9": "55.47%"
+          },
+          "name": "Ice Thorn Burst Damage"
+        },
+        {
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Clarity Duration"
+        },
+        {
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Glacier Duration"
+        },
+        {
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Ice Prism Duration"
+        },
+        {
+          "levels": {
+            "1": "8",
+            "10": "8",
+            "2": "8",
+            "3": "8",
+            "4": "8",
+            "5": "8",
+            "6": "8",
+            "7": "8",
+            "8": "8",
+            "9": "8"
+          },
+          "name": "Ice Thorn Duration"
+        },
+        {
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Burst Con. Energy Regen"
+        },
+        {
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Glacier Burst Con. Damage Regen"
+        },
+        {
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Ice Prism Burst Con. Damage Regen"
+        }
+      ],
+      "name": "Clarity of Mind",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "Damage dealt by Sanhua's Resonance Skill increased by 20% for 8s after casting her Intro Skill.",
+      "multipliers": [],
+      "name": "Condensation",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "Damage dealt by Sanhua's Forte Circuit Ice Burst is increased by 20% for 8s after casting Basic Attack V.",
+      "multipliers": [],
+      "name": "Avalanche",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Sanhua swings her blade downward and creates 1 \"Ice Thorn\", dealing Glacio damage.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "70.00%",
+            "10": "139.17%",
+            "2": "75.74%",
+            "3": "81.48%",
+            "4": "89.52%",
+            "5": "95.26%",
+            "6": "101.86%",
+            "7": "111.05%",
+            "8": "120.23%",
+            "9": "129.41%"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Freezing Thorns",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 38% Basic Attack DMG Deepen for 14s, or until the character is switched off field.",
+      "multipliers": [],
+      "name": "Silversnow",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "sanhua",
+  "source": {
+    "last_major_build_patch": "3.7",
+    "last_review_patch": "3.7",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/sanhua"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Suoming",
+          "slug": "suoming"
+        },
+        {
+          "name": "Luuk Herssen",
+          "slug": "luuk-herssen"
+        },
+        {
+          "name": "Camellya",
+          "slug": "camellya"
+        }
+      ],
+      "commentary": "Sanhua's premium synergies. These limited Basic Attack Main DPS characters make great use of her buffs, Suoming being ideal thanks to her general scaling while Luuk is more reliant on Tune Strain. Camellya is a really old choice that can clear some low-difficulty endgames with enough effort."
+    },
+    {
+      "characters": [
+        {
+          "name": "Encore",
+          "slug": "encore"
+        },
+        {
+          "name": "Rover (Havoc)",
+          "slug": "rover-havoc"
+        }
+      ],
+      "commentary": "Sanhua's F2P synergies include the old reliable Encore, the best permanent banner DPS, and Havoc Rover if you really want to make use of DPS Rover. Neither of them fully rely on Basic Attack DMG but mostly do, so Sanhua works decently here, although these are really old F2P pairings so don't expect them to shatter your expectations in endgame."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        },
+        {
+          "name": "Verina",
+          "slug": "verina"
+        },
+        {
+          "name": "Mornye",
+          "slug": "mornye"
+        }
+      ],
+      "commentary": "Sanhua's teams generally go alongside DPS characters that don't scale off any specialized mechanics, so Shorekeeper and Verina are the best generalist Support options most of the time. Luuk does scale off of Tune Strain though, which Mornye can help with if you want to use that team in specific."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Premium Teams",
+      "notes": "Suoming is a huge upgrade over other options, use her if available. Mornye is the best in slot in a team with Luuk only - privilege Shorekeeper/Verina otherwise.",
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Luuk Herssen",
+              "slug": "luuk-herssen"
+            },
+            {
+              "name": "Camellya",
+              "slug": "camellya"
+            }
+          ],
+          "character": {
+            "name": "Suoming",
+            "slug": "suoming"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Sanhua",
+            "slug": "sanhua"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            },
+            {
+              "name": "Mornye",
+              "slug": "mornye"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Song Yuanyuan",
-      "eng": "Jennifer Armour",
-      "jpn": "Risae Matsuda",
-      "kr": "Yu Yeong"
+    {
+      "name": "F2P Teams",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Rover (Havoc)",
+              "slug": "rover-havoc"
+            }
+          ],
+          "character": {
+            "name": "Encore",
+            "slug": "encore"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Sanhua",
+            "slug": "sanhua"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "8",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Wintry Bell",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Sound-Keeping Tacet Core",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Unending Destruction",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Inert Metallic Drip",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Reactive Metallic Drip",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Polarized Metallic Drip",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Heterized Metallic Drip",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Song Yuanyuan",
+    "en": "Jennifer Armour",
+    "jp": "Risae Matsuda",
+    "kr": "Yu Yeong"
+  },
+  "weapon_type": "Sword",
+  "weapons": [
+    {
+      "commentary": "Best overall weapon on Sanhua when going by Team DPS by a very slight margin. Provides a 30% Heavy DMG Bonus if Echo is cast before her rotation starts (not accounted for here), but most importantly provides 20% Echo Skill DMG Bonus to all characters in the team upon Intro. Can improve Team DPS by a tiny margin in non-Echo teams (and a better one in Echo teams), making it the best weapon overall.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "30%",
+            "37.5%",
+            "45%",
+            "52.5%",
+            "60%"
+          ],
+          [
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Casting Echo Skill within 10s after casting Intro Skill or Basic Attack grants 1 stack of Bamboo Cleaver, which grants 30% Heavy Attack DMG Bonus to the wielder. This effect can be triggered by Echoes of the same name once only, stacking up to 2 times, lasting for 12s. Casting Echo Skill at max stacks does not reset the duration. This effect can be triggered once every 10s and ends early if the wielder is switched off the field. Casting Intro Skill grants 20% Echo Skill DMG Bonus to all Resonators in the team for 30s. Effects of the same name cannot be stacked.",
+        "template": "ATK is increased by {0}. Casting Echo Skill within 10s after casting Intro Skill or Basic Attack grants 1 stack of Bamboo Cleaver, which grants {1} Heavy Attack DMG Bonus to the wielder. This effect can be triggered by Echoes of the same name once only, stacking up to 2 times, lasting for 12s. Casting Echo Skill at max stacks does not reset the duration. This effect can be triggered once every 10s and ends early if the wielder is switched off the field. Casting Intro Skill grants {2} Echo Skill DMG Bonus to all Resonators in the team for 30s. Effects of the same name cannot be stacked."
+      },
+      "id": "21020066",
+      "name": "Emerald Sentence",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "emerald-sentence",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Best weapon for Sanhua when only looking at personal DMG. Good general ATK, CRIT DMG and Skill DMG stat-stick for her.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "ATK increased by 12%. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives 4% additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack.",
+        "template": "ATK increased by {0}. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives {1} additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack."
+      },
+      "id": "21020016",
+      "name": "Blazing Brilliance",
+      "performance": [
+        {
+          "pct": 102.5,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "blazing-brilliance",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "ATK, CRIT Rate and DMG Bonus stat-stick for Sanhua, who does not benefit from this weapon's Havoc Bane-related effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "36%",
+            "45%",
+            "54%",
+            "63%",
+            "72%"
+          ]
+        ],
+        "rendered": "Grants 12% All-Attribute DMG Bonus. After inflicting Havoc Bane, the wielder gains 36% Heavy Attack DMG Amplification and their Heavy Attack DMG ignores 12% of the target's DEF, lasting for 8s.",
+        "template": "Grants {0} All-Attribute DMG Bonus. After inflicting Havoc Bane, the wielder gains {1} Heavy Attack DMG Amplification and their Heavy Attack DMG ignores {0} of the target's DEF, lasting for 8s."
+      },
+      "id": "21020096",
+      "name": "Azure Oath",
+      "performance": [
+        {
+          "pct": 99.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "azure-oath",
+      "source": null,
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "Crit. Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "ATK, CRIT Rate and DMG Bonus stat-stick for Sanhua, who does not benefit from this weapon's Tune Rupture/Fusion Burst-related effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "32%",
+            "40%",
+            "48%",
+            "56%",
+            "64%"
+          ],
+          [
+            "10%",
+            "15%",
+            "20%",
+            "25%",
+            "30%"
+          ]
+        ],
+        "rendered": "Increases All-Attribute DMG Bonus by 12%. When inflicting Tune Rupture - Shifting or Fusion Burst, the wielder's Resonance Liberation DMG ignores 32% DEF and 10% Fusion RES on targets for 8s.",
+        "template": "Increases All-Attribute DMG Bonus by {0}. When inflicting Tune Rupture - Shifting or Fusion Burst, the wielder's Resonance Liberation DMG ignores {1} DEF and {2} Fusion RES on targets for 8s."
+      },
+      "id": "21020076",
+      "name": "Everbright Polestar",
+      "performance": [
+        {
+          "pct": 99.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "everbright-polestar",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "ATK and CRIT Rate stat-stick for Sanhua, who does not benefit from this weapon's Unison/Concerto Consumption-related effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "30%",
+            "37.5%",
+            "45%",
+            "52.5%",
+            "60%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ],
+          [
+            "40%",
+            "50%",
+            "60%",
+            "70%",
+            "80%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Upon gaining Unison, the wielder gains 30% Electro DMG Bonus for 30s. Upon gaining Unison, the wielder removes Yearning Mind and grants all Resonators in the team the Binding Mind effect: gain 24% Electro DMG Bonus for 30s. Effects of the same name cannot stack. When the wielder consumes Concerto Energy, they remove Binding Mind from all Resonators in the team and gain the Yearning Mind effect: the wielder additionally gains 40% Electro DMG Bonus for 14s. Switching to another Resonator ends this effect early.",
+        "template": "ATK is increased by {0}. Upon gaining Unison, the wielder gains {1} Electro DMG Bonus for 30s. Upon gaining Unison, the wielder removes Yearning Mind and grants all Resonators in the team the Binding Mind effect: gain {2} Electro DMG Bonus for 30s. Effects of the same name cannot stack. When the wielder consumes Concerto Energy, they remove Binding Mind from all Resonators in the team and gain the Yearning Mind effect: the wielder additionally gains {3} Electro DMG Bonus for 14s. Switching to another Resonator ends this effect early."
+      },
+      "id": "21020107",
+      "name": "Unspoken Rue",
+      "performance": [
+        {
+          "pct": 99.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "unspoken-rue",
+      "source": null,
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "ATK and CRIT Rate stat-stick for Sanhua, who does not benefit from this weapon's Glacio Chafe-related effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "28%",
+            "35%",
+            "42%",
+            "49%",
+            "56%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. When the wielder applies Glacio Chafe, Glacio DMG is Amplified by 28%, and Resonance Liberation DMG ignores 10% of the target's DEF. If the wielder is the active Resonator in the team, Glacio Chafe DMG dealt to all targets within a certain range is Amplified by 20% for 6s. This effect can be triggered up to 1 time every 0.1s. Only the strongest effect of the same name applies.",
+        "template": "ATK is increased by {0}. When the wielder applies Glacio Chafe, Glacio DMG is Amplified by {1}, and Resonance Liberation DMG ignores {2} of the target's DEF. If the wielder is the active Resonator in the team, Glacio Chafe DMG dealt to all targets within a certain range is Amplified by {3} for 6s. This effect can be triggered up to 1 time every 0.1s. Only the strongest effect of the same name applies."
+      },
+      "id": "21020086",
+      "name": "Frostburn",
+      "performance": [
+        {
+          "pct": 99.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "frostburn",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "ATK and CRIT Rate stat-stick for Sanhua, who does not benefit from this weapon's Basic DMG-related effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "40%",
+            "50%",
+            "60%",
+            "70%",
+            "80%"
+          ]
+        ],
+        "rendered": "Increase ATK by 12%. When dealing Basic Attack DMG, the wielder gains 10% Basic Attack DMG Bonus for 14s. This effect can be triggered once per second, stacking up to 3 times. When the wielder's Concerto Energy is consumed, gain 40% Basic DMG Bonus for 10s. This effect can be triggered once per second and ends when the wielder is switched off the field.",
+        "template": "Increase ATK by {0}. When dealing Basic Attack DMG, the wielder gains {1} Basic Attack DMG Bonus for 14s. This effect can be triggered once per second, stacking up to 3 times. When the wielder's Concerto Energy is consumed, gain {2} Basic DMG Bonus for 10s. This effect can be triggered once per second and ends when the wielder is switched off the field."
+      },
+      "id": "21020026",
+      "name": "Red Spring",
+      "performance": [
+        {
+          "pct": 99.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "red-spring",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "ATK and CRIT Rate stat-stick for Sanhua, who does not benefit from this weapon's Tune Strain-related effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "11.2%",
+            "14%",
+            "16.8%",
+            "19.6%",
+            "22.4%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Inflicting Tune Strain - Shifting grants 11.2% Aero DMG Bonus for 2s, stacking up to 5 times. This effect can be triggered once every 0.5s. Upon reaching the max stack limit, gain the following effects: - This Aero DMG Bonus effect's duration is extended to 30s. - Aero DMG ignores 10% of the target's DEF during this effect.",
+        "template": "ATK is increased by {0}. Inflicting Tune Strain - Shifting grants {1} Aero DMG Bonus for 2s, stacking up to 5 times. This effect can be triggered once every 0.5s. Upon reaching the max stack limit, gain the following effects: - This Aero DMG Bonus effect's duration is extended to 30s. - Aero DMG ignores {2} of the target's DEF during this effect."
+      },
+      "id": "21020106",
+      "name": "Glint of Clouds",
+      "performance": [
+        {
+          "pct": 98.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "glint-of-clouds",
+      "source": null,
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Best permanent banner option, and most realistic one to use on Sanhua. Barely loses any value while remaining permanently accessible, just an ATK and CRIT Rate stat-stick that works decently on her despite the Energy Regen being useless most of the time due to Sanhua's very low Ultimate Energy cost.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "6%",
+            "7.5%",
+            "9%",
+            "10.5%",
+            "12%"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When Resonance Skill is released, increases ATK by 6%, stacking up to 2 time(s). This effect lasts for 10s.",
+        "template": "Increases Energy Regen by {0}. When Resonance Skill is released, increases ATK by {1}, stacking up to 2 time(s). This effect lasts for 10s."
+      },
+      "id": "21020015",
+      "name": "Emerald of Genesis",
+      "performance": [
+        {
+          "pct": 97.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "emerald-of-genesis",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Best 4-star weapon, this Batlle Pass exclusive is a decent ATK, CRIT Rate and Liberation DMG stat-stick for Sanhua. Still far outclassed by any 5-star weapon due to much higher base ATK and CRIT stats.",
+      "effect": {
+        "refinement_values": [
+          [
+            "7.2%",
+            "11.1%",
+            "15.1%",
+            "19%",
+            "23%"
+          ],
+          [
+            "10.8%",
+            "16.7%",
+            "22.6%",
+            "28.6%",
+            "34.5%"
+          ]
+        ],
+        "rendered": "Casting Resonance Liberation increases ATK by 23% and grants 34.5% Resonance Liberation DMG Bonus for 15s.",
+        "template": "Casting Resonance Liberation increases ATK by {0} and grants {1} Resonance Liberation DMG Bonus for 15s."
+      },
+      "id": "21020104",
+      "name": "Feather Edge",
+      "performance": [
+        {
+          "pct": 84.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "feather-edge",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Best permanently accessible option, provides some ATK upon Intro. Plain ATK stat-stick otherwise. Can still be used on Sanhua due to her very low team damage contribution, should not result in drastic team damage losses, though upgrading to a 5-star can help a little bit.",
+      "effect": {
+        "refinement_values": [
+          [
+            "15%",
+            "18.75%",
+            "22.5%",
+            "26.25%",
+            "30%"
+          ],
+          [
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ]
+        ],
+        "rendered": "When Intro Skill is released, increases ATK by 30%, lasting for 15.",
+        "template": "When Intro Skill is released, increases ATK by {0}, lasting for {1}."
+      },
+      "id": "21020044",
+      "name": "Commando of Conviction",
+      "performance": [
+        {
+          "pct": 81.5,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "commando-of-conviction",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Sword"
+    }
+  ]
 }

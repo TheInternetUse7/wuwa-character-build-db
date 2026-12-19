@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 98697,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 9050,
+      "source": "Skill"
+    },
+    {
+      "damage": 213564,
+      "source": "Liberation"
+    },
+    {
+      "damage": 20081,
+      "source": "Intro"
+    },
+    {
+      "damage": 29693,
+      "source": "Outro"
+    },
+    {
+      "damage": 20454,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Thundering Mephis",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Electro DMG",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Void Thunder"
+        ],
+        "substats": "ATK (45%), CRIT Rate (42%), CRIT DMG (84%)",
+        "weapon": "Lustrous Razor",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Calcharo",
+        "slug": "calcharo"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 391539,
+          "S1": 391539,
+          "S2": 392768,
+          "S3": 428454,
+          "S4": 461646,
+          "S5": 466383,
+          "S6": 509120
+        },
+        "dps": {
+          "S0": 29219,
+          "S1": 29219,
+          "S2": 29311,
+          "S3": 31974,
+          "S4": 34451,
+          "S5": 34805,
+          "S6": 37994
+        },
+        "time_seconds": 13.4
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "calcharo"
+}

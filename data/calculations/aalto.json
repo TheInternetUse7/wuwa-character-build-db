@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 38534,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 33424,
+      "source": "Skill"
+    },
+    {
+      "damage": 15980,
+      "source": "Liberation"
+    },
+    {
+      "damage": 7144,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 12782,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Feilian Beringal",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Aero DMG",
+            "Aero DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Sierra Gale"
+        ],
+        "substats": "ATK (27%), CRIT Rate (42%), CRIT DMG (84%), Energy Regen (28%)",
+        "weapon": "Static Mist",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Aalto",
+        "slug": "aalto"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 70966,
+          "S1": 70966,
+          "S2": 75699,
+          "S3": 93192,
+          "S4": 97515,
+          "S5": 100879,
+          "S6": 107864
+        },
+        "dps": {
+          "S0": 12903,
+          "S1": 12903,
+          "S2": 13763,
+          "S3": 16944,
+          "S4": 17730,
+          "S5": 18342,
+          "S6": 19612
+        },
+        "time_seconds": 5.5
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "aalto"
+}

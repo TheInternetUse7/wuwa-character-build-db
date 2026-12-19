@@ -1,283 +1,437 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 17,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 82,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "12%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 1025,
       "max_energy": 175
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Healing% boost and an most importantly a 15% ATK% boost for the entire team, lasting 30 seconds whenever you heal yourself or any of your allies. This bonus can be triggered by character abilities and weapon effects, is easy to keep active 100% of the time and is a big help for all party members.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Simple summon Echo that can be cast any time (ideally right before the wielder's Outro), granting 10% ATK to the team for 20s (sufficient for 2 other teammates' rotation times if cast right before Outro) as well as 10% Energy Regen to the wielder to help with Energy requirements.\n",
-            "echo_name": "Fallacy of No Return"
-          }
-        ],
-        "percentage_performance": "1",
-        "set_name": "Rejuvenating Glow"
+    "level_90": {
+      "atk": 213,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1002,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 12813,
+      "max_energy": 175
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 213,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1002,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 12,
+      "hp": 14350.56,
+      "max_energy": 175
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon healing allies, increase ATK of the entire team by 15%, lasting 30s.",
+        "three_piece": null,
+        "two_piece": "Healing increases by 10%."
       },
-      {
-        "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
-            "echo_name": "Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "",
-        "set_name": "Moonlit Clouds"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "HP%",
-          "HP%"
-        ],
-        "cost_3": [
-          "Energy Regen",
-          "Energy Regen"
-        ],
-        "cost_4": [
-          "HP% / CRIT Rate"
-        ]
+      "commentary": "Offers a 10% unconditional Healing% boost and an most importantly a 15% ATK% boost for the entire team, lasting 30 seconds whenever you heal yourself or any of your allies. This bonus can be triggered by character abilities and weapon effects, is easy to keep active 100% of the time and is a big help for all party members.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_7.webp",
+      "main_echoes": [
+        {
+          "commentary": "Simple summon Echo that can be cast any time (ideally right before the wielder's Outro), granting 10% ATK to the team for 20s (sufficient for 2 other teammates' rotation times if cast right before Outro) as well as 10% Energy Regen to the wielder to help with Energy requirements.",
+          "id": "6000060",
+          "name": "Fallacy of No Return",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "2": [
+                "11.4%",
+                "1.14%",
+                "14.25%"
+              ],
+              "3": [
+                "12.88%",
+                "1.29%",
+                "16.11%"
+              ],
+              "4": [
+                "14.37%",
+                "1.44%",
+                "17.97%"
+              ],
+              "5": [
+                "15.86%",
+                "1.58%",
+                "19.82%"
+              ]
+            },
+            "template": "Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to {0} of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for 20s.\n\nHold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to {1} of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to {2} of max HP.\n\nCD: 20s."
+          },
+          "slug": "fallacy-of-no-return",
+          "sonata_groups": [
+            7
+          ]
+        }
+      ],
+      "performance_pct": 1.0,
+      "set_id": 7,
+      "set_name": "Rejuvenating Glow",
+      "set_slug": "rejuvenating-glow",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
+      "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "main_echoes": [
+        {
+          "commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
+          "id": "330000030",
+          "name": "Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "194.10%",
+                "34.83%",
+                "25"
+              ],
+              "2": [
+                "223.22%",
+                "40.05%",
+                "25"
+              ],
+              "3": [
+                "252.33%",
+                "45.28%",
+                "25"
+              ],
+              "4": [
+                "281.45%",
+                "50.50%",
+                "25"
+              ],
+              "5": [
+                "310.56%",
+                "55.73%",
+                "25"
+              ]
+            },
+            "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
+          },
+          "slug": "impermanence-heron",
+          "sonata_groups": [
+            8
+          ]
+        }
+      ],
+      "performance_pct": null,
+      "set_id": 8,
+      "set_name": "Moonlit Clouds",
+      "set_slug": "moonlit-clouds",
+      "set_type": "standard",
+      "type": "special"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "CRIT Rate/CRIT DMG are good substats if a bit of extra personal damage is desired (though negligible).",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "HP%",
-        "Flat HP"
+        "HP%"
+      ],
+      "cost_3": [
+        "Energy Regen",
+        "Energy Regen"
+      ],
+      "cost_4": [
+        "HP% / CRIT Rate"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Shorekeeperâs signature weapon is not only amazing for her but also for any Rectifier support. Granting insane amounts of Energy Regen as its secondary stat, increasing the equipped characterâs HP all the while providing additional Concerto Energy when casting your Ultimate is seriously valuable for any support that can equip the weapon. It additionally provides a team-wide ATK buff if the equipped characterâs Resonance Skill is used and it provides healing, which makes it stand out as an amazing support weapon.",
-        "dupe_rank": "R1",
-        "percentage_performance": "1",
-        "weapon_base_info": {
-          "effect_description": "Increase HP by {0}. Restore {1} Concerto Energy when casting Resonance Liberation. This effect can be triggered 1 time(s) every 20s. When casting Resonance Skill that heals, increase nearby party members' ATK by {2} for 30s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 412,
-          "rarity": 5,
-          "secondary_stat_name": "Energy Regen",
-          "secondary_stat_val": 77,
-          "source": "Gacha"
-        },
-        "weapon_name": "Stellar Symphony"
-      },
-      {
-        "commentary_details": "A utility-focused weapon prioritizing lightning-fast Concerto rotations over raw output with the ability to transform entire units' action priorities under the right circumstances. Not always a good choice but when implemented correctly makes all the difference. Also offers an immense amount of Energy Regen further accelerating rotations and supportive capabilities.",
-        "dupe_rank": "R5",
-        "percentage_performance": "2",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, restores Concerto Energy by {0}. This effect can be triggered 1 time every 20s.",
-          "primary_stat_val": 337,
-          "rarity": 4,
-          "secondary_stat_name": "Energy Reg.",
-          "secondary_stat_val": 51.8,
-          "source": ""
-        },
-        "weapon_name": "Variation"
-      },
-      {
-        "commentary_details": "Best weapon choice if you don't have Concerto weapons available, acquired for free via Rinascita Exploration Quests, which gives a great amount of Energy Regen and an extra Healing Bonus boost upon casting Ultimate for higher sustain.",
-        "dupe_rank": "R5",
-        "percentage_performance": "3",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Liberation increases the Resonator's Healing Bonus by {0} for 15s.",
-          "primary_stat_val": 338,
-          "rarity": 4,
-          "secondary_stat_name": "Energy Regen",
-          "secondary_stat_val": 51.8,
-          "source": "Event"
-        },
-        "weapon_name": "Call of the Abyss"
-      },
-      {
-        "commentary_details": "An easily accessible supportive option with a reasonable amount of Energy Regen. It also grants the unique ability to gain a sizable chunk of raw Resonance Energy once every 20 seconds. For most character's rotations in teams, this bonus will be ready every time it's their turn to switch-in, making this weapon a great choice for any character who doesn't need damage but needs their Ultimate fast and has trouble accessing it otherwise. The flat energy gain is more powerful the less energy the character and team they are a part of can generate. This weapon is preferred over certain 4-star Rectifier options that give Energy Regen such as Rectifier#25 as the flat Energy boost from this weapon's passive is more effective at granting Resonance Energy.",
-        "dupe_rank": "R5",
-        "percentage_performance": "4",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, restores Resonance Energy by {0}. This effect can be triggered 1 time every 20s.",
-          "primary_stat_val": 300,
-          "rarity": 3,
-          "secondary_stat_name": "Energy Reg.",
-          "secondary_stat_val": 32.3,
-          "source": ""
-        },
-        "weapon_name": "Rectifier of Voyager"
-      },
-      {
-        "commentary_details": "Decent F2P craftable option that provides a lot of Energy Regen, some additional HP restore and some ATK% depending on your current HP situation. Little value beyond the Energy Regen and small ATK% boost. ",
-        "dupe_rank": "R5",
-        "percentage_performance": "5",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, if the Resonator's HP is below 60%, restores their HP by {0}. This effect can be triggered 1 time(s) every 8s; if the Resonator's HP is above 60%, increases ATK by {1}, lasting for 10s.",
-          "primary_stat_val": 337,
-          "rarity": 4,
-          "secondary_stat_name": "Energy Reg.",
-          "secondary_stat_val": 51.8,
-          "source": "Synthesis"
-        },
-        "weapon_name": "Rectifier#25"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Baizhi"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "HP%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Flat HP"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Glacio",
-      "name": "Baizhi",
-      "rarity_stars": 4,
-      "slug": "baizhi",
-      "updates": {
-        "last_major_build_patch": "3.8",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.8",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Rectifier"
+      "raw": "Energy Regen (Until Satisfied) > HP% > Flat HP "
+    }
+  },
+  "element": "Glacio",
+  "endgame_stat_notes": [
+    "Keep in mind Baizhi is a Support who deals very low personal damage, meaning investing in her damage is fully skippable. Energy Regen requirements are by far the most important stat shown."
+  ],
+  "endgame_stat_targets": [
+    {
+      "max": 35000,
+      "min": 20000,
+      "note": null,
+      "raw": "20000-35000+",
+      "stat": "HP"
     },
-    "example_teams": [],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/baizhi_full.webp",
-      "youtube_guide_embed_url": "",
-      "youtube_guide_full_url": ""
+    {
+      "max": null,
+      "min": 1100,
+      "note": null,
+      "raw": "1100+",
+      "stat": "DEF"
     },
-    "minor_fortes": [
-      {
-        "bonus_value": "+12%",
-        "stat_name": "HP%"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "Healing Bonus"
-      }
+    {
+      "max": null,
+      "min": 60,
+      "note": null,
+      "raw": "60%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": null,
+      "min": 210,
+      "note": null,
+      "raw": "210%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": 230,
+      "min": 220,
+      "note": null,
+      "raw": "220%-230%",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 30,
+      "min": 0,
+      "note": null,
+      "raw": "0-30%",
+      "stat": "Glacio DMG Bonus"
+    }
+  ],
+  "game_id": "1103",
+  "is_new": false,
+  "links": {
+    "calculations": null
+  },
+  "minor_fortes": [
+    {
+      "stat": "HP%",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "Healing Bonus",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Baizhi",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": "Baizhi is very flexible and can be be paired with most characters and fulfill the Support role in the team. Worth mentioning she's incompatible with Coordinated Attack Hybrids though. Such as Yinlin, Zhezhi, Mortefi. Because she's only able to buff one character at once (due to the way her Outro and Inherent Skill 1 buffs work).",
+    "teams": "Baizhi is very flexible and can be used in any team in the Support slot."
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/baizhi_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/baizhi_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/baizhi_icon.webp",
+    "introduction": "Baizhi is a researcher in Remnant Ecoacoustics. Baizhi's once unfulfilled wish has now manifested as her loyal companion. The Remnant Creature You'tan is her source of healing powers, and a lifelong research focus.",
+    "videos": []
+  },
+  "pros_and_cons": {
+    "cons": [
+      "15% ATK buff only applies to one character and requires to be picked up from the ground in a random spot - so impractical it's usually just better to skip out on it unless it's picked up by pure chance, with few exceptions;",
+      "Outro only applies to the active character, so off-field attackers don't benefit and Quickswap buffing is very restricted;",
+      "SUPER inconsistent. Quite literally unusable against highly mobile/airborne enemies because her hits need to connect to generate Forte, which is needed to finish her rotation. Rotations can take ages as a result;",
+      "Dodge Counters and swap-in attacks don't generate any Forte, so aggressive enemies slow down her rotation even more based on enemy type and Quickswap use is even harder;",
+      "Completely outclassed by both Verina (in all cases) and Buling (in 95% of cases), even if she's S6 and the other two are S0. Very unlikely you'll actually have a legitimate use case for her unless you really want some extra low-scoring Matrix teams."
     ],
-    "pros_and_cons": {
-      "cons": [
-        "15% ATK buff only applies to one character and requires to be picked up from the ground in a random spot - so impractical it's usually just better to skip out on it unless it's picked up by pure chance, with few exceptions;",
-        "Outro only applies to the active character, so off-field attackers don't benefit and Quickswap buffing is very restricted;",
-        "SUPER inconsistent. Quite literally unusable against highly mobile/airborne enemies because her hits need to connect to generate Forte, which is needed to finish her rotation. Rotations can take ages as a result;",
-        "Dodge Counters and swap-in attacks don't generate any Forte, so aggressive enemies slow down her rotation even more based on enemy type and Quickswap use is even harder;",
-        "Completely outclassed by both Verina (in all cases) and Buling (in 95% of cases), even if she's S6 and the other two are S0. Very unlikely you'll actually have a legitimate use case for her unless you really want some extra low-scoring Matrix teams."
-      ],
-      "pros": [
-        "Requires basically no resources to build (at least very few);",
-        "She's free!"
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+    "pros": [
+      "Requires basically no resources to build (at least very few);",
+      "She's free!"
+    ]
+  },
+  "prydwen_id": "cmoxpqebb00atoau0i89jili1",
+  "rarity": 4,
+  "ratings": {
+    "roles": [
+      {
+        "role": "support",
         "tower_of_adversity": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 6,
+          "sequence_display": null,
           "tags": [
             "Coord"
           ],
           "tier": "T3"
+        },
+        "value": {
+          "marks": null,
+          "rating": 5,
+          "role": "support",
+          "tags": [
+            "Free",
+            "Coord"
+          ],
+          "tier": "T4"
         },
         "whimpering_wastes": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
           "tags": [
             "Coord"
           ],
           "tier": "T4"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T3"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Resonance Skill Emergency Plan additionally restores 2.5 Resonance Energy for every 1 \"Concentration\" consumed.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 20000-35000+",
-      "DEF: 1100+",
-      "CRIT Rate: 60%+",
-      "CRIT DMG: 210%+",
-      "Energy Regen: 220%-230%",
-      "Glacio DMG Bonus: 0-30%"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Resonance Skill Emergency Plan increases Baizhi's Glacio DMG Bonus by 15% and her Healing by 15% if she has 4 \"Concentration\". These effects last for 12s.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "Intro Skill Overflowing Frost increases Baizhi's Max HP by 12% for 10s.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "Upon casting Resonance Liberation Momentary Union, Resonance Liberation Remnant Entities gains the following enhancements\n\nRemnant Entities can be performed 2 more time(s)\n\nHealing multiplier of Remnant Entities is increased by 20%\n\nRemnant Entities deals additional Glacio DMG equal to 1.20% of Baizhi's Max HP.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "If a team member is downed when Baizhi is alive on the team, immediately revive them and restore their HP to 100% of their Max HP. This effect can be triggered once every 10 minute(s).",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "When Euphonia is picked up, increase the Glacio DMG Bonus of all characters nearby by 12% for 20s.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Resonance Skill Emergency Plan additionally restores 2.5 Resonance Energy for every 1 \"Concentration\" consumed.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Baizhi is a 4-star Glacio Rectifier generalist Support character who was one of the very first generalist buffing healers to be released in the game. She relies on long-range combat with her Remnant Creature You'Tan, which she throws at enemies to attack with."
+        ]
       },
       {
-        "description": "Resonance Skill Emergency Plan increases Baizhi's Glacio DMG Bonus by 15% and her Healing by 15% if she has 4 \"Concentration\". These effects last for 12s.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "Baizhi's an extremely simple character in concept. Her rotation goal is to cast her Outro as quickly as possible. She has two ways of consuming Forte, and one way of generating it. She can gain up to 4 Forte points, each earned by doing one Basic Attack. When her Forte has any amount of stacks added, she can consume it via either her Skill or her Heavy Attack to generate bursts of Concerto Energy. Her Skill gives 8 Concerto per stack consumed, but is on a pretty big 16s cooldown, while her Heavy Attack gives 4 per stack, but has no cooldown.",
+          "Her rotation varies significantly based on the weapon she has equipped. The lower rank your Concerto weapon, the more field time she'll have to use up to get her rotations done. Generally, Baizhi will want to cast her Skill with full Forte stacks, to consume them all at once, since the Concerto Energy generation is that much more efficient but the cooldown gates it to one use per rotation.",
+          "Otherwise, it practically always boils down to this: Use Basic Attacks until you have 4 stacks, use Skill to consume them, use your Ultimate somewhere to get the extra Concerto boost from it, finish what's left with some extra Basics and a Heavy Attack. Baizhi has a pretty bad Intro and swap-in attack that she's forced to rely on occasionally, and her Dodge Counter also doesn't help since all of them don't give her any Forte stacks.",
+          "Baizhi has some healing upon consuming Forte stacks, her Intro and Outro, as well as her Skill and Ultimate. In fact, her Ultimate also spawns a few Coordinated Attacks at a rate of one hit every 2.5s (4 to 6 times based on her Sequences) that generate some healing on hit.",
+          "Finally, her Outro restores HP continuously to the active character every 3s, and grants them 15% DMG Amplification for 6s when the healing is triggered. One of her passives also allows her to generate a feather called Euphonia on the ground. It gives a 15% ATK buff to the character who picks it up for 20s. However, due to its random placement often requiring extra movement that can cost some rotation time on your DPS, it's generally recommended to ignore it entirely unless you pick it up by sheer luck."
+        ]
       },
       {
-        "description": "Intro Skill Overflowing Frost increases Baizhi's Max HP by 12% for 10s.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "Upon casting Resonance Liberation Momentary Union, Resonance Liberation Remnant Entities gains the following enhancementsRemnant Entities can be performed 2 more time(s)Healing multiplier of Remnant Entities is increased by 20%Remnant Entities deals additional Glacio DMG equal to 1.20% of Baizhi's Max HP.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "If a team member is downed when Baizhi is alive on the team, immediately revive them and restore their HP to 100% of their Max HP. This effect can be triggered once every 10 minute(s).",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "When Euphonia is picked up, increase the Glacio DMG Bonus of all characters nearby by 12% for 20s.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "While Baizhi can have a very short rotation with good buffs to Hypercarry teams on paper, she has a lot of issues that make this not work in practice. First of all, her Forte stack generation is completely dependent on her Basic Attacks hitting enemies for damage. Not only do they only hit grounded targets, aggressive enemies will force you into using Perfect Dodges that will slow Baizhi's rotation down significantly because her Forte generates so much of the Concerto she needs. This makes her inconsistent against both aggressive and airborne enemies, and that's basically all boss enemies aside from Matrix Mimic specifically.",
+          "Not only that, but her buffing is all single-target instead of party-wide. While nothing expires on swap, she is still incompatible with Quickswap playstyles and off-field damage dealers, because the healing on her Outro has to regularly activate in order to buff the character it affects, her Euphonia buff is inherently single-target, and her swap-in attack is really bad and slows down her rotations more than it helps.",
+          "Finally, Verina and Buling are both free generalist options for healing and party-wide buffing that work exactly like Baizhi, only better (and that's excluding limited Supports that are on another level). Their kits are coherent and have attacks that string together nicely, while providing better buffing than Baizhi. In the case of Buling, while her best rotation is slightly longer than Baizhi's, in practice it is much more consistent and it doesn't matter too much for team rotation time. Against most enemies in the game, unless they're standing next to completely still, Buling is always better. Verina is always faster and has more buffs that apply party-wide, while Buling is more Quickswap-compatible and has extra synergies with Electro Flare and Skill Damage that Baizhi does not cover. Buling also retains party-wide buffing capabilities with the same total buffing profile as Baizhi, if we exclude random Euphonia pick-up chances (which you realistically should exclude).",
+          "However, Baizhi has one big pro going for her: without a proper build beyond simply satisfying Energy Regen requirements, without any investments on her character skills and even her character level, and optionally without a Concerto weapon, Baizhi already pretty much provides the full extent of what she's capable of. She requires practically nothing to get up and running, so if you really need to use her, you just can. And that counts for something, because despite her use cases being extremely restricted and her many flaws, at least she's not an investment commitment. She can serve as a worse Verina/Buling alternative for low priority Matrix teams, or for beginner accounts, if you really need it.",
+          "In conclusion, Baizhi is generally not worth investing into, and that's okay. She only needs her Energy Regen requirements met to properly operate as a general healing/buffing Support that is frankly not useful for endgame content, but can at least serve as a worse alternative to Verina, Buling, or any limited Support in the same niche, while requiring barely any investment to operate. While this makes her useless for most accounts, her practically costless investment requirements can make her useful for specific use cases."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Baizhi is a 4-star Glacio Rectifier generalist Support character who was one of the very first generalist buffing healers to be released in the game. She relies on long-range combat with her Remnant Creature You'Tan, which she throws at enemies to attack with."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "Baizhi's an extremely simple character in concept. Her rotation goal is to cast her Outro as quickly as possible. She has two ways of consuming Forte, and one way of generating it. She can gain up to 4 Forte points, each earned by doing one Basic Attack. When her Forte has any amount of stacks added, she can consume it via either her Skill or her Heavy Attack to generate bursts of Concerto Energy. Her Skill gives 8 Concerto per stack consumed, but is on a pretty big 16s cooldown, while her Heavy Attack gives 4 per stack, but has no cooldown.",
-            "Her rotation varies significantly based on the weapon she has equipped. The lower rank your Concerto weapon, the more field time she'll have to use up to get her rotations done. Generally, Baizhi will want to cast her Skill with full Forte stacks, to consume them all at once, since the Concerto Energy generation is that much more efficient but the cooldown gates it to one use per rotation.",
-            "Otherwise, it practically always boils down to this: Use Basic Attacks until you have 4 stacks, use Skill to consume them, use your Ultimate somewhere to get the extra Concerto boost from it, finish what's left with some extra Basics and a Heavy Attack. Baizhi has a pretty bad Intro and swap-in attack that she's forced to rely on occasionally, and her Dodge Counter also doesn't help since all of them don't give her any Forte stacks.",
-            "Baizhi has some healing upon consuming Forte stacks, her Intro and Outro, as well as her Skill and Ultimate. In fact, her Ultimate also spawns a few Coordinated Attacks at a rate of one hit every 2.5s (4 to 6 times based on her Sequences) that generate some healing on hit.",
-            "Finally, her Outro restores HP continuously to the active character every 3s, and grants them 15% DMG Amplification for 6s when the healing is triggered. One of her passives also allows her to generate a feather called Euphonia on the ground. It gives a 15% ATK buff to the character who picks it up for 20s. However, due to its random placement often requiring extra movement that can cost some rotation time on your DPS, it's generally recommended to ignore it entirely unless you pick it up by sheer luck."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "While Baizhi can have a very short rotation with good buffs to Hypercarry teams on paper, she has a lot of issues that make this not work in practice. First of all, her Forte stack generation is completely dependent on her Basic Attacks hitting enemies for damage. Not only do they only hit grounded targets, aggressive enemies will force you into using Perfect Dodges that will slow Baizhi's rotation down significantly because her Forte generates so much of the Concerto she needs. This makes her inconsistent against both aggressive and airborne enemies, and that's basically all boss enemies aside from Matrix Mimic specifically.",
-            "Not only that, but her buffing is all single-target instead of party-wide. While nothing expires on swap, she is still incompatible with Quickswap playstyles and off-field damage dealers, because the healing on her Outro has to regularly activate in order to buff the character it affects, her Euphonia buff is inherently single-target, and her swap-in attack is really bad and slows down her rotations more than it helps.",
-            "Finally, Verina and Buling are both free generalist options for healing and party-wide buffing that work exactly like Baizhi, only better (and that's excluding limited Supports that are on another level). Their kits are coherent and have attacks that string together nicely, while providing better buffing than Baizhi. In the case of Buling, while her best rotation is slightly longer than Baizhi's, in practice it is much more consistent and it doesn't matter too much for team rotation time. Against most enemies in the game, unless they're standing next to completely still, Buling is always better. Verina is always faster and has more buffs that apply party-wide, while Buling is more Quickswap-compatible and has extra synergies with Electro Flare and Skill Damage that Baizhi does not cover. Buling also retains party-wide buffing capabilities with the same total buffing profile as Baizhi, if we exclude random Euphonia pick-up chances (which you realistically should exclude).",
-            "However, Baizhi has one big pro going for her: without a proper build beyond simply satisfying Energy Regen requirements, without any investments on her character skills and even her character level, and optionally without a Concerto weapon, Baizhi already pretty much provides the full extent of what she's capable of. She requires practically nothing to get up and running, so if you really need to use her, you just can. And that counts for something, because despite her use cases being extremely restricted and her many flaws, at least she's not an investment commitment. She can serve as a worse Verina/Buling alternative for low priority Matrix teams, or for beginner accounts, if you really need it.",
-            "In conclusion, Baizhi is generally not worth investing into, and that's okay. She only needs her Energy Regen requirements met to properly operate as a general healing/buffing Support that is frankly not useful for endgame content, but can at least serve as a worse alternative to Verina, Buling, or any limited Support in the same niche, while requiring barely any investment to operate. While this makes her useless for most accounts, her practically costless investment requirements can make her useful for specific use cases."
-          ]
-        }
-      ],
-      "summary": "Baizhi is a 4-star Glacio Rectifier generalist Support character who was one of the very first generalist buffing healers to be released in the game. She relies on long-range combat with her Remnant Creature You'Tan, which she throws at enemies to attack with."
-    },
+    "summary": "Baizhi is a 4-star Glacio Rectifier generalist Support character who was one of the very first generalist buffing healers to be released in the game. She relies on long-range combat with her Remnant Creature You'Tan, which she throws at enemies to attack with."
+  },
+  "rotations": {
+    "overview": "Baizhi's main rotation goal is to cast her Outro as quickly as possible, by whatever means necessary. The best way she has of doing so is by casting Basic Attacks to generate Forte stacks, that she can then consume through her Heavy Attack, or ideally her Skill, for Concerto Energy generation.",
     "rotations": [
       {
-        "rotation_name": "Echo Timing",
+        "description": "Use right before Outro to maximize team buff uptime.\n\nFor each of the rotations below:\n\nSince Baizhi's Swap-in Attack is slow and clunky, even though her Openers are always faster than her Loops, we will still use her Intro instead of her Swap-in Attack simply because it's the lesser of two evils (she can only skip on using this at the first rotation of a fight).",
+        "name": "Echo Timing",
         "steps": [
           "Opener: The first rotation you do in a fight, when Shorekeeper's Intro isn't available.Loop: Any rotation following the opener, when an Intro is available.",
           "R: Concerto Weapon Rank (R0: No Concerto weapon available)."
         ]
       },
       {
-        "rotation_name": "S0R1: Opener",
+        "description": null,
+        "name": "S0R1: Opener",
         "steps": [
           "Basic 1",
           "Basic 2 (Cancel animation endlag via Ultimate)",
@@ -292,7 +446,8 @@
         ]
       },
       {
-        "rotation_name": "S0R1: Loop",
+        "description": null,
+        "name": "S0R1: Loop",
         "steps": [
           "Intro",
           "Basic 1",
@@ -306,7 +461,8 @@
         ]
       },
       {
-        "rotation_name": "S0R4+: Opener",
+        "description": "Due to Concerto breakpoint issues, the final Basic 2 cannot be cut off at R3, only at R4 and above.",
+        "name": "S0R4+: Opener",
         "steps": [
           "Basic 1",
           "Basic 2 (Cancel animation endlag via Ultimate)",
@@ -320,7 +476,8 @@
         ]
       },
       {
-        "rotation_name": "S0R3+: Loop",
+        "description": null,
+        "name": "S0R3+: Loop",
         "steps": [
           "Intro",
           "Basic 1",
@@ -333,7 +490,8 @@
         ]
       },
       {
-        "rotation_name": "S0R0: Opener",
+        "description": null,
+        "name": "S0R0: Opener",
         "steps": [
           "Basic 1",
           "Basic 2 (Cancel animation endlag via Ultimate)",
@@ -349,7 +507,8 @@
         ]
       },
       {
-        "rotation_name": "S0R0: Loop",
+        "description": null,
+        "name": "S0R0: Loop",
         "steps": [
           "Intro",
           "Basic 1",
@@ -365,7 +524,22 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "At S6, if you're using Baizhi in a Glacio team and don't want to rely on random Euphonia pick-up chances, you can decide to walk into the Euphonia on her own rotation time, which gives 20s of 12% Glacio DMG Bonus to the team. If you pick it up right before her rotation ends, it should cost no rotation time and have full uptime on her teammates, or close to it.",
+          "If you have rotation time to spare though (your Ultimates are on cooldown after full team rotations and you have nothing better to do), definitely go for it - during your Hybrid's rotation, just dash into it after switching into your DPS character before resuming your rotation as normal.",
+          "Baizhi's Swap-in Attack and Dodge Counter are slow, clunky, and don't generate any Forte stacks. Avoid them when possible, although sometimes it's better to Perfect Dodge than to be interrupted. In those cases, saving Baizhi's Ultimate to cancel a Perfect Dodge animation when performed can be considered. Doing this can also situationally help shorten the amount of attacks needed to conclude Baizhi's rotation, as Perfect Dodges do give significant Concerto Energy boosts.",
+          "Lastly, in some specific teams, the same rotations as the Openers above can be used with an extra Swap-in Attack if you really need to use Double Intro on one of your teammates in order to make team rotations smooth. This is slower than simply going for Intro rotations, but it can be considered."
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Res. Liberation",
@@ -373,497 +547,757 @@
         "Forte Circuit",
         "Intro Skill",
         "Basic Attack"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackBaizhi instructs You'tan to perform up to 4 consecutive attacks, dealing Glacio damage.Heavy AttackBaizhi continuously consumes Stamina to command You'tan to attack enemies, dealing Glacio damage. During Heavy Attack, Baizhi can command You'tan to move.Mid-air AttackBaizhi consumes Stamina and summons You'tan in mid-air to perform a Plunging Attack, dealing Glacio damage.Dodge CounterUse Basic Attack after a successful Dodge to attack the target, dealing Glacio damage.",
-        "multipliers": [
-          {
-            "Lv1": "32.94%",
-            "Lv10": "65.48%",
-            "Lv2": "35.64%",
-            "Lv3": "38.34%",
-            "Lv4": "42.12%",
-            "Lv5": "44.82%",
-            "Lv6": "47.93%",
-            "Lv7": "52.25%",
-            "Lv8": "56.57%",
-            "Lv9": "60.89%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "39.52%",
-            "Lv10": "78.57%",
-            "Lv2": "42.76%",
-            "Lv3": "46.01%",
-            "Lv4": "50.54%",
-            "Lv5": "53.78%",
-            "Lv6": "57.51%",
-            "Lv7": "62.69%",
-            "Lv8": "67.88%",
-            "Lv9": "73.06%",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "6.59%*7",
-            "Lv10": "13.10%*7",
-            "Lv2": "7.13%*7",
-            "Lv3": "7.67%*7",
-            "Lv4": "8.43%*7",
-            "Lv5": "8.97%*7",
-            "Lv6": "9.59%*7",
-            "Lv7": "10.45%*7",
-            "Lv8": "11.32%*7",
-            "Lv9": "12.18%*7",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "39.52%",
-            "Lv10": "78.57%",
-            "Lv2": "42.76%",
-            "Lv3": "46.01%",
-            "Lv4": "50.54%",
-            "Lv5": "53.78%",
-            "Lv6": "57.51%",
-            "Lv7": "62.69%",
-            "Lv8": "67.88%",
-            "Lv9": "73.06%",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "24.58%",
-            "Lv10": "48.86%",
-            "Lv2": "26.60%",
-            "Lv3": "28.61%",
-            "Lv4": "31.43%",
-            "Lv5": "33.45%",
-            "Lv6": "35.77%",
-            "Lv7": "38.99%",
-            "Lv8": "42.21%",
-            "Lv9": "45.44%",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "40%",
-            "Lv10": "78.89%",
-            "Lv2": "42.94%",
-            "Lv3": "46.19%",
-            "Lv4": "50.75%",
-            "Lv5": "54.00%",
-            "Lv6": "57.74%",
-            "Lv7": "62.95%",
-            "Lv8": "68.16%",
-            "Lv9": "73.36%",
-            "Name": "Mid-Air Attack Damage"
-          },
-          {
-            "Lv1": "89.86%",
-            "Lv10": "178.65%",
-            "Lv2": "97.23%",
-            "Lv3": "104.60%",
-            "Lv4": "114.91%",
-            "Lv5": "122.28%",
-            "Lv6": "130.75%",
-            "Lv7": "142.54%",
-            "Lv8": "154.33%",
-            "Lv9": "166.12%",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "12.5",
-            "Lv10": "12.5",
-            "Lv2": "12.5",
-            "Lv3": "12.5",
-            "Lv4": "12.5",
-            "Lv5": "12.5",
-            "Lv6": "12.5",
-            "Lv7": "12.5",
-            "Lv8": "12.5",
-            "Lv9": "12.5",
-            "Name": "Heavy Attack Stamina Consumption (per second)"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-Air Attack Stamina Cost"
-          }
-        ],
-        "name": "Destined Promise",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Baizhi calls You'tan to attack the target, dealing Glacio damage while restoring HP for the entire team.",
-        "multipliers": [
-          {
-            "Lv1": "8.02%",
-            "Lv10": "15.94%",
-            "Lv2": "8.68%",
-            "Lv3": "9.34%",
-            "Lv4": "10.26%",
-            "Lv5": "10.91%",
-            "Lv6": "11.67%",
-            "Lv7": "12.72%",
-            "Lv8": "13.77%",
-            "Lv9": "14.82",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "575+2.90%",
-            "Lv10": "1144+5.76%",
-            "Lv2": "623+3.14%",
-            "Lv3": "670+3.37%",
-            "Lv4": "736+3.71%",
-            "Lv5": "783+3.94%",
-            "Lv6": "837+4.22%",
-            "Lv7": "913+4.60%",
-            "Lv8": "988+4.98%",
-            "Lv9": "1064+5.36%",
-            "Name": "Healing"
-          },
-          {
-            "Lv1": "16",
-            "Lv10": "16",
-            "Lv2": "16",
-            "Lv3": "16",
-            "Lv4": "16",
-            "Lv5": "16",
-            "Lv6": "16",
-            "Lv7": "16",
-            "Lv8": "16",
-            "Lv9": "16",
-            "Name": "Cooldown Time"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Emergency Plan",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Baizhi summons You'tan to restore HP for the entire team, generating 4 stacks of Remnant Entities.Remnant EntitiesRemnant Entities follow the active team members and automatically consume 1 stacks of Remnant Entities to attack the targets every 2.5s, dealing Glacio damage on hit while restoring HP to all team members nearby.",
-        "multipliers": [
-          {
-            "Lv1": "2.05%",
-            "Lv10": "4.07%",
-            "Lv2": "2.22%",
-            "Lv3": "2.39%",
-            "Lv4": "2.62%",
-            "Lv5": "2.79%",
-            "Lv6": "2.98%",
-            "Lv7": "3.25%",
-            "Lv8": "3.52%",
-            "Lv9": "3.79%",
-            "Name": "Remnant Entities Damage"
-          },
-          {
-            "Lv1": "349+1.42%",
-            "Lv10": "694+2.82%",
-            "Lv2": "378+1.53%",
-            "Lv3": "406+1.65%",
-            "Lv4": "446+1.81%",
-            "Lv5": "475+1.93%",
-            "Lv6": "508+2.06%",
-            "Lv7": "554+2.25%",
-            "Lv8": "599+2.43%",
-            "Lv9": "645+2.62%",
-            "Name": "Remnant Entities Healing"
-          },
-          {
-            "Lv1": "310+1.26%",
-            "Lv10": "617+2.51%",
-            "Lv2": "336+1.36%",
-            "Lv3": "361+1.47%",
-            "Lv4": "397+1.61%",
-            "Lv5": "422+1.71%",
-            "Lv6": "452+1.83%",
-            "Lv7": "492+2.00%",
-            "Lv8": "533+2.16%",
-            "Lv9": "574+2.33%",
-            "Name": "Momentary Union Healing"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "175",
-            "Lv10": "175",
-            "Lv2": "175",
-            "Lv3": "175",
-            "Lv4": "175",
-            "Lv5": "175",
-            "Lv6": "175",
-            "Lv7": "175",
-            "Lv8": "175",
-            "Lv9": "175",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Momentary Union",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "You'tanA Remnant Creature that answers to Baizhi's mind and desires while sharing all her attributes. You'tan goes back to Baizhi when Baizhi dodges.ConcentrationBaizhi consumes all \"Concentrations\" when casting Heavy Attack or Resonance Skill Emergency Plan to continuously restore HP for Characters nearby. Each 1 \"Concentration\" consumed restores HP for 1 time every 2s.When Baizhi consumes \"Concentration\" to cast Heavy Attack, Baizhi additionally restores Concerto Energy and Resonance Energy; When Baizhi consumes \"Concentration\" to cast Resonance Skill Emergency Plan, Baizhi additionally restores Concerto Energy.ConcentrationBaizhi can hold up to 4 \"Concentrations\". Baizhi obtains 1 \"Concentration\" for every Basic Attack on hit.",
-        "multipliers": [
-          {
-            "Lv1": "32+0.16%",
-            "Lv10": "63+0.31%",
-            "Lv2": "34+0.17%",
-            "Lv3": "37+0.18%",
-            "Lv4": "40+0.20%",
-            "Lv5": "43+0.21%",
-            "Lv6": "46+0.23%",
-            "Lv7": "50+0.25%",
-            "Lv8": "54+0.27%",
-            "Lv9": "58+0.29%",
-            "Name": "Concentration Healing"
-          },
-          {
-            "Lv1": "4",
-            "Lv10": "4",
-            "Lv2": "4",
-            "Lv3": "4",
-            "Lv4": "4",
-            "Lv5": "4",
-            "Lv6": "4",
-            "Lv7": "4",
-            "Lv8": "4",
-            "Lv9": "4",
-            "Name": "Heavy Attack \"Concentration\" Con. Energy Regen"
-          },
-          {
-            "Lv1": "8",
-            "Lv10": "8",
-            "Lv2": "8",
-            "Lv3": "8",
-            "Lv4": "8",
-            "Lv5": "8",
-            "Lv6": "8",
-            "Lv7": "8",
-            "Lv8": "8",
-            "Lv9": "8",
-            "Name": "Resonance Skill \"Concentration\" Con. Energy Regen"
-          },
-          {
-            "Lv1": "2.5",
-            "Lv10": "2.5",
-            "Lv2": "2.5",
-            "Lv3": "2.5",
-            "Lv4": "2.5",
-            "Lv5": "2.5",
-            "Lv6": "2.5",
-            "Lv7": "2.5",
-            "Lv8": "2.5",
-            "Lv9": "2.5",
-            "Name": "Heavy Attack \"Concentration\" Con. Energy Regen"
-          }
-        ],
-        "name": "Cycle of Life",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "When Baizhi casts Resonance Skill Emergency Plan, You'tan generates a field of Euphonia that lasts for 15s.EuphoniaATK of the Resonators who picks up Euphonia is increased by 15% for 20s.",
-        "multipliers": [],
-        "name": "Harmonic Range",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "For every Heavy Attack on hit, Baizhi restores HP to the nearby team member with the least HP equal to 0.25% of Baizhi's max HP.",
-        "multipliers": [],
-        "name": "Stimulus Feedback",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Baizhi calls You'tan to perform 1 plunging attack, dealing Glacio damage while restoring HP to all team members nearby.",
-        "multipliers": [
-          {
-            "Lv1": "40.00%",
-            "Lv10": "79.53%",
-            "Lv2": "43.28%",
-            "Lv3": "46.56%",
-            "Lv4": "51.16%",
-            "Lv5": "54.44%",
-            "Lv6": "58.21%",
-            "Lv7": "63.46%",
-            "Lv8": "68.70%",
-            "Lv9": "73.95%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "75+0.38%",
-            "Lv10": "150+0.75%",
-            "Lv2": "82+0.41%",
-            "Lv3": "88+0.44%",
-            "Lv4": "96+0.48%",
-            "Lv5": "103+0.51%",
-            "Lv6": "110+0.55%",
-            "Lv7": "119+0.60%",
-            "Lv8": "129+0.65%",
-            "Lv9": "139+0.70%",
-            "Name": "Overflowing Frost Healing"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Overflowing Frost",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Baizhi restores HP equal to 1.54% of her max HP to The next character (or other characters on a nearby team that activates an Outro Skill) every 3s for 30s. Resonators gaining this healing also gain 15% all-Type DMG Deepen for 6s.",
-        "multipliers": [],
-        "name": "Rejuvinating Flow",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nBaizhi instructs You'tan to perform up to 4 consecutive attacks, dealing Glacio damage.\n\nHeavy Attack\n\nBaizhi continuously consumes Stamina to command You'tan to attack enemies, dealing Glacio damage. During Heavy Attack, Baizhi can command You'tan to move.\n\nMid-air Attack\n\nBaizhi consumes Stamina and summons You'tan in mid-air to perform a Plunging Attack, dealing Glacio damage.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Glacio damage.",
+      "multipliers": [
         {
-          "material_name": "Lanternberry",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "32.94%",
+            "10": "65.48%",
+            "2": "35.64%",
+            "3": "38.34%",
+            "4": "42.12%",
+            "5": "44.82%",
+            "6": "47.93%",
+            "7": "52.25%",
+            "8": "56.57%",
+            "9": "60.89%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Sound-Keeping Tacet Core",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "39.52%",
+            "10": "78.57%",
+            "2": "42.76%",
+            "3": "46.01%",
+            "4": "50.54%",
+            "5": "53.78%",
+            "6": "57.51%",
+            "7": "62.69%",
+            "8": "67.88%",
+            "9": "73.06%"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "6.59%*7",
+            "10": "13.10%*7",
+            "2": "7.13%*7",
+            "3": "7.67%*7",
+            "4": "8.43%*7",
+            "5": "8.97%*7",
+            "6": "9.59%*7",
+            "7": "10.45%*7",
+            "8": "11.32%*7",
+            "9": "12.18%*7"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "39.52%",
+            "10": "78.57%",
+            "2": "42.76%",
+            "3": "46.01%",
+            "4": "50.54%",
+            "5": "53.78%",
+            "6": "57.51%",
+            "7": "62.69%",
+            "8": "67.88%",
+            "9": "73.06%"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "24.58%",
+            "10": "48.86%",
+            "2": "26.60%",
+            "3": "28.61%",
+            "4": "31.43%",
+            "5": "33.45%",
+            "6": "35.77%",
+            "7": "38.99%",
+            "8": "42.21%",
+            "9": "45.44%"
+          },
+          "name": "Heavy Attack Damage"
         },
         {
-          "material_name": "FF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "40%",
+            "10": "78.89%",
+            "2": "42.94%",
+            "3": "46.19%",
+            "4": "50.75%",
+            "5": "54.00%",
+            "6": "57.74%",
+            "7": "62.95%",
+            "8": "68.16%",
+            "9": "73.36%"
+          },
+          "name": "Mid-Air Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "89.86%",
+            "10": "178.65%",
+            "2": "97.23%",
+            "3": "104.60%",
+            "4": "114.91%",
+            "5": "122.28%",
+            "6": "130.75%",
+            "7": "142.54%",
+            "8": "154.33%",
+            "9": "166.12%"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "12.5",
+            "10": "12.5",
+            "2": "12.5",
+            "3": "12.5",
+            "4": "12.5",
+            "5": "12.5",
+            "6": "12.5",
+            "7": "12.5",
+            "8": "12.5",
+            "9": "12.5"
+          },
+          "name": "Heavy Attack Stamina Consumption (per second)"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-Air Attack Stamina Cost"
         }
       ],
-      "skill_upgrades": [
-        {
-          "material_name": "Monument Bell",
-          "quantity": 26,
-          "rarity": "weekly_boss"
-        },
-        {
-          "material_name": "LF Howler Core",
-          "quantity": 25,
-          "rarity": "common"
-        },
-        {
-          "material_name": "MF Howler Core",
-          "quantity": 28,
-          "rarity": "common"
-        },
-        {
-          "material_name": "HF Howler Core",
-          "quantity": 40,
-          "rarity": "common"
-        },
-        {
-          "material_name": "FF Howler Core",
-          "quantity": 57,
-          "rarity": "common"
-        },
-        {
-          "material_name": "Lento Helix",
-          "quantity": 25,
-          "rarity": "skill_material"
-        },
-        {
-          "material_name": "Adagio Helix",
-          "quantity": 28,
-          "rarity": "skill_material"
-        },
-        {
-          "material_name": "Andante Helix",
-          "quantity": 55,
-          "rarity": "skill_material"
-        },
-        {
-          "material_name": "Presto Helix",
-          "quantity": 67,
-          "rarity": "skill_material"
-        }
-      ]
+      "name": "Destined Promise",
+      "type": "Basic Attack"
     },
-    "voice_actors": {
-      "cn": "Chen TingTing",
-      "eng": "Samantha Dakin",
-      "jpn": "Asami Seto",
-      "kr": "Sung Ye-won"
+    {
+      "category": "Active",
+      "description": "Baizhi calls You'tan to attack the target, dealing Glacio damage while restoring HP for the entire team.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "8.02%",
+            "10": "15.94%",
+            "2": "8.68%",
+            "3": "9.34%",
+            "4": "10.26%",
+            "5": "10.91%",
+            "6": "11.67%",
+            "7": "12.72%",
+            "8": "13.77%",
+            "9": "14.82"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "575+2.90%",
+            "10": "1144+5.76%",
+            "2": "623+3.14%",
+            "3": "670+3.37%",
+            "4": "736+3.71%",
+            "5": "783+3.94%",
+            "6": "837+4.22%",
+            "7": "913+4.60%",
+            "8": "988+4.98%",
+            "9": "1064+5.36%"
+          },
+          "name": "Healing"
+        },
+        {
+          "levels": {
+            "1": "16",
+            "10": "16",
+            "2": "16",
+            "3": "16",
+            "4": "16",
+            "5": "16",
+            "6": "16",
+            "7": "16",
+            "8": "16",
+            "9": "16"
+          },
+          "name": "Cooldown Time"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Emergency Plan",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Baizhi summons You'tan to restore HP for the entire team, generating 4 stacks of Remnant Entities.\n\nRemnant Entities\n\nRemnant Entities follow the active team members and automatically consume 1 stacks of Remnant Entities to attack the targets every 2.5s, dealing Glacio damage on hit while restoring HP to all team members nearby.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "2.05%",
+            "10": "4.07%",
+            "2": "2.22%",
+            "3": "2.39%",
+            "4": "2.62%",
+            "5": "2.79%",
+            "6": "2.98%",
+            "7": "3.25%",
+            "8": "3.52%",
+            "9": "3.79%"
+          },
+          "name": "Remnant Entities Damage"
+        },
+        {
+          "levels": {
+            "1": "349+1.42%",
+            "10": "694+2.82%",
+            "2": "378+1.53%",
+            "3": "406+1.65%",
+            "4": "446+1.81%",
+            "5": "475+1.93%",
+            "6": "508+2.06%",
+            "7": "554+2.25%",
+            "8": "599+2.43%",
+            "9": "645+2.62%"
+          },
+          "name": "Remnant Entities Healing"
+        },
+        {
+          "levels": {
+            "1": "310+1.26%",
+            "10": "617+2.51%",
+            "2": "336+1.36%",
+            "3": "361+1.47%",
+            "4": "397+1.61%",
+            "5": "422+1.71%",
+            "6": "452+1.83%",
+            "7": "492+2.00%",
+            "8": "533+2.16%",
+            "9": "574+2.33%"
+          },
+          "name": "Momentary Union Healing"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Cooldown"
+        },
+        {
+          "levels": {
+            "1": "175",
+            "10": "175",
+            "2": "175",
+            "3": "175",
+            "4": "175",
+            "5": "175",
+            "6": "175",
+            "7": "175",
+            "8": "175",
+            "9": "175"
+          },
+          "name": "Res. Energy Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Momentary Union",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "You'tan\n\nA Remnant Creature that answers to Baizhi's mind and desires while sharing all her attributes. You'tan goes back to Baizhi when Baizhi dodges.\n\nConcentration\n\nBaizhi consumes all \"Concentrations\" when casting Heavy Attack or Resonance Skill Emergency Plan to continuously restore HP for Characters nearby. Each 1 \"Concentration\" consumed restores HP for 1 time every 2s.\n\nWhen Baizhi consumes \"Concentration\" to cast Heavy Attack, Baizhi additionally restores Concerto Energy and Resonance Energy; When Baizhi consumes \"Concentration\" to cast Resonance Skill Emergency Plan, Baizhi additionally restores Concerto Energy.\n\nConcentration\n\nBaizhi can hold up to 4 \"Concentrations\". Baizhi obtains 1 \"Concentration\" for every Basic Attack on hit.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "32+0.16%",
+            "10": "63+0.31%",
+            "2": "34+0.17%",
+            "3": "37+0.18%",
+            "4": "40+0.20%",
+            "5": "43+0.21%",
+            "6": "46+0.23%",
+            "7": "50+0.25%",
+            "8": "54+0.27%",
+            "9": "58+0.29%"
+          },
+          "name": "Concentration Healing"
+        },
+        {
+          "levels": {
+            "1": "4",
+            "10": "4",
+            "2": "4",
+            "3": "4",
+            "4": "4",
+            "5": "4",
+            "6": "4",
+            "7": "4",
+            "8": "4",
+            "9": "4"
+          },
+          "name": "Heavy Attack \"Concentration\" Con. Energy Regen"
+        },
+        {
+          "levels": {
+            "1": "8",
+            "10": "8",
+            "2": "8",
+            "3": "8",
+            "4": "8",
+            "5": "8",
+            "6": "8",
+            "7": "8",
+            "8": "8",
+            "9": "8"
+          },
+          "name": "Resonance Skill \"Concentration\" Con. Energy Regen"
+        },
+        {
+          "levels": {
+            "1": "2.5",
+            "10": "2.5",
+            "2": "2.5",
+            "3": "2.5",
+            "4": "2.5",
+            "5": "2.5",
+            "6": "2.5",
+            "7": "2.5",
+            "8": "2.5",
+            "9": "2.5"
+          },
+          "name": "Heavy Attack \"Concentration\" Con. Energy Regen"
+        }
+      ],
+      "name": "Cycle of Life",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "When Baizhi casts Resonance Skill Emergency Plan, You'tan generates a field of Euphonia that lasts for 15s.\n\nEuphonia\n\nATK of the Resonators who picks up Euphonia is increased by 15% for 20s.",
+      "multipliers": [],
+      "name": "Harmonic Range",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "For every Heavy Attack on hit, Baizhi restores HP to the nearby team member with the least HP equal to 0.25% of Baizhi's max HP.",
+      "multipliers": [],
+      "name": "Stimulus Feedback",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Baizhi calls You'tan to perform 1 plunging attack, dealing Glacio damage while restoring HP to all team members nearby.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "40.00%",
+            "10": "79.53%",
+            "2": "43.28%",
+            "3": "46.56%",
+            "4": "51.16%",
+            "5": "54.44%",
+            "6": "58.21%",
+            "7": "63.46%",
+            "8": "68.70%",
+            "9": "73.95%"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "75+0.38%",
+            "10": "150+0.75%",
+            "2": "82+0.41%",
+            "3": "88+0.44%",
+            "4": "96+0.48%",
+            "5": "103+0.51%",
+            "6": "110+0.55%",
+            "7": "119+0.60%",
+            "8": "129+0.65%",
+            "9": "139+0.70%"
+          },
+          "name": "Overflowing Frost Healing"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Overflowing Frost",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Baizhi restores HP equal to 1.54% of her max HP to The next character (or other characters on a nearby team that activates an Outro Skill) every 3s for 30s. Resonators gaining this healing also gain 15% all-Type DMG Deepen for 6s.",
+      "multipliers": [],
+      "name": "Rejuvinating Flow",
+      "type": "Outro Skill"
     }
+  ],
+  "slug": "baizhi",
+  "source": {
+    "last_major_build_patch": "3.8",
+    "last_review_patch": "3.8",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/baizhi"
   },
-  "status": "success"
+  "synergies": [],
+  "teams": [],
+  "unit_id": "10",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Lanternberry",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Sound-Keeping Tacet Core",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Monument Bell",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Lento Helix",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Adagio Helix",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Andante Helix",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Presto Helix",
+        "quantity": 67
+      }
+    ]
+  },
+  "voice_actors": {
+    "cn": "Chen TingTing",
+    "en": "Samantha Dakin",
+    "jp": "Asami Seto",
+    "kr": "Sung Ye-won"
+  },
+  "weapon_type": "Rectifier",
+  "weapons": [
+    {
+      "commentary": "Shorekeeper's signature weapon is not only amazing for her but also for any Rectifier support. Granting insane amounts of Energy Regen as its secondary stat, increasing the equipped character's HP all the while providing additional Concerto Energy when casting your Ultimate is seriously valuable for any support that can equip the weapon. It additionally provides a team-wide ATK buff if the equipped character's Resonance Skill is used and it provides healing, which makes it stand out as an amazing support weapon.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ],
+          [
+            "14%",
+            "17.5%",
+            "21%",
+            "24.5%",
+            "28%"
+          ]
+        ],
+        "rendered": "Increase HP by 12%. Restore 8 Concerto Energy when casting Resonance Liberation. This effect can be triggered 1 time(s) every 20s. When casting Resonance Skill that heals, increase nearby party members' ATK by 14% for 30s. Effects of the same name cannot be stacked.",
+        "template": "Increase HP by {0}. Restore {1} Concerto Energy when casting Resonance Liberation. This effect can be triggered 1 time(s) every 20s. When casting Resonance Skill that heals, increase nearby party members' ATK by {2} for 30s. Effects of the same name cannot be stacked."
+      },
+      "id": "21050036",
+      "name": "Stellar Symphony",
+      "performance": [
+        {
+          "pct": 1.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "stellar-symphony",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "Energy Regen",
+        "secondary_stat_value": 77
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "A utility-focused weapon prioritizing lightning-fast Concerto rotations over raw output with the ability to transform entire units' action priorities under the right circumstances. Not always a good choice but when implemented correctly makes all the difference. Also offers an immense amount of Energy Regen further accelerating rotations and supportive capabilities.",
+      "effect": {
+        "refinement_values": [
+          [
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, restores Concerto Energy by 16. This effect can be triggered 1 time every 20s.",
+        "template": "When Resonance Skill is released, restores Concerto Energy by {0}. This effect can be triggered 1 time every 20s."
+      },
+      "id": "21050024",
+      "name": "Variation",
+      "performance": [
+        {
+          "pct": 2.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "variation",
+      "source": null,
+      "stats": {
+        "base_atk": 337,
+        "secondary_stat": "Energy Reg.",
+        "secondary_stat_value": 51.8
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Best weapon choice if you don't have Concerto weapons available, acquired for free via Rinascita Exploration Quests, which gives a great amount of Energy Regen and an extra Healing Bonus boost upon casting Ultimate for higher sustain.",
+      "effect": {
+        "refinement_values": [
+          [
+            "16%",
+            "20%",
+            "24%",
+            "28%",
+            "32%"
+          ]
+        ],
+        "rendered": "Casting Resonance Liberation increases the Resonator's Healing Bonus by 32% for 15s.",
+        "template": "Casting Resonance Liberation increases the Resonator's Healing Bonus by {0} for 15s."
+      },
+      "id": "21050017",
+      "name": "Call of the Abyss",
+      "performance": [
+        {
+          "pct": 3.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "call-of-the-abyss",
+      "source": "Event",
+      "stats": {
+        "base_atk": 338,
+        "secondary_stat": "Energy Regen",
+        "secondary_stat_value": 51.8
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "An easily accessible supportive option with a reasonable amount of Energy Regen. It also grants the unique ability to gain a sizable chunk of raw Resonance Energy once every 20 seconds. For most character's rotations in teams, this bonus will be ready every time it's their turn to switch-in, making this weapon a great choice for any character who doesn't need damage but needs their Ultimate fast and has trouble accessing it otherwise. The flat energy gain is more powerful the less energy the character and team they are a part of can generate. This weapon is preferred over certain 4-star Rectifier options that give Energy Regen such as Rectifier#25 as the flat Energy boost from this weapon's passive is more effective at granting Resonance Energy.",
+      "effect": {
+        "refinement_values": [
+          [
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, restores Resonance Energy by 12. This effect can be triggered 1 time every 20s.",
+        "template": "When Resonance Skill is released, restores Resonance Energy by {0}. This effect can be triggered 1 time every 20s."
+      },
+      "id": "21050043",
+      "name": "Rectifier of Voyager",
+      "performance": [
+        {
+          "pct": 4.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 3,
+      "refinement_rank": 5,
+      "slug": "rectifier-of-voyager",
+      "source": null,
+      "stats": {
+        "base_atk": 300,
+        "secondary_stat": "Energy Reg.",
+        "secondary_stat_value": 32.3
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Decent F2P craftable option that provides a lot of Energy Regen, some additional HP restore and some ATK% depending on your current HP situation. Little value beyond the Energy Regen and small ATK% boost.",
+      "effect": {
+        "refinement_values": [
+          [
+            "5%",
+            "6.25%",
+            "7.5%",
+            "8.75%",
+            "10%"
+          ],
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, if the Resonator's HP is below 60%, restores their HP by 10%. This effect can be triggered 1 time(s) every 8s; if the Resonator's HP is above 60%, increases ATK by 24%, lasting for 10s.",
+        "template": "When Resonance Skill is released, if the Resonator's HP is below 60%, restores their HP by {0}. This effect can be triggered 1 time(s) every 8s; if the Resonator's HP is above 60%, increases ATK by {1}, lasting for 10s."
+      },
+      "id": "21050034",
+      "name": "Rectifier#25",
+      "performance": [
+        {
+          "pct": 5.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "rectifier-25",
+      "source": "Synthesis",
+      "stats": {
+        "base_atk": 337,
+        "secondary_stat": "Energy Reg.",
+        "secondary_stat_value": 51.8
+      },
+      "type": "Rectifier"
+    }
+  ]
 }

@@ -1,419 +1,523 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 34,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 102,
-      "elemental_dmg_bonus": "1.12%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 841,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Fusion DMG% boost and an additional 30% Fusion DMG% after using a Resonance Skill for a grand total of 40% additional Fusion damage. On Encore, if using her standard rotation, make sure to cast a Resonance Skill right before casting Ultimate (you can cancel it instantly to save time while still activating the effect!)",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Offers an unconditional 12% Fusion DMG and 12% Resonance Skill DMG boost when placed in the Main Echo slot, making it a solid choice for Fusion focused resonators who emphasize Resonance Skill damage. While Resonance Skill damage isn't Encore's main damage type, it does provide a solid enough boost to warrant usage due to how easy it is to activate this Echo skill comparatively to the non-nightmare variant.",
-            "echo_name": "Nightmare: Inferno Rider"
+    "level_90": {
+      "atk": 425,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1247,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10513,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 476,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1247,
+      "elemental_dmg_bonus_pct": 12,
+      "healing_bonus_pct": 0,
+      "hp": 10513,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Resonance Skill, Fusion DMG increases by 30% for 15s.",
+        "three_piece": null,
+        "two_piece": "Fusion DMG% increases by 10%."
+      },
+      "commentary": "Offers a 10% unconditional Fusion DMG% boost and an additional 30% Fusion DMG% after using a Resonance Skill for a grand total of 40% additional Fusion damage. On Encore, if using her standard rotation, make sure to cast a Resonance Skill right before casting Ultimate (you can cancel it instantly to save time while still activating the effect!)",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_2.webp",
+      "main_echoes": [
+        {
+          "commentary": "Offers an unconditional 12% Fusion DMG and 12% Resonance Skill DMG boost when placed in the Main Echo slot, making it a solid choice for Fusion focused resonators who emphasize Resonance Skill damage. While Resonance Skill damage isn't Encore's main damage type, it does provide a solid enough boost to warrant usage due to how easy it is to activate this Echo skill comparatively to the non-nightmare variant.",
+          "id": "330000190",
+          "name": "Nightmare: Inferno Rider",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0",
+                "0"
+              ],
+              "2": [
+                "270%",
+                "189%"
+              ],
+              "3": [
+                "315%",
+                "220.50%"
+              ],
+              "4": [
+                "360%",
+                "252%"
+              ],
+              "5": [
+                "405%",
+                "283.50%"
+              ]
+            },
+            "template": "Transform into Nightmare: Inferno Rider and jump to attack enemies in front, dealing {0} Fusion DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Fusion DMG Bonus and 12.00% Resonance Skill DMG Bonus.\n\nHold Echol Skill to transform into Nightmare: Inferno Rider and enter Riding Mode. When exiting Riding Mode, deal {1} Fusion DMG to enemies in front.\n\nCD: 25s."
           },
-          {
-            "echo_commentary": "Gives a 12% Basic Attack DMG bonus and 12% Fusion DMG bonus after being transformed into and its last of 3 hits was dealt, for a duration of 15 seconds. This makes this Echo preferable for characters who prefer Basic DMG over Skill DMG, but this option is more difficult to incorporate in rotations than the Nightmare variant, often requiring Swap Cancelling to be smooth. Still Encore's best choice overall if you can manage it properly.",
-            "echo_name": "Inferno Rider"
-          }
-        ],
-        "percentage_performance": "100.00%",
-        "set_name": "Molten Rift"
+          "slug": "nightmare-inferno-rider",
+          "sonata_groups": [
+            2
+          ]
+        },
+        {
+          "commentary": "Gives a 12% Basic Attack DMG bonus and 12% Fusion DMG bonus after being transformed into and its last of 3 hits was dealt, for a duration of 15 seconds. This makes this Echo preferable for characters who prefer Basic DMG over Skill DMG, but this option is more difficult to incorporate in rotations than the Nightmare variant, often requiring Swap Cancelling to be smooth. Still Encore's best choice overall if you can manage it properly.",
+          "id": "330000020",
+          "name": "Inferno Rider",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "151.50%",
+                "176.75%",
+                "176.75%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "2": [
+                "174.23%",
+                "203.26%",
+                "203.26%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "3": [
+                "196.95%",
+                "229.78%",
+                "229.78%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "4": [
+                "219.68%",
+                "256.29%",
+                "256.29%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "5": [
+                "242.40%",
+                "282.80%",
+                "282.80%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ]
+            },
+            "template": "Transform into Inferno Rider to launch up to 3 consecutive slashes in a row, each slash dealing {0}, {1}, and {2} Fusion DMG respectively. After the final hit, increase the current character's Fusion DMG by 12.00% and Basic Attack DMG by 12.00% for 15s. Long press the Echo Skill to transform into Inferno Rider and enter the Riding Mode. When exiting the Riding Mode, deal {2} Fusion DMG to enemies in front.\n\nCD: 20s"
+          },
+          "slug": "inferno-rider",
+          "sonata_groups": [
+            2
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 2,
+      "set_name": "Molten Rift",
+      "set_slug": "molten-rift",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Casting Resonance Liberation grants all Resonators in the team 15% Fusion DMG Bonus and the caster 20% Resonance Liberation DMG Bonus, lasting for 35s.",
+        "three_piece": null,
+        "two_piece": "Fusion DMG + 10%."
       },
-      {
-        "commentary": "Increases Fusion DMG Bonus by 10% unconditionally and gives all party members 15% Fusion DMG Bonus when casting Ultimate on top of giving the equipper 20% Liberation DMG Bonus, all of these effects lasting 35s (which means they can be permanently applicable if maintained). Note that this effect does not stack if running the set multiple times in the same team. Not optimal on Encore in her best teams, but definitely worth using in a Dual DPS team with Changli or Brant to also increase their damage. Note that this set forces Encore into using her Ultimate-enhanced Forte Heavy Attack due to boosting Liberation damage significantly.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Increases Liberation and Fusion damage by 12% when equipped in the Main Slot, a simple Summon Echo that deals damage and doesn't cost any time or have any condition on the cast. The best and only option that the Flaming Clawprint Echo set has.",
-            "echo_name": "Lioness of Glory"
-          }
-        ],
-        "percentage_performance": "96.60%",
-        "set_name": "Flaming Clawprint"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Fusion DMG",
-          "Fusion DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
-      },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Increases Fusion DMG Bonus by 10% unconditionally and gives all party members 15% Fusion DMG Bonus when casting Ultimate on top of giving the equipper 20% Liberation DMG Bonus, all of these effects lasting 35s (which means they can be permanently applicable if maintained). Note that this effect does not stack if running the set multiple times in the same team. Not optimal on Encore in her best teams, but definitely worth using in a Dual DPS team with Changli or Brant to also increase their damage. Note that this set forces Encore into using her Ultimate-enhanced Forte Heavy Attack due to boosting Liberation damage significantly.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_16.webp",
+      "main_echoes": [
+        {
+          "commentary": "Increases Liberation and Fusion damage by 12% when equipped in the Main Slot, a simple Summon Echo that deals damage and doesn't cost any time or have any condition on the cast. The best and only option that the Flaming Clawprint Echo set has.",
+          "id": "6000114",
+          "name": "Lioness of Glory",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "54.72%",
+                "127.68%"
+              ],
+              "3": [
+                "63.84%",
+                "148.96%"
+              ],
+              "4": [
+                "72.96%",
+                "170.24%"
+              ],
+              "5": [
+                "82.08%",
+                "191.52%"
+              ]
+            },
+            "template": "Summon the Halberd of Glory to crush an area, dealing {0} Fusion DMG to nearby targets, and then blast off after a short delay, dealing {1} Fusion DMG. The Resonator with this Echo equipped in the main slot gains 12.00% Fusion DMG Bonus and 12.00% Resonance Liberation DMG Bonus.\n\nCD: 20s."
+          },
+          "slug": "lioness-of-glory",
+          "sonata_groups": [
+            16
+          ]
+        }
+      ],
+      "performance_pct": 96.6,
+      "set_id": 16,
+      "set_name": "Flaming Clawprint",
+      "set_slug": "flaming-clawprint",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK",
-        "Basic DMG%",
-        "Skill DMG%"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Fusion DMG",
+        "Fusion DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Calculations assume the passive is fully active at the start of the rotation. Yinlin's signature Rectifier is famous for its wide-spread use among all Rectifier damage dealers, Encore included. Thanks to its super high amount of CRIT Rate and generic damage boost on top of an easily activated ATK% boost, it stands above all other Rectifiers as the overall best weapon in the game.",
-        "dupe_rank": "R1",
-        "percentage_performance": "110.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases the DMG Bonus by {0}. When dealing Resonance Skill DMG, increases ATK by {1}, stacking up to 2. This effect lasts for 5s. When the equipped Resonator is not on the field, increases their ATK by an additional {2}.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Limited"
-        },
-        "weapon_name": "Stringmaster"
-      },
-      {
-        "commentary_details": "Calculations assume an instantly-cancelled Skill after Intro before Ultimate. Zhezhi's Signature weapon doesn't compare in terms of wide-spread usage to Stringmaster but remains fantastic on Encore thanks to its great base stats and its ramp-up Basic DMG Bonus effect when casting multiple Skills (which Encore can do just fine, while not benefitting from the off-field effect).",
-        "dupe_rank": "R1",
-        "percentage_performance": "104.40%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Using Resonance Skill gives the equipped Resonator {0} Basic Attack DMG Bonus for 6s, stacking up to 3 times. When casting Outro Skill with 3 stacks, consume all stacks to give {1} DMG Bonus to the off-field Basic Attacks performed by the equipped Resonator, lasting for 27s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 72,
-          "source": "Gacha"
-        },
-        "weapon_name": "Rime-Draped Sprouts"
-      },
-      {
-        "commentary_details": "Cantarella's Signature gives good base stats and a 40% Basic Attack DMG Bonus for most of Encore's rotation, but isn't as strong in comparison to the above options as they give a higher amount of stats (as the Havoc RES Shred effect of this weapon is not exploitable by Encore at all).",
-        "dupe_rank": "R1",
-        "percentage_performance": "103.80%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Echo Skill within 10s after casting Intro Skill or Basic Attacks grants 1 stacks of Gentle Dream. Echoes with the same name can only trigger this effect once, stacking up to 2 times, lasting for 10s. When reaching 2 stacks, casting Echo Skill no longer resets the duration of this effect. This effect activates up to once per 10s. Switching to another Resonator ends this effect early.<br />With 1 stacks: Grants {1} Basic Attack DMG Bonus.<br />With 2 stacks: Ignores {0} of the target's Havoc RES.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 72,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Whispers of Sirens"
-      },
-      {
-        "commentary_details": "Phrolova's Signature weapon has a high Base ATK and good CRIT Rate and ATK buffs on top of a Skill DMG Increase and DEF Ignore effect. While all of these effects are good, the values are on the lower end, and since the big Echo Skill DMG Amplify effect isn't fully taken advantage of by Encore, which makes this weapon rank lower than the above options.",
-        "dupe_rank": "R1",
-        "percentage_performance": "103.70%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Within 12s after dealing Echo Skill DMG, gain {1} Resonance Skill DMG Bonus and {1} Echo Skill DMG Amplification, and ignore {2} of the target's DEF when dealing damage.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Lethean Elegy"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT Rate stat-stick for Encore who does not benefit from this weapon's Spectro Frazzle-focused effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "102.30%",
-        "weapon_base_info": {
-          "effect_description": "Increase ATK by {0}. Dealing DMG to targets with Spectro Frazzle grants the wielder {1} Basic Attack DMG Bonus and {1} Heavy Attack DMG Bonus, stacking up to 3 times for 6s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by {2} for 30s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "Crit. Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Luminous Hymn"
-      },
-      {
-        "commentary_details": "Encore's strongest permanently available option, which grants her a massive ATK stat as well as a ramp-up Basic Attack DMG Bonus effect.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When hitting a target with Basic Attacks, increases Basic Attack DMG Bonus by {1}, stacking up to {2} time(s). This effect lasts for {3}s and can be triggered 1 time(s) every 0.5s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 54,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Cosmic Ripples"
-      },
-      {
-        "commentary_details": "Calculations assume an instantly-cancelled Skill after Intro before Ultimate. The newest Battle Pass-exclusive provides a CRIT DMG secondary stat as well as an ATK and Basic Attack DMG Bonus increase when casting Skill, easily maintained throughout all of Encore's rotation, making it a great 4-star choice overall.",
-        "dupe_rank": "R5",
-        "percentage_performance": "94.40%",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Skill increases ATK by {0} and grants {0} Basic Attack DMG Bonus for 10s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 40.5,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Radiant Dawn"
-      },
-      {
-        "commentary_details": "Battle Pass-exclusive weapon that gives lots of ATK and CRIT Rate. A simple yet effective choice.",
-        "dupe_rank": "R5",
-        "percentage_performance": "94.40%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Liberation is released, increases the caster's ATK by {0}, lasting for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.2,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Augment"
-      },
-      {
-        "commentary_details": "Calculations assume an instantly-cancelled Skill after Intro before Ultimate. Great weapon choice to ease Energy Requirements thanks to its good ATK increasing effects paired with a flat Energy restoration when casting Skill.",
-        "dupe_rank": "R5",
-        "percentage_performance": "87.70%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Fusion Accretion"
-      },
-      {
-        "commentary_details": "A permanently available choice obtained either at the start of the game via a selection box or via gacha. Overall Encore's best F2P option as it gives a good amount of ATK, which is further boosted when casting Intro skill. Pales in comparison to above options due to not doing much else.",
-        "dupe_rank": "R5",
-        "percentage_performance": "83.20%",
-        "weapon_base_info": {
-          "effect_description": "When Intro Skill is released, increases the caster's ATK by {0} and HP by {1}, lasting for {2}s.",
-          "primary_stat_val": 387,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": ""
-        },
-        "weapon_name": "Jinzhou Keeper"
-      },
-      {
-        "commentary_details": "",
-        "dupe_rank": "R5",
-        "percentage_performance": "78.90%",
-        "weapon_base_info": {
-          "effect_description": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Crafting"
-        },
-        "weapon_name": "Waltz in Masquerade"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Encore"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Basic DMG%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Skill DMG%"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Fusion",
-      "name": "Encore",
-      "rarity_stars": 5,
-      "slug": "encore",
-      "updates": {
-        "last_major_build_patch": "3.8",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.8",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Rectifier"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK > Basic DMG% > Skill DMG%"
+    }
+  },
+  "element": "Fusion",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15000,
+      "note": null,
+      "raw": "15000+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1200,
+      "note": null,
+      "raw": "1200+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2400,
+      "min": 2000,
+      "note": null,
+      "raw": "2000-2400+",
+      "stat": "ATK"
+    },
+    {
+      "max": 75,
+      "min": 60,
+      "note": null,
+      "raw": "60-75%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 285,
+      "min": 215,
+      "note": null,
+      "raw": "215-285%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": 130,
+      "min": 105,
+      "note": "Lower end was estimated using the optimized rotation, Higher end was estimated using the simple rotation",
+      "raw": "105-130%",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 70,
+      "min": 40,
+      "note": null,
+      "raw": "40-70%+",
+      "stat": "Fusion DMG Bonus"
+    }
+  ],
+  "game_id": "1203",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/encore.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "Fusion DMG",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Encore",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/encore_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/encore_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/encore_icon.webp",
+    "introduction": "A girl accompanied by one black and one white Wooly plushies. Encore, consultant from the Black Shores, is longing to create happy stories with candies, fairy tales, and her imagination.",
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "encore"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "lupa"
-        },
-        "slot_3": {
-          "alternatives": [
-            "the-shorekeeper",
-            "brant"
-          ],
-          "character_name": "mornye"
-        },
-        "team_name": "Best Team",
-        "team_notes": "If using Brant, put him in the second slot buffed by Lupa and have him buff Encore."
+        "embed_url": "https://www.youtube.com/embed/c4wPs708Pdw",
+        "url": "https://www.youtube.com/watch?v=c4wPs708Pdw"
       },
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "encore"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "sanhua"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "With Sanhua",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "encore"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "changli"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Best Team (Dual DPS)",
-        "team_notes": ""
+        "embed_url": "https://www.youtube.com/embed/QuCZ1gL4cbY",
+        "url": "https://www.youtube.com/watch?v=QuCZ1gL4cbY"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Any non-modern DPS is powercrept, and she is no exception - her best teams only barely clear harder endgame content, and you need to put effort into your playstyle, with at least some basic Quickswap, to make it happen;",
+      "Main Echo is very awkward to use and essentially requires Quickswap with correct timing. Base Skill and its finisher attack work the same - in fact, since her Ultimate window is short and requires you to fit as many attacks as you can within it, her damage can vary wildly based on optimization."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/encore_full.webp",
-      "youtube_guide_embed_url": "https://www.youtube.com/embed/c4wPs708Pdw",
-      "youtube_guide_full_url": "https://www.youtube.com/watch?v=c4wPs708Pdw"
-    },
-    "minor_fortes": [
+    "pros": [
+      "One of the best DPS that you can get without any limited banner pulls;",
+      "Lots of room for damage optimization, and Dodge Counters tend to be very beneficial;",
+      "Very accessible teammates, with room for upgrades via Mono Fusion."
+    ]
+  },
+  "prydwen_id": "cmoxpqedl00bjoau0uosel3fo",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+12%",
-        "stat_name": "Fusion DMG"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Any non-modern DPS is powercrept, and she is no exception - her best teams only barely clear harder endgame content, and you need to put effort into your playstyle, with at least some basic Quickswap, to make it happen;",
-        "Main Echo is very awkward to use and essentially requires Quickswap with correct timing. Base Skill and its finisher attack work the same - in fact, since her Ultimate window is short and requires you to fit as many attacks as you can within it, her damage can vary wildly based on optimization."
-      ],
-      "pros": [
-        "One of the best DPS that you can get without any limited banner pulls;",
-        "Lots of room for damage optimization, and Dodge Counters tend to be very beneficial;",
-        "Very accessible teammates, with room for upgrades via Mono Fusion."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "dps",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": true,
+          "expert_column": null,
+          "marks": [
+            "expert"
+          ],
+          "rating": 6,
+          "sequence_display": null,
           "tags": [
             "Expert +1"
           ],
           "tier": "T3"
         },
+        "value": {
+          "marks": null,
+          "rating": 5,
+          "role": "dps",
+          "tags": [
+            "Free"
+          ],
+          "tier": "T4"
+        },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
           "tags": [],
           "tier": "T4"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T3"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "When Basic Attack hits a target, Encore's Fusion DMG Bonus is increased by 3%, stacking up to 4 times for 6s.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15000+",
-      "DEF: 1200+",
-      "ATK: 2000-2400+",
-      "CRIT Rate: 60-75%+",
-      "CRIT DMG: 215-285%+",
-      "Energy Regen: 105-130% Lower end was estimated using the optimized rotation, Higher end was estimated using the simple rotation",
-      "Fusion DMG Bonus: 40-70%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Encore additionally restores 10 Resonance Energy when casting Basic Attack Woolies Attack or Resonance Skill Energetic Welcome. This can be triggered once every 10s.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "The DMG multiplier of Resonance Liberation Cloudy: Frenzy and Resonance Liberation Cosmos: Rupture is increased by 40%.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "Resonance Liberation Cosmos: Rupture increases the Fusion DMG Bonus of all team members by 20% for 30s.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "Resonance Skill DMG Bonus is increased by 35%.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "During Resonance Liberation Cosmos: Rave, Encore gains 1 stack(s) of \"Lost Lamb\" every time she deals damage, each stack increasing her ATK by 5% for 10s, stacking up to 6 time(s).",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "When Basic Attack hits a target, Encore's Fusion DMG Bonus is increased by 3%, stacking up to 4 times for 6s.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Encore is a 5-star Fusion Rectifier DPS who was one of the earliest meta units in the game, as she was the best permanent banner DPS. As a matter of fact, this still holds true today, and while Encore does not get results that are up to par with the rest of the current meta, she can still provide decent results when played correctly."
+        ]
       },
       {
-        "description": "Encore additionally restores 10 Resonance Energy when casting Basic Attack Woolies Attack or Resonance Skill Energetic Welcome. This can be triggered once every 10s.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "Encore is one of very few characters whose Forte Circuit is not the focus of her kit. The highlight of Encore's kit, by a long shot, is her Ultimate. It sends her into the Cosmos Rave state for 10s, during which she unlocks a new Skill and new Basic Attacks that deal much higher damage than her base form. Dealing the highest damage that you can during this stance is her rotation goal. Typically, that's a mix of 3 Basic 4's (full attack strings) and 2 Skills, however one more Basic 4 can situationally be cast via her Dodge Counter, which behaves the exact same as her Basic 3, comboing into a much quicker Basic 4.",
+          "Her Forte is still used at the end of her Ultimate rotation though. It deals a good amount of damage over a long amount of time, increased if cast during her Ultimate stance (which is why we cast it at the very end), but it can (and must) be Swap Cancelled to compensate for this flaw. It's worth noting Encore has extremely high Forte gauge buildup, so practically no matter how unoptimized her rotation is, she'll always be able to cast it.",
+          "Her base form's Skill lasts a bit over a second. Encore shoots a barrage of 8 projectiles at one enemy and then can finish it off with a special Basic Attack, in total dealing quite a large amount of damage, but taking an extensive amount of time. Swap Cancelling a full cast of this Skill is another one of her rotation goals in Quickswap. However, requiring more Swaps than a standard rotation to execute, it's generally not considered for the majority of players. Still, it's an easy way to optimize Encore's damage. However, even in baseline rotations, it can be utilized as an easy way to trigger 5P Molten Rift's Set bonus and one of her Passives for a lot of extra Fusion DMG Bonus, by instantly interrupting it with her Ultimate after Intro.",
+          "Encore's passives give her 10% DMG Bonus each when she is above 70% HP (during her Ultimate) and when she casts any Resonance Skill (for 10s).",
+          "Lastly, her Intro and Outro are simple bursts of damage, nothing special there."
+        ]
       },
       {
-        "description": "The DMG multiplier of Resonance Liberation Cloudy: Frenzy and Resonance Liberation Cosmos: Rupture is increased by 40%.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "Resonance Liberation Cosmos: Rupture increases the Fusion DMG Bonus of all team members by 20% for 30s.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "Resonance Skill DMG Bonus is increased by 35%.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "During Resonance Liberation Cosmos: Rave, Encore gains 1 stack(s) of \"Lost Lamb\" every time she deals damage, each stack increasing her ATK by 5% for 10s, stacking up to 6 time(s).",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Encore was a staple of the meta on the game's initial release, however since then the damage ceiling of modern-day damage dealers raised significantly, making Encore pale in comparison to them. She nowadays struggles to clear the most challenging endgame content due to HP inflation.",
+          "However, that doesn't take away from her strengths: she's permanently accessible via the standard banner, and her weapon and buffing options are also always the generalist types. That means she accesses most of her damage potential with any limited banner weapon (or even the permanent Cosmic Ripples) and either Sanhua as a F2P buffer to hone in on her most important damage type (Basic Attack damage), or Lupa as a premium buffer to maximize her Fusion damage overall.",
+          "Nonetheless, upgrading to a team like Encore Brant Lupa or Encore Lupa Denia does not lead to a significant enough increase in Encore's damage ceiling to make her meta-relevant. Overall, you're simply better off pulling a premium DPS than upgrading Encore's own teammates. Generally, she'll be ran in a F2P team with Sanhua and Verina for example. That's not a bad thing though; given proper optimization, she can still clear some of the lower Tower of Adversity floors and even Endstate Matrix (leaning into Encore and Sanhua's 16s Ultimate cooldowns is particularly helpful for this).",
+          "In conclusion, while Encore's damage potential pales in comparison to modern damage dealers, she can still put in some work for a fully F2P DPS. She does not require a single limited banner pull to pick up and play in a decent team, and while that team is not up to par with the rest of the meta anymore, it can still get some results given the right amount of optimization, which is respectable compared to other permanent banner DPS choices."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Encore is a 5-star Fusion Rectifier DPS who was one of the earliest meta units in the game, as she was the best permanent banner DPS. As a matter of fact, this still holds true today, and while Encore does not get results that are up to par with the rest of the current meta, she can still provide decent results when played correctly."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "Encore is one of very few characters whose Forte Circuit is not the focus of her kit. The highlight of Encore's kit, by a long shot, is her Ultimate. It sends her into the Cosmos Rave state for 10s, during which she unlocks a new Skill and new Basic Attacks that deal much higher damage than her base form. Dealing the highest damage that you can during this stance is her rotation goal. Typically, that's a mix of 3 Basic 4's (full attack strings) and 2 Skills, however one more Basic 4 can situationally be cast via her Dodge Counter, which behaves the exact same as her Basic 3, comboing into a much quicker Basic 4.",
-            "Her Forte is still used at the end of her Ultimate rotation though. It deals a good amount of damage over a long amount of time, increased if cast during her Ultimate stance (which is why we cast it at the very end), but it can (and must) be Swap Cancelled to compensate for this flaw. It's worth noting Encore has extremely high Forte gauge buildup, so practically no matter how unoptimized her rotation is, she'll always be able to cast it.",
-            "Her base form's Skill lasts a bit over a second. Encore shoots a barrage of 8 projectiles at one enemy and then can finish it off with a special Basic Attack, in total dealing quite a large amount of damage, but taking an extensive amount of time. Swap Cancelling a full cast of this Skill is another one of her rotation goals in Quickswap. However, requiring more Swaps than a standard rotation to execute, it's generally not considered for the majority of players. Still, it's an easy way to optimize Encore's damage. However, even in baseline rotations, it can be utilized as an easy way to trigger 5P Molten Rift's Set bonus and one of her Passives for a lot of extra Fusion DMG Bonus, by instantly interrupting it with her Ultimate after Intro.",
-            "Encore's passives give her 10% DMG Bonus each when she is above 70% HP (during her Ultimate) and when she casts any Resonance Skill (for 10s).",
-            "Lastly, her Intro and Outro are simple bursts of damage, nothing special there."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Encore was a staple of the meta on the game's initial release, however since then the damage ceiling of modern-day damage dealers raised significantly, making Encore pale in comparison to them. She nowadays struggles to clear the most challenging endgame content due to HP inflation.",
-            "However, that doesn't take away from her strengths: she's permanently accessible via the standard banner, and her weapon and buffing options are also always the generalist types. That means she accesses most of her damage potential with any limited banner weapon (or even the permanent Cosmic Ripples) and either Sanhua as a F2P buffer to hone in on her most important damage type (Basic Attack damage), or Lupa as a premium buffer to maximize her Fusion damage overall.",
-            "Nonetheless, upgrading to a team like Encore Brant Lupa or Encore Lupa Denia does not lead to a significant enough increase in Encore's damage ceiling to make her meta-relevant. Overall, you're simply better off pulling a premium DPS than upgrading Encore's own teammates. Generally, she'll be ran in a F2P team with Sanhua and Verina for example. That's not a bad thing though; given proper optimization, she can still clear some of the lower Tower of Adversity floors and even Endstate Matrix (leaning into Encore and Sanhua's 16s Ultimate cooldowns is particularly helpful for this).",
-            "In conclusion, while Encore's damage potential pales in comparison to modern damage dealers, she can still put in some work for a fully F2P DPS. She does not require a single limited banner pull to pick up and play in a decent team, and while that team is not up to par with the rest of the meta anymore, it can still get some results given the right amount of optimization, which is respectable compared to other permanent banner DPS choices."
-          ]
-        }
-      ],
-      "summary": "Encore is a 5-star Fusion Rectifier DPS who was one of the earliest meta units in the game, as she was the best permanent banner DPS. As a matter of fact, this still holds true today, and while Encore does not get results that are up to par with the rest of the current meta, she can still provide decent results when played correctly."
-    },
+    "summary": "Encore is a 5-star Fusion Rectifier DPS who was one of the earliest meta units in the game, as she was the best permanent banner DPS. As a matter of fact, this still holds true today, and while Encore does not get results that are up to par with the rest of the current meta, she can still provide decent results when played correctly."
+  },
+  "rotations": {
+    "overview": "Encore's best rotations require at least some Quickswap to fully optimize, but she can still get a lot done without overcomplicating things. Here's how:",
     "rotations": [
       {
-        "rotation_name": "Standard Rotation",
+        "description": "Cast Inferno Rider shortly before her rotation starts, try Swap Cancelling Lupa or Sanhua's lengthy Heavy Attacks to cast it based on your team (make sure to Swap Cancel the third and final hit of Inferno Rider's Echo cast). If you really don't want to overcomplicate things, or for specific Quickswap team rotations, run Nightmare: Inferno Rider (in that case, it's better to forget about the Echo cast entirely).",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "Below is the least complicated Encore rotation you should do, focusing on casting her key attacks in one fell swoop before switching out.\n\nIn the above rotation, we instantly interrupt a Skill before Encore's actual rotation starts since she needs to activate 5P Molten Rift and her 10% Fusion DMG Bonus Inherent Skill at once.",
+        "name": "Standard Rotation",
         "steps": [
           "Intro",
           "Skill (Instantly interrupt using Ultimate)",
@@ -438,7 +542,20 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "Encore is a very Quickswap-friendly character, and that means she has access to a lot of alternative rotations. In the above example, since her Skill is on a 10s cooldown and gives buffs that last for quite a while, she can skip casting it before her Intro if she casts it at some point beforehand in Quickswap. This can enable her to benefit from the additional multiplier provided by Energetic Welcome, the Basic Attack finisher to her base form Skill, to deal some extra damage.",
+          "If you have 2 major Swap Cancel windows during which you can cast both Encore's full Base Skill and her Inferno Rider, that's ideal since you can use the above rotation to cast all of her important abilities at once. Finally, a strategically timed Tune Break Skill can replace the Dash Cancel in her rotation for a bit of extra time save if you have the option to do so."
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Res. Liberation",
@@ -446,634 +563,1333 @@
         "Res. Skill",
         "Intro Skill",
         "Basic Attack"
-      ]
+      ],
+      "role": "Hyper Carry"
     },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackPerform up to 4 consecutive attacks, dealing Fusion DMG.Basic Attack: Wooly StrikeAfter the Basic Attack IV, press Basic Attack to attack the target, dealing Fusion DMG.Heavy AttackEncore consumes Stamina to attack the target, dealing Fusion DMG.Mid-air AttackEncore consumes Stamina to perform a Plunging Attack, dealing Fusion DMG.Dodge CounterUse Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG.",
-        "multipliers": [
-          {
-            "Lv1": "28.00%",
-            "Lv10": "55.66%",
-            "Lv2": "30.29%",
-            "Lv3": "32.59%",
-            "Lv4": "35.80%",
-            "Lv5": "38.10%",
-            "Lv6": "40.74%",
-            "Lv7": "44.41%",
-            "Lv8": "48.09%",
-            "Lv9": "51.76%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "33.30%",
-            "Lv10": "66.20%",
-            "Lv2": "36.03%",
-            "Lv3": "38.76%",
-            "Lv4": "42.58%",
-            "Lv5": "45.31%",
-            "Lv6": "48.45%",
-            "Lv7": "52.82%",
-            "Lv8": "57.19%",
-            "Lv9": "61.56%",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "33.35%*2",
-            "Lv10": "66.30%*2",
-            "Lv2": "36.08%*2",
-            "Lv3": "38.81%*2",
-            "Lv4": "42.64%*2",
-            "Lv5": "45.38%*2",
-            "Lv6": "48.52%*2",
-            "Lv7": "52.90%*2",
-            "Lv8": "57.27%*2",
-            "Lv9": "61.65%*2",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "19.25%*4",
-            "Lv10": "38.27%*4",
-            "Lv2": "20.82%*4",
-            "Lv3": "22.40%*4",
-            "Lv4": "24.61%*4",
-            "Lv5": "26.19%*4",
-            "Lv6": "28.01%*4",
-            "Lv7": "30.53%*4",
-            "Lv8": "33.06%*4",
-            "Lv9": "35.58%*4",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "120.00%",
-            "Lv10": "238.57%",
-            "Lv2": "129.84%",
-            "Lv3": "139.67%",
-            "Lv4": "153.45%",
-            "Lv5": "163.29%",
-            "Lv6": "174.61%",
-            "Lv7": "190.35%",
-            "Lv8": "206.10%",
-            "Lv9": "221.84%",
-            "Name": "Woolies Damage"
-          },
-          {
-            "Lv1": "94.10%",
-            "Lv10": "187.08%",
-            "Lv2": "101.81%",
-            "Lv3": "109.53%",
-            "Lv4": "120.33%",
-            "Lv5": "128.05%",
-            "Lv6": "136.92%",
-            "Lv7": "149.27%",
-            "Lv8": "161.61%",
-            "Lv9": "173.96%",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "62.00%",
-            "Lv10": "123.26%",
-            "Lv2": "67.08%",
-            "Lv3": "72.16%",
-            "Lv4": "79.28%",
-            "Lv5": "84.36%",
-            "Lv6": "90.21%",
-            "Lv7": "98.35%",
-            "Lv8": "106.48%",
-            "Lv9": "114.61%",
-            "Name": "Mid-Air Attack"
-          },
-          {
-            "Lv1": "63.34%*2",
-            "Lv10": "125.94%*2",
-            "Lv2": "68.54%*2",
-            "Lv3": "73.73%*2",
-            "Lv4": "81.01%*2",
-            "Lv5": "86.20%*2",
-            "Lv6": "92.18%*2",
-            "Lv7": "100.49%*2",
-            "Lv8": "108.80%*2",
-            "Lv9": "117.11%*2",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack Stamina Consumption"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-Air Attack Stamina Consumption"
-          }
-        ],
-        "name": "Wooly Attack",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Flaming WooliesSummon Cloudy and Cosmos to attack the target with high-temperature rays, dealing Fusion DMG.\n \nEnergetic WelcomeAfter casting Flaming Woolies, use Resonance Skill to launch Energetic Welcome to attack the target, dealing Fusion DMG.",
-        "multipliers": [
-          {
-            "Lv1": "38.53%*8",
-            "Lv10": "76.61%*8",
-            "Lv2": "41.69%*8",
-            "Lv3": "44.85%*8",
-            "Lv4": "49.28%*8",
-            "Lv5": "52.44%*8",
-            "Lv6": "56.07%*8",
-            "Lv7": "61.13%*8",
-            "Lv8": "66.18%*8",
-            "Lv9": "71.24%*8",
-            "Name": "Flaming Woolies Damage"
-          },
-          {
-            "Lv1": "170.60%",
-            "Lv10": "339.16%",
-            "Lv2": "184.58%",
-            "Lv3": "198.57%",
-            "Lv4": "218.16%",
-            "Lv5": "232.15%",
-            "Lv6": "248.24%",
-            "Lv7": "270.62%",
-            "Lv8": "293.00%",
-            "Lv9": "315.38%",
-            "Name": "Energetic Welcome Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Flaming Woolies Con. Energy Regen"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Energetic Welcome Con. Energy Regen"
-          }
-        ],
-        "name": "Flaming Woolies",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "As Encore loses control, Cosmos breaks free and wreaks havoc on its surroundings. Basic Attack: Cosmos: FrolickingDuring Cosmos Rampage, the Basic Attack is replaced with Cosmos: Frolicking, which performs up to 4 consecutive attacks, dealing Fusion DMG, considered as Basic Attack damage.Cosmos: Heavy AttackDuring Cosmos Rampage, the Heavy Attack is replaced with Cosmos: Heavy Attack, consuming Stamina to attack the target, dealing Fusion DMG, considered as Heavy Attack damage.Resonance Skill: Cosmos: RampageDuring Cosmos Rampage, Flaming Woolies is replaced with Cosmos:Rampage, attacking the target with uncontrollable flames, dealing Fusion DMG, considered as Resonance Skill damage.Cosmos: Dodge CounterDuring Cosmos Rampage, use Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG, considered as Basic Attack damage.",
-        "multipliers": [
-          {
-            "Lv1": "45.36%*2",
-            "Lv10": "90.18%*2",
-            "Lv2": "49.08%*2",
-            "Lv3": "52.80%*2",
-            "Lv4": "58.01%*2",
-            "Lv5": "61.73%*2",
-            "Lv6": "66.01%*2",
-            "Lv7": "71.96%*2",
-            "Lv8": "77.91%*2",
-            "Lv9": "83.86%*2",
-            "Name": "Cosmos: Frolicking Part 1 Damage"
-          },
-          {
-            "Lv1": "28.37%*3",
-            "Lv10": "56.40%*3",
-            "Lv2": "30.70%*3",
-            "Lv3": "33.02%*3",
-            "Lv4": "36.28%*3",
-            "Lv5": "38.61%*3",
-            "Lv6": "41.28%*3",
-            "Lv7": "45.00%*3",
-            "Lv8": "48.72%*3",
-            "Lv9": "52.45%*3",
-            "Name": "Cosmos: Frolicking Part 2 Damage"
-          },
-          {
-            "Lv1": "33.19%*4",
-            "Lv10": "65.99%*4",
-            "Lv2": "35.92%*4",
-            "Lv3": "38.64%*4",
-            "Lv4": "42.45%*4",
-            "Lv5": "45.17%*4",
-            "Lv6": "48.30%*4",
-            "Lv7": "52.65%*4",
-            "Lv8": "57.01%*4",
-            "Lv9": "61.36%*4",
-            "Name": "Cosmos: Frolicking Part 3 Damage"
-          },
-          {
-            "Lv1": "97.59%*3",
-            "Lv10": "194.01%*3",
-            "Lv2": "105.59%*3",
-            "Lv3": "113.59%*3",
-            "Lv4": "124.79%*3",
-            "Lv5": "132.79%*3",
-            "Lv6": "142.00%*3",
-            "Lv7": "154.80%*3",
-            "Lv8": "167.60%*3",
-            "Lv9": "180.40%*3",
-            "Name": "Cosmos: Frolicking Part 4 Damage"
-          },
-          {
-            "Lv1": "109.44%",
-            "Lv10": "217.58%",
-            "Lv2": "118.42%",
-            "Lv3": "127.39%",
-            "Lv4": "139.96%",
-            "Lv5": "148.93%",
-            "Lv6": "159.25%",
-            "Lv7": "173.61%",
-            "Lv8": "187.97%",
-            "Lv9": "202.32%",
-            "Name": "Cosmos: Heavy Attack Damage"
-          },
-          {
-            "Lv1": "31.85%*4",
-            "Lv10": "63.32%*4",
-            "Lv2": "34.46%*4",
-            "Lv3": "37.07%*4",
-            "Lv4": "40.72%*4",
-            "Lv5": "43.34%*4",
-            "Lv6": "46.34%*4",
-            "Lv7": "50.52%*4",
-            "Lv8": "54.70%*4",
-            "Lv9": "58.88%*4",
-            "Name": "Cosmos Rampage Damage"
-          },
-          {
-            "Lv1": "33.19%*4",
-            "Lv10": "65.99%*4",
-            "Lv2": "35.92%*4",
-            "Lv3": "38.64%*4",
-            "Lv4": "42.45%*4",
-            "Lv5": "45.17%*4",
-            "Lv6": "48.30%*4",
-            "Lv7": "52.65%*4",
-            "Lv8": "57.01%*4",
-            "Lv9": "61.36%*4",
-            "Name": "Cosmos: Dodge Counter Damage"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Cosmos: Heavy Attack Stamina Consumption"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Cosmos Rave Duration"
-          },
-          {
-            "Lv1": "16",
-            "Lv10": "16",
-            "Lv2": "16",
-            "Lv3": "16",
-            "Lv4": "16",
-            "Lv5": "16",
-            "Lv6": "16",
-            "Lv7": "16",
-            "Lv8": "16",
-            "Lv9": "16",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "4",
-            "Lv10": "4",
-            "Lv2": "4",
-            "Lv3": "4",
-            "Lv4": "4",
-            "Lv5": "4",
-            "Lv6": "4",
-            "Lv7": "4",
-            "Lv8": "4",
-            "Lv9": "4",
-            "Name": "Cosmos Rampage Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Cosmos Rave",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Resonance Liberation: Cloudy FrenzyWhen Encore's \"Dissonance\" is full, after casting a Heavy Attack, Encore will consume all \"Dissonance\" to enter the Dissonance state, reducing damage taken by 70%. Switching Characters does not interrupt \"Dissonance\". After the Dissonance state ends, Encore will cast Cloudy Frenzy, dealing Fusion DMG, considered as Resonance Liberation damage.Resonance Liberation: Cosmos RuptureDuring Cosmos Rampage, when casting Heavy Attack, if \"Dissonance\" is full, Encore will consume all \"Dissonance\" to enter Cosmos' Dissonance state, reducing damage taken by 70%. Switching Characters does not interrupt \"Dissonance\".After Cosmos' Dissonance state ends, Encore will cast Cosmos Rupture, dealing Fusion DMG, considered as Resonance Liberation damage.DissonanceEncore can hold up to 100 \"Dissonance\". When Normal Attack Wooly Attack hits the target, Encore restores \"Dissonance\". When Resonance Skill Flaming Woolies hits the target, Encore restores \"Dissonance\". When Resonance Skill Energetic Welcome hits the target, Encore restores \"Dissonance\". When Intro Skill Woolies Helpers hits the target, Encore restores \"Dissonance\". During the duration of Resonance Liberation Cosmos Rampage, hitting targets will restore \"Dissonance\" to Encore.",
-        "multipliers": [
-          {
-            "Lv1": "168.00%",
-            "Lv10": "334.00%",
-            "Lv2": "181.77%",
-            "Lv3": "195.55%",
-            "Lv4": "214.83%",
-            "Lv5": "228.61%",
-            "Lv6": "244.45%",
-            "Lv7": "266.49%",
-            "Lv8": "288.53%",
-            "Lv9": "310.58%",
-            "Name": "Cloudy: Frenzy Damage"
-          },
-          {
-            "Lv1": "23.35%*6+249.08%",
-            "Lv10": "46.42%*6+495.21%",
-            "Lv2": "25.26%*6+269.51%",
-            "Lv3": "27.18%*6+289.93%",
-            "Lv4": "29.86%*6+318.53%",
-            "Lv5": "31.77%*6+338.95%",
-            "Lv6": "33.97%*6+362.44%",
-            "Lv7": "37.04%*6+395.12%",
-            "Lv8": "40.10%*6+427.80%",
-            "Lv9": "43.17%*6+460.48%",
-            "Name": "Cosmos: Rupture Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Cloudy: Frenzy Con. Energy Regen"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Cosmos: Rupture Con. Energy Regen"
-          }
-        ],
-        "name": "Black & White Woolies",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "During the Resonance Liberation Cosmos Rave, when Encore's HP is above 70%, DMG dealt is increased by 10%.",
-        "multipliers": [],
-        "name": "Angry Cosmos",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "When Resonance Skill Flaming Woolies or Resonance Skill Cosmos: Rave is cast, Encore's Fusion DMG Bonus is increased by 10% for 10 seconds.",
-        "multipliers": [],
-        "name": "Woolies Cheer Dance",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Encore pounces at the enemies with Cosmos, dealing Fusion DMG.",
-        "multipliers": [
-          {
-            "Lv1": "100.00%",
-            "Lv10": "198.81%",
-            "Lv2": "108.20%",
-            "Lv3": "116.40%",
-            "Lv4": "127.88%",
-            "Lv5": "136.08%",
-            "Lv6": "145.51%",
-            "Lv7": "158.63%",
-            "Lv8": "171.75%",
-            "Lv9": "184.87%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Woolies Can Help!",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Encore generates a Flame Zone centered around skill target, with a radius of 3m. Targets inside the Flame Zone are continuously burned, suffering Fusion DMG equal to 176.76% of Encore's ATK every 1.5s for 6s.",
-        "multipliers": [],
-        "name": "Thermal Field",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "lupa"
-        ],
-        "commentary": "Lupa is Encore's new best teammate over Sanhua in most situations. Lupa offers higher Fusion DMG-related buffs particularly with her Signature Weapon is equipped, and she provides an extra 7% DMG Amplification. While on paper this doesn't seem like much, Lupa also doubles if not triples Sanhua's damage output and fills in for downtimes that Encore typically experiences with Sanhua as they tend to rotate too quickly for their third teammate to keep up (Shorekeeper is a good example of this). This makes Lupa and Encore amazing partners."
-      },
-      {
-        "characters": [
-          "sanhua"
-        ],
-        "commentary": "One of Encore's strongest teammates by a lot. Super short field time and amazing 38% Basic Attack DMG Amplify on Outro, all the while providing strong buffs via her potential S6 and Echo Set, as well as complementing each other's few swap cancel windows perfectly (while far from necessary). Only comes at the cost of having low personal damage, but that's barely an inconvenience most of the time."
-      },
-      {
-        "characters": [
-          "changli"
-        ],
-        "commentary": "Complicated synergy, but Encore benefits from one of her Outro buffs (20% Fusion DMG) and they're both able to deal good damage on their own. Harder to play than Sanhua and overall less rewarding, but good nonetheless."
-      },
-      {
-        "characters": [
-          "brant"
-        ],
-        "commentary": "Similarly to Changli, Brant is a good option to consider for Dual DPS teams with Encore. Unlike Changli's Liberation DMG Amplify Outro Buff, Encore can utilize Brant's Skill DMG Amplify Outro buff on top of his general Fusion DMG Amplify, which makes the pair even stronger than the Changli version, also thanks to Brant's amazing personal damage."
-      },
-      {
-        "characters": [
-          "mornye",
-          "the-shorekeeper",
-          "verina"
-        ],
-        "commentary": "These 3 are the best generalist Supports in the game. Mornye has a special synergy with Encore and Lupa because she enables Encore to work in a Hypercarry team while still sporting Lupa's full Mono Fusion buffs which makes her the best choice if that's available. Otherwise, Shorekeeper is amazing thanks to her massive CRIT buffs and other generalist buffs, then Verina is the most accessible and still very strong option if neither are available.."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+    {
+      "commentary": "",
+      "order": [
+        "Res. Skill",
+        "Forte Circuit",
+        "Res. Liberation",
+        "Intro Skill",
+        "Basic Attack"
+      ],
+      "role": "Quick Swap"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nBasic Attack: Wooly Strike\n\nAfter the Basic Attack IV, press Basic Attack to attack the target, dealing Fusion DMG.\n\nHeavy Attack\n\nEncore consumes Stamina to attack the target, dealing Fusion DMG.\n\nMid-air Attack\n\nEncore consumes Stamina to perform a Plunging Attack, dealing Fusion DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG.",
+      "multipliers": [
         {
-          "material_name": "Pecok Flower",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "28.00%",
+            "10": "55.66%",
+            "2": "30.29%",
+            "3": "32.59%",
+            "4": "35.80%",
+            "5": "38.10%",
+            "6": "40.74%",
+            "7": "44.41%",
+            "8": "48.09%",
+            "9": "51.76%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Rage Tacet Core",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "33.30%",
+            "10": "66.20%",
+            "2": "36.03%",
+            "3": "38.76%",
+            "4": "42.58%",
+            "5": "45.31%",
+            "6": "48.45%",
+            "7": "52.82%",
+            "8": "57.19%",
+            "9": "61.56%"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "33.35%*2",
+            "10": "66.30%*2",
+            "2": "36.08%*2",
+            "3": "38.81%*2",
+            "4": "42.64%*2",
+            "5": "45.38%*2",
+            "6": "48.52%*2",
+            "7": "52.90%*2",
+            "8": "57.27%*2",
+            "9": "61.65%*2"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "19.25%*4",
+            "10": "38.27%*4",
+            "2": "20.82%*4",
+            "3": "22.40%*4",
+            "4": "24.61%*4",
+            "5": "26.19%*4",
+            "6": "28.01%*4",
+            "7": "30.53%*4",
+            "8": "33.06%*4",
+            "9": "35.58%*4"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "120.00%",
+            "10": "238.57%",
+            "2": "129.84%",
+            "3": "139.67%",
+            "4": "153.45%",
+            "5": "163.29%",
+            "6": "174.61%",
+            "7": "190.35%",
+            "8": "206.10%",
+            "9": "221.84%"
+          },
+          "name": "Woolies Damage"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "94.10%",
+            "10": "187.08%",
+            "2": "101.81%",
+            "3": "109.53%",
+            "4": "120.33%",
+            "5": "128.05%",
+            "6": "136.92%",
+            "7": "149.27%",
+            "8": "161.61%",
+            "9": "173.96%"
+          },
+          "name": "Heavy Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "62.00%",
+            "10": "123.26%",
+            "2": "67.08%",
+            "3": "72.16%",
+            "4": "79.28%",
+            "5": "84.36%",
+            "6": "90.21%",
+            "7": "98.35%",
+            "8": "106.48%",
+            "9": "114.61%"
+          },
+          "name": "Mid-Air Attack"
+        },
+        {
+          "levels": {
+            "1": "63.34%*2",
+            "10": "125.94%*2",
+            "2": "68.54%*2",
+            "3": "73.73%*2",
+            "4": "81.01%*2",
+            "5": "86.20%*2",
+            "6": "92.18%*2",
+            "7": "100.49%*2",
+            "8": "108.80%*2",
+            "9": "117.11%*2"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack Stamina Consumption"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-Air Attack Stamina Consumption"
         }
       ],
-      "skill_upgrades": [
+      "name": "Wooly Attack",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Flaming Woolies\n\nSummon Cloudy and Cosmos to attack the target with high-temperature rays, dealing Fusion DMG.\n\nEnergetic Welcome\n\nAfter casting Flaming Woolies, use Resonance Skill to launch Energetic Welcome to attack the target, dealing Fusion DMG.",
+      "multipliers": [
         {
-          "material_name": "Unending Destruction",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "38.53%*8",
+            "10": "76.61%*8",
+            "2": "41.69%*8",
+            "3": "44.85%*8",
+            "4": "49.28%*8",
+            "5": "52.44%*8",
+            "6": "56.07%*8",
+            "7": "61.13%*8",
+            "8": "66.18%*8",
+            "9": "71.24%*8"
+          },
+          "name": "Flaming Woolies Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "170.60%",
+            "10": "339.16%",
+            "2": "184.58%",
+            "3": "198.57%",
+            "4": "218.16%",
+            "5": "232.15%",
+            "6": "248.24%",
+            "7": "270.62%",
+            "8": "293.00%",
+            "9": "315.38%"
+          },
+          "name": "Energetic Welcome Damage"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Flaming Woolies Con. Energy Regen"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Energetic Welcome Con. Energy Regen"
+        }
+      ],
+      "name": "Flaming Woolies",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "As Encore loses control, Cosmos breaks free and wreaks havoc on its surroundings.\n\nBasic Attack: Cosmos: Frolicking\n\nDuring Cosmos Rampage, the Basic Attack is replaced with Cosmos: Frolicking, which performs up to 4 consecutive attacks, dealing Fusion DMG, considered as Basic Attack damage.\n\nCosmos: Heavy Attack\n\nDuring Cosmos Rampage, the Heavy Attack is replaced with Cosmos: Heavy Attack, consuming Stamina to attack the target, dealing Fusion DMG, considered as Heavy Attack damage.\n\nResonance Skill: Cosmos: Rampage\n\nDuring Cosmos Rampage, Flaming Woolies is replaced with Cosmos:Rampage, attacking the target with uncontrollable flames, dealing Fusion DMG, considered as Resonance Skill damage.\n\nCosmos: Dodge Counter\n\nDuring Cosmos Rampage, use Basic Attack after a successful Dodge to attack the target, dealing Fusion DMG, considered as Basic Attack damage.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "45.36%*2",
+            "10": "90.18%*2",
+            "2": "49.08%*2",
+            "3": "52.80%*2",
+            "4": "58.01%*2",
+            "5": "61.73%*2",
+            "6": "66.01%*2",
+            "7": "71.96%*2",
+            "8": "77.91%*2",
+            "9": "83.86%*2"
+          },
+          "name": "Cosmos: Frolicking Part 1 Damage"
         },
         {
-          "material_name": "Lento Helix",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "28.37%*3",
+            "10": "56.40%*3",
+            "2": "30.70%*3",
+            "3": "33.02%*3",
+            "4": "36.28%*3",
+            "5": "38.61%*3",
+            "6": "41.28%*3",
+            "7": "45.00%*3",
+            "8": "48.72%*3",
+            "9": "52.45%*3"
+          },
+          "name": "Cosmos: Frolicking Part 2 Damage"
         },
         {
-          "material_name": "Adagio Helix",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "33.19%*4",
+            "10": "65.99%*4",
+            "2": "35.92%*4",
+            "3": "38.64%*4",
+            "4": "42.45%*4",
+            "5": "45.17%*4",
+            "6": "48.30%*4",
+            "7": "52.65%*4",
+            "8": "57.01%*4",
+            "9": "61.36%*4"
+          },
+          "name": "Cosmos: Frolicking Part 3 Damage"
         },
         {
-          "material_name": "Andante Helix",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "97.59%*3",
+            "10": "194.01%*3",
+            "2": "105.59%*3",
+            "3": "113.59%*3",
+            "4": "124.79%*3",
+            "5": "132.79%*3",
+            "6": "142.00%*3",
+            "7": "154.80%*3",
+            "8": "167.60%*3",
+            "9": "180.40%*3"
+          },
+          "name": "Cosmos: Frolicking Part 4 Damage"
         },
         {
-          "material_name": "Presto Helix",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "109.44%",
+            "10": "217.58%",
+            "2": "118.42%",
+            "3": "127.39%",
+            "4": "139.96%",
+            "5": "148.93%",
+            "6": "159.25%",
+            "7": "173.61%",
+            "8": "187.97%",
+            "9": "202.32%"
+          },
+          "name": "Cosmos: Heavy Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "31.85%*4",
+            "10": "63.32%*4",
+            "2": "34.46%*4",
+            "3": "37.07%*4",
+            "4": "40.72%*4",
+            "5": "43.34%*4",
+            "6": "46.34%*4",
+            "7": "50.52%*4",
+            "8": "54.70%*4",
+            "9": "58.88%*4"
+          },
+          "name": "Cosmos Rampage Damage"
+        },
+        {
+          "levels": {
+            "1": "33.19%*4",
+            "10": "65.99%*4",
+            "2": "35.92%*4",
+            "3": "38.64%*4",
+            "4": "42.45%*4",
+            "5": "45.17%*4",
+            "6": "48.30%*4",
+            "7": "52.65%*4",
+            "8": "57.01%*4",
+            "9": "61.36%*4"
+          },
+          "name": "Cosmos: Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Cosmos: Heavy Attack Stamina Consumption"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Cosmos Rave Duration"
+        },
+        {
+          "levels": {
+            "1": "16",
+            "10": "16",
+            "2": "16",
+            "3": "16",
+            "4": "16",
+            "5": "16",
+            "6": "16",
+            "7": "16",
+            "8": "16",
+            "9": "16"
+          },
+          "name": "Cooldown"
+        },
+        {
+          "levels": {
+            "1": "4",
+            "10": "4",
+            "2": "4",
+            "3": "4",
+            "4": "4",
+            "5": "4",
+            "6": "4",
+            "7": "4",
+            "8": "4",
+            "9": "4"
+          },
+          "name": "Cosmos Rampage Cooldown"
+        },
+        {
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Res. Energy Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Cosmos Rave",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Resonance Liberation: Cloudy Frenzy\n\nWhen Encore's \"Dissonance\" is full, after casting a Heavy Attack, Encore will consume all \"Dissonance\" to enter the Dissonance state, reducing damage taken by 70%. Switching Characters does not interrupt \"Dissonance\".\n\nAfter the Dissonance state ends, Encore will cast Cloudy Frenzy, dealing Fusion DMG, considered as Resonance Liberation damage.\n\nResonance Liberation: Cosmos Rupture\n\nDuring Cosmos Rampage, when casting Heavy Attack, if \"Dissonance\" is full, Encore will consume all \"Dissonance\" to enter Cosmos' Dissonance state, reducing damage taken by 70%. Switching Characters does not interrupt \"Dissonance\".\n\nAfter Cosmos' Dissonance state ends, Encore will cast Cosmos Rupture, dealing Fusion DMG, considered as Resonance Liberation damage.\n\nDissonance\n\nEncore can hold up to 100 \"Dissonance\".\n\nWhen Normal Attack Wooly Attack hits the target, Encore restores \"Dissonance\". When Resonance Skill Flaming Woolies hits the target, Encore restores \"Dissonance\". When Resonance Skill Energetic Welcome hits the target, Encore restores \"Dissonance\". When Intro Skill Woolies Helpers hits the target, Encore restores \"Dissonance\".\n\nDuring the duration of Resonance Liberation Cosmos Rampage, hitting targets will restore \"Dissonance\" to Encore.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "168.00%",
+            "10": "334.00%",
+            "2": "181.77%",
+            "3": "195.55%",
+            "4": "214.83%",
+            "5": "228.61%",
+            "6": "244.45%",
+            "7": "266.49%",
+            "8": "288.53%",
+            "9": "310.58%"
+          },
+          "name": "Cloudy: Frenzy Damage"
+        },
+        {
+          "levels": {
+            "1": "23.35%*6+249.08%",
+            "10": "46.42%*6+495.21%",
+            "2": "25.26%*6+269.51%",
+            "3": "27.18%*6+289.93%",
+            "4": "29.86%*6+318.53%",
+            "5": "31.77%*6+338.95%",
+            "6": "33.97%*6+362.44%",
+            "7": "37.04%*6+395.12%",
+            "8": "40.10%*6+427.80%",
+            "9": "43.17%*6+460.48%"
+          },
+          "name": "Cosmos: Rupture Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Cloudy: Frenzy Con. Energy Regen"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Cosmos: Rupture Con. Energy Regen"
+        }
+      ],
+      "name": "Black & White Woolies",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "During the Resonance Liberation Cosmos Rave, when Encore's HP is above 70%, DMG dealt is increased by 10%.",
+      "multipliers": [],
+      "name": "Angry Cosmos",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "When Resonance Skill Flaming Woolies or Resonance Skill Cosmos: Rave is cast, Encore's Fusion DMG Bonus is increased by 10% for 10 seconds.",
+      "multipliers": [],
+      "name": "Woolies Cheer Dance",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Encore pounces at the enemies with Cosmos, dealing Fusion DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "100.00%",
+            "10": "198.81%",
+            "2": "108.20%",
+            "3": "116.40%",
+            "4": "127.88%",
+            "5": "136.08%",
+            "6": "145.51%",
+            "7": "158.63%",
+            "8": "171.75%",
+            "9": "184.87%"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Woolies Can Help!",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Encore generates a Flame Zone centered around skill target, with a radius of 3m. Targets inside the Flame Zone are continuously burned, suffering Fusion DMG equal to 176.76% of Encore's ATK every 1.5s for 6s.",
+      "multipliers": [],
+      "name": "Thermal Field",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "encore",
+  "source": {
+    "last_major_build_patch": "3.8",
+    "last_review_patch": "3.8",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/encore"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Lupa",
+          "slug": "lupa"
+        }
+      ],
+      "commentary": "Lupa is Encore's new best teammate over Sanhua in most situations. Lupa offers higher Fusion DMG-related buffs particularly with her Signature Weapon is equipped, and she provides an extra 7% DMG Amplification. While on paper this doesn't seem like much, Lupa also doubles if not triples Sanhua's damage output and fills in for downtimes that Encore typically experiences with Sanhua as they tend to rotate too quickly for their third teammate to keep up (Shorekeeper is a good example of this). This makes Lupa and Encore amazing partners."
+    },
+    {
+      "characters": [
+        {
+          "name": "Sanhua",
+          "slug": "sanhua"
+        }
+      ],
+      "commentary": "One of Encore's strongest teammates by a lot. Super short field time and amazing 38% Basic Attack DMG Amplify on Outro, all the while providing strong buffs via her potential S6 and Echo Set, as well as complementing each other's few swap cancel windows perfectly (while far from necessary). Only comes at the cost of having low personal damage, but that's barely an inconvenience most of the time."
+    },
+    {
+      "characters": [
+        {
+          "name": "Changli",
+          "slug": "changli"
+        }
+      ],
+      "commentary": "Complicated synergy, but Encore benefits from one of her Outro buffs (20% Fusion DMG) and they're both able to deal good damage on their own. Harder to play than Sanhua and overall less rewarding, but good nonetheless."
+    },
+    {
+      "characters": [
+        {
+          "name": "Brant",
+          "slug": "brant"
+        }
+      ],
+      "commentary": "Similarly to Changli, Brant is a good option to consider for Dual DPS teams with Encore. Unlike Changli's Liberation DMG Amplify Outro Buff, Encore can utilize Brant's Skill DMG Amplify Outro buff on top of his general Fusion DMG Amplify, which makes the pair even stronger than the Changli version, also thanks to Brant's amazing personal damage."
+    },
+    {
+      "characters": [
+        {
+          "name": "Mornye",
+          "slug": "mornye"
+        },
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        },
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "These 3 are the best generalist Supports in the game. Mornye has a special synergy with Encore and Lupa because she enables Encore to work in a Hypercarry team while still sporting Lupa's full Mono Fusion buffs which makes her the best choice if that's available. Otherwise, Shorekeeper is amazing thanks to her massive CRIT buffs and other generalist buffs, then Verina is the most accessible and still very strong option if neither are available.."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "If using Brant, put him in the second slot buffed by Lupa and have him buff Encore.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Encore",
+            "slug": "encore"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Brant",
+              "slug": "brant"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Hao Sibai",
-      "eng": "Carina Reeves",
-      "jpn": "Chikano Ibuki",
-      "kr": "Lee Serena"
+    {
+      "name": "With Sanhua",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Encore",
+            "slug": "encore"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Sanhua",
+            "slug": "sanhua"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Best Team (Dual DPS)",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Encore",
+            "slug": "encore"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Changli",
+            "slug": "changli"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "13",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Pecok Flower",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Rage Tacet Core",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Unending Destruction",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Lento Helix",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Adagio Helix",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Andante Helix",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Presto Helix",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Hao Sibai",
+    "en": "Carina Reeves",
+    "jp": "Chikano Ibuki",
+    "kr": "Lee Serena"
+  },
+  "weapon_type": "Rectifier",
+  "weapons": [
+    {
+      "commentary": "Calculations assume the passive is fully active at the start of the rotation. Yinlin's signature Rectifier is famous for its wide-spread use among all Rectifier damage dealers, Encore included. Thanks to its super high amount of CRIT Rate and generic damage boost on top of an easily activated ATK% boost, it stands above all other Rectifiers as the overall best weapon in the game.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ]
+        ],
+        "rendered": "Increases the DMG Bonus by 12%. When dealing Resonance Skill DMG, increases ATK by 12%, stacking up to 2. This effect lasts for 5s. When the equipped Resonator is not on the field, increases their ATK by an additional 12%.",
+        "template": "Increases the DMG Bonus by {0}. When dealing Resonance Skill DMG, increases ATK by {1}, stacking up to 2. This effect lasts for 5s. When the equipped Resonator is not on the field, increases their ATK by an additional {2}."
+      },
+      "id": "21050016",
+      "name": "Stringmaster",
+      "performance": [
+        {
+          "pct": 110.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "stringmaster",
+      "source": "Limited",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Calculations assume an instantly-cancelled Skill after Intro before Ultimate. Zhezhi's Signature weapon doesn't compare in terms of wide-spread usage to Stringmaster but remains fantastic on Encore thanks to its great base stats and its ramp-up Basic DMG Bonus effect when casting multiple Skills (which Encore can do just fine, while not benefitting from the off-field effect).",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "52%",
+            "65%",
+            "78%",
+            "91%",
+            "104%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Using Resonance Skill gives the equipped Resonator 12% Basic Attack DMG Bonus for 6s, stacking up to 3 times. When casting Outro Skill with 3 stacks, consume all stacks to give 52% DMG Bonus to the off-field Basic Attacks performed by the equipped Resonator, lasting for 27s.",
+        "template": "Increases ATK by {0}. Using Resonance Skill gives the equipped Resonator {0} Basic Attack DMG Bonus for 6s, stacking up to 3 times. When casting Outro Skill with 3 stacks, consume all stacks to give {1} DMG Bonus to the off-field Basic Attacks performed by the equipped Resonator, lasting for 27s."
+      },
+      "id": "21050026",
+      "name": "Rime-Draped Sprouts",
+      "performance": [
+        {
+          "pct": 104.4,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "rime-draped-sprouts",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 72
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Cantarella's Signature gives good base stats and a 40% Basic Attack DMG Bonus for most of Encore's rotation, but isn't as strong in comparison to the above options as they give a higher amount of stats (as the Havoc RES Shred effect of this weapon is not exploitable by Encore at all).",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "40%",
+            "50%",
+            "60%",
+            "70%",
+            "80%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Echo Skill within 10s after casting Intro Skill or Basic Attacks grants 1 stacks of Gentle Dream. Echoes with the same name can only trigger this effect once, stacking up to 2 times, lasting for 10s. When reaching 2 stacks, casting Echo Skill no longer resets the duration of this effect. This effect activates up to once per 10s. Switching to another Resonator ends this effect early. With 1 stacks: Grants 40% Basic Attack DMG Bonus. With 2 stacks: Ignores 12% of the target's Havoc RES.",
+        "template": "Increases ATK by {0}. Casting Echo Skill within 10s after casting Intro Skill or Basic Attacks grants 1 stacks of Gentle Dream. Echoes with the same name can only trigger this effect once, stacking up to 2 times, lasting for 10s. When reaching 2 stacks, casting Echo Skill no longer resets the duration of this effect. This effect activates up to once per 10s. Switching to another Resonator ends this effect early. With 1 stacks: Grants {1} Basic Attack DMG Bonus. With 2 stacks: Ignores {0} of the target's Havoc RES."
+      },
+      "id": "21050056",
+      "name": "Whispers of Sirens",
+      "performance": [
+        {
+          "pct": 103.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "whispers-of-sirens",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 72
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Phrolova's Signature weapon has a high Base ATK and good CRIT Rate and ATK buffs on top of a Skill DMG Increase and DEF Ignore effect. While all of these effects are good, the values are on the lower end, and since the big Echo Skill DMG Amplify effect isn't fully taken advantage of by Encore, which makes this weapon rank lower than the above options.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "32%",
+            "40%",
+            "48%",
+            "56%",
+            "64%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Within 12s after dealing Echo Skill DMG, gain 32% Resonance Skill DMG Bonus and 32% Echo Skill DMG Amplification, and ignore 8% of the target's DEF when dealing damage.",
+        "template": "ATK is increased by {0}. Within 12s after dealing Echo Skill DMG, gain {1} Resonance Skill DMG Bonus and {1} Echo Skill DMG Amplification, and ignore {2} of the target's DEF when dealing damage."
+      },
+      "id": "21050066",
+      "name": "Lethean Elegy",
+      "performance": [
+        {
+          "pct": 103.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "lethean-elegy",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Simple ATK and CRIT Rate stat-stick for Encore who does not benefit from this weapon's Spectro Frazzle-focused effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "14%",
+            "17.5%",
+            "21%",
+            "24.5%",
+            "28%"
+          ],
+          [
+            "30%",
+            "37.5%",
+            "45%",
+            "52.5%",
+            "60%"
+          ]
+        ],
+        "rendered": "Increase ATK by 12%. Dealing DMG to targets with Spectro Frazzle grants the wielder 14% Basic Attack DMG Bonus and 14% Heavy Attack DMG Bonus, stacking up to 3 times for 6s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by 30% for 30s. Effects of the same name cannot be stacked.",
+        "template": "Increase ATK by {0}. Dealing DMG to targets with Spectro Frazzle grants the wielder {1} Basic Attack DMG Bonus and {1} Heavy Attack DMG Bonus, stacking up to 3 times for 6s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by {2} for 30s. Effects of the same name cannot be stacked."
+      },
+      "id": "21050046",
+      "name": "Luminous Hymn",
+      "performance": [
+        {
+          "pct": 102.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "luminous-hymn",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "Crit. Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Encore's strongest permanently available option, which grants her a massive ATK stat as well as a ramp-up Basic Attack DMG Bonus effect.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "3.2%",
+            "4%",
+            "4.8%",
+            "5.6%",
+            "6.4%"
+          ],
+          [
+            "5",
+            "5",
+            "5",
+            "5",
+            "5"
+          ],
+          [
+            "8",
+            "8",
+            "8",
+            "8",
+            "8"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When hitting a target with Basic Attacks, increases Basic Attack DMG Bonus by 3.2%, stacking up to 5 time(s). This effect lasts for 8s and can be triggered 1 time(s) every 0.5s.",
+        "template": "Increases Energy Regen by {0}. When hitting a target with Basic Attacks, increases Basic Attack DMG Bonus by {1}, stacking up to {2} time(s). This effect lasts for {3}s and can be triggered 1 time(s) every 0.5s."
+      },
+      "id": "21050015",
+      "name": "Cosmic Ripples",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "cosmic-ripples",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 54
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Calculations assume an instantly-cancelled Skill after Intro before Ultimate. The newest Battle Pass-exclusive provides a CRIT DMG secondary stat as well as an ATK and Basic Attack DMG Bonus increase when casting Skill, easily maintained throughout all of Encore's rotation, making it a great 4-star choice overall.",
+      "effect": {
+        "refinement_values": [
+          [
+            "9%",
+            "13.9%",
+            "18.9%",
+            "23.8%",
+            "28.8%"
+          ]
+        ],
+        "rendered": "Casting Resonance Skill increases ATK by 28.8% and grants 28.8% Basic Attack DMG Bonus for 10s.",
+        "template": "Casting Resonance Skill increases ATK by {0} and grants {0} Basic Attack DMG Bonus for 10s."
+      },
+      "id": "21050104",
+      "name": "Radiant Dawn",
+      "performance": [
+        {
+          "pct": 94.4,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "radiant-dawn",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 40.5
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Battle Pass-exclusive weapon that gives lots of ATK and CRIT Rate. A simple yet effective choice.",
+      "effect": {
+        "refinement_values": [
+          [
+            "15%",
+            "23.25%",
+            "31.5%",
+            "39.75%",
+            "48%"
+          ]
+        ],
+        "rendered": "When Resonance Liberation is released, increases the caster's ATK by 48%, lasting for 15s.",
+        "template": "When Resonance Liberation is released, increases the caster's ATK by {0}, lasting for 15s."
+      },
+      "id": "21050074",
+      "name": "Augment",
+      "performance": [
+        {
+          "pct": 94.4,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "augment",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.2
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Calculations assume an instantly-cancelled Skill after Intro before Ultimate. Great weapon choice to ease Energy Requirements thanks to its good ATK increasing effects paired with a flat Energy restoration when casting Skill.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21050084",
+      "name": "Fusion Accretion",
+      "performance": [
+        {
+          "pct": 87.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "fusion-accretion",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "A permanently available choice obtained either at the start of the game via a selection box or via gacha. Overall Encore's best F2P option as it gives a good amount of ATK, which is further boosted when casting Intro skill. Pales in comparison to above options due to not doing much else.",
+      "effect": {
+        "refinement_values": [
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ]
+        ],
+        "rendered": "When Intro Skill is released, increases the caster's ATK by 16% and HP by 20%, lasting for 15s.",
+        "template": "When Intro Skill is released, increases the caster's ATK by {0} and HP by {1}, lasting for {2}s."
+      },
+      "id": "21050044",
+      "name": "Jinzhou Keeper",
+      "performance": [
+        {
+          "pct": 83.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "jinzhou-keeper",
+      "source": null,
+      "stats": {
+        "base_atk": 387,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by 8% for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
+        "template": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times."
+      },
+      "id": "21050094",
+      "name": "Waltz in Masquerade",
+      "performance": [
+        {
+          "pct": 78.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "waltz-in-masquerade",
+      "source": "Crafting",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Rectifier"
+    }
+  ]
 }

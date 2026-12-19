@@ -1,312 +1,308 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 35,
-      "crit_dmg": "150%",
-      "crit_rate": "13%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 93,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 862,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Spectro DMG% boost, a 20% CRIT RATE buff for 15 seconds after inflicting Spectro Frazzle and further 15% Spectro DMG% boost for 15 seconds after attacking an enemy that has 10 Spectro Frazzle Stacks. For characters that have the capability to inflict Spectro Frazzle in their kit the 20% CRIT RATE boost is close to permanent, while the 15% Spectro DMG boost should maintain decent uptime in Spectro Frazzle focused teams. Generally the best in slot set for all DPS characters capable of inflicting Spectro Frazzle.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Offers an unconditional 12% Spectro DMG and 12% Heavy Attack DMG boost when active in a resonator's Main Echo Slot, making it a solid choice for Spectro focused resonators who emphasize Heavy Attack damage and are looking to use the 5P Eternal Radiance set bonus.",
-            "echo_name": "Capitaneus"
+    "level_90": {
+      "atk": 438,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1137,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10775,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 490.56,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 13,
+      "def": 1137,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10775,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Inflicting enemies with Spectro Frazzle increases Crit. Rate by 20% for 15s. Attacking enemies with 10 stacks of Spectro Frazzle grants 15% Spectro DMG Bonus for 15s.",
+        "three_piece": null,
+        "two_piece": "Spectro DMG +10%."
+      },
+      "commentary": "Offers a 10% unconditional Spectro DMG% boost, a 20% CRIT RATE buff for 15 seconds after inflicting Spectro Frazzle and further 15% Spectro DMG% boost for 15 seconds after attacking an enemy that has 10 Spectro Frazzle Stacks. For characters that have the capability to inflict Spectro Frazzle in their kit the 20% CRIT RATE boost is close to permanent, while the 15% Spectro DMG boost should maintain decent uptime in Spectro Frazzle focused teams. Generally the best in slot set for all DPS characters capable of inflicting Spectro Frazzle.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_11.webp",
+      "main_echoes": [
+        {
+          "commentary": "Offers an unconditional 12% Spectro DMG and 12% Heavy Attack DMG boost when active in a resonator's Main Echo Slot, making it a solid choice for Spectro focused resonators who emphasize Heavy Attack damage and are looking to use the 5P Eternal Radiance set bonus.",
+          "id": "6000104",
+          "name": "Capitaneus",
+          "rarity": 1,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "79.20%",
+                "39.60%"
+              ],
+              "3": [
+                "92.40%",
+                "46.20%"
+              ],
+              "4": [
+                "105.60%",
+                "52.80%"
+              ],
+              "5": [
+                "118.80%",
+                "59.40%"
+              ]
+            },
+            "template": "Summon a Capitaneus to jump up and smash enemies, dealing {0} Spectro DMG. This attack generates 4 extra Merciless Judgements, each dealing {1} Spectro DMG. The Resonator with this Echo equipped in their main slot gains 12.00% Spectro DMG Bonus and 12.00% Heavy Attack DMG Bonus.\n\nCD: 20s."
           },
-          {
-            "echo_commentary": "Offers an unconditional 12% Spectro DMG boost when active in a resonators Main Echo Slot and gains a 100% DMG bonus to its attack against enemies inflicted by Spectro Frazzle. This echo is the go-to choice for most resonators capable of inflicting Spectro Frazzle, who are focusing on damage and are looking to use the 5P Eternal Radiance set bonus.",
-            "echo_name": "Nightmare: Mourning Aix"
-          }
-        ],
-        "percentage_performance": "100.00%",
-        "set_name": "Eternal Radiance"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Spectro DMG",
-          "Spectro DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
-      },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+          "slug": "capitaneus",
+          "sonata_groups": [
+            11,
+            15,
+            17,
+            16
+          ]
+        },
+        {
+          "commentary": "Offers an unconditional 12% Spectro DMG boost when active in a resonators Main Echo Slot and gains a 100% DMG bonus to its attack against enemies inflicted by Spectro Frazzle. This echo is the go-to choice for most resonators capable of inflicting Spectro Frazzle, who are focusing on damage and are looking to use the 5P Eternal Radiance set bonus.",
+          "id": "330000200",
+          "name": "Nightmare: Mourning Aix",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "182.40%"
+              ],
+              "3": [
+                "212.80%"
+              ],
+              "4": [
+                "243.20%"
+              ],
+              "5": [
+                "273.60%"
+              ]
+            },
+            "template": "Summon a Nightmare: Mourning Aix to attack surrounding enemies, dealing {0} Spectro DMG. DMG dealt to enemies inflicted by Spectro Frazzle is increased by 100.00%.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Spectro DMG Bonus.\n\nCD: 20s."
+          },
+          "slug": "nightmare-mourning-aix",
+          "sonata_groups": [
+            11
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 11,
+      "set_name": "Eternal Radiance",
+      "set_slug": "eternal-radiance",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Spectro DMG",
+        "Spectro DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Zani's Signature weapon is by far her best option, thanks to its massive boosts in her best stats: 48.6% CRIT DMG with high ATK, 50% Spectro Frazzle Amplification, and even 8% DEF Ignore with a simple condition (that can be permanently triggered during any part of Zani's rotation). How much stronger this weapon is compared to other options depends on how many other sources of Frazzle Amplify you have access to. For example, with Phoebe's 100% Frazzle Amplify applied, the value of this weapon is diminished due to dilution, but without it, it becomes far more important.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Basic Attack grants the following effects: Dealing damage ignores {1} of the target's DEF and Amplifies Spectro Frazzle DMG dealt by {2} for 6s. Retriggering the effect resets its duration.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Blazing Justice"
-      },
-      {
-        "commentary_details": "Roccia's weapon is an amazing choice on Zani as all her attacks during her Ultimate stance are the Heavy Attack type while still being treated as Basic Attack casts for the purpose of this weapon's passive, giving her 48% Heavy DMG Bonus combined with an extra 24.3% CRIT Rate and high ATK make it the second best choice.",
-        "dupe_rank": "R1",
-        "percentage_performance": "91.10%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by {1} for 3s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Tragicomedy"
-      },
-      {
-        "commentary_details": "Beyond the usual high Base ATK, CRIT Rate and all-type DMG bonus buffs Xiangli Yao's weapon provides, Zani makes little use of the extra Liberation DMG Bonus effect so this weapon is comparably weaker than other options, but can still be considered as a good alternative due to raw stats alone.",
-        "dupe_rank": "R1",
-        "percentage_performance": "83.20%",
-        "weapon_base_info": {
-          "effect_description": "Gain {0} Attribute DMG Bonus. When using Resonance Liberation, the wielder gains {1} Resonance Liberation DMG Bonus for 8s. This effect can be extended by 5 seconds each time Resonance Skills are cast, up to 3 times.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Gacha"
-        },
-        "weapon_name": "Verity's Handle"
-      },
-      {
-        "commentary_details": "The best permanently available option for Zani which acts as a nice ATK and CRIT Rate stat-stick for her.",
-        "dupe_rank": "R1",
-        "percentage_performance": "80.20%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Dealing damage to targets under Tune Strain: Interfered grants {1} Basic Attack DMG Bonus for 3s, stacking up to 4 times. This effect can be triggered once every 0.5s. Retriggering the effect resets its duration.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Pulsation Bracer"
-      },
-      {
-        "commentary_details": "Simple ATK, CRIT Rate and Liberation DMG stat-stick for Zani who does not benefit from this weapon's DEF Ignore-related effects. Suffers from a low Base ATK and too much CRIT Rate causing Zani to easily overcap.",
-        "dupe_rank": "R1",
-        "percentage_performance": "77.40%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 15s. Obtaining Shield allows Resonance Liberation DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for 3s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Moongazer's Sigil"
-      },
-      {
-        "commentary_details": "The extra Energy Regen and huge ATK boosts this weapon provides are very useful to Zani, but she has little use for the rest of its passive boosting Basic and Skill DMG. With that said, it remains the best permanently available choice thanks to its really high Base ATK and small Energy Regen boost.",
-        "dupe_rank": "R1",
-        "percentage_performance": "81.50%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When hitting a target with Resonance Skill, increases Basic Attack DMG Bonus by {1}, lasting for {2}. When hitting a target with Basic Attacks, increases Resonance Skill DMG Bonus by {3}, lasting for {4}s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Abyss Surges"
-      },
-      {
-        "commentary_details": "This Battle Pass exclusive is focused on buffing Liberation DMG which Zani barely benefits from, but luckily for her the CRIT DMG and ATK stats provided by this weapon are used well on her which makes it the best 4-star choice for her.",
-        "dupe_rank": "R5",
-        "percentage_performance": "74.10%",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Liberation increases ATK by {0} and grants {1} Resonance Liberation DMG Bonus for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 40.5,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Aether Strike"
-      },
-      {
-        "commentary_details": "One of the best 4-star weapons on Zani thanks to its solid Base ATK, ATK-increasing effects, and ability to restore flat Energy when Resonance Skill is cast, which eases Zani's build requirements requiring no Energy Regen at all.\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t",
-        "dupe_rank": "R5",
-        "percentage_performance": "73.10%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Celestial Spiral"
-      },
-      {
-        "commentary_details": "Similarly to Aether Strike, this Battle Pass exclusive is focused on buffing Liberation DMG which Zani barely benefits from, but Zani does benefit from the CRIT Rate stat this weapon has. Not better than the above 4-stars because it only buffs Liberation DMG and not ATK which Zani would prefer.",
-        "dupe_rank": "R5",
-        "percentage_performance": "68.10%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, increases the caster's Resonance Liberation DMG Bonus by {0}, lasting for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.2,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Stonard"
-      },
-      {
-        "commentary_details": "Provides some extra ATK increase over Legend of Drunken Hero which is dependent on not getting hit to upkeep. Even in the best conditions for this weapon, it's only slightly higher than the craftable, making it not recommended if better options are available.",
-        "dupe_rank": "R5",
-        "percentage_performance": "69.70%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Liberation is released, grants 3 stack(s) of Iron Armor. Each stack increases ATK and DEF by {0}, stacking up to 3 time(s). When the Resonator takes damage, reduces the number of stacks by 1.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Hollow Mirage"
-      },
-      {
-        "commentary_details": "While this Rinascita craftable looks like it'd work well on Zani as she is a Negative Status character, unfortunately for her Heliacal Ember (which she converts Spectro Frazzle into) does not count as a Negative Status, which makes its passive only benefit Zani if Ciaccona or Chisa are on the team to apply other Negative Statuses than Spectro Frazzle. Seeing as neither are top teammate choices for her, this weapon is only used as a last resort F2P option.",
-        "dupe_rank": "R5",
-        "percentage_performance": "66.70%",
-        "weapon_base_info": {
-          "effect_description": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Crafting"
-        },
-        "weapon_name": "Legend of Drunken Hero"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Zani"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Spectro",
-      "name": "Zani",
-      "rarity_stars": 5,
-      "slug": "zani",
-      "updates": {
-        "last_major_build_patch": "3.6",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.6",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Gauntlets"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK"
+    }
+  },
+  "element": "Spectro",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15000,
+      "note": null,
+      "raw": "15000+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1100,
+      "note": null,
+      "raw": "1100+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2300,
+      "min": 1800,
+      "note": null,
+      "raw": "1800-2300+",
+      "stat": "ATK"
+    },
+    {
+      "max": null,
+      "min": 65,
+      "note": "(before Echo set bonuses)",
+      "raw": "65%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 210,
+      "note": null,
+      "raw": "210-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": null,
+      "min": 115,
+      "note": "Energy requirements may be lowered in a Quickswap-heavy playstyle.",
+      "raw": "115%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 80,
+      "min": 50,
+      "note": null,
+      "raw": "50-80%+",
+      "stat": "Spectro DMG Bonus"
+    }
+  ],
+  "game_id": "1507",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/zani.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "CRIT Rate",
+      "unit": "pct",
+      "value": 8
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Zani",
+  "notes": {
+    "build": null,
+    "calculations": "Important!\n\nSequence 2: If you're not already using a CRIT DMG main echo on Zani after unlocking this sequence it gains even more value in most team and weapon set-ups.\n\nSequence 6: Outside of raw damage increases this sequence also grants Zani additional Blaze which allows her to perform 3 sequences of Forte empowered basics instead of her usual 2. We recommend altering your play and rotation accordingly.\n\nRotation time after Sequences: Post S6: 16.34s.",
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_zani.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/zani_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_zani.webp",
+    "introduction": "A member of Averardo Vault's security team and holder of \"Best Employee\" for longer than she cares to count. She has made plenty of plans for her free time, but for now, her biggest mission is simple: clocking out on time.",
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "zani"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "phoebe"
-        },
-        "slot_3": {
-          "alternatives": [
-            "the-shorekeeper"
-          ],
-          "character_name": "rover-spectro"
-        },
-        "team_name": "Team #1: Best Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "zani"
-        },
-        "slot_2": {
-          "alternatives": [
-            "iuno",
-            "phrolova"
-          ],
-          "character_name": "ciaccona"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "rover-spectro"
-        },
-        "team_name": "Team #2: Premium Alternatives",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "zani"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "mortefi"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "rover-spectro"
-        },
-        "team_name": "Team #3: F2P Team",
-        "team_notes": ""
+        "embed_url": "https://www.youtube.com/embed/Lk2KuJ0BxRc",
+        "url": "https://www.youtube.com/watch?v=Lk2KuJ0BxRc"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Without Quickswap, her damage ceiling is the lowest of any 2.x character, her teams have seen no improvements since release and are very unlikely to receive any upgrades in the future;",
+      "So overly reliant on Phoebe to perform it's comical, baseline damage without Phoebe is lower than any limited 1.x DPS, Signature weapons for both her and Phoebe are also good damage increases that she nowadays needs to compete with the rest of the cast in Quickswap (even still modern teams played at a baseline level outperform the best Zani Quickswap you can do);",
+      "In order to truly draw out her full potential, she needs to take away Rover from more modern teams to use as a Support. Her overly restrictive teambuilding restricts other characters' on your account, too."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/zani_full.webp",
-      "youtube_guide_embed_url": "https://www.youtube.com/embed/Lk2KuJ0BxRc",
-      "youtube_guide_full_url": "https://www.youtube.com/watch?v=Lk2KuJ0BxRc"
-    },
-    "minor_fortes": [
+    "pros": [
+      "Much higher damage ceiling than her baseline performance, thanks to her very high affinity for Quickswap;",
+      "Looks REALLY cool in her Ultimate stance (factually speaking);",
+      "Has some of the most resistant shirt buttons known to mankind. I want to know who made that shirt, might be THE brand to buy from."
+    ]
+  },
+  "prydwen_id": "cmoxpqei000d1oau0dhivc0xs",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+8%",
-        "stat_name": "CRIT Rate"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Without Quickswap, her damage ceiling is the lowest of any 2.x character, her teams have seen no improvements since release and are very unlikely to receive any upgrades in the future;",
-        "So overly reliant on Phoebe to perform it's comical, baseline damage without Phoebe is lower than any limited 1.x DPS, Signature weapons for both her and Phoebe are also good damage increases that she nowadays needs to compete with the rest of the cast in Quickswap (even still modern teams played at a baseline level outperform the best Zani Quickswap you can do);",
-        "In order to truly draw out her full potential, she needs to take away Rover from more modern teams to use as a Support. Her overly restrictive teambuilding restricts other characters' on your account, too."
-      ],
-      "pros": [
-        "Much higher damage ceiling than her baseline performance, thanks to her very high affinity for Quickswap;",
-        "Looks REALLY cool in her Ultimate stance (factually speaking);",
-        "Has some of the most resistant shirt buttons known to mankind. I want to know who made that shirt, might be THE brand to buy from."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "dps",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": true,
+          "expert_column": null,
+          "marks": [
+            "expert"
+          ],
+          "rating": 7,
+          "sequence_display": null,
           "tags": [
             "Frazzle",
             "Expert +2",
@@ -314,114 +310,138 @@
           ],
           "tier": "T2"
         },
+        "value": {
+          "marks": [
+            "expert"
+          ],
+          "rating": 6,
+          "role": "dps",
+          "tags": [
+            "Frazzle",
+            "Partner (Phoebe)",
+            "Expert +1"
+          ],
+          "tier": "T3"
+        },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 6,
+          "sequence_display": null,
           "tags": [
             "Frazzle",
             "Partner (Phoebe)"
           ],
           "tier": "T3"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T3"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T3"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Casting Targeted Action or Forcible Riposte gives 50% Spectro DMG Bonus for 14s.\n\nImmune to interruptions while casting Resonance Skill Heavy Slash - Nightfall.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15000+",
-      "DEF: 1100+",
-      "ATK: 1800-2300+",
-      "CRIT Rate: 65%+ (before Echo set bonuses)",
-      "CRIT DMG: 210-260%+",
-      "Energy Regen: 115%+Energy requirements may be lowered in a Quickswap-heavy playstyle.",
-      "Spectro DMG Bonus: 50-80%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Crit. Rate is increased by 20%.\n\nThe DMG Multiplier of Targeted Action and Forcible Riposte is increased by 80%.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "When in Inferno Mode, every 1 Blaze consumed increases the DMG Multiplier of Resonance Liberation The Last Stand by 8%, maxed at 1200%.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "When Intro Skill Immediate Execution is cast, ATK of all Resonators in the team is increased by 20% for 30s.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "The DMG Multiplier of Resonance Liberation Rekindle is increased by 120%.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "The DMG Multipliers of Heavy Slash - Daybreak, Heavy Slash- Dawning, Heavy Slash - Nightfall, and Heavy Slash - Lightsmash are increased by 40%. Every Blaze consumed increases the DMG Multiplier of Heavy Slash - Nightfall by 40% on hit.\n\nGain following effects when in Inferno Mode:\n\nWhen Blaze is lower than 70, restore 70 Blazes immediately. This effect is triggered once in Inferno Mode.\n\nWithin 8s after entering Inferno Mode, Zani will remain standing with at least 1 HP if hit by a fatal blow.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Casting Targeted Action or Forcible Riposte gives 50% Spectro DMG Bonus for 14s.Immune to interruptions while casting Resonance Skill Heavy Slash - Nightfall.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Zani is a 5-star Spectro Gauntlets DPS who specializes in dealing high damage during the stance she enters in her Ultimate called \"Inferno Mode\". Her kit is centered around certain key elements, the most important one being Spectro Frazzle which she passively and instantly converts into \"Heliacal Ember\" in order to charge her Ultimate Forte points, called \"Blaze\" which she needs in order to execute her combos to access her damage."
+        ]
       },
       {
-        "description": "Crit. Rate is increased by 20%.The DMG Multiplier of Targeted Action and Forcible Riposte is increased by 80%.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics",
+        "paragraphs": [
+          "As said earlier, Zani's main focus will be to build up Blaze for her to use during her Inferno Mode stance. It stacks up to 150 points, so the goal with Zani will be to reach that threshold. There are a few ways to do this:",
+          "Entering Inferno Mode (via her Ultimate, 50 points);",
+          "Using her Enhanced Skill \"Crisis Response Protocol\" (10 points);",
+          "Converting Spectro Frazzle into Heliacal Ember (5 points per stack).",
+          "Heliacal Ember works as a variant to Spectro Frazzle which stacks up to 60 times, but it does not count as Spectro Frazzle, so it does not benefit from any buffs related to it, and as a matter of fact it does not even count as a Negative Status. The only exception is they serve as a way to activate the Eternal Radiance set effects. However, the damage granted by Heliacal Ember is instantaneous and equivalent to the damage Spectro Frazzle would've normally dealt.",
+          "Zani has another Forte Gauge called \"Redundant Energy\" that allows her to cast an Enhanced Skill when fully replenished, which restores some Blaze. As Zani cannot apply any Spectro Frazzle by herself, it is important to restore some blaze, and give Zani an extra Heliacal Ember to activate Eternal Radiance Echo bonuses as well as a 20% Spectro Frazzle DMG Amplify effect for 14s to further increase her Inferno Mode damage potential, making it especially important to build before using her Ultimate. There are a few ways to do this:",
+          "Using her Basic Attacks;",
+          "Using her skill \"Standard Defense Protocol\" and its parry variant \"Pinpoint Strike\";",
+          "Using her Intro Skill.",
+          "Zani's Resonance Skill indeed allows her to first do a small hit of damage (Standard Defense Protocol) and then enter a parry stance that she can hold for up to 2 seconds, during which she takes no damage for 1 attack (and 30% reduced DMG in the 2 seconds that follow). If an attack is successfully parried, she will execute Pinpoint Strike for extra damage and Redundant Energy, which is enough to cast her Enhanced Skill after an Intro. To get all 100 Redundant Energy points without a parry, following or preceding an Intro Skill with Standard Defense Protocol into Basic Attack 3 should be all that's needed for quick access to her Enhanced Skill. Once this is achieved, Zani is ready to activate her Ultimate and enter Inferno Mode.",
+          "During Inferno Mode, Zani gets a new kit featuring new Basic Attacks, a new parry Skill with a new counter (which also doubles as a Dodge Counter), and she utilizes her other Forte bar to execute all of these actions. She gets 50 Blaze points which she'll consume to execute her combos in Inferno Mode (with the cap extended from 100 to 150 and her Ultimate filling those missing 50 points). All of the damage she can deal during this stance is considered Heavy Attack DMG and Spectro Frazzle DMG simultaneously, so all related buffs apply."
+        ]
       },
       {
-        "description": "When in Inferno Mode, every 1 Blaze consumed increases the DMG Multiplier of Resonance Liberation The Last Stand by 8%, maxed at 1200%.",
-        "name": "Sequence Node 3",
-        "node": "S3"
+        "heading": "Inferno Mode & How it Works",
+        "paragraphs": [
+          "To get into the details of her Ultimate, once Zani enters Inferno Mode, she gains new Basic Attacks called \"Daybreak\", \"Dawning\", and \"Nightfall\". These are the center of her kit in general. The simplest possible rotation only requires you to perform her Basic Attack string 2 times, which casts each of these skills twice. Simple and effective. Daybreak consumes 10 Blaze, Dawning consumes 20 Blaze and Nightfall consumes up to 40 Blaze, with each Blaze consumed giving an extra multiplier increase to Nightfall specifically (other attacks do not benefit from this). That's 140 Blaze consumed at maximum in total.",
+          "However, other options are available. Her Skill allows you to immediately enter a parry stance for up to 2 seconds during which she will take up to 70% reduced damage. Parrying any attack triggers an equivalent to Dawning called \"Lightsmash\" which consumes 20 Blaze, after which Zani can immediately follow with Nightfall. This combo therefore only costs 60 Blaze. The exact same thing occurs if a Dodge Counter is executed. This can be important to factor in to preserve Blaze for lengthier rotations.",
+          "Finally, once Zani has consumed enough Blaze and has 30 left or less (the threshold is indicated on her Forte bar), then she can cast another Ultimate called \"The Last Stand\" which deals some damage, stops in-game timers and prevents you from switching out during it like any regular Ultimate would. This also ends her rotation as it ends Inferno Mode at the same time.",
+          "Once all of this is done, she may cast her Outro. It deals a final burst of damage dependent on the stacks of Heliacal Ember present on enemies, consumes all Heliacal Ember stacks present on targets, and also amplifies the Spectro DMG of all characters except Zani by 20% if they have Heliacal Ember applied, which is a small DMG boost for your Supports."
+        ]
       },
       {
-        "description": "When Intro Skill Immediate Execution is cast, ATK of all Resonators in the team is increased by 20% for 30s.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "The DMG Multiplier of Resonance Liberation Rekindle is increased by 120%.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "The DMG Multipliers of Heavy Slash - Daybreak, Heavy Slash- Dawning, Heavy Slash - Nightfall, and Heavy Slash - Lightsmash are increased by 40%. Every Blaze consumed increases the DMG Multiplier of Heavy Slash - Nightfall by 40% on hit. Gain following effects when in Inferno Mode:When Blaze is lower than 70, restore 70 Blazes immediately. This effect is triggered once in Inferno Mode.Within 8s after entering Inferno Mode, Zani will remain standing with at least 1 HP if hit by a fatal blow.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Zani's position in the meta is... interesting, to say the least. Her and her teammates are fully compatible with Quickswap, and her damage can be taken to a much higher ceiling than her baseline performance. The issues arise when discussing her teammates, and her baseline performance.",
+          "Without a doubt, for a character as old as Zani, her ceiling in Quickswap is satisfactory and has withstood the test of time as she is still considered meta-viable when fully optimized. However, this performance is completely dependent on 2 very specific characters: Phoebe and Spectro Rover.",
+          "Phoebe is a necessary inclusion to her teams, no matter how you put it. Spectro Rover is not sufficient as a Frazzle applier and a buffer. Phoebe doubles Zani's damage, simply put, and that's not something Rover alone can compensate for. She applies more Frazzle, her buffs are so much better and tailored towards Zani specifically. Zani was simply balanced around Phoebe, a fact that makes Zani's teambuilding restrictive, and her team options have indeed stagnated so badly that they have not changed at all since her release. Without Phoebe, Zani is quite literally worse than any Limited DPS that came out before her.",
+          "Zani, Phoebe and Spectro Rover are the prime Spectro Frazzle team, and it hasn't changed since version 2.3, Zani's own release date. The Frazzle application of all of these team members together is high enough that, since none of their buffs expire upon swapping, Zani can utilize her excellent Swap Cancel windows on her Nightfall attacks and preserve some Blaze in order to cast 3 or even 4 Nightfalls per full team rotation. This leads to huge DPS increases if it can be pulled off fast enough via Quickswap.",
+          "Without Quickswap, Zani and Phoebe are best used with Shorekeeper, and the performance of that team is... questionable at best. The lowest of any 2.x team, falling behind Carlotta by a noticeable margin. Not to mention, the Energy Regen requirements on that team are huge and near-impossible to meet which makes building the team very difficult, and to rub salt into the wound, that's a full premium team, so it's crazy expensive to pull together.",
+          "In conclusion, Zani is in one of the most unfortunate meta positions in Wuthering Waves. Only functional in a single team using Quickswap, for casual players she'll be a struggle to get any noticeable results with, her teams are expensive to get up and running, and they take a lot of effort to pull off. Calling Zani one of the worst current investments you could make in Wuthering Waves, particularly as a new player, is a safe claim to make."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Zani is a 5-star Spectro Gauntlets DPS who specializes in dealing high damage during the stance she enters in her Ultimate called \"Inferno Mode\". Her kit is centered around certain key elements, the most important one being Spectro Frazzle which she passively and instantly converts into \"Heliacal Ember\" in order to charge her Ultimate Forte points, called \"Blaze\" which she needs in order to execute her combos to access her damage."
-          ]
-        },
-        {
-          "heading": "Key Mechanics",
-          "paragraphs": [
-            "As said earlier, Zani's main focus will be to build up Blaze for her to use during her Inferno Mode stance. It stacks up to 150 points, so the goal with Zani will be to reach that threshold. There are a few ways to do this:",
-            "Entering Inferno Mode (via her Ultimate, 50 points);",
-            "Using her Enhanced Skill \"Crisis Response Protocol\" (10 points);",
-            "Converting Spectro Frazzle into Heliacal Ember (5 points per stack).",
-            "Heliacal Ember works as a variant to Spectro Frazzle which stacks up to 60 times, but it does not count as Spectro Frazzle, so it does not benefit from any buffs related to it, and as a matter of fact it does not even count as a Negative Status. The only exception is they serve as a way to activate the Eternal Radiance set effects. However, the damage granted by Heliacal Ember is instantaneous and equivalent to the damage Spectro Frazzle would've normally dealt.",
-            "Zani has another Forte Gauge called \"Redundant Energy\" that allows her to cast an Enhanced Skill when fully replenished, which restores some Blaze. As Zani cannot apply any Spectro Frazzle by herself, it is important to restore some blaze, and give Zani an extra Heliacal Ember to activate Eternal Radiance Echo bonuses as well as a 20% Spectro Frazzle DMG Amplify effect for 14s to further increase her Inferno Mode damage potential, making it especially important to build before using her Ultimate. There are a few ways to do this:",
-            "Using her Basic Attacks;",
-            "Using her skill \"Standard Defense Protocol\" and its parry variant \"Pinpoint Strike\";",
-            "Using her Intro Skill.",
-            "Zani's Resonance Skill indeed allows her to first do a small hit of damage (Standard Defense Protocol) and then enter a parry stance that she can hold for up to 2 seconds, during which she takes no damage for 1 attack (and 30% reduced DMG in the 2 seconds that follow). If an attack is successfully parried, she will execute Pinpoint Strike for extra damage and Redundant Energy, which is enough to cast her Enhanced Skill after an Intro. To get all 100 Redundant Energy points without a parry, following or preceding an Intro Skill with Standard Defense Protocol into Basic Attack 3 should be all that's needed for quick access to her Enhanced Skill. Once this is achieved, Zani is ready to activate her Ultimate and enter Inferno Mode.",
-            "During Inferno Mode, Zani gets a new kit featuring new Basic Attacks, a new parry Skill with a new counter (which also doubles as a Dodge Counter), and she utilizes her other Forte bar to execute all of these actions. She gets 50 Blaze points which she'll consume to execute her combos in Inferno Mode (with the cap extended from 100 to 150 and her Ultimate filling those missing 50 points). All of the damage she can deal during this stance is considered Heavy Attack DMG and Spectro Frazzle DMG simultaneously, so all related buffs apply."
-          ]
-        },
-        {
-          "heading": "Inferno Mode & How it Works",
-          "paragraphs": [
-            "To get into the details of her Ultimate, once Zani enters Inferno Mode, she gains new Basic Attacks called \"Daybreak\", \"Dawning\", and \"Nightfall\". These are the center of her kit in general. The simplest possible rotation only requires you to perform her Basic Attack string 2 times, which casts each of these skills twice. Simple and effective. Daybreak consumes 10 Blaze, Dawning consumes 20 Blaze and Nightfall consumes up to 40 Blaze, with each Blaze consumed giving an extra multiplier increase to Nightfall specifically (other attacks do not benefit from this). That's 140 Blaze consumed at maximum in total.",
-            "However, other options are available. Her Skill allows you to immediately enter a parry stance for up to 2 seconds during which she will take up to 70% reduced damage. Parrying any attack triggers an equivalent to Dawning called \"Lightsmash\" which consumes 20 Blaze, after which Zani can immediately follow with Nightfall. This combo therefore only costs 60 Blaze. The exact same thing occurs if a Dodge Counter is executed. This can be important to factor in to preserve Blaze for lengthier rotations.",
-            "Finally, once Zani has consumed enough Blaze and has 30 left or less (the threshold is indicated on her Forte bar), then she can cast another Ultimate called \"The Last Stand\" which deals some damage, stops in-game timers and prevents you from switching out during it like any regular Ultimate would. This also ends her rotation as it ends Inferno Mode at the same time.",
-            "Once all of this is done, she may cast her Outro. It deals a final burst of damage dependent on the stacks of Heliacal Ember present on enemies, consumes all Heliacal Ember stacks present on targets, and also amplifies the Spectro DMG of all characters except Zani by 20% if they have Heliacal Ember applied, which is a small DMG boost for your Supports."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Zani's position in the meta is... interesting, to say the least. Her and her teammates are fully compatible with Quickswap, and her damage can be taken to a much higher ceiling than her baseline performance. The issues arise when discussing her teammates, and her baseline performance.",
-            "Without a doubt, for a character as old as Zani, her ceiling in Quickswap is satisfactory and has withstood the test of time as she is still considered meta-viable when fully optimized. However, this performance is completely dependent on 2 very specific characters: Phoebe and Spectro Rover.",
-            "Phoebe is a necessary inclusion to her teams, no matter how you put it. Spectro Rover is not sufficient as a Frazzle applier and a buffer. Phoebe doubles Zani's damage, simply put, and that's not something Rover alone can compensate for. She applies more Frazzle, her buffs are so much better and tailored towards Zani specifically. Zani was simply balanced around Phoebe, a fact that makes Zani's teambuilding restrictive, and her team options have indeed stagnated so badly that they have not changed at all since her release. Without Phoebe, Zani is quite literally worse than any Limited DPS that came out before her.",
-            "Zani, Phoebe and Spectro Rover are the prime Spectro Frazzle team, and it hasn't changed since version 2.3, Zani's own release date. The Frazzle application of all of these team members together is high enough that, since none of their buffs expire upon swapping, Zani can utilize her excellent Swap Cancel windows on her Nightfall attacks and preserve some Blaze in order to cast 3 or even 4 Nightfalls per full team rotation. This leads to huge DPS increases if it can be pulled off fast enough via Quickswap.",
-            "Without Quickswap, Zani and Phoebe are best used with Shorekeeper, and the performance of that team is... questionable at best. The lowest of any 2.x team, falling behind Carlotta by a noticeable margin. Not to mention, the Energy Regen requirements on that team are huge and near-impossible to meet which makes building the team very difficult, and to rub salt into the wound, that's a full premium team, so it's crazy expensive to pull together.",
-            "In conclusion, Zani is in one of the most unfortunate meta positions in Wuthering Waves. Only functional in a single team using Quickswap, for casual players she'll be a struggle to get any noticeable results with, her teams are expensive to get up and running, and they take a lot of effort to pull off. Calling Zani one of the worst current investments you could make in Wuthering Waves, particularly as a new player, is a safe claim to make."
-          ]
-        }
-      ],
-      "summary": "Zani is a 5-star Spectro Gauntlets DPS who specializes in dealing high damage during the stance she enters in her Ultimate called \"Inferno Mode\". Her kit is centered around certain key elements, the most important one being Spectro Frazzle which she passively and instantly converts into \"Heliacal Ember\" in order to charge her Ultimate Forte points, called \"Blaze\" which she needs in order to execute her combos to access her damage."
-    },
+    "summary": "Zani is a 5-star Spectro Gauntlets DPS who specializes in dealing high damage during the stance she enters in her Ultimate called \"Inferno Mode\". Her kit is centered around certain key elements, the most important one being Spectro Frazzle which she passively and instantly converts into \"Heliacal Ember\" in order to charge her Ultimate Forte points, called \"Blaze\" which she needs in order to execute her combos to access her damage."
+  },
+  "rotations": {
+    "overview": "Zani's rotation goal is to get off as many Nightfall attacks as possible, as quickly as possible, while getting all of her self-buffs up and running. To do this, other teammates must apply Spectro Frazzle either before or during her Inferno Mode, and she must fill her first Forte gauge. Below are some of the ways you can do this.",
     "rotations": [
       {
-        "rotation_name": "Standard Rotation (2 Nightfall)",
+        "description": "Summon Capitaneus at any point in her rotation.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "This is the rotation that doesn't require any Quickswap. It's quite weak by modern standards, but may be enough to land you clearing scores in Matrix with Phoebe by Zani's side. In the Opener, make sure to do the Skill + Basic 3 after Zani's Intro as well to get her Forte Skill ready.",
+        "name": "Standard Rotation (2 Nightfall)",
         "steps": [
           "Intro",
           "Skill: Targeted Action",
@@ -439,7 +459,8 @@
         ]
       },
       {
-        "rotation_name": "3 Nightfall Rotation (S6/Quickswap)",
+        "description": "This rotation either works at S6 or with Phoebe+Spectro Rover, by replenishing Blaze in the middle of Zani's rotation, thanks to this team applying more Spectro Frazzle than Zani can build in advance. At S6, the following rotation requires no Quickswap, as it restores Blaze for Zani mid-rotation. Make sure to cast Skill + Basic 3 before this rotation starts in the Opener to save time. Targeted Action can also be pre-built and cast in Quickswap if you want to take this rotation to the next level.\n\n→ Replenish Spectro Frazzle here\n\n→ If needed, replenish some more Spectro Frazzle here\n\nThis rotation takes an extensive amount of time, but if enough time can be saved via Quickswap, then this is always worth it to execute and quite simple compared to other Quickswap rotations in the game.",
+        "name": "3 Nightfall Rotation (S6/Quickswap)",
         "steps": [
           "Intro",
           "Skill: Targeted Action (Cancel animation endlag via Ultimate)",
@@ -460,7 +481,21 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "As mentioned in the 3 Nightfall rotation, Zani has many Swap Cancel windows. Her Basic 3, her Dawning and Nightfall attacks, and her Targeted Action Skill all make for great windows to save time and execute her rotation while other teammates execute their own. The more time you save, the likelier you are to gain big DPS increases from doing the 3 Nightfall rotation. In other words: more time saves, more Nightfalls, more damage. Since none of the buffs on her team are lost on swap, you can swap to your heart's content in the middle of everybody's rotation.",
+          "Keep in mind that a lot of this can be utilized in even the Phoebe + Scorekeeper team composition, just that you'll only be able to squeeze in some minor Phoebe and Shorekeeper attacks to make your loop faster and deal slightly more damage. If you push this team the furthest you can, you may find the time to cast 3 Nightfalls per rotation as well, if you save a lot of time through Quickswap that you can spend holding down Zani's Skill twice in her Ultimate rotation, or if you get lucky with parries.",
+          "Zani can even execute up to 4 Nightfalls in the Phoebe + Spectro Rover team if Phoebe saves her Ultimate to do it in the middle of Zani's rotation and Spectro Rover cycles them quickly thanks to their slightly shorter Ultimate cooldown of 20s. However, making this worth it over 3 Nightfall requires some very advanced Quickswap that most Zani players, even Zani mains, won't be able to pull off without it coming at a DPS loss over a full run's worth of rotations. Ultimately, sticking to a 25s-long 3 Nightfall loop with a fast Opener rotation to cycle more Zani Ultimates over a full run is how far we recommend to optimize Zani to make her still have a viable spot in the meta."
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "Skill, Intro and Basic can be skipped when levelling to save on resources at a minimal damage loss.",
       "order": [
         "Forte Circuit",
@@ -468,669 +503,1354 @@
         "Res. Skill",
         "Intro Skill",
         "Basic Attack"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackPerform up to 4 consecutive attacks to deal Spectro DMG.After performing Basic Attack Stage 3, Press Normal Attack at the right time to perform Basic Attack Breakthrough, which can be followed by Basic Attack Stage 4 by pressing Normal Attack again.Following Basic Attack Stage 3, Basic Attack Stage 4 can also be triggered by dodging and pressing Normal Attack within a certain time after Basic Attack Stage 3.Heavy AttackConsume STA to attack the target, dealing Spectro DMG. Press Normal Attack within a certain time to perform Basic Attack Stage 3.Mid-air AttackConsume STA to perform a plunging attack, dealing Spectro DMG. Press Normal Attack within a certain time to perform Basic Attack Stage 3.Dodge CounterPress successful Dodge to attack the target, dealing Spectro DMG. Then press Normal Attack at the right time to cast Basic Attack Breakthrough.If Dodge Counter is not followed by Basic Attack Stage 4, press Normal Attack on the ground within a certain time to cast Basic Attack Stage 4.",
-        "multipliers": [
-          {
-            "Lv1": "29.60%",
-            "Lv10": "58.85%",
-            "Lv2": "32.03%",
-            "Lv3": "34.46%",
-            "Lv4": "37.86%",
-            "Lv5": "40.28%",
-            "Lv6": "43.08%",
-            "Lv7": "46.96%",
-            "Lv8": "50.84%",
-            "Lv9": "54.73%",
-            "Name": "Stage 1 DMG"
-          },
-          {
-            "Lv1": "40.00%",
-            "Lv10": "79.53%",
-            "Lv2": "43.28%",
-            "Lv3": "46.56%",
-            "Lv4": "51.16%",
-            "Lv5": "54.44%",
-            "Lv6": "58.21%",
-            "Lv7": "63.46%",
-            "Lv8": "68.70%",
-            "Lv9": "73.95%",
-            "Name": "Stage 2 DMG"
-          },
-          {
-            "Lv1": "21.34%*3",
-            "Lv10": "42.42%*3",
-            "Lv2": "23.09%*3",
-            "Lv3": "24.84%*3",
-            "Lv4": "27.29%*3",
-            "Lv5": "29.04%*3",
-            "Lv6": "31.05%*3",
-            "Lv7": "33.85%*3",
-            "Lv8": "36.64%*3",
-            "Lv9": "39.44%*3",
-            "Name": "Stage 3 DMG"
-          },
-          {
-            "Lv1": "34.00%*4",
-            "Lv10": "67.60%*4",
-            "Lv2": "36.79%*4",
-            "Lv3": "39.58%*4",
-            "Lv4": "43.48%*4",
-            "Lv5": "46.27%*4",
-            "Lv6": "49.48%*4",
-            "Lv7": "53.94%*4",
-            "Lv8": "58.40%*4",
-            "Lv9": "62.86%*4",
-            "Name": "Stage 4 DMG"
-          },
-          {
-            "Lv1": "30.94% + 8.84%*7",
-            "Lv10": "61.50% + 17.58%*7",
-            "Lv2": "33.47% + 9.57%*7",
-            "Lv3": "36.01% + 10.29%*7",
-            "Lv4": "39.56% + 11.31%*7",
-            "Lv5": "42.10% + 12.03%*7",
-            "Lv6": "45.02% + 12.87%*7",
-            "Lv7": "49.07% + 14.02%*7",
-            "Lv8": "53.13% + 15.18%*7",
-            "Lv9": "57.19% + 16.34%*7",
-            "Name": "Breakthrough DMG"
-          },
-          {
-            "Lv1": "20.66%*4",
-            "Lv10": "41.08%*4",
-            "Lv2": "22.36%*4",
-            "Lv3": "24.05%*4",
-            "Lv4": "26.43%*4",
-            "Lv5": "28.12%*4",
-            "Lv6": "30.07%*4",
-            "Lv7": "32.78%*4",
-            "Lv8": "35.49%*4",
-            "Lv9": "38.20%*4",
-            "Name": "Heavy Attack DMG"
-          },
-          {
-            "Lv1": "52.80%",
-            "Lv10": "104.98%",
-            "Lv2": "57.13%",
-            "Lv3": "61.46%",
-            "Lv4": "67.53%",
-            "Lv5": "71.86%",
-            "Lv6": "76.83%",
-            "Lv7": "83.76%",
-            "Lv8": "90.69%",
-            "Lv9": "97.62%",
-            "Name": "Plunging Attack DMG"
-          },
-          {
-            "Lv1": "37.34%*3",
-            "Lv10": "74.23%*3",
-            "Lv2": "40.40%*3",
-            "Lv3": "43.46%*3",
-            "Lv4": "47.75%*3",
-            "Lv5": "50.81%*3",
-            "Lv6": "54.33%*3",
-            "Lv7": "59.23%*3",
-            "Lv8": "64.12%*3",
-            "Lv9": "69.02%*3",
-            "Name": "Dodge Counter DMG"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Heavy Attack STA Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-air Attack STA Cost"
-          }
-        ],
-        "name": "Routine Negotiation",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Standard Defense ProtocolAttack the target to deal Spectro DMG and enter a block stance. This state ends early if Zani is switched off the field. Press Normal Attack within a certain time to perform Basic Attack Stage 3, recovering 10 points of Redundant Energy and Stagnating the target on hit.When attacked by the enemy in the block stance, reduce this instance of damage by 100% and Stagnate nearby targets, then cast Resonance Skill Pinpoint Strike, dealing Spectro DMG and additionally reducing their Vibration Strength by 5%. The DMG taken by Zani is reduced by 30% within the next 2s.Crisis Response ProtocolWhen Zani is not in Inferno Mode and has full Redundant Energy, her Resonance Skill is replaced with Resonance Skill Crisis Response Protocol.Hold Resonance Skill to enter Ready Stance. While in Ready Stance, Zani is immune to interruption. This state ends early if Zani is switched off the field. After releasing Resonance Skill button or when the stance duration ends, consume all Redundant Energy to cast Targeted Action, dealing Spectro DMG.When attacked by the enemy in Ready Stance, reduce this instance of damage by 100% and consume all Redundant Energy to cast Forcible Riposte, dealing Spectro DMG, Stagnating the target, and further reducing their Vibration Strength by 5%. The DMG taken by Zani is reduced by 30% within the next 2s.Casting Targeted Action or Forcible Riposte inflicts a stack of Heliacal Ember upon the target on hit and recovers Blaze before entering Sunburst mode.SunburstThe Spectro Frazzle DMG dealt by Zani to the target is Amplified by 20%.",
-        "multipliers": [
-          {
-            "Lv1": "32.16%",
-            "Lv10": "63.94%",
-            "Lv2": "34.80%",
-            "Lv3": "37.44%",
-            "Lv4": "41.13%",
-            "Lv5": "43.77%",
-            "Lv6": "46.80%",
-            "Lv7": "51.02%",
-            "Lv8": "55.24%",
-            "Lv9": "59.46%",
-            "Name": "Standard Defense Protocol DMG"
-          },
-          {
-            "Lv1": "30.68% + 61.36%",
-            "Lv10": "61.00% + 121.99%",
-            "Lv2": "33.20% + 66.40%",
-            "Lv3": "35.72% + 71.43%",
-            "Lv4": "39.24% + 78.47%",
-            "Lv5": "41.75% + 83.50%",
-            "Lv6": "44.65% + 89.29%",
-            "Lv7": "48.67% + 97.34%",
-            "Lv8": "52.70% + 105.39%",
-            "Lv9": "56.72% + 113.44%",
-            "Name": "Pinpoint Strike DMG"
-          },
-          {
-            "Lv1": "43.35% + 14.45% + 86.70%",
-            "Lv10": "86.19% + 28.73% + 172.37%",
-            "Lv2": "46.91% + 15.64% + 93.81%",
-            "Lv3": "50.46% + 16.82% + 100.92%",
-            "Lv4": "55.44% + 18.48% + 110.88%",
-            "Lv5": "59.00% + 19.67% + 117.99%",
-            "Lv6": "63.08% + 21.03% + 126.16%",
-            "Lv7": "68.77% + 22.93% + 137.54%",
-            "Lv8": "74.46% + 24.82% + 148.91%",
-            "Lv9": "80.15% + 26.72% + 160.29%",
-            "Name": "Targeted Action DMG"
-          },
-          {
-            "Lv1": "43.35% + 14.45% + 86.70%",
-            "Lv10": "86.19% + 28.73% + 172.37%",
-            "Lv2": "46.91% + 15.64% + 93.81%",
-            "Lv3": "50.46% + 16.82% + 100.92%",
-            "Lv4": "55.44% + 18.48% + 110.88%",
-            "Lv5": "59.00% + 19.67% + 117.99%",
-            "Lv6": "63.08% + 21.03% + 126.16%",
-            "Lv7": "68.77% + 22.93% + 137.54%",
-            "Lv8": "74.46% + 24.82% + 148.91%",
-            "Lv9": "80.15% + 26.72% + 160.29%",
-            "Name": "Forcible Riposte DMG"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Standard Defense Protocol Cooldown"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Standard Defense Protocol Concerto Regen"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Pinpoint Strike Concerto Regen"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Targeted Action Concerto Regen"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Forcible Riposte Concerto Regen"
-          },
-          {
-            "Lv1": "14",
-            "Lv10": "14",
-            "Lv2": "14",
-            "Lv3": "14",
-            "Lv4": "14",
-            "Lv5": "14",
-            "Lv6": "14",
-            "Lv7": "14",
-            "Lv8": "14",
-            "Lv9": "14",
-            "Name": "Sunburst Duration"
-          }
-        ],
-        "name": "Restless Watch",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "RekindleDeal Spectro DMG and enter Inferno Mode, increasing Max Blaze from 100 to 150 and granting 50 Blazes. When in Inferno Mode, the DMG Multiplier of Basic Attack is increased.The Last StandWhen in Inferno Mode, Resonance Liberation The Last Stand becomes available when Blaze is lower than 30 or after 8s in Inferno Mode.Casting Resonance Liberation The Last Stand deals Spectro DMG and ends the Inferno Mode.",
-        "multipliers": [
-          {
-            "Lv1": "160.22%",
-            "Lv10": "318.52%",
-            "Lv2": "173.35%",
-            "Lv3": "186.49%",
-            "Lv4": "204.88%",
-            "Lv5": "218.02%",
-            "Lv6": "233.13%",
-            "Lv7": "254.15%",
-            "Lv8": "275.17%",
-            "Lv9": "296.19%",
-            "Name": "Rekindle DMG"
-          },
-          {
-            "Lv1": "96.13% + 544.73%",
-            "Lv10": "191.12% + 1082.96%",
-            "Lv2": "104.01% + 589.39%",
-            "Lv3": "111.90% + 634.06%",
-            "Lv4": "122.93% + 696.59%",
-            "Lv5": "130.81% + 741.26%",
-            "Lv6": "139.88% + 792.63%",
-            "Lv7": "152.49% + 864.10%",
-            "Lv8": "165.10% + 935.56%",
-            "Lv9": "177.72% + 1007.03%",
-            "Name": "Judgement Day DMG"
-          },
-          {
-            "Lv1": "25%",
-            "Lv10": "25%",
-            "Lv2": "25%",
-            "Lv3": "25%",
-            "Lv4": "25%",
-            "Lv5": "25%",
-            "Lv6": "25%",
-            "Lv7": "25%",
-            "Lv8": "25%",
-            "Lv9": "25%",
-            "Name": "Basic Attack Multiplier Increase"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Resonance Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Rekindle Concerto Regen"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Judgement Day Concerto Regen"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Inferno Mode Duration"
-          }
-        ],
-        "name": "Between Dawn and Dusk",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Heliacal EmberWhen Zani is in the team and a nearby Resonator inflicts Spectro Frazzle upon a target, immediately consume all Spectro Frazzle stacks and trigger the corresponding DMG, then convert Spectro Frazzle into an equal number of Heliacal Embers. Every time the conversion happens, Zani obtains Blaze based on the stacks of Heliacal Ember inflicted. Heliacal Ember is capped at 60 stacks, with each stack lasting for 6s. Heliacal Ember stacks are counted toward the Spectro Frazzle stacks for the Eternal Radiance Sonata Effect.Scorching LightWhen Zani is in Inferno Mode, Heavy Slash - Daybreak, Heavy Slash - Dawning, Heavy Slash - Nightfall, and Heavy Slash - Lightsmash become available, which deal Spectro DMG that is considered both Heavy Attack DMG and Spectro Frazzle DMG.When Blaze is higher than 30, Resonance Skill Standard Defense Protocol is replaced with Resonance Skill Scorching Light.Hold Resonance Skill to enter Ready Stance, during which Zani is immune to interruption. This state ends early when Zani is switched off the field. Release Resonance Skill button to consume Blaze and perform Heavy Slash - Daybreak.When attacked in a certain time after entering Ready Stance, reduce this instance of damage by 100% and Stagnate nearby targets, then perform Heavy Slash - Lightsmash, consuming Blazes and further reducing their Vibration Strength by 10%. The DMG taken within the next 2s is reduced by 30%.After casting Heavy Slash - Lightsmash, Basic Attack is replaced with Heavy Slash - Nightfall, consuming up to 40 Blazes on hit, with each Blaze increasing the DMG Multiplier of Heavy Slash - Nightfall.When Ready Stance ends, immediately perform Heavy Slash - Nightfall.When Blaze is higher than 30, Basic Attack is replaced with Heavy Slash - Daybreak. After entering Inferno Mode, casting Basic Attack immediately replaces the current Basic Attack with Resonance Skill Scorching Light. Hold Basic Attack to enter Ready Stance.After performing Heavy Slash - Daybreak, Basic Attack is replaced with Heavy Slash - Dawning when Zani has more than 30 Blazes. Heavy Slash - Dawning consumes Blazes.\nAfter performing Heavy Slash - Dawning, Basic Attack is replaced with Heavy Slash - Nightfall.If Basic Attack is not replaced with Heavy Slash - Nightfall after a successful Dodge, press  Normal Attack within a certain time to perform Heavy Slash - Lightsmash at the cost of Blazes.Redundant EnergyZani can hold up to 100 Redundant Energy.Obtain Redundant Energy when Normal Attacks hit a target.Obtain Redundant Energy when Intro Skill Immediate Execution hits a target.Obtain Redundant Energy when casting Resonance Skill Standard Defense Protocol.Obtain Redundant Energy when casting Pinpoint Strike.Cannot obtain Redundant Energy while in Inferno Mode.BlazeBlaze is capped at 100 when not in Inferno Mode.Blaze is capped at 150 in Inferno Mode.Casting Targeted Action or Forcible Riposte grants 10 Blazes.Every stack of Heliacal Ember converted from Spectro Frazzle grants 5 Blazes.Casting Resonance Liberation Rekindle grants 50 Blazes.",
-        "multipliers": [
-          {
-            "Lv1": "100.00%",
-            "Lv10": "198.81%",
-            "Lv2": "108.20%",
-            "Lv3": "116.40%",
-            "Lv4": "127.88%",
-            "Lv5": "136.08%",
-            "Lv6": "145.51%",
-            "Lv7": "158.63%",
-            "Lv8": "171.75%",
-            "Lv9": "184.87%",
-            "Name": "Heavy Slash - Daybreak DMG"
-          },
-          {
-            "Lv1": "213.30%",
-            "Lv10": "424.07%",
-            "Lv2": "230.80%",
-            "Lv3": "248.29%",
-            "Lv4": "272.77%",
-            "Lv5": "290.26%",
-            "Lv6": "310.38%",
-            "Lv7": "338.36%",
-            "Lv8": "366.35%",
-            "Lv9": "394.33%",
-            "Name": "Heavy Slash - Dawning DMG"
-          },
-          {
-            "Lv1": "68.00% + 132.00%",
-            "Lv10": "135.20% + 262.43%",
-            "Lv2": "73.58% + 142.83%",
-            "Lv3": "79.16% + 153.65%",
-            "Lv4": "86.96% + 168.81%",
-            "Lv5": "92.54% + 179.63%",
-            "Lv6": "98.95% + 192.08%",
-            "Lv7": "107.87% + 209.40%",
-            "Lv8": "116.79% + 226.71%",
-            "Lv9": "125.72% + 244.03%",
-            "Name": "Heavy Slash - Nightfall DMG"
-          },
-          {
-            "Lv1": "5.00%",
-            "Lv10": "9.95%",
-            "Lv2": "5.41%",
-            "Lv3": "5.82%",
-            "Lv4": "6.40%",
-            "Lv5": "6.81%",
-            "Lv6": "7.28%",
-            "Lv7": "7.94%",
-            "Lv8": "8.59%",
-            "Lv9": "9.25%",
-            "Name": "Additional Multiplier Per Blaze"
-          },
-          {
-            "Lv1": "213.30%",
-            "Lv10": "424.07%",
-            "Lv2": "230.80%",
-            "Lv3": "248.29%",
-            "Lv4": "272.77%",
-            "Lv5": "290.26%",
-            "Lv6": "310.38%",
-            "Lv7": "338.36%",
-            "Lv8": "366.35%",
-            "Lv9": "394.33%",
-            "Name": "Heavy Slash - Lightsmash DMG"
-          },
-          {
-            "Lv1": "60",
-            "Lv10": "60",
-            "Lv2": "60",
-            "Lv3": "60",
-            "Lv4": "60",
-            "Lv5": "60",
-            "Lv6": "60",
-            "Lv7": "60",
-            "Lv8": "60",
-            "Lv9": "60",
-            "Name": "Max Heliacal Ember Stacks"
-          },
-          {
-            "Lv1": "6",
-            "Lv10": "6",
-            "Lv2": "6",
-            "Lv3": "6",
-            "Lv4": "6",
-            "Lv5": "6",
-            "Lv6": "6",
-            "Lv7": "6",
-            "Lv8": "6",
-            "Lv9": "6",
-            "Name": "Heliacal Ember Duration Per Stack"
-          }
-        ],
-        "name": "There Will Be A Light",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "Casting Intro Skill Immediate Execution gives 12% Spectro DMG Bonus for 14s.",
-        "multipliers": [],
-        "name": "Quick Response",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "When in Ready Stance, all DMG taken is reduced by 40%.",
-        "multipliers": [],
-        "name": "Fear No Pain",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Attack the target, dealing Spectro DMG.",
-        "multipliers": [
-          {
-            "Lv1": "12.20%*5 + 40.64%",
-            "Lv10": "24.24%*5 + 80.80%",
-            "Lv2": "13.20%*5 + 43.98%",
-            "Lv3": "14.20%*5 + 47.31%",
-            "Lv4": "15.60%*5 + 51.98%",
-            "Lv5": "16.60%*5 + 55.31%",
-            "Lv6": "17.75%*5 + 59.14%",
-            "Lv7": "19.35%*5 + 64.47%",
-            "Lv8": "20.94%*5 + 69.80%",
-            "Lv9": "22.54%*5 + 75.14%",
-            "Name": "Skill DMG"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Immediate Execution",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Attack the target, dealing Spectro DMG equal to 150% of Zani's ATK and removing all stacks of Heliacal Ember inflicted upon the target. Each stack increases the DMG dealt by 10%. This DMG is considered Spectro Frazzle DMG. The Spectro DMG dealt by other Resonators in the team to the target marked by Heliacal Ember is Amplified by 20% for 20s.",
-        "multipliers": [],
-        "name": "Beacon For the Future",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "phoebe"
-        ],
-        "commentary": "Phoebe in her Confession mode is the perfect Zani teammate. Providing 100% DMG Amplification, able to run a supportive set like Moonlit Clouds for extra damage and also being able to fully fill Zani's Blaze bar by applying lots of Spectro Frazzle, no teammate choice Zani has can compare to Phoebe, making her the best Zani team choice by huge amounts."
-      },
-      {
-        "characters": [
-          "rover-spectro",
-          "ciaccona"
-        ],
-        "commentary": "These two are the other Spectro Frazzle appliers Zani has to try to fill her Blaze bar. While neither compare to Phoebe, having 2 Frazzle appliers in the team they can allow Zani to execute 3 Nightfalls per rotation (with some quickswap if Phoebe + Spectro Rover is used) for extra damage, making Phoebe + Spectro Rover the best Zani team when fully optimized (with Ciaccona as a worse alternative if need be)."
-      },
-      {
-        "characters": [
-          "iuno",
-          "phrolova",
-          "mortefi"
-        ],
-        "commentary": "All 3 of these characters can Amplify Zani's Heavy Attack DMG via their Outros to buff her damage further. While none of them quite compete with Phoebe's 100% Amplification, Phrolova has a lot of personal damage to her name and Mortefi is F2P-accessible with higher buffing. Iuno is an in-between of the two with extra sustain."
-      },
-      {
-        "characters": [
-          "the-shorekeeper",
-          "verina"
-        ],
-        "commentary": "As the best generalist Support, it's no surprise Shorekeeper can slot in any team in the game as she provides high team-wide ATK%, 15% DMG Amplification, CRIT Rate and CRIT DMG buffs making her the best option for Zani teams without quickswap (she also has much higher sustain than Spectro Rover if that's desired!)"
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nPerform up to 4 consecutive attacks to deal Spectro DMG.\n\nAfter performing Basic Attack Stage 3, Press Normal Attack at the right time to perform Basic Attack Breakthrough, which can be followed by Basic Attack Stage 4 by pressing Normal Attack again.\n\nFollowing Basic Attack Stage 3, Basic Attack Stage 4 can also be triggered by dodging and pressing Normal Attack within a certain time after Basic Attack Stage 3.\n\nHeavy Attack\n\nConsume STA to attack the target, dealing Spectro DMG. Press Normal Attack within a certain time to perform Basic Attack Stage 3.\n\nMid-air Attack\n\nConsume STA to perform a plunging attack, dealing Spectro DMG. Press Normal Attack within a certain time to perform Basic Attack Stage 3.\n\nDodge Counter\n\nPress successful Dodge to attack the target, dealing Spectro DMG. Then press Normal Attack at the right time to cast Basic Attack Breakthrough.\n\nIf Dodge Counter is not followed by Basic Attack Stage 4, press Normal Attack on the ground within a certain time to cast Basic Attack Stage 4.",
+      "multipliers": [
         {
-          "material_name": "Sword Acorus",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "29.60%",
+            "10": "58.85%",
+            "2": "32.03%",
+            "3": "34.46%",
+            "4": "37.86%",
+            "5": "40.28%",
+            "6": "43.08%",
+            "7": "46.96%",
+            "8": "50.84%",
+            "9": "54.73%"
+          },
+          "name": "Stage 1 DMG"
         },
         {
-          "material_name": "Platinum Core",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "40.00%",
+            "10": "79.53%",
+            "2": "43.28%",
+            "3": "46.56%",
+            "4": "51.16%",
+            "5": "54.44%",
+            "6": "58.21%",
+            "7": "63.46%",
+            "8": "68.70%",
+            "9": "73.95%"
+          },
+          "name": "Stage 2 DMG"
         },
         {
-          "material_name": "LF Polygon Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "21.34%*3",
+            "10": "42.42%*3",
+            "2": "23.09%*3",
+            "3": "24.84%*3",
+            "4": "27.29%*3",
+            "5": "29.04%*3",
+            "6": "31.05%*3",
+            "7": "33.85%*3",
+            "8": "36.64%*3",
+            "9": "39.44%*3"
+          },
+          "name": "Stage 3 DMG"
         },
         {
-          "material_name": "MF Polygon Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "34.00%*4",
+            "10": "67.60%*4",
+            "2": "36.79%*4",
+            "3": "39.58%*4",
+            "4": "43.48%*4",
+            "5": "46.27%*4",
+            "6": "49.48%*4",
+            "7": "53.94%*4",
+            "8": "58.40%*4",
+            "9": "62.86%*4"
+          },
+          "name": "Stage 4 DMG"
         },
         {
-          "material_name": "HF Polygon Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "30.94% + 8.84%*7",
+            "10": "61.50% + 17.58%*7",
+            "2": "33.47% + 9.57%*7",
+            "3": "36.01% + 10.29%*7",
+            "4": "39.56% + 11.31%*7",
+            "5": "42.10% + 12.03%*7",
+            "6": "45.02% + 12.87%*7",
+            "7": "49.07% + 14.02%*7",
+            "8": "53.13% + 15.18%*7",
+            "9": "57.19% + 16.34%*7"
+          },
+          "name": "Breakthrough DMG"
         },
         {
-          "material_name": "FF Polygon Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "20.66%*4",
+            "10": "41.08%*4",
+            "2": "22.36%*4",
+            "3": "24.05%*4",
+            "4": "26.43%*4",
+            "5": "28.12%*4",
+            "6": "30.07%*4",
+            "7": "32.78%*4",
+            "8": "35.49%*4",
+            "9": "38.20%*4"
+          },
+          "name": "Heavy Attack DMG"
+        },
+        {
+          "levels": {
+            "1": "52.80%",
+            "10": "104.98%",
+            "2": "57.13%",
+            "3": "61.46%",
+            "4": "67.53%",
+            "5": "71.86%",
+            "6": "76.83%",
+            "7": "83.76%",
+            "8": "90.69%",
+            "9": "97.62%"
+          },
+          "name": "Plunging Attack DMG"
+        },
+        {
+          "levels": {
+            "1": "37.34%*3",
+            "10": "74.23%*3",
+            "2": "40.40%*3",
+            "3": "43.46%*3",
+            "4": "47.75%*3",
+            "5": "50.81%*3",
+            "6": "54.33%*3",
+            "7": "59.23%*3",
+            "8": "64.12%*3",
+            "9": "69.02%*3"
+          },
+          "name": "Dodge Counter DMG"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Heavy Attack STA Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-air Attack STA Cost"
         }
       ],
-      "skill_upgrades": [
+      "name": "Routine Negotiation",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Standard Defense Protocol\n\nAttack the target to deal Spectro DMG and enter a block stance. This state ends early if Zani is switched off the field. Press Normal Attack within a certain time to perform Basic Attack Stage 3, recovering 10 points of Redundant Energy and Stagnating the target on hit.\n\nWhen attacked by the enemy in the block stance, reduce this instance of damage by 100% and Stagnate nearby targets, then cast Resonance Skill Pinpoint Strike, dealing Spectro DMG and additionally reducing their Vibration Strength by 5%. The DMG taken by Zani is reduced by 30% within the next 2s.\n\nCrisis Response Protocol\n\nWhen Zani is not in Inferno Mode and has full Redundant Energy, her Resonance Skill is replaced with Resonance Skill Crisis Response Protocol.\n\nHold Resonance Skill to enter Ready Stance. While in Ready Stance, Zani is immune to interruption. This state ends early if Zani is switched off the field. After releasing Resonance Skill button or when the stance duration ends, consume all Redundant Energy to cast Targeted Action, dealing Spectro DMG.\n\nWhen attacked by the enemy in Ready Stance, reduce this instance of damage by 100% and consume all Redundant Energy to cast Forcible Riposte, dealing Spectro DMG, Stagnating the target, and further reducing their Vibration Strength by 5%. The DMG taken by Zani is reduced by 30% within the next 2s.\n\nCasting Targeted Action or Forcible Riposte inflicts a stack of Heliacal Ember upon the target on hit and recovers Blaze before entering Sunburst mode.\n\nSunburst\n\nThe Spectro Frazzle DMG dealt by Zani to the target is Amplified by 20%.",
+      "multipliers": [
         {
-          "material_name": "The Netherworld's Stare",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "32.16%",
+            "10": "63.94%",
+            "2": "34.80%",
+            "3": "37.44%",
+            "4": "41.13%",
+            "5": "43.77%",
+            "6": "46.80%",
+            "7": "51.02%",
+            "8": "55.24%",
+            "9": "59.46%"
+          },
+          "name": "Standard Defense Protocol DMG"
         },
         {
-          "material_name": "LF Polygon Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "30.68% + 61.36%",
+            "10": "61.00% + 121.99%",
+            "2": "33.20% + 66.40%",
+            "3": "35.72% + 71.43%",
+            "4": "39.24% + 78.47%",
+            "5": "41.75% + 83.50%",
+            "6": "44.65% + 89.29%",
+            "7": "48.67% + 97.34%",
+            "8": "52.70% + 105.39%",
+            "9": "56.72% + 113.44%"
+          },
+          "name": "Pinpoint Strike DMG"
         },
         {
-          "material_name": "MF Polygon Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "43.35% + 14.45% + 86.70%",
+            "10": "86.19% + 28.73% + 172.37%",
+            "2": "46.91% + 15.64% + 93.81%",
+            "3": "50.46% + 16.82% + 100.92%",
+            "4": "55.44% + 18.48% + 110.88%",
+            "5": "59.00% + 19.67% + 117.99%",
+            "6": "63.08% + 21.03% + 126.16%",
+            "7": "68.77% + 22.93% + 137.54%",
+            "8": "74.46% + 24.82% + 148.91%",
+            "9": "80.15% + 26.72% + 160.29%"
+          },
+          "name": "Targeted Action DMG"
         },
         {
-          "material_name": "HF Polygon Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "43.35% + 14.45% + 86.70%",
+            "10": "86.19% + 28.73% + 172.37%",
+            "2": "46.91% + 15.64% + 93.81%",
+            "3": "50.46% + 16.82% + 100.92%",
+            "4": "55.44% + 18.48% + 110.88%",
+            "5": "59.00% + 19.67% + 117.99%",
+            "6": "63.08% + 21.03% + 126.16%",
+            "7": "68.77% + 22.93% + 137.54%",
+            "8": "74.46% + 24.82% + 148.91%",
+            "9": "80.15% + 26.72% + 160.29%"
+          },
+          "name": "Forcible Riposte DMG"
         },
         {
-          "material_name": "FF Polygon Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Standard Defense Protocol Cooldown"
         },
         {
-          "material_name": "Cadence Seed",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Standard Defense Protocol Concerto Regen"
         },
         {
-          "material_name": "Cadence Bud",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Pinpoint Strike Concerto Regen"
         },
         {
-          "material_name": "Cadence Leaf",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Targeted Action Concerto Regen"
         },
         {
-          "material_name": "Cadence Blossom",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Forcible Riposte Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "14",
+            "10": "14",
+            "2": "14",
+            "3": "14",
+            "4": "14",
+            "5": "14",
+            "6": "14",
+            "7": "14",
+            "8": "14",
+            "9": "14"
+          },
+          "name": "Sunburst Duration"
+        }
+      ],
+      "name": "Restless Watch",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Rekindle\n\nDeal Spectro DMG and enter Inferno Mode, increasing Max Blaze from 100 to 150 and granting 50 Blazes. When in Inferno Mode, the DMG Multiplier of Basic Attack is increased.\n\nThe Last Stand\n\nWhen in Inferno Mode, Resonance Liberation The Last Stand becomes available when Blaze is lower than 30 or after 8s in Inferno Mode.\n\nCasting Resonance Liberation The Last Stand deals Spectro DMG and ends the Inferno Mode.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "160.22%",
+            "10": "318.52%",
+            "2": "173.35%",
+            "3": "186.49%",
+            "4": "204.88%",
+            "5": "218.02%",
+            "6": "233.13%",
+            "7": "254.15%",
+            "8": "275.17%",
+            "9": "296.19%"
+          },
+          "name": "Rekindle DMG"
+        },
+        {
+          "levels": {
+            "1": "96.13% + 544.73%",
+            "10": "191.12% + 1082.96%",
+            "2": "104.01% + 589.39%",
+            "3": "111.90% + 634.06%",
+            "4": "122.93% + 696.59%",
+            "5": "130.81% + 741.26%",
+            "6": "139.88% + 792.63%",
+            "7": "152.49% + 864.10%",
+            "8": "165.10% + 935.56%",
+            "9": "177.72% + 1007.03%"
+          },
+          "name": "Judgement Day DMG"
+        },
+        {
+          "levels": {
+            "1": "25%",
+            "10": "25%",
+            "2": "25%",
+            "3": "25%",
+            "4": "25%",
+            "5": "25%",
+            "6": "25%",
+            "7": "25%",
+            "8": "25%",
+            "9": "25%"
+          },
+          "name": "Basic Attack Multiplier Increase"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Cooldown"
+        },
+        {
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Resonance Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Rekindle Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Judgement Day Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Inferno Mode Duration"
+        }
+      ],
+      "name": "Between Dawn and Dusk",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Heliacal Ember\n\nWhen Zani is in the team and a nearby Resonator inflicts Spectro Frazzle upon a target, immediately consume all Spectro Frazzle stacks and trigger the corresponding DMG, then convert Spectro Frazzle into an equal number of Heliacal Embers. Every time the conversion happens, Zani obtains Blaze based on the stacks of Heliacal Ember inflicted. Heliacal Ember is capped at 60 stacks, with each stack lasting for 6s. Heliacal Ember stacks are counted toward the Spectro Frazzle stacks for the Eternal Radiance Sonata Effect.\n\nScorching Light\n\nWhen Zani is in Inferno Mode, Heavy Slash - Daybreak, Heavy Slash - Dawning, Heavy Slash - Nightfall, and Heavy Slash - Lightsmash become available, which deal Spectro DMG that is considered both Heavy Attack DMG and Spectro Frazzle DMG.\n\nWhen Blaze is higher than 30, Resonance Skill Standard Defense Protocol is replaced with Resonance Skill Scorching Light.\n\nHold Resonance Skill to enter Ready Stance, during which Zani is immune to interruption. This state ends early when Zani is switched off the field. Release Resonance Skill button to consume Blaze and perform Heavy Slash - Daybreak.\n\nWhen attacked in a certain time after entering Ready Stance, reduce this instance of damage by 100% and Stagnate nearby targets, then perform Heavy Slash - Lightsmash, consuming Blazes and further reducing their Vibration Strength by 10%. The DMG taken within the next 2s is reduced by 30%.\n\nAfter casting Heavy Slash - Lightsmash, Basic Attack is replaced with Heavy Slash - Nightfall, consuming up to 40 Blazes on hit, with each Blaze increasing the DMG Multiplier of Heavy Slash - Nightfall.\n\nWhen Ready Stance ends, immediately perform Heavy Slash - Nightfall.\n\nWhen Blaze is higher than 30, Basic Attack is replaced with Heavy Slash - Daybreak. After entering Inferno Mode, casting Basic Attack immediately replaces the current Basic Attack with Resonance Skill Scorching Light. Hold Basic Attack to enter Ready Stance.\n\nAfter performing Heavy Slash - Daybreak, Basic Attack is replaced with Heavy Slash - Dawning when Zani has more than 30 Blazes. Heavy Slash - Dawning consumes Blazes.\nAfter performing Heavy Slash - Dawning, Basic Attack is replaced with Heavy Slash - Nightfall.\n\nIf Basic Attack is not replaced with Heavy Slash - Nightfall after a successful Dodge, press Normal Attack within a certain time to perform Heavy Slash - Lightsmash at the cost of Blazes.\n\nRedundant Energy\n\nZani can hold up to 100 Redundant Energy.\n\nObtain Redundant Energy when Normal Attacks hit a target.\n\nObtain Redundant Energy when Intro Skill Immediate Execution hits a target.\n\nObtain Redundant Energy when casting Resonance Skill Standard Defense Protocol.\n\nObtain Redundant Energy when casting Pinpoint Strike.\n\nCannot obtain Redundant Energy while in Inferno Mode.\n\nBlaze\n\nBlaze is capped at 100 when not in Inferno Mode.\n\nBlaze is capped at 150 in Inferno Mode.\n\nCasting Targeted Action or Forcible Riposte grants 10 Blazes.\n\nEvery stack of Heliacal Ember converted from Spectro Frazzle grants 5 Blazes.\n\nCasting Resonance Liberation Rekindle grants 50 Blazes.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "100.00%",
+            "10": "198.81%",
+            "2": "108.20%",
+            "3": "116.40%",
+            "4": "127.88%",
+            "5": "136.08%",
+            "6": "145.51%",
+            "7": "158.63%",
+            "8": "171.75%",
+            "9": "184.87%"
+          },
+          "name": "Heavy Slash - Daybreak DMG"
+        },
+        {
+          "levels": {
+            "1": "213.30%",
+            "10": "424.07%",
+            "2": "230.80%",
+            "3": "248.29%",
+            "4": "272.77%",
+            "5": "290.26%",
+            "6": "310.38%",
+            "7": "338.36%",
+            "8": "366.35%",
+            "9": "394.33%"
+          },
+          "name": "Heavy Slash - Dawning DMG"
+        },
+        {
+          "levels": {
+            "1": "68.00% + 132.00%",
+            "10": "135.20% + 262.43%",
+            "2": "73.58% + 142.83%",
+            "3": "79.16% + 153.65%",
+            "4": "86.96% + 168.81%",
+            "5": "92.54% + 179.63%",
+            "6": "98.95% + 192.08%",
+            "7": "107.87% + 209.40%",
+            "8": "116.79% + 226.71%",
+            "9": "125.72% + 244.03%"
+          },
+          "name": "Heavy Slash - Nightfall DMG"
+        },
+        {
+          "levels": {
+            "1": "5.00%",
+            "10": "9.95%",
+            "2": "5.41%",
+            "3": "5.82%",
+            "4": "6.40%",
+            "5": "6.81%",
+            "6": "7.28%",
+            "7": "7.94%",
+            "8": "8.59%",
+            "9": "9.25%"
+          },
+          "name": "Additional Multiplier Per Blaze"
+        },
+        {
+          "levels": {
+            "1": "213.30%",
+            "10": "424.07%",
+            "2": "230.80%",
+            "3": "248.29%",
+            "4": "272.77%",
+            "5": "290.26%",
+            "6": "310.38%",
+            "7": "338.36%",
+            "8": "366.35%",
+            "9": "394.33%"
+          },
+          "name": "Heavy Slash - Lightsmash DMG"
+        },
+        {
+          "levels": {
+            "1": "60",
+            "10": "60",
+            "2": "60",
+            "3": "60",
+            "4": "60",
+            "5": "60",
+            "6": "60",
+            "7": "60",
+            "8": "60",
+            "9": "60"
+          },
+          "name": "Max Heliacal Ember Stacks"
+        },
+        {
+          "levels": {
+            "1": "6",
+            "10": "6",
+            "2": "6",
+            "3": "6",
+            "4": "6",
+            "5": "6",
+            "6": "6",
+            "7": "6",
+            "8": "6",
+            "9": "6"
+          },
+          "name": "Heliacal Ember Duration Per Stack"
+        }
+      ],
+      "name": "There Will Be A Light",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "Casting Intro Skill Immediate Execution gives 12% Spectro DMG Bonus for 14s.",
+      "multipliers": [],
+      "name": "Quick Response",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "When in Ready Stance, all DMG taken is reduced by 40%.",
+      "multipliers": [],
+      "name": "Fear No Pain",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Attack the target, dealing Spectro DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "12.20%*5 + 40.64%",
+            "10": "24.24%*5 + 80.80%",
+            "2": "13.20%*5 + 43.98%",
+            "3": "14.20%*5 + 47.31%",
+            "4": "15.60%*5 + 51.98%",
+            "5": "16.60%*5 + 55.31%",
+            "6": "17.75%*5 + 59.14%",
+            "7": "19.35%*5 + 64.47%",
+            "8": "20.94%*5 + 69.80%",
+            "9": "22.54%*5 + 75.14%"
+          },
+          "name": "Skill DMG"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Immediate Execution",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Attack the target, dealing Spectro DMG equal to 150% of Zani's ATK and removing all stacks of Heliacal Ember inflicted upon the target. Each stack increases the DMG dealt by 10%. This DMG is considered Spectro Frazzle DMG. The Spectro DMG dealt by other Resonators in the team to the target marked by Heliacal Ember is Amplified by 20% for 20s.",
+      "multipliers": [],
+      "name": "Beacon For the Future",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "zani",
+  "source": {
+    "last_major_build_patch": "3.6",
+    "last_review_patch": "3.6",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/zani"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Phoebe",
+          "slug": "phoebe"
+        }
+      ],
+      "commentary": "Phoebe in her Confession mode is the perfect Zani teammate. Providing 100% DMG Amplification, able to run a supportive set like Moonlit Clouds for extra damage and also being able to fully fill Zani's Blaze bar by applying lots of Spectro Frazzle, no teammate choice Zani has can compare to Phoebe, making her the best Zani team choice by huge amounts."
+    },
+    {
+      "characters": [
+        {
+          "name": "Rover (Spectro)",
+          "slug": "rover-spectro"
+        },
+        {
+          "name": "Ciaccona",
+          "slug": "ciaccona"
+        }
+      ],
+      "commentary": "These two are the other Spectro Frazzle appliers Zani has to try to fill her Blaze bar. While neither compare to Phoebe, having 2 Frazzle appliers in the team they can allow Zani to execute 3 Nightfalls per rotation (with some quickswap if Phoebe + Spectro Rover is used) for extra damage, making Phoebe + Spectro Rover the best Zani team when fully optimized (with Ciaccona as a worse alternative if need be)."
+    },
+    {
+      "characters": [
+        {
+          "name": "Iuno",
+          "slug": "iuno"
+        },
+        {
+          "name": "Phrolova",
+          "slug": "phrolova"
+        },
+        {
+          "name": "Mortefi",
+          "slug": "mortefi"
+        }
+      ],
+      "commentary": "All 3 of these characters can Amplify Zani's Heavy Attack DMG via their Outros to buff her damage further. While none of them quite compete with Phoebe's 100% Amplification, Phrolova has a lot of personal damage to her name and Mortefi is F2P-accessible with higher buffing. Iuno is an in-between of the two with extra sustain."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        },
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "As the best generalist Support, it's no surprise Shorekeeper can slot in any team in the game as she provides high team-wide ATK%, 15% DMG Amplification, CRIT Rate and CRIT DMG buffs making her the best option for Zani teams without quickswap (she also has much higher sustain than Spectro Rover if that's desired!)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Team #1: Best Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Zani",
+            "slug": "zani"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            }
+          ],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "",
-      "eng": "",
-      "jpn": "",
-      "kr": ""
+    {
+      "name": "Team #2: Premium Alternatives",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Zani",
+            "slug": "zani"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Iuno",
+              "slug": "iuno"
+            },
+            {
+              "name": "Phrolova",
+              "slug": "phrolova"
+            }
+          ],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #3: F2P Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Zani",
+            "slug": "zani"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Mortefi",
+            "slug": "mortefi"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "30",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Sword Acorus",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Platinum Core",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Polygon Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Polygon Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Polygon Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Polygon Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "The Netherworld's Stare",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Polygon Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Polygon Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Polygon Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Polygon Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Seed",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Bud",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Leaf",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Blossom",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": null,
+    "en": null,
+    "jp": null,
+    "kr": null
+  },
+  "weapon_type": "Gauntlets",
+  "weapons": [
+    {
+      "commentary": "Zani's Signature weapon is by far her best option, thanks to its massive boosts in her best stats: 48.6% CRIT DMG with high ATK, 50% Spectro Frazzle Amplification, and even 8% DEF Ignore with a simple condition (that can be permanently triggered during any part of Zani's rotation). How much stronger this weapon is compared to other options depends on how many other sources of Frazzle Amplify you have access to. For example, with Phoebe's 100% Frazzle Amplify applied, the value of this weapon is diminished due to dilution, but without it, it becomes far more important.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ],
+          [
+            "50%",
+            "62.5%",
+            "75%",
+            "87.5%",
+            "100%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Basic Attack grants the following effects: Dealing damage ignores 8% of the target's DEF and Amplifies Spectro Frazzle DMG dealt by 50% for 6s. Retriggering the effect resets its duration.",
+        "template": "Increases ATK by {0}. Casting Basic Attack grants the following effects: Dealing damage ignores {1} of the target's DEF and Amplifies Spectro Frazzle DMG dealt by {2} for 6s. Retriggering the effect resets its duration."
+      },
+      "id": "21040036",
+      "name": "Blazing Justice",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "blazing-justice",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Roccia's weapon is an amazing choice on Zani as all her attacks during her Ultimate stance are the Heavy Attack type while still being treated as Basic Attack casts for the purpose of this weapon's passive, giving her 48% Heavy DMG Bonus combined with an extra 24.3% CRIT Rate and high ATK make it the second best choice.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "48%",
+            "60%",
+            "72%",
+            "84%",
+            "96%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by 48% for 3s.",
+        "template": "Increases ATK by {0}. Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by {1} for 3s."
+      },
+      "id": "21040026",
+      "name": "Tragicomedy",
+      "performance": [
+        {
+          "pct": 91.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "tragicomedy",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Beyond the usual high Base ATK, CRIT Rate and all-type DMG bonus buffs Xiangli Yao's weapon provides, Zani makes little use of the extra Liberation DMG Bonus effect so this weapon is comparably weaker than other options, but can still be considered as a good alternative due to raw stats alone.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "48%",
+            "60%",
+            "72%",
+            "84%",
+            "94%"
+          ]
+        ],
+        "rendered": "Gain 12% Attribute DMG Bonus. When using Resonance Liberation, the wielder gains 48% Resonance Liberation DMG Bonus for 8s. This effect can be extended by 5 seconds each time Resonance Skills are cast, up to 3 times.",
+        "template": "Gain {0} Attribute DMG Bonus. When using Resonance Liberation, the wielder gains {1} Resonance Liberation DMG Bonus for 8s. This effect can be extended by 5 seconds each time Resonance Skills are cast, up to 3 times."
+      },
+      "id": "21040016",
+      "name": "Verity's Handle",
+      "performance": [
+        {
+          "pct": 83.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "verity-s-handle",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "The best permanently available option for Zani which acts as a nice ATK and CRIT Rate stat-stick for her.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "6%",
+            "6.7%",
+            "7.5%",
+            "8.2%",
+            "9%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Dealing damage to targets under Tune Strain: Interfered grants 6% Basic Attack DMG Bonus for 3s, stacking up to 4 times. This effect can be triggered once every 0.5s. Retriggering the effect resets its duration.",
+        "template": "Increases ATK by {0}. Dealing damage to targets under Tune Strain: Interfered grants {1} Basic Attack DMG Bonus for 3s, stacking up to 4 times. This effect can be triggered once every 0.5s. Retriggering the effect resets its duration."
+      },
+      "id": "21040045",
+      "name": "Pulsation Bracer",
+      "performance": [
+        {
+          "pct": 80.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "pulsation-bracer",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Simple ATK, CRIT Rate and Liberation DMG stat-stick for Zani who does not benefit from this weapon's DEF Ignore-related effects. Suffers from a low Base ATK and too much CRIT Rate causing Zani to easily overcap.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+          ],
+          [
+            "7.2%",
+            "8.4%",
+            "9.6%",
+            "10.8%",
+            "12%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by 20% for 15s. Obtaining Shield allows Resonance Liberation DMG to ignore 7.2% of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for 3s.",
+        "template": "Increases ATK by {0}. Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 15s. Obtaining Shield allows Resonance Liberation DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for 3s."
+      },
+      "id": "21040046",
+      "name": "Moongazer's Sigil",
+      "performance": [
+        {
+          "pct": 77.4,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "moongazer-s-sigil",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "The extra Energy Regen and huge ATK boosts this weapon provides are very useful to Zani, but she has little use for the rest of its passive boosting Basic and Skill DMG. With that said, it remains the best permanently available choice thanks to its really high Base ATK and small Energy Regen boost.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "8",
+            "8",
+            "8",
+            "8",
+            "8"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "8",
+            "8",
+            "8",
+            "8",
+            "8"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When hitting a target with Resonance Skill, increases Basic Attack DMG Bonus by 10%, lasting for 8. When hitting a target with Basic Attacks, increases Resonance Skill DMG Bonus by 10%, lasting for 8s.",
+        "template": "Increases Energy Regen by {0}. When hitting a target with Resonance Skill, increases Basic Attack DMG Bonus by {1}, lasting for {2}. When hitting a target with Basic Attacks, increases Resonance Skill DMG Bonus by {3}, lasting for {4}s."
+      },
+      "id": "21040015",
+      "name": "Abyss Surges",
+      "performance": [
+        {
+          "pct": 81.5,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "abyss-surges",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "This Battle Pass exclusive is focused on buffing Liberation DMG which Zani barely benefits from, but luckily for her the CRIT DMG and ATK stats provided by this weapon are used well on her which makes it the best 4-star choice for her.",
+      "effect": {
+        "refinement_values": [
+          [
+            "7.2%",
+            "11.1%",
+            "15.1%",
+            "19%",
+            "23%"
+          ],
+          [
+            "10.8%",
+            "16.7%",
+            "22.6%",
+            "28.6%",
+            "34.5%"
+          ]
+        ],
+        "rendered": "Casting Resonance Liberation increases ATK by 23% and grants 34.5% Resonance Liberation DMG Bonus for 15s.",
+        "template": "Casting Resonance Liberation increases ATK by {0} and grants {1} Resonance Liberation DMG Bonus for 15s."
+      },
+      "id": "21040104",
+      "name": "Aether Strike",
+      "performance": [
+        {
+          "pct": 74.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "aether-strike",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 40.5
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "One of the best 4-star weapons on Zani thanks to its solid Base ATK, ATK-increasing effects, and ability to restore flat Energy when Resonance Skill is cast, which eases Zani's build requirements requiring no Energy Regen at all.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21040084",
+      "name": "Celestial Spiral",
+      "performance": [
+        {
+          "pct": 73.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "celestial-spiral",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Similarly to Aether Strike, this Battle Pass exclusive is focused on buffing Liberation DMG which Zani barely benefits from, but Zani does benefit from the CRIT Rate stat this weapon has. Not better than the above 4-stars because it only buffs Liberation DMG and not ATK which Zani would prefer.",
+      "effect": {
+        "refinement_values": [
+          [
+            "18%",
+            "27%",
+            "36%",
+            "45%",
+            "54%"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, increases the caster's Resonance Liberation DMG Bonus by 54%, lasting for 15s.",
+        "template": "When Resonance Skill is released, increases the caster's Resonance Liberation DMG Bonus by {0}, lasting for 15s."
+      },
+      "id": "21040074",
+      "name": "Stonard",
+      "performance": [
+        {
+          "pct": 68.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "stonard",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.2
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Provides some extra ATK increase over Legend of Drunken Hero which is dependent on not getting hit to upkeep. Even in the best conditions for this weapon, it's only slightly higher than the craftable, making it not recommended if better options are available.",
+      "effect": {
+        "refinement_values": [
+          [
+            "3%",
+            "3.5%",
+            "4%",
+            "4.5%",
+            "5%"
+          ]
+        ],
+        "rendered": "When Resonance Liberation is released, grants 3 stack(s) of Iron Armor. Each stack increases ATK and DEF by 5%, stacking up to 3 time(s). When the Resonator takes damage, reduces the number of stacks by 1.",
+        "template": "When Resonance Liberation is released, grants 3 stack(s) of Iron Armor. Each stack increases ATK and DEF by {0}, stacking up to 3 time(s). When the Resonator takes damage, reduces the number of stacks by 1."
+      },
+      "id": "21040064",
+      "name": "Hollow Mirage",
+      "performance": [
+        {
+          "pct": 69.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "hollow-mirage",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "While this Rinascita craftable looks like it'd work well on Zani as she is a Negative Status character, unfortunately for her Heliacal Ember (which she converts Spectro Frazzle into) does not count as a Negative Status, which makes its passive only benefit Zani if Ciaccona or Chisa are on the team to apply other Negative Statuses than Spectro Frazzle. Seeing as neither are top teammate choices for her, this weapon is only used as a last resort F2P option.",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by 8% for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
+        "template": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times."
+      },
+      "id": "21040094",
+      "name": "Legend of Drunken Hero",
+      "performance": [
+        {
+          "pct": 66.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "legend-of-drunken-hero",
+      "source": "Crafting",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Gauntlets"
+    }
+  ]
 }

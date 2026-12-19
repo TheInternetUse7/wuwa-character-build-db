@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 0,
+      "source": "Basic"
+    },
+    {
+      "damage": 586105,
+      "source": "Heavy"
+    },
+    {
+      "damage": 63978,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 13844,
+      "source": "Intro"
+    },
+    {
+      "damage": 21824,
+      "source": "Outro"
+    },
+    {
+      "damage": 31336,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Kelpie",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Aero DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Windward Pilgrimage"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Heavy Attack DMG Bonus (8.6%)",
+        "weapon": "Verdant Summit",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Jiyan",
+        "slug": "jiyan"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 717087,
+          "S1": 717087,
+          "S2": 796724,
+          "S3": 978252,
+          "S4": 1047278,
+          "S5": 1228745,
+          "S6": 1611683
+        },
+        "dps": {
+          "S0": 58922,
+          "S1": 58922,
+          "S2": 65466,
+          "S3": 80382,
+          "S4": 86054,
+          "S5": 100965,
+          "S6": 132430
+        },
+        "time_seconds": 12.17
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "echo_set": "Crown of Valor, Sierra Gale",
+          "main_echo": "Lady of the Sea",
+          "slot": 1,
+          "weapon": "Moongazer's Sigil"
+        },
+        {
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "echo_set": "Gusts of Welkin",
+          "main_echo": "Nightmare: Kelpie",
+          "slot": 2,
+          "weapon": "Woodland Aria"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "jiyan"
+}

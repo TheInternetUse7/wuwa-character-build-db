@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 108417,
+      "source": "Basic"
+    },
+    {
+      "damage": 10209,
+      "source": "Heavy"
+    },
+    {
+      "damage": 101511,
+      "source": "Skill"
+    },
+    {
+      "damage": 23550,
+      "source": "Liberation"
+    },
+    {
+      "damage": 13631,
+      "source": "Intro"
+    },
+    {
+      "damage": 44664,
+      "source": "Outro"
+    },
+    {
+      "damage": 18488,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Mech Abomination",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Glacio DMG",
+            "Glacio DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Endless Resonance"
+        ],
+        "substats": "ATK (45%), CRIT Rate (42%), CRIT DMG (84%), Energy Regen (9.6%)",
+        "weapon": "Abyss Surges",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Lingyang",
+        "slug": "lingyang"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 320471,
+          "S1": 320471,
+          "S2": 320471,
+          "S3": 333742,
+          "S4": 359983,
+          "S5": 372854,
+          "S6": 410707
+        },
+        "dps": {
+          "S0": 25234,
+          "S1": 25234,
+          "S2": 25234,
+          "S3": 26279,
+          "S4": 28345,
+          "S5": 29359,
+          "S6": 32339
+        },
+        "time_seconds": 12.7
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "lingyang"
+}

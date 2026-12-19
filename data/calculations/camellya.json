@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 761830,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 0,
+      "source": "Skill"
+    },
+    {
+      "damage": 175364,
+      "source": "Liberation"
+    },
+    {
+      "damage": 21230,
+      "source": "Intro"
+    },
+    {
+      "damage": 67531,
+      "source": "Outro"
+    },
+    {
+      "damage": 95208,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Crownless",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Havoc DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Havoc Eclipse"
+        ],
+        "substats": "Energy Regen (9.2%) ATK (25.8%), CRIT Rate (40.4%), CRIT DMG (80.7%), Basic Attack DMG Bonus (17.2%)",
+        "weapon": "Red Spring",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Camellya",
+        "slug": "camellya"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 1121163,
+          "S1": 1234976,
+          "S2": 1518649,
+          "S3": 1705322,
+          "S4": 1784806,
+          "S5": 1915843,
+          "S6": 3269501
+        },
+        "dps": {
+          "S0": 74249,
+          "S1": 81786,
+          "S2": 100572,
+          "S3": 112935,
+          "S4": 118199,
+          "S5": 126877,
+          "S6": 161059
+        },
+        "time_seconds": 15.5
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "echo_set": "Pact of Neonlight Leap",
+          "main_echo": "Hyvatia",
+          "slot": 1,
+          "weapon": "Spectrum Blaster"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "camellya"
+}

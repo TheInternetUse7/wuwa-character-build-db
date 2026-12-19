@@ -1,0 +1,250 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 132819,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 0,
+      "source": "Skill"
+    },
+    {
+      "damage": 1077349,
+      "source": "Liberation"
+    },
+    {
+      "damage": 0,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 41663,
+      "source": "Echo"
+    },
+    {
+      "damage": 340899,
+      "source": "Tune Rupture"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Sigillum",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Trailblazing Star"
+        ],
+        "substats": "Energy Regen (27.5%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (17.2%), Resonance Liberation DMG Bonus (8.6%)",
+        "weapon": "Everbright Polestar",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Aemeath",
+        "slug": "aemeath"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 132819,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 0,
+          "source": "Skill"
+        },
+        {
+          "damage": 1077349,
+          "source": "Liberation"
+        },
+        {
+          "damage": 0,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 41663,
+          "source": "Echo"
+        },
+        {
+          "damage": 340899,
+          "source": "Tune Rupture"
+        }
+      ],
+      "name": "Tune Rupture",
+      "result": {
+        "damage": {
+          "S0": 1606396,
+          "S1": 1717161,
+          "S2": 2094724,
+          "S3": 2712506,
+          "S4": 2867210,
+          "S5": 2867210,
+          "S6": 5101075
+        },
+        "dps": {
+          "S0": 146568,
+          "S1": 156675,
+          "S2": 191124,
+          "S3": 247491,
+          "S4": 261606,
+          "S5": 261606,
+          "S6": 465426
+        },
+        "time_seconds": 10.96
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "echo_set": "Pact of Neonlight Leap",
+          "main_echo": "Hyvatia",
+          "slot": 1,
+          "weapon": "Spectrum Blaster"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    },
+    {
+      "assumptions": {
+        "echo_main": "Sigillum",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Trailblazing Star"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Liberation DMG Bonus (8.6%)",
+        "weapon": "Everbright Polestar",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Aemeath",
+        "slug": "aemeath"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 110647,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 0,
+          "source": "Skill"
+        },
+        {
+          "damage": 825948,
+          "source": "Liberation"
+        },
+        {
+          "damage": 0,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 34765,
+          "source": "Echo"
+        },
+        {
+          "damage": 478716,
+          "source": "Fusion Burst"
+        }
+      ],
+      "name": "Fusion Burst",
+      "result": {
+        "damage": {
+          "S0": 1450075,
+          "S1": 1562657,
+          "S2": 1929098,
+          "S3": 2397457,
+          "S4": 2511690,
+          "S5": 2511690,
+          "S6": 4705384
+        },
+        "dps": {
+          "S0": 136670,
+          "S1": 147281,
+          "S2": 181818,
+          "S3": 225962,
+          "S4": 236728,
+          "S5": 236728,
+          "S6": 443485
+        },
+        "time_seconds": 10.61
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Denia",
+            "slug": "denia"
+          },
+          "echo_set": "Chromatic Foam",
+          "main_echo": "Reminiscence: Denia",
+          "slot": 1,
+          "weapon": "Forged Dwarf Star"
+        },
+        {
+          "character": {
+            "name": "Chisa",
+            "slug": "chisa"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Kumokiri"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "aemeath"
+}

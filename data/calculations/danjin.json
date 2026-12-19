@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 8908,
+      "source": "Basic"
+    },
+    {
+      "damage": 46529,
+      "source": "Heavy"
+    },
+    {
+      "damage": 48561,
+      "source": "Skill"
+    },
+    {
+      "damage": 56602,
+      "source": "Liberation"
+    },
+    {
+      "damage": 10629,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 19276,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Havoc DMG",
+            "Havoc DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "ATK (45%), CRIT Rate (42%), CRIT DMG (84%)",
+        "weapon": "Emerald of Genesis",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Danjin",
+        "slug": "danjin"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 122330,
+          "S1": 134677,
+          "S2": 147755,
+          "S3": 153398,
+          "S4": 157556,
+          "S5": 177688,
+          "S6": 190505
+        },
+        "dps": {
+          "S0": 16075,
+          "S1": 17697,
+          "S2": 19416,
+          "S3": 20157,
+          "S4": 20704,
+          "S5": 23349,
+          "S6": 25033
+        },
+        "time_seconds": 7.61
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "danjin"
+}

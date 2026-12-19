@@ -1,404 +1,489 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 35,
-      "crit_dmg": "150%",
-      "crit_rate": "13%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 97,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 839,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Best set for Aero Main DPS characters who can apply Aero Erosion or have an Aero Erosion applier on the team. Grants 10% Aero DMG Bonus and an extra 30% Aero DMG Bonus as well as 10% CRIT Rate for 10s when attacking targets inflicted with Aero Erosion. Offers an extra 10% CRIT Rate over the other Aero sets such as Gusts of Welkin or Sierra Gale, providing extra overall damage so long as Aero Erosion is present on the enemy. In teams without Aero Erosion appliers however, this set is useless comparatively to Sierra Gale.",
-        "main_echo_options": [
-          {
-            "echo_commentary": " This Echo provides a free decent amount of Aero DMG when casting Outro Skill in all situations, provides 12% Aero DMG Bonus to Jiyan and while its Transform Active Skill is not used in Jiyan's rotations, it is the best Main Echo he has, albeit by a very small difference when compared to Reminiscence: Fleurdelys (pick what has the best substats overall!)",
-            "echo_name": "Nightmare: Kelpie"
-          }
-        ],
-        "percentage_performance": "100.00%",
-        "set_name": "Windward Pilgrimage"
+    "level_90": {
+      "atk": 438,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1186,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10488,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 490.56,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 13,
+      "def": 1186,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10488,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Hitting a target with Aero Erosion increases Crit. Rate by 10% and grants 30% Aero DMG Bonus, lasting for 10s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG +10%."
       },
-      {
-        "commentary": "Offers a 10% unconditional Aero DMG% boost and an additional 30% Aero DMG% after using the intro lasting 15 seconds for a grand total of 40% additional Aero damage for Jiyan's damage window.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Offers an unconditional 12% Aero DMG and Heavy ATK boost when used as the Main Echo, and additionally is a Summon-type echo making it easy to use in any character's rotation, which often makes it the best option for any character using the set.",
-            "echo_name": "Nightmare: Feilian Beringal"
+      "commentary": "Best set for Aero Main DPS characters who can apply Aero Erosion or have an Aero Erosion applier on the team. Grants 10% Aero DMG Bonus and an extra 30% Aero DMG Bonus as well as 10% CRIT Rate for 10s when attacking targets inflicted with Aero Erosion. Offers an extra 10% CRIT Rate over the other Aero sets such as Gusts of Welkin or Sierra Gale, providing extra overall damage so long as Aero Erosion is present on the enemy. In teams without Aero Erosion appliers however, this set is useless comparatively to Sierra Gale.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_17.webp",
+      "main_echoes": [
+        {
+          "commentary": "This Echo provides a free decent amount of Aero DMG when casting Outro Skill in all situations, provides 12% Aero DMG Bonus to Jiyan and while its Transform Active Skill is not used in Jiyan's rotations, it is the best Main Echo he has, albeit by a very small difference when compared to Reminiscence: Fleurdelys (pick what has the best substats overall!)",
+          "id": "6000113",
+          "name": "Nightmare: Kelpie",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "270%"
+              ],
+              "3": [
+                "315%"
+              ],
+              "4": [
+                "360%"
+              ],
+              "5": [
+                "405%"
+              ]
+            },
+            "template": "Transform into Nightmare: Kelpie to attack nearby targets, dealing {0} Glacio DMG. The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Aero DMG Bonus. Switching out the Resonator with Outro Skill summons Nightmares: Kelpie to deal 405.00% Aero DMG.\n\nCD: 25s."
           },
-          {
-            "echo_commentary": "Gives the same buffs as its Nightmare variant, but only after being transformed into, for a duration of 15 seconds. This Echo compensates by dealing close to double the damage of the Nightmare and giving more Energy to the character using it, but it's more difficult to incorporate into rotations, as it needs to be Swap Cancelled after the first hit to be used smoothly while making sure your character gets its buffs.",
-            "echo_name": "Feilian Beringal"
-          }
-        ],
-        "percentage_performance": "94.30%",
-        "set_name": "Sierra Gale"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Aero DMG",
-          "ATK% ≥ Aero DMG"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
+          "slug": "nightmare-kelpie",
+          "sonata_groups": [
+            15,
+            17
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 17,
+      "set_name": "Windward Pilgrimage",
+      "set_slug": "windward-pilgrimage",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Intro Skill, Aero DMG increases by 30% for 15s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG increase by 10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Offers a 10% unconditional Aero DMG% boost and an additional 30% Aero DMG% after using the intro lasting 15 seconds for a grand total of 40% additional Aero damage for Jiyan's damage window.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_4.webp",
+      "main_echoes": [
+        {
+          "commentary": "Offers an unconditional 12% Aero DMG and Heavy ATK boost when used as the Main Echo, and additionally is a Summon-type echo making it easy to use in any character's rotation, which often makes it the best option for any character using the set.",
+          "id": "330000140",
+          "name": "Nightmare: Feilian Beringal",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0",
+                "0"
+              ],
+              "2": [
+                "109.44%",
+                "14.59%"
+              ],
+              "3": [
+                "127.68%",
+                "17.02%"
+              ],
+              "4": [
+                "145.92%",
+                "19.46%"
+              ],
+              "5": [
+                "164.16%",
+                "21.89%"
+              ]
+            },
+            "template": "Summon a Nightmare: Feilian Beringal to attack enemies, dealing {0} Aero DMG. The remaining Whirlwind Beam will continuously attack surrounding enemies up to 5 times, each dealing {1} Aero DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 12.00% Heavy Attack DMG Bonus.\n\nCD: 20s."
+          },
+          "slug": "nightmare-feilian-beringal",
+          "sonata_groups": [
+            4
+          ]
+        },
+        {
+          "commentary": "Gives the same buffs as its Nightmare variant, but only after being transformed into, for a duration of 15 seconds. This Echo compensates by dealing close to double the damage of the Nightmare and giving more Energy to the character using it, but it's more difficult to incorporate into rotations, as it needs to be Swap Cancelled after the first hit to be used smoothly while making sure your character gets its buffs.",
+          "id": "330000050",
+          "name": "Feilian Beringal",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "144.90%",
+                "177.10%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "2": [
+                "166.64%",
+                "203.67%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "3": [
+                "188.37%",
+                "230.23%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "4": [
+                "210.11%",
+                "256.80%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "5": [
+                "231.84%",
+                "283.36%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ]
+            },
+            "template": "Transform into Feilian Beringal to perform a powerful kick. If the kick lands on an enemy, immediately perform a follow-up strike. The kick deals {0} Aero DMG, and the follow-up strike deals {1} Aero DMG. After the follow-up strike hits, the current character's Aero DMG increases by 12.00%, and the Heavy Attack DMG increases by 12.00% for 15s.\n\nCD: 20s."
+          },
+          "slug": "feilian-beringal",
+          "sonata_groups": [
+            4
+          ]
+        }
+      ],
+      "performance_pct": 94.3,
+      "set_id": 4,
+      "set_name": "Sierra Gale",
+      "set_slug": "sierra-gale",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "Always privilege Aero/ATK in compositions with Ciaccona, otherwise Aero/Aero can be equal to it.",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK  Heavy DMG%"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Aero DMG",
+        "ATK% ≥ Aero DMG"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Jiyan's Signature is naturally his best weapon, as it grants him high Base ATK, alongside a lot of DMG Bonus to his main damage type being Heavy Attacks, and a CRIT DMG secondary stat to boot. A good blend of stats for a big damage increase compared to other weapons.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases the DMG Bonus of all Resonance Attributes by {0}. Every time Intro Skill or Resonance Liberation is cast, increases Heavy Attack DMG Bonus by {1}, stacking up to 2 time(s). This effect lasts for 14s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Limited"
-        },
-        "weapon_name": "Verdant Summit"
-      },
-      {
-        "commentary_details": "Augusta's Signature provides Jiyan with a massive Base ATK, a small CRIT Rate boost and some Heavy DMG. Not quite as good as his own Signature but still a very nice weapon to use on him.",
-        "dupe_rank": "R1",
-        "percentage_performance": "90.30%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Intro Skill or Resonance Skill increases Heavy Attack DMG by {1} for 15s. Obtaining Shield allows Heavy Attack DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s",
-          "primary_stat_val": 675,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 12.1,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Thunderflare Dominion"
-      },
-      {
-        "commentary_details": "Some general DMG Bonus with an emphasis on Skill DMG, alongside solid ATK and CRIT Rate stats make this weapon a solid choice on Jiyan.",
-        "dupe_rank": "R1",
-        "percentage_performance": "88.30%",
-        "weapon_base_info": {
-          "effect_description": "Grants {0} Attribute DMG Bonus. Casting Intro Skill gives the equipper Ageless Marking, which grants {1} Resonance Skill DMG Bonus for 12s. Casting Resonance Skill gives the equipper Ethereal Endowment, which grants {1} Resonance Skill DMG Bonus for 12s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Gacha"
-        },
-        "weapon_name": "Ages of Harvest"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT Rate stat-stick for Jiyan, who does not benefit from this weapon's Liberation DMG-focused effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "86.90%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. When the wielder casts Intro Skill or inflicts Negative Statuses, they gain {1} Resonance Liberation DMG Bonus, stacking up to 3 times for 15s. At max stacks, when Resonators in the team inflict Negative Statuses, they gain  {2} All-Attribute DMG Bonus for 15s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Kumokiri"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT DMG stat-stick for Jiyan, who does not benefit from this weapon's Liberation DMG-focused effects - but funnily enough, it can buff Mortefi's damage if he's in Jiyan's team (it does not change this weapon's level of strength though).",
-        "dupe_rank": "R1",
-        "percentage_performance": "86.30%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Performing Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 6s. Dealing Heavy Attack DMG extends this effect by 4s, up to 1 time. Each successful extension gives {1} Fusion DMG Bonus to all Resonators in the team for 30s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Wildfire Mark"
-      },
-      {
-        "commentary_details": "Best permanently available option for Jiyan, which acts as a simple ATK and CRIT DMG stat-stick for him.",
-        "dupe_rank": "R1",
-        "percentage_performance": "86.30%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Dealing damage to targets under Tune Strain: Interfered grants {1} Resonance Liberation Bonus for 3s. Retriggering the effect resets its duration.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Radiance Cleaver"
-      },
-      {
-        "commentary_details": "Best 4-star choice Jiyan has, this Battle Pass exclusive grants him a super easy-to-activate ATK and Heavy DMG passive effect alongside nice ATK and CRIT DMG stats, but its lower Base ATK makes it pale in comparison to most 5-stars.",
-        "dupe_rank": "R5",
-        "percentage_performance": "83.20%",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Liberation increases ATK by {0} and grants {1} Heavy Attack DMG Bonus for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 40.5,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Aureate Zenith"
-      },
-      {
-        "commentary_details": "Weakest 5-star choice that doesn't grant CRIT from its stats but instead focuses on higher ATK and some Energy Regen. Still viable for Jiyan, but not favoured over above options.",
-        "dupe_rank": "R1",
-        "percentage_performance": "82.30%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When Resonance Skill is released, increases Resonance Liberation DMG by {1}, stacking up to {2} times. This effect lasts for {3}s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Lustrous Razor"
-      },
-      {
-        "commentary_details": "This Battle Pass exclusive grants Jiyan some scaling ATK and some CRIT Rate, which is acceptable but not recommended over 5-star choices due to its weak Base ATK.",
-        "dupe_rank": "R5",
-        "percentage_performance": "77.60%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0} upon dealing Basic Attack DMG or Heavy Attack DMG, stacking up to 5 time(s). This effect lasts for 7s and can be triggered 1 time(s) every 1s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.2,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Autumntrace"
-      },
-      {
-        "commentary_details": "Strongest no-gacha weapon for most Broadblade characters, granting a lot of ATK particularly if Negative Statuses are present on the enemy, but not recommended over 5-star choices.",
-        "dupe_rank": "R5",
-        "percentage_performance": "73.10%",
-        "weapon_base_info": {
-          "effect_description": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Crafting"
-        },
-        "weapon_name": "Meditations on Mercy"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Jiyan"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                },
+                {
+                  "condition": null,
+                  "name": "Heavy DMG%"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Aero",
-      "name": "Jiyan",
-      "rarity_stars": 5,
-      "slug": "jiyan",
-      "updates": {
-        "last_major_build_patch": "3.7",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.7",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Broadblade"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK = Heavy DMG%"
+    }
+  },
+  "element": "Aero",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15000,
+      "note": null,
+      "raw": "15000+",
+      "stat": "HP"
     },
-    "example_teams": [
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "jiyan"
-        },
-        "slot_2": {
-          "alternatives": [
-            "phrolova",
-            "rebecca",
-            "mortefi"
-          ],
-          "character_name": "iuno"
-        },
-        "slot_3": {
-          "alternatives": [
-            "ciaccona",
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Best Team",
-        "team_notes": "Only consider Ciaccona in the third slot with Jiyan on Windward Pilgrimage, Iuno in the team, and Ciaccona on her Signature Weapon."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "jiyan"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "ciaccona"
-        },
-        "slot_3": {
-          "alternatives": [
-            "rover-aero"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Erosion team",
-        "team_notes": "Very strong in quickswap with Shorekeeper, can be equal to Jiyan's strongest team; Aero Rover is recommended for more casual players."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "jiyan"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "lynae"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "mornye"
-        },
-        "team_name": "Lynae Team",
-        "team_notes": "Only consider this team if Lynae and Mornye can't go anywhere else and Iuno isn't available - otherwise it may be a waste to spend such a strong universal buffing duo on Jiyan who has access to strong, free and permanent teammates."
-      }
+    {
+      "max": null,
+      "min": 1150,
+      "note": null,
+      "raw": "1150+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2700,
+      "min": 1900,
+      "note": null,
+      "raw": "1900-2700+",
+      "stat": "ATK"
+    },
+    {
+      "max": 80,
+      "min": 65,
+      "note": null,
+      "raw": "65-80%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 215,
+      "note": null,
+      "raw": "215-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": 125,
+      "min": 115,
+      "note": "A Iuno+Ciaccona team requires around 117% Energy Regen, but in Shorekeeper/Verina teams more Energy Regen will be required.",
+      "raw": "115-125%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 80,
+      "min": 20,
+      "note": "Aero ATK is technically optimal, but Aero Aero still works as a 3 cost option which may cause this stat to vary significantly.",
+      "raw": "20-80%+",
+      "stat": "Aero DMG Bonus"
+    }
+  ],
+  "game_id": "1404",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/jiyan.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "CRIT Rate",
+      "unit": "pct",
+      "value": 8
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Jiyan",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/jiyan_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/jiyan_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/jiyan_icon.webp",
+    "introduction": "Jiyan, leader of the Midnight Rangers, acts with swift and resolute righteousness. He possesses the formidable ability to conjure a powerful Qingloong from the winds, making him invincible on the battlefield.",
+    "videos": []
+  },
+  "pros_and_cons": {
+    "cons": [
+      "One of the oldest DPS characters in the game. Noticeably powercrept since release, struggles to clear endgame content when it becomes any difficult;",
+      "Signature weapon is basically necessary for him to clear any important endgame nowadays;",
+      "Can experience noticeable Energy issues depending on the enemy encounter and rotation used;",
+      "Almost incapable of hitting airborne enemies at all, strongly dislikes enemies with high mobility. Result: Jiyan straight-up doesn't function against a lot of boss enemies in the game."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/jiyan_full.webp",
-      "youtube_guide_embed_url": "",
-      "youtube_guide_full_url": ""
-    },
-    "minor_fortes": [
+    "pros": [
+      "Strong AoE: Constant hits, and all Ultimate attacks group enemies;",
+      "One of the lowest Ultimate cooldowns in the game (16s) enable uniquely fast team rotations as his Ultimate allows him to access the majority of his damage;",
+      "Has good synergies with general buffers for Aero and Heavy Attack damage alike, as well as general Supports."
+    ]
+  },
+  "prydwen_id": "cmoxpqeee00btoau0p5bpp9eo",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+8%",
-        "stat_name": "CRIT Rate"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "One of the oldest DPS characters in the game. Noticeably powercrept since release, struggles to clear endgame content when it becomes any difficult;",
-        "Signature weapon is basically necessary for him to clear any important endgame nowadays;",
-        "Can experience noticeable Energy issues depending on the enemy encounter and rotation used;",
-        "Almost incapable of hitting airborne enemies at all, strongly dislikes enemies with high mobility. Result: Jiyan straight-up doesn't function against a lot of boss enemies in the game."
-      ],
-      "pros": [
-        "Strong AoE: Constant hits, and all Ultimate attacks group enemies;",
-        "One of the lowest Ultimate cooldowns in the game (16s) enable uniquely fast team rotations as his Ultimate allows him to access the majority of his damage;",
-        "Has good synergies with general buffers for Aero and Heavy Attack damage alike, as well as general Supports."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "dps",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 7,
+          "sequence_display": null,
           "tags": [],
           "tier": "T2"
         },
+        "value": {
+          "marks": null,
+          "rating": 5,
+          "role": "dps",
+          "tags": [],
+          "tier": "T4"
+        },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": [
+            "down"
+          ],
+          "rating": 5,
+          "sequence_display": null,
           "tags": [],
           "tier": "T4"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T3"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Resonance Skill Windqueller can be used 1 more time. When casting Resonance Skill Windqueller, the \"Resolve\" cost is decreased by 15.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15000+",
-      "DEF: 1150+",
-      "ATK: 1900-2700+",
-      "CRIT Rate: 65-80%+",
-      "CRIT DMG: 215-260%+",
-      "Energy Regen: 115-125%+A Iuno+Ciaccona team requires around 117% Energy Regen, but in Shorekeeper/Verina teams more Energy Regen will be required.",
-      "Aero DMG Bonus: 20-80%+Aero ATK is technically optimal, but Aero Aero still works as a 3 cost option which may cause this stat to vary significantly."
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "After casting Intro Skill Tactical Strike, Jiyan gains 30 \"Resolve\" and his ATK is increased by 28% for 15s. This can be triggered once every 15 seconds.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "When casting Resonance Skill Windqueller, Resonance Liberation Emerald Storm: Prelude, Resonance Skill Emerald Storm: Finale or Intro Skill Tactical Strike, Jiyan's Crit. Rate is increased by 16% and Crit. DMG is increased by 32% for 8s.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "When casting Resonance Liberation Emerald Storm: Prelude or Resonance Liberation Emerald Storm: Finale, the Heavy Attack DMG Bonus of all team members is increased by 25% for 30s.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "The DMG multiplier of Outro Skill Discipline is increased by 120%. When Jiyan's attacks hit a target, his ATK is increased by 3% for 8s, stacking up to 15 times; this effect is immediately maxed after he casts Intro Skill Tactical Strike.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "Every time Heavy Attack, Intro Skill Tactical Strike or Resonance Skill Windqueller is used, Jiyan gains 1 stack(s) of \"Momentum\", stacking up to 2 times.\n\nResonance Liberation Emerald Storm: Finale will consume all \"Momentum\", and each stack consumed increases the DMG multiplier of Resonance Liberation Emerald Storm: Finale by 120%.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Resonance Skill Windqueller can be used 1 more time. When casting Resonance Skill Windqueller, the \"Resolve\" cost is decreased by 15.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Jiyan is a 5-star Aero main damage dealer and was the first Main DPS as well as first limited character to ever exist in the game. His kit is definitely reminiscent of the philosophy of the game's on-release days, not centred around any specific game mechanics other than dealing as much damage as possible within his Ultimate damage window, and general Heavy Attack-related buffs."
+        ]
       },
       {
-        "description": "After casting Intro Skill Tactical Strike, Jiyan gains 30 \"Resolve\" and his ATK is increased by 28% for 15s. This can be triggered once every 15 seconds.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "Jiyan's rotation revolves around his Ultimate almost entirely. This is because his Ultimate makes him enter a special stance called Qingloong mode for 10s. In those 10s, he is able to cast special Qingloong Heavy Attacks, which deal way more damage than anything else in his kit. They represent the core of his damage and fitting in as many as he can in that 10s window is the goal of his rotation.",
+          "Jiyan's Forte is built up through his Intro or Basic Attacks. He holds up to 2 charges of \"Resolve\" (60 points, 30 per charge) that empower either his Skills or Ultimates when consumed. The increase on the empowered Skill is really minimal though, so what matters is the Ultimate. When cast, it deals no damage unless Jiyan holds a charge of Resolve, in which case he performs an opening attack that deals a good amount of damage. Jiyan also gains the enhancement on his Skill for free if he casts it during his Ultimate window.",
+          "Finally, Jiyan's passives are simple damage increases activated by Intro and hitting a target respectively, and his Outro enables him to cast 2 Coordinated Attacks for a bit more damage when other characters cast Heavy Attacks for 8s. Most of the time, this will only be triggered once per team rotation, though it's possible to go out of your way to trigger it a second time if you want."
+        ]
       },
       {
-        "description": "When casting Resonance Skill Windqueller, Resonance Liberation Emerald Storm: Prelude, Resonance Skill Emerald Storm: Finale or Intro Skill Tactical Strike, Jiyan's Crit. Rate is increased by 16% and Crit. DMG is increased by 32% for 8s.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "When casting Resonance Liberation Emerald Storm: Prelude or Resonance Liberation Emerald Storm: Finale, the Heavy Attack DMG Bonus of all team members is increased by 25% for 30s.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "The DMG multiplier of Outro Skill Discipline is increased by 120%. When Jiyan's attacks hit a target, his ATK is increased by 3% for 8s, stacking up to 15 times; this effect is immediately maxed after he casts Intro Skill Tactical Strike.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "Every time Heavy Attack, Intro Skill Tactical Strike or Resonance Skill Windqueller is used, Jiyan gains 1 stack(s) of \"Momentum\", stacking up to 2 times.Resonance Liberation Emerald Storm: Finale will consume all \"Momentum\", and each stack consumed increases the DMG multiplier of Resonance Liberation Emerald Storm: Finale by 120%.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Jiyan has been an outdated DPS for a long time. It's fair to say that as a 1;x DPS, much like the other older members of the roster, he should not even be considered to pull if you care about the meta. His teams deal too little damage to be worth it, or require insane time/build investment to learn proper rotations with a good build. Generally, Jiyan is not recommended.",
+          "However, Jiyan does have two advantages if he's already on your account: He's Quickswap-friendly, and he doesn't need limited teammates to get close to his full potential. Sure, both Iuno and Ciaccona are upgrade paths, but Mortefi and Shorekeeper or Verina can suffice for clearing scores in low ToA floors or in Endstate Matrix. Don't count on him for Whimpering Wastes though; despite his AoE capabilities, he doesn't deal the damage required to keep up anymore.",
+          "There are two issues still: First, the elephant in the room, there are a lot of characters who can accomplish this other than Jiyan. Good examples of this are Jingran, Suoming, Augusta and so on. Even in the free character department, Encore and Havoc Rover can work decently with free teammates, to a degree that approaches Jiyan's. But they're permanently available and don't require a limited weapon to perform, unlike him.",
+          "Second, he pretty much cannot hit airborne enemies, and mobile enemies hurt his damage potential a lot as well. Even in his few use cases, he's limited in terms of what enemies he can actually attack properly, simply because his attacks don't connect against a lot of enemies in the game.",
+          "In conclusion, while Jiyan is not a recommended pull currently, if he's already on your account, you can still get some decent use out of him. In ToA or Endstate Matrix, he can still perform if you have him properly invested and some teammates available (which shouldn't be difficult as he has a good selection of free and limited teammates)."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Jiyan is a 5-star Aero main damage dealer and was the first Main DPS as well as first limited character to ever exist in the game. His kit is definitely reminiscent of the philosophy of the game's on-release days, not centred around any specific game mechanics other than dealing as much damage as possible within his Ultimate damage window, and general Heavy Attack-related buffs."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "Jiyan's rotation revolves around his Ultimate almost entirely. This is because his Ultimate makes him enter a special stance called Qingloong mode for 10s. In those 10s, he is able to cast special Qingloong Heavy Attacks, which deal way more damage than anything else in his kit. They represent the core of his damage and fitting in as many as he can in that 10s window is the goal of his rotation.",
-            "Jiyan's Forte is built up through his Intro or Basic Attacks. He holds up to 2 charges of \"Resolve\" (60 points, 30 per charge) that empower either his Skills or Ultimates when consumed. The increase on the empowered Skill is really minimal though, so what matters is the Ultimate. When cast, it deals no damage unless Jiyan holds a charge of Resolve, in which case he performs an opening attack that deals a good amount of damage. Jiyan also gains the enhancement on his Skill for free if he casts it during his Ultimate window.",
-            "Finally, Jiyan's passives are simple damage increases activated by Intro and hitting a target respectively, and his Outro enables him to cast 2 Coordinated Attacks for a bit more damage when other characters cast Heavy Attacks for 8s. Most of the time, this will only be triggered once per team rotation, though it's possible to go out of your way to trigger it a second time if you want."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Jiyan has been an outdated DPS for a long time. It's fair to say that as a 1;x DPS, much like the other older members of the roster, he should not even be considered to pull if you care about the meta. His teams deal too little damage to be worth it, or require insane time/build investment to learn proper rotations with a good build. Generally, Jiyan is not recommended.",
-            "However, Jiyan does have two advantages if he's already on your account: He's Quickswap-friendly, and he doesn't need limited teammates to get close to his full potential. Sure, both Iuno and Ciaccona are upgrade paths, but Mortefi and Shorekeeper or Verina can suffice for clearing scores in low ToA floors or in Endstate Matrix. Don't count on him for Whimpering Wastes though; despite his AoE capabilities, he doesn't deal the damage required to keep up anymore.",
-            "There are two issues still: First, the elephant in the room, there are a lot of characters who can accomplish this other than Jiyan. Good examples of this are Jingran, Suoming, Augusta and so on. Even in the free character department, Encore and Havoc Rover can work decently with free teammates, to a degree that approaches Jiyan's. But they're permanently available and don't require a limited weapon to perform, unlike him.",
-            "Second, he pretty much cannot hit airborne enemies, and mobile enemies hurt his damage potential a lot as well. Even in his few use cases, he's limited in terms of what enemies he can actually attack properly, simply because his attacks don't connect against a lot of enemies in the game.",
-            "In conclusion, while Jiyan is not a recommended pull currently, if he's already on your account, you can still get some decent use out of him. In ToA or Endstate Matrix, he can still perform if you have him properly invested and some teammates available (which shouldn't be difficult as he has a good selection of free and limited teammates)."
-          ]
-        }
-      ],
-      "summary": "Jiyan is a 5-star Aero main damage dealer and was the first Main DPS as well as first limited character to ever exist in the game. His kit is definitely reminiscent of the philosophy of the game's on-release days, not centred around any specific game mechanics other than dealing as much damage as possible within his Ultimate damage window, and general Heavy Attack-related buffs."
-    },
+    "summary": "Jiyan is a 5-star Aero main damage dealer and was the first Main DPS as well as first limited character to ever exist in the game. His kit is definitely reminiscent of the philosophy of the game's on-release days, not centred around any specific game mechanics other than dealing as much damage as possible within his Ultimate damage window, and general Heavy Attack-related buffs."
+  },
+  "rotations": {
+    "overview": "Jiyan's main rotation goal is to enter Qingloong mode as quickly as possible through his Ultimate and get off as many Qingloong attacks as possible within that window. All of Jiyan's rotation rely upon Dash Cancelling his Qingloong attacks to fire them off faster (as they deal about the same amount of damage as doing his full Qingloong attack chain, if not slightly more).",
     "rotations": [
       {
-        "rotation_name": "Standard Rotation",
+        "description": "Summon Nightmare: Feilian Beringal at any point in his rotation (Sierra Gale) or skip out on transforming into Nightmare: Kelpie entirely (Windward Pilgrimage).\n\nIn all the rotations below, Jiyan's Qingloong attacks are Dash Cancelled to save on rotation time. This is the most basic rotation optimization he has access to. However, if cancelled too early, most of the hits will be interrupted. To prevent this, make sure to dash out of a Qingloong attack once Jiyan actually throws the dragon he summoned at the opponent (at that point, the hits will connect by themselves even if dashed out of).",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "The simplest rotation Jiyan has access to. Straightforward Hypercarry rotation that aims to get as many Qingloong attacks off as possible in his Ultimate window, disregarding Quickswap-related optimizations.\n\nWhile it's theoretically possible to execute an 8th full Qingloong within this rotation (casting a full Qingloong before your first Skill helps), it is very difficult and unrealistic due to enemies being able to interrupt you, and the timing being very tight. However, if you time a Tune Break Skill cast to act as a faster cancel than a Dash, it becomes a lot more possible (the timing becomes more lenient by about 0.4s, so against the least aggressive enemies in the game it becomes more realistic).",
+        "name": "Standard Rotation",
         "steps": [
           "Intro",
           "Ultimate: Finale",
@@ -410,7 +495,8 @@
         ]
       },
       {
-        "rotation_name": "Double Intro",
+        "description": "If your team has too much rotation time to spare, as Jiyan's Ultimate cooldown is 16s but that may not be the case for most of his Supports who have longer cooldowns, Jiyan can spend extra time dealing some damage and restoring Energy for himself through a Double Intro rotation, like so:\n\n→ Build up your Outro from your secondary character here.",
+        "name": "Double Intro",
         "steps": [
           "Intro",
           "Basic: Mid-air Attack",
@@ -426,7 +512,20 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "Jiyan is a fully Quickswap-friendly character. His teammates may not necessarily be Quickswap-friendly on their end, however in the case that they are (in a team like Ciaccona+Shorekeeper for example where no buffs expire on Swap), Jiyan is capable of Swap Cancelling each and every single one of his Qingloong attacks for other teammates to do their own rotations during Jiyan's. For example, Ciaccona can chain a bunch of Jump → Plunge → Basic 4 combos and execute extra Forte Heavies in turn, as Jiyan is busy doing his own rotation.",
+          "Finally, Jiyan can rotate multiple times within Verina or Shorekeeper's main buff windows thanks to his 16s-long Ultimate cooldown. In Quickswap with other fast rotation characters like Mortefi, it's possible for Jiyan to rotate twice per full team loop, increasing his damage substantially. This is however limited to Quickswap as without it, he cannot save enough team rotation time for this to be worth it usually."
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "Intro and Basic can be skipped when levelling to save on resources at a minimal damage loss.",
       "order": [
         "Res. Liberation",
@@ -434,536 +533,1179 @@
         "Res. Skill",
         "Intro Skill",
         "Basic Attack"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackPerform up to 5 consecutive attacks, dealing Aero DMG.Heavy AttackConsume Stamina to perform a thrust attack, dealing Aero DMG.Heavy Attack: Windborne StrikeHold the Basic Attack during Heavy Attack to cast Windborne Strike after the Heavy Attack ends, dealing Aero DMG.Heavy Attack: Abyssal SlashRelease the Basic Attack during the Heavy Attack to cast Abyssal Slash after the Heavy Attack ends, dealing Aero DMG.Mid-air AttackConsume Stamina to perform a Mid-Air Plunging Attack, dealing Aero DMG. After the Plunging Attack, use Basic Attack to perform a following attack, dealing Aero DMG.Mid-air Attack: Banner of TriumphAfter casting the Heavy Attack Windborne Strike or the Resonance Skill Windqueller in the air, Jiyan can perform an aerial attack, dealing Aero DMG.Dodge CounterUse a Basic Attack after a successful Dodge to attack the target with, dealing Aero DMG.",
-        "multipliers": [
-          {
-            "Lv1": "36.80%",
-            "Lv10": "73.16%",
-            "Lv2": "39.81%",
-            "Lv3": "42.83%",
-            "Lv4": "47.05%",
-            "Lv5": "50.07%",
-            "Lv6": "53.54%",
-            "Lv7": "58.37%",
-            "Lv8": "63.20%",
-            "Lv9": "68.03%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "22.00%",
-            "Lv10": "43.73%",
-            "Lv2": "23.80%",
-            "Lv3": "25.60%",
-            "Lv4": "28.13%",
-            "Lv5": "29.93%",
-            "Lv6": "32.01%",
-            "Lv7": "34.89%",
-            "Lv8": "37.78%",
-            "Lv9": "40.67%",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "18.30%*5",
-            "Lv10": "36.38%*5",
-            "Lv2": "19.80%*5",
-            "Lv3": "21.30%*5",
-            "Lv4": "23.40%*5",
-            "Lv5": "24.90%*5",
-            "Lv6": "26.62%*5",
-            "Lv7": "29.02%*5",
-            "Lv8": "31.43%*5",
-            "Lv9": "33.83%*5",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "33.30%*2",
-            "Lv10": "66.20%*2",
-            "Lv2": "36.03%*2",
-            "Lv3": "38.76%*2",
-            "Lv4": "42.58%*2",
-            "Lv5": "45.31%*2",
-            "Lv6": "48.45%*2",
-            "Lv7": "52.82%*2",
-            "Lv8": "57.19%*2",
-            "Lv9": "61.56%*2",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "11.87%*7+77.18%*2",
-            "Lv10": "23.60%*7+153.45%*2",
-            "Lv2": "12.84%*7+83.51%*2",
-            "Lv3": "13.82%*7+89.84%*2",
-            "Lv4": "15.18%*7+98.70%*2",
-            "Lv5": "16.15%*7+105.03%*2",
-            "Lv6": "17.27%*7+112.31%*2",
-            "Lv7": "18.83%*7+122.44%*2",
-            "Lv8": "20.39%*7+132.56%*2",
-            "Lv9": "21.95%*7+142.69%*2",
-            "Name": "Part 5 Damage"
-          },
-          {
-            "Lv1": "11.16%*6",
-            "Lv10": "22.20%*6",
-            "Lv2": "12.08%*6",
-            "Lv3": "12.99%*6",
-            "Lv4": "14.27%*6",
-            "Lv5": "15.19%*6",
-            "Lv6": "16.24%*6",
-            "Lv7": "17.71%*6",
-            "Lv8": "19.17%*6",
-            "Lv9": "20.64%*6",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "53.30%",
-            "Lv10": "105.96%",
-            "Lv2": "57.67%",
-            "Lv3": "62.04%",
-            "Lv4": "68.16%",
-            "Lv5": "72.53%",
-            "Lv6": "77.55%",
-            "Lv7": "84.54%",
-            "Lv8": "91.54%",
-            "Lv9": "98.53%",
-            "Name": "Windborne Strike Damage"
-          },
-          {
-            "Lv1": "41.10%",
-            "Lv10": "81.71%",
-            "Lv2": "44.47%",
-            "Lv3": "47.84%",
-            "Lv4": "52.55%",
-            "Lv5": "55.92%",
-            "Lv6": "59.80%",
-            "Lv7": "65.19%",
-            "Lv8": "70.58%",
-            "Lv9": "75.98%",
-            "Name": "Abyssal Slash Damage"
-          },
-          {
-            "Lv1": "62.00%",
-            "Lv10": "123.26%",
-            "Lv2": "67.08%",
-            "Lv3": "72.16%",
-            "Lv4": "79.28%",
-            "Lv5": "84.36%",
-            "Lv6": "90.21%",
-            "Lv7": "98.35%",
-            "Lv8": "106.48%",
-            "Lv9": "114.61%",
-            "Name": "Mid-Air Attack Damage"
-          },
-          {
-            "Lv1": "40.00%",
-            "Lv10": "79.52%",
-            "Lv2": "43.28%",
-            "Lv3": "46.56%",
-            "Lv4": "51.15%",
-            "Lv5": "54.43%",
-            "Lv6": "58.20%",
-            "Lv7": "63.45%",
-            "Lv8": "68.70%",
-            "Lv9": "73.94%",
-            "Name": "Banner Of Triumph Damage"
-          },
-          {
-            "Lv1": "78.30%",
-            "Lv10": "155.66%",
-            "Lv2": "84.72%",
-            "Lv3": "91.14%",
-            "Lv4": "100.13%",
-            "Lv5": "106.55%",
-            "Lv6": "113.93%",
-            "Lv7": "124.20%",
-            "Lv8": "134.48%",
-            "Lv9": "144.75%",
-            "Name": "Mid-Air Attack Follow-Up Damage"
-          },
-          {
-            "Lv1": "63.30%*2",
-            "Lv10": "125.85%*2",
-            "Lv2": "68.49%*2",
-            "Lv3": "73.68%*2",
-            "Lv4": "80.95%*2",
-            "Lv5": "86.14%*2",
-            "Lv6": "92.11%*2",
-            "Lv7": "100.41%*2",
-            "Lv8": "108.72%*2",
-            "Lv9": "117.02%*2",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack Stamina Consumption"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-Air Attack Stamina Consumption"
-          }
-        ],
-        "name": "Lone Lance",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Dash forward a certain distance, dealing Aero DMG. Can be cast in the air.",
-        "multipliers": [
-          {
-            "Lv1": "53.50%*4",
-            "Lv10": "106.36%*4",
-            "Lv2": "57.88%*4",
-            "Lv3": "62.27%*4",
-            "Lv4": "68.41%*4",
-            "Lv5": "72.80%*4",
-            "Lv6": "77.84%*4",
-            "Lv7": "84.86%*4",
-            "Lv8": "91.88%*4",
-            "Lv9": "98.90%*4",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "7",
-            "Lv10": "7",
-            "Lv2": "7",
-            "Lv3": "7",
-            "Lv4": "7",
-            "Lv5": "7",
-            "Lv6": "7",
-            "Lv7": "7",
-            "Lv8": "7",
-            "Lv9": "7",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "16",
-            "Lv10": "16",
-            "Lv2": "16",
-            "Lv3": "16",
-            "Lv4": "16",
-            "Lv5": "16",
-            "Lv6": "16",
-            "Lv7": "16",
-            "Lv8": "16",
-            "Lv9": "16",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Windqueller",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "After releasing Emerald Storm: Prelude, Jiyan enters Qingloong Mode.Qingloong ModeJiyan has increased Anti-interruption; Basic Attack, Heavy Attack and Dodge Counter are replaced with Heavy Attack Lance of Qingloong.Heavy Attack: Lance of QingloongPerform up to 3 continuous attacks, dealing Aero DMG, considered as Heavy Attack damage.",
-        "multipliers": [
-          {
-            "Lv1": "32.95%*8",
-            "Lv10": "65.52%*8",
-            "Lv2": "35.66%*8",
-            "Lv3": "38.36%*8",
-            "Lv4": "42.14%*8",
-            "Lv5": "44.84%*8",
-            "Lv6": "47.95%*8",
-            "Lv7": "52.28%*8",
-            "Lv8": "56.60%*8",
-            "Lv9": "60.93%*8",
-            "Name": "Lance Of Qingloong Part 1 Damage"
-          },
-          {
-            "Lv1": "30.96%*8",
-            "Lv10": "61.55%*8",
-            "Lv2": "33.49%*8",
-            "Lv3": "36.03%*8",
-            "Lv4": "39.59%*8",
-            "Lv5": "42.13%*8",
-            "Lv6": "45.05%*8",
-            "Lv7": "49.11%*8",
-            "Lv8": "53.17%*8",
-            "Lv9": "57.23%*8",
-            "Name": "Lance Of Qingloong Part 2 Damage"
-          },
-          {
-            "Lv1": "33.58%*8",
-            "Lv10": "66.76%*8",
-            "Lv2": "36.33%*8",
-            "Lv3": "39.08%*8",
-            "Lv4": "42.94%*8",
-            "Lv5": "45.69%*8",
-            "Lv6": "48.86%*8",
-            "Lv7": "53.27%*8",
-            "Lv8": "57.67%*8",
-            "Lv9": "62.08%*8",
-            "Name": "Lance Of Qingloong Part 3 Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Qingloong Mode Duration"
-          },
-          {
-            "Lv1": "16",
-            "Lv10": "16",
-            "Lv2": "16",
-            "Lv3": "16",
-            "Lv4": "16",
-            "Lv5": "16",
-            "Lv6": "16",
-            "Lv7": "16",
-            "Lv8": "16",
-            "Lv9": "16",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Emerald Storm: Prelude",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "When casting Resonance Skill Windqueller, if Jiyan has 30 or more \"Resolve\", he consumes 30 \"Resolve\" to increase the damage of this Resonance Skill Windqueller by 20%. When Jiyan is in Qingloong Mode, DMG of Resonance Skill Windqueller is increased by 20% and no longer consumes \"Resolve\".Resonance Liberation: Emerald Storm: FinaleWhen casting Resonance Liberation Emerald Storm: Prelude, if Jiyan has 30 \"Resolve\" or more, he will consume 30 \"Resolve\" to cast Emerald Storm: Finale, dealing Aero DMG, considered as Heavy Attack damage.\nEmerald Storm: Finale can be cast in mid-air at low altitude.ResolveJiyan can hold up to 60 Resolve. Jiyan gains \"Resolve\" when his Normal Attack Lone Lance hits the target. Jiyan gains \"Resolve\" when the Intro Skill Tactical Strike hits the target. If Jiyan does not hit a target within 15 seconds, his \"Resolve\" will gradually decrease.",
-        "multipliers": [
-          {
-            "Lv1": "71.88%*2+215.65%",
-            "Lv10": "142.91%*2+428.73%",
-            "Lv2": "77.78%*2+233.33%",
-            "Lv3": "83.67%*2+251.01%",
-            "Lv4": "91.92%*2+275.77%",
-            "Lv5": "97.82%*2+293.45%",
-            "Lv6": "104.60%*2+313.79%",
-            "Lv7": "114.03%*2+342.08%",
-            "Lv8": "123.46%*2+370.38%",
-            "Lv9": "132.89%*2+398.67%",
-            "Name": "Emerald Storm: Finale Damage"
-          }
-        ],
-        "name": "Qingloong at War",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "After casting the Intro Skill Tactical Strike, Jiyan's ATK is increased by 10% for 15s.",
-        "multipliers": [],
-        "name": "Heavenly Balance",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "When attacks hit a target, Jiyan's Crit. DMG is increased by 12% for 8s.",
-        "multipliers": [],
-        "name": "Tempest Taming",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Jiyan stabs the target from the air, dealing Aero DMG.",
-        "multipliers": [
-          {
-            "Lv1": "100.00%",
-            "Lv10": "198.81%",
-            "Lv2": "108.20%",
-            "Lv3": "116.40%",
-            "Lv4": "127.88%",
-            "Lv5": "136.08%",
-            "Lv6": "145.51%",
-            "Lv7": "158.63%",
-            "Lv8": "171.75%",
-            "Lv9": "184.87%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Tactical Strike",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "When the next Character's (or other Characters on a nearby team that activates an Outro Skill) Heavy Attack hits the target, Jiyan will summon Qingloong to launch a Coordinated Attack, dealing Aero DMG equal to 313.40% of Jiyan's ATK. This attack lasts for 8s, and can be triggered once every 1s, up to 2 times.",
-        "multipliers": [],
-        "name": "Discipline",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "iuno",
-          "phrolova",
-          "rebecca",
-          "mortefi"
-        ],
-        "commentary": "As a Heavy Attack Main DMG dealer, Jiyan can function with a variety of Heavy Attack DMG buffers to increase his damage, Iuno being the best overall as she provides the best mix of buffs and personal damage as well as an Aero element synergy. Phrolova is an excellent Dual DPS option who also mixes in some Heavy DMG buffing, while Rebecca and Mortefi are the more accessible Heavy DMG buffing options accessible for free."
-      },
-      {
-        "characters": [
-          "ciaccona",
-          "lynae"
-        ],
-        "commentary": "These two are more unconventional buffer choices for Jiyan. Ciaccona can either work as an insanely strong secondary in Quickswap Jiyan compositions as none of her buffs expire upon swapping, which means Jiyan can switch in the middle of his Heavy Attacks for Ciaccona to do several complete attack combos while Jiyan is rotating. However, for more casual players, Ciaconna is also undeniably the best third slot teammate for Jiyan alongside Iuno, making for a strong Mono Aero team composition. Lynae is also a possible option alongside Mornye as the duo's generalist buffing potential is enough to outdo any F2P team choices, but will see rarer use as that duo is often better used elsewhere."
-      },
-      {
-        "characters": [
-          "the-shorekeeper",
-          "verina",
-          "mornye",
-          "rover-aero"
-        ],
-        "commentary": "Jiyan works with all kinds of universal Support options. Shorekeeper and Verina are the most obvious picks as they offer a wide variety of generalist, non-specialized buffs that can increase the entire team's damage regardless of who they are. Mornye and Aero Rover are more niche, as Mornye will only see use alongside Rebecca and Lynae for Hack and Tune Rupture synergies respectively, while Aero Rover may be considered alongside Ciaccona outside of Quickswap compositions for an Aero Erosion synergy."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nPerform up to 5 consecutive attacks, dealing Aero DMG.\n\nHeavy Attack\n\nConsume Stamina to perform a thrust attack, dealing Aero DMG.\n\nHeavy Attack: Windborne Strike\n\nHold the Basic Attack during Heavy Attack to cast Windborne Strike after the Heavy Attack ends, dealing Aero DMG.\n\nHeavy Attack: Abyssal Slash\n\nRelease the Basic Attack during the Heavy Attack to cast Abyssal Slash after the Heavy Attack ends, dealing Aero DMG.\n\nMid-air Attack\n\nConsume Stamina to perform a Mid-Air Plunging Attack, dealing Aero DMG. After the Plunging Attack, use Basic Attack to perform a following attack, dealing Aero DMG.\n\nMid-air Attack: Banner of Triumph\n\nAfter casting the Heavy Attack Windborne Strike or the Resonance Skill Windqueller in the air, Jiyan can perform an aerial attack, dealing Aero DMG.\n\nDodge Counter\n\nUse a Basic Attack after a successful Dodge to attack the target with, dealing Aero DMG.",
+      "multipliers": [
         {
-          "material_name": "Pecok Flower",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "36.80%",
+            "10": "73.16%",
+            "2": "39.81%",
+            "3": "42.83%",
+            "4": "47.05%",
+            "5": "50.07%",
+            "6": "53.54%",
+            "7": "58.37%",
+            "8": "63.20%",
+            "9": "68.03%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Roaring Rock Fist",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "22.00%",
+            "10": "43.73%",
+            "2": "23.80%",
+            "3": "25.60%",
+            "4": "28.13%",
+            "5": "29.93%",
+            "6": "32.01%",
+            "7": "34.89%",
+            "8": "37.78%",
+            "9": "40.67%"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "18.30%*5",
+            "10": "36.38%*5",
+            "2": "19.80%*5",
+            "3": "21.30%*5",
+            "4": "23.40%*5",
+            "5": "24.90%*5",
+            "6": "26.62%*5",
+            "7": "29.02%*5",
+            "8": "31.43%*5",
+            "9": "33.83%*5"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "33.30%*2",
+            "10": "66.20%*2",
+            "2": "36.03%*2",
+            "3": "38.76%*2",
+            "4": "42.58%*2",
+            "5": "45.31%*2",
+            "6": "48.45%*2",
+            "7": "52.82%*2",
+            "8": "57.19%*2",
+            "9": "61.56%*2"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "11.87%*7+77.18%*2",
+            "10": "23.60%*7+153.45%*2",
+            "2": "12.84%*7+83.51%*2",
+            "3": "13.82%*7+89.84%*2",
+            "4": "15.18%*7+98.70%*2",
+            "5": "16.15%*7+105.03%*2",
+            "6": "17.27%*7+112.31%*2",
+            "7": "18.83%*7+122.44%*2",
+            "8": "20.39%*7+132.56%*2",
+            "9": "21.95%*7+142.69%*2"
+          },
+          "name": "Part 5 Damage"
         },
         {
-          "material_name": "FF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "11.16%*6",
+            "10": "22.20%*6",
+            "2": "12.08%*6",
+            "3": "12.99%*6",
+            "4": "14.27%*6",
+            "5": "15.19%*6",
+            "6": "16.24%*6",
+            "7": "17.71%*6",
+            "8": "19.17%*6",
+            "9": "20.64%*6"
+          },
+          "name": "Heavy Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "53.30%",
+            "10": "105.96%",
+            "2": "57.67%",
+            "3": "62.04%",
+            "4": "68.16%",
+            "5": "72.53%",
+            "6": "77.55%",
+            "7": "84.54%",
+            "8": "91.54%",
+            "9": "98.53%"
+          },
+          "name": "Windborne Strike Damage"
+        },
+        {
+          "levels": {
+            "1": "41.10%",
+            "10": "81.71%",
+            "2": "44.47%",
+            "3": "47.84%",
+            "4": "52.55%",
+            "5": "55.92%",
+            "6": "59.80%",
+            "7": "65.19%",
+            "8": "70.58%",
+            "9": "75.98%"
+          },
+          "name": "Abyssal Slash Damage"
+        },
+        {
+          "levels": {
+            "1": "62.00%",
+            "10": "123.26%",
+            "2": "67.08%",
+            "3": "72.16%",
+            "4": "79.28%",
+            "5": "84.36%",
+            "6": "90.21%",
+            "7": "98.35%",
+            "8": "106.48%",
+            "9": "114.61%"
+          },
+          "name": "Mid-Air Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "40.00%",
+            "10": "79.52%",
+            "2": "43.28%",
+            "3": "46.56%",
+            "4": "51.15%",
+            "5": "54.43%",
+            "6": "58.20%",
+            "7": "63.45%",
+            "8": "68.70%",
+            "9": "73.94%"
+          },
+          "name": "Banner Of Triumph Damage"
+        },
+        {
+          "levels": {
+            "1": "78.30%",
+            "10": "155.66%",
+            "2": "84.72%",
+            "3": "91.14%",
+            "4": "100.13%",
+            "5": "106.55%",
+            "6": "113.93%",
+            "7": "124.20%",
+            "8": "134.48%",
+            "9": "144.75%"
+          },
+          "name": "Mid-Air Attack Follow-Up Damage"
+        },
+        {
+          "levels": {
+            "1": "63.30%*2",
+            "10": "125.85%*2",
+            "2": "68.49%*2",
+            "3": "73.68%*2",
+            "4": "80.95%*2",
+            "5": "86.14%*2",
+            "6": "92.11%*2",
+            "7": "100.41%*2",
+            "8": "108.72%*2",
+            "9": "117.02%*2"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack Stamina Consumption"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-Air Attack Stamina Consumption"
         }
       ],
-      "skill_upgrades": [
+      "name": "Lone Lance",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Dash forward a certain distance, dealing Aero DMG. Can be cast in the air.",
+      "multipliers": [
         {
-          "material_name": "Monument Bell",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "53.50%*4",
+            "10": "106.36%*4",
+            "2": "57.88%*4",
+            "3": "62.27%*4",
+            "4": "68.41%*4",
+            "5": "72.80%*4",
+            "6": "77.84%*4",
+            "7": "84.86%*4",
+            "8": "91.88%*4",
+            "9": "98.90%*4"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "LF Howler Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "7",
+            "10": "7",
+            "2": "7",
+            "3": "7",
+            "4": "7",
+            "5": "7",
+            "6": "7",
+            "7": "7",
+            "8": "7",
+            "9": "7"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "MF Howler Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "16",
+            "10": "16",
+            "2": "16",
+            "3": "16",
+            "4": "16",
+            "5": "16",
+            "6": "16",
+            "7": "16",
+            "8": "16",
+            "9": "16"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Windqueller",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "After releasing Emerald Storm: Prelude, Jiyan enters Qingloong Mode.\n\nQingloong Mode\n\nJiyan has increased Anti-interruption; Basic Attack, Heavy Attack and Dodge Counter are replaced with Heavy Attack Lance of Qingloong.\n\nHeavy Attack: Lance of Qingloong\n\nPerform up to 3 continuous attacks, dealing Aero DMG, considered as Heavy Attack damage.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "32.95%*8",
+            "10": "65.52%*8",
+            "2": "35.66%*8",
+            "3": "38.36%*8",
+            "4": "42.14%*8",
+            "5": "44.84%*8",
+            "6": "47.95%*8",
+            "7": "52.28%*8",
+            "8": "56.60%*8",
+            "9": "60.93%*8"
+          },
+          "name": "Lance Of Qingloong Part 1 Damage"
         },
         {
-          "material_name": "HF Howler Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "30.96%*8",
+            "10": "61.55%*8",
+            "2": "33.49%*8",
+            "3": "36.03%*8",
+            "4": "39.59%*8",
+            "5": "42.13%*8",
+            "6": "45.05%*8",
+            "7": "49.11%*8",
+            "8": "53.17%*8",
+            "9": "57.23%*8"
+          },
+          "name": "Lance Of Qingloong Part 2 Damage"
         },
         {
-          "material_name": "FF Howler Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "33.58%*8",
+            "10": "66.76%*8",
+            "2": "36.33%*8",
+            "3": "39.08%*8",
+            "4": "42.94%*8",
+            "5": "45.69%*8",
+            "6": "48.86%*8",
+            "7": "53.27%*8",
+            "8": "57.67%*8",
+            "9": "62.08%*8"
+          },
+          "name": "Lance Of Qingloong Part 3 Damage"
         },
         {
-          "material_name": "Waveworn Residue 210",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Qingloong Mode Duration"
         },
         {
-          "material_name": "Waveworn Residue 226",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "16",
+            "10": "16",
+            "2": "16",
+            "3": "16",
+            "4": "16",
+            "5": "16",
+            "6": "16",
+            "7": "16",
+            "8": "16",
+            "9": "16"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "Waveworn Residue 235",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Res. Energy Cost"
         },
         {
-          "material_name": "Waveworn Residue 239",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Emerald Storm: Prelude",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "When casting Resonance Skill Windqueller, if Jiyan has 30 or more \"Resolve\", he consumes 30 \"Resolve\" to increase the damage of this Resonance Skill Windqueller by 20%. When Jiyan is in Qingloong Mode, DMG of Resonance Skill Windqueller is increased by 20% and no longer consumes \"Resolve\".\n\nResonance Liberation: Emerald Storm: Finale\n\nWhen casting Resonance Liberation Emerald Storm: Prelude, if Jiyan has 30 \"Resolve\" or more, he will consume 30 \"Resolve\" to cast Emerald Storm: Finale, dealing Aero DMG, considered as Heavy Attack damage.\nEmerald Storm: Finale can be cast in mid-air at low altitude.\n\nResolve\n\nJiyan can hold up to 60 Resolve. Jiyan gains \"Resolve\" when his Normal Attack Lone Lance hits the target. Jiyan gains \"Resolve\" when the Intro Skill Tactical Strike hits the target. If Jiyan does not hit a target within 15 seconds, his \"Resolve\" will gradually decrease.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "71.88%*2+215.65%",
+            "10": "142.91%*2+428.73%",
+            "2": "77.78%*2+233.33%",
+            "3": "83.67%*2+251.01%",
+            "4": "91.92%*2+275.77%",
+            "5": "97.82%*2+293.45%",
+            "6": "104.60%*2+313.79%",
+            "7": "114.03%*2+342.08%",
+            "8": "123.46%*2+370.38%",
+            "9": "132.89%*2+398.67%"
+          },
+          "name": "Emerald Storm: Finale Damage"
+        }
+      ],
+      "name": "Qingloong at War",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "After casting the Intro Skill Tactical Strike, Jiyan's ATK is increased by 10% for 15s.",
+      "multipliers": [],
+      "name": "Heavenly Balance",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "When attacks hit a target, Jiyan's Crit. DMG is increased by 12% for 8s.",
+      "multipliers": [],
+      "name": "Tempest Taming",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Jiyan stabs the target from the air, dealing Aero DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "100.00%",
+            "10": "198.81%",
+            "2": "108.20%",
+            "3": "116.40%",
+            "4": "127.88%",
+            "5": "136.08%",
+            "6": "145.51%",
+            "7": "158.63%",
+            "8": "171.75%",
+            "9": "184.87%"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Tactical Strike",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "When the next Character's (or other Characters on a nearby team that activates an Outro Skill) Heavy Attack hits the target, Jiyan will summon Qingloong to launch a Coordinated Attack, dealing Aero DMG equal to 313.40% of Jiyan's ATK. This attack lasts for 8s, and can be triggered once every 1s, up to 2 times.",
+      "multipliers": [],
+      "name": "Discipline",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "jiyan",
+  "source": {
+    "last_major_build_patch": "3.7",
+    "last_review_patch": "3.7",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/jiyan"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Iuno",
+          "slug": "iuno"
+        },
+        {
+          "name": "Phrolova",
+          "slug": "phrolova"
+        },
+        {
+          "name": "Rebecca",
+          "slug": "rebecca"
+        },
+        {
+          "name": "Mortefi",
+          "slug": "mortefi"
+        }
+      ],
+      "commentary": "As a Heavy Attack Main DMG dealer, Jiyan can function with a variety of Heavy Attack DMG buffers to increase his damage, Iuno being the best overall as she provides the best mix of buffs and personal damage as well as an Aero element synergy. Phrolova is an excellent Dual DPS option who also mixes in some Heavy DMG buffing, while Rebecca and Mortefi are the more accessible Heavy DMG buffing options accessible for free."
+    },
+    {
+      "characters": [
+        {
+          "name": "Ciaccona",
+          "slug": "ciaccona"
+        },
+        {
+          "name": "Lynae",
+          "slug": "lynae"
+        }
+      ],
+      "commentary": "These two are more unconventional buffer choices for Jiyan. Ciaccona can either work as an insanely strong secondary in Quickswap Jiyan compositions as none of her buffs expire upon swapping, which means Jiyan can switch in the middle of his Heavy Attacks for Ciaccona to do several complete attack combos while Jiyan is rotating. However, for more casual players, Ciaconna is also undeniably the best third slot teammate for Jiyan alongside Iuno, making for a strong Mono Aero team composition. Lynae is also a possible option alongside Mornye as the duo's generalist buffing potential is enough to outdo any F2P team choices, but will see rarer use as that duo is often better used elsewhere."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        },
+        {
+          "name": "Verina",
+          "slug": "verina"
+        },
+        {
+          "name": "Mornye",
+          "slug": "mornye"
+        },
+        {
+          "name": "Rover (Aero)",
+          "slug": "rover-aero"
+        }
+      ],
+      "commentary": "Jiyan works with all kinds of universal Support options. Shorekeeper and Verina are the most obvious picks as they offer a wide variety of generalist, non-specialized buffs that can increase the entire team's damage regardless of who they are. Mornye and Aero Rover are more niche, as Mornye will only see use alongside Rebecca and Lynae for Hack and Tune Rupture synergies respectively, while Aero Rover may be considered alongside Ciaccona outside of Quickswap compositions for an Aero Erosion synergy."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "Only consider Ciaccona in the third slot with Jiyan on Windward Pilgrimage, Iuno in the team, and Ciaccona on her Signature Weapon.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jiyan",
+            "slug": "jiyan"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Phrolova",
+              "slug": "phrolova"
+            },
+            {
+              "name": "Rebecca",
+              "slug": "rebecca"
+            },
+            {
+              "name": "Mortefi",
+              "slug": "mortefi"
+            }
+          ],
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Ciaccona",
+              "slug": "ciaccona"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Sun Ye",
-      "eng": "Alex Jordan",
-      "jpn": "Ono Yuki",
-      "kr": "Nam Doh Hyeong"
+    {
+      "name": "Erosion team",
+      "notes": "Very strong in quickswap with Shorekeeper, can be equal to Jiyan's strongest team; Aero Rover is recommended for more casual players.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jiyan",
+            "slug": "jiyan"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Rover (Aero)",
+              "slug": "rover-aero"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Lynae Team",
+      "notes": "Only consider this team if Lynae and Mornye can't go anywhere else and Iuno isn't available - otherwise it may be a waste to spend such a strong universal buffing duo on Jiyan who has access to strong, free and permanent teammates.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jiyan",
+            "slug": "jiyan"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "14",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Pecok Flower",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Roaring Rock Fist",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Monument Bell",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 210",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 226",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 235",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 239",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Sun Ye",
+    "en": "Alex Jordan",
+    "jp": "Ono Yuki",
+    "kr": "Nam Doh Hyeong"
+  },
+  "weapon_type": "Broadblade",
+  "weapons": [
+    {
+      "commentary": "Jiyan's Signature is naturally his best weapon, as it grants him high Base ATK, alongside a lot of DMG Bonus to his main damage type being Heavy Attacks, and a CRIT DMG secondary stat to boot. A good blend of stats for a big damage increase compared to other weapons.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ]
+        ],
+        "rendered": "Increases the DMG Bonus of all Resonance Attributes by 12%. Every time Intro Skill or Resonance Liberation is cast, increases Heavy Attack DMG Bonus by 24%, stacking up to 2 time(s). This effect lasts for 14s.",
+        "template": "Increases the DMG Bonus of all Resonance Attributes by {0}. Every time Intro Skill or Resonance Liberation is cast, increases Heavy Attack DMG Bonus by {1}, stacking up to 2 time(s). This effect lasts for 14s."
+      },
+      "id": "21010016",
+      "name": "Verdant Summit",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "verdant-summit",
+      "source": "Limited",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Augusta's Signature provides Jiyan with a massive Base ATK, a small CRIT Rate boost and some Heavy DMG. Not quite as good as his own Signature but still a very nice weapon to use on him.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+          ],
+          [
+            "7.2%",
+            "8.4%",
+            "9.6%",
+            "10.8%",
+            "12%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Intro Skill or Resonance Skill increases Heavy Attack DMG by 20% for 15s. Obtaining Shield allows Heavy Attack DMG to ignore 7.2% of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s",
+        "template": "Increases ATK by {0}. Casting Intro Skill or Resonance Skill increases Heavy Attack DMG by {1} for 15s. Obtaining Shield allows Heavy Attack DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s"
+      },
+      "id": "21010046",
+      "name": "Thunderflare Dominion",
+      "performance": [
+        {
+          "pct": 90.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "thunderflare-dominion",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 675,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 12.1
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Some general DMG Bonus with an emphasis on Skill DMG, alongside solid ATK and CRIT Rate stats make this weapon a solid choice on Jiyan.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ]
+        ],
+        "rendered": "Grants 12% Attribute DMG Bonus. Casting Intro Skill gives the equipper Ageless Marking, which grants 24% Resonance Skill DMG Bonus for 12s. Casting Resonance Skill gives the equipper Ethereal Endowment, which grants 24% Resonance Skill DMG Bonus for 12s.",
+        "template": "Grants {0} Attribute DMG Bonus. Casting Intro Skill gives the equipper Ageless Marking, which grants {1} Resonance Skill DMG Bonus for 12s. Casting Resonance Skill gives the equipper Ethereal Endowment, which grants {1} Resonance Skill DMG Bonus for 12s."
+      },
+      "id": "21010026",
+      "name": "Ages of Harvest",
+      "performance": [
+        {
+          "pct": 88.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "ages-of-harvest",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Simple ATK and CRIT Rate stat-stick for Jiyan, who does not benefit from this weapon's Liberation DMG-focused effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. When the wielder casts Intro Skill or inflicts Negative Statuses, they gain 8% Resonance Liberation DMG Bonus, stacking up to 3 times for 15s. At max stacks, when Resonators in the team inflict Negative Statuses, they gain 24% All-Attribute DMG Bonus for 15s. Effects of the same name cannot be stacked.",
+        "template": "ATK is increased by {0}. When the wielder casts Intro Skill or inflicts Negative Statuses, they gain {1} Resonance Liberation DMG Bonus, stacking up to 3 times for 15s. At max stacks, when Resonators in the team inflict Negative Statuses, they gain {2} All-Attribute DMG Bonus for 15s. Effects of the same name cannot be stacked."
+      },
+      "id": "21010056",
+      "name": "Kumokiri",
+      "performance": [
+        {
+          "pct": 86.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "kumokiri",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Simple ATK and CRIT DMG stat-stick for Jiyan, who does not benefit from this weapon's Liberation DMG-focused effects - but funnily enough, it can buff Mortefi's damage if he's in Jiyan's team (it does not change this weapon's level of strength though).",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Performing Intro Skill or Resonance Liberation increases Resonance Liberation DMG by 24% for 6s. Dealing Heavy Attack DMG extends this effect by 4s, up to 1 time. Each successful extension gives 24% Fusion DMG Bonus to all Resonators in the team for 30s. Effects of the same name cannot be stacked.",
+        "template": "Increases ATK by {0}. Performing Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 6s. Dealing Heavy Attack DMG extends this effect by 4s, up to 1 time. Each successful extension gives {1} Fusion DMG Bonus to all Resonators in the team for 30s. Effects of the same name cannot be stacked."
+      },
+      "id": "21010036",
+      "name": "Wildfire Mark",
+      "performance": [
+        {
+          "pct": 86.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "wildfire-mark",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Best permanently available option for Jiyan, which acts as a simple ATK and CRIT DMG stat-stick for him.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "27%",
+            "30%",
+            "33%",
+            "36%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Dealing damage to targets under Tune Strain: Interfered grants 24% Resonance Liberation Bonus for 3s. Retriggering the effect resets its duration.",
+        "template": "Increases ATK by {0}. Dealing damage to targets under Tune Strain: Interfered grants {1} Resonance Liberation Bonus for 3s. Retriggering the effect resets its duration."
+      },
+      "id": "21010045",
+      "name": "Radiance Cleaver",
+      "performance": [
+        {
+          "pct": 86.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "radiance-cleaver",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Best 4-star choice Jiyan has, this Battle Pass exclusive grants him a super easy-to-activate ATK and Heavy DMG passive effect alongside nice ATK and CRIT DMG stats, but its lower Base ATK makes it pale in comparison to most 5-stars.",
+      "effect": {
+        "refinement_values": [
+          [
+            "7.2%",
+            "11.1%",
+            "15.1%",
+            "19%",
+            "23%"
+          ],
+          [
+            "10.8%",
+            "16.7%",
+            "22.6%",
+            "28.6%",
+            "34.5%"
+          ]
+        ],
+        "rendered": "Casting Resonance Liberation increases ATK by 23% and grants 34.5% Heavy Attack DMG Bonus for 15s.",
+        "template": "Casting Resonance Liberation increases ATK by {0} and grants {1} Heavy Attack DMG Bonus for 15s."
+      },
+      "id": "21010104",
+      "name": "Aureate Zenith",
+      "performance": [
+        {
+          "pct": 83.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "aureate-zenith",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 40.5
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Weakest 5-star choice that doesn't grant CRIT from its stats but instead focuses on higher ATK and some Energy Regen. Still viable for Jiyan, but not favoured over above options.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "7%",
+            "8.75%",
+            "10.5%",
+            "12.5%",
+            "14%"
+          ],
+          [
+            "3",
+            "3",
+            "3",
+            "3",
+            "3"
+          ],
+          [
+            "12",
+            "12",
+            "12",
+            "12",
+            "12"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When Resonance Skill is released, increases Resonance Liberation DMG by 7%, stacking up to 3 times. This effect lasts for 12s.",
+        "template": "Increases Energy Regen by {0}. When Resonance Skill is released, increases Resonance Liberation DMG by {1}, stacking up to {2} times. This effect lasts for {3}s."
+      },
+      "id": "21010015",
+      "name": "Lustrous Razor",
+      "performance": [
+        {
+          "pct": 82.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "lustrous-razor",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "This Battle Pass exclusive grants Jiyan some scaling ATK and some CRIT Rate, which is acceptable but not recommended over 5-star choices due to its weak Base ATK.",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "6%",
+            "8.4%",
+            "10.6%",
+            "12.8%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12.8% upon dealing Basic Attack DMG or Heavy Attack DMG, stacking up to 5 time(s). This effect lasts for 7s and can be triggered 1 time(s) every 1s.",
+        "template": "Increases ATK by {0} upon dealing Basic Attack DMG or Heavy Attack DMG, stacking up to 5 time(s). This effect lasts for 7s and can be triggered 1 time(s) every 1s."
+      },
+      "id": "21010074",
+      "name": "Autumntrace",
+      "performance": [
+        {
+          "pct": 77.6,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "autumntrace",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.2
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Strongest no-gacha weapon for most Broadblade characters, granting a lot of ATK particularly if Negative Statuses are present on the enemy, but not recommended over 5-star choices.",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by 8% for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
+        "template": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times."
+      },
+      "id": "21010094",
+      "name": "Meditations on Mercy",
+      "performance": [
+        {
+          "pct": 73.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "meditations-on-mercy",
+      "source": "Crafting",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Broadblade"
+    }
+  ]
 }

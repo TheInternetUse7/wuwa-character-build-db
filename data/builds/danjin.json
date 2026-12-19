@@ -1,416 +1,568 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 21,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 94,
-      "elemental_dmg_bonus": "1.12%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 755,
       "max_energy": 100
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
-            "echo_name": "Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "1",
-        "set_name": "Moonlit Clouds"
+    "level_90": {
+      "atk": 263,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1149,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 9438,
+      "max_energy": 100
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 294.56,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1149,
+      "elemental_dmg_bonus_pct": 12,
+      "healing_bonus_pct": 0,
+      "hp": 9438,
+      "max_energy": 100
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
       },
-      {
-        "commentary": "Offers a 10% unconditional Havoc DMG% boost alongside adding a large Havoc Damage hit to the Outro of the wearer. Also grants the incoming resonator a Havoc DMG% boost when the wearer uses their Outro. The set is better than Moonlit Clouds if and only if the equipped character's Echoes have endgame investment (with 9 or 10 CRIT substats total) and the character has a 5-star weapon equipped. If both conditions aren't met, Moonlit Clouds is a better choice. ",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Offers an unconditional 12% Havoc DMG and 12% Basic DMG boost when placed in the Main Echo slot, making it a solid choice for Havoc focused resonators who emphasize Basic damage and are looking to use the 5P Midnight Veil set bonus.",
-            "echo_name": "Lorelei"
+      "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "main_echoes": [
+        {
+          "commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
+          "id": "330000030",
+          "name": "Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "194.10%",
+                "34.83%",
+                "25"
+              ],
+              "2": [
+                "223.22%",
+                "40.05%",
+                "25"
+              ],
+              "3": [
+                "252.33%",
+                "45.28%",
+                "25"
+              ],
+              "4": [
+                "281.45%",
+                "50.50%",
+                "25"
+              ],
+              "5": [
+                "310.56%",
+                "55.73%",
+                "25"
+              ]
+            },
+            "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
           },
-          {
-            "echo_commentary": "Offers an unconditional 12% Havoc DMG and 12% Heavy Attack DMG boost when placed in the Main Echo slot, making it a solid choice for Havoc focused resonators who emphasize Heavy Attack damage and are looking to use the 5P Midnight Veil set bonus.",
-            "echo_name": "Nightmare: Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "2",
-        "set_name": "Midnight Veil"
+          "slug": "impermanence-heron",
+          "sonata_groups": [
+            8
+          ]
+        }
+      ],
+      "performance_pct": 1.0,
+      "set_id": 8,
+      "set_name": "Moonlit Clouds",
+      "set_slug": "moonlit-clouds",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "When Outro Skill is triggered, deal additional 480% Havoc DMG to surrounding enemies, considered Outro Skill DMG, and grant the incoming Resonator 15% Havoc DMG Bonus for 15s.",
+        "three_piece": null,
+        "two_piece": "Havoc DMG +10%."
       },
-      {
-        "commentary": "Offers a 10% unconditional Havoc DMG% boost and up to an additional 30% Havoc DMG% after you land 4 Basic or Heavy Attacks for a grand total of 40% additional Havoc damage after fully ramped.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "One of the strongest burst damage Echoes in the game that also generates a sizeable chunk of Resonance Energy. What makes this Echo strong is that its damage is delivered in a massive 360 degree area around the target it fixates on and is immediately swap cancellable the second it's used with 0 downsides. When using this Echo, always use it and immediately switch out so it deals it's damage and finishes its animation while the caster of the Echo is off the field. Due to this fact this Echo is normally used outside of characters burst windows.",
-            "echo_name": "Dreamless"
-          }
-        ],
-        "percentage_performance": "",
-        "set_name": "Havoc Eclipse"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Havoc DMG",
-          "Havoc DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
+      "commentary": "Offers a 10% unconditional Havoc DMG% boost alongside adding a large Havoc Damage hit to the Outro of the wearer. Also grants the incoming resonator a Havoc DMG% boost when the wearer uses their Outro. The set is better than Moonlit Clouds if and only if the equipped character's Echoes have endgame investment (with 9 or 10 CRIT substats total) and the character has a 5-star weapon equipped. If both conditions aren't met, Moonlit Clouds is a better choice.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_12.webp",
+      "main_echoes": [
+        {
+          "commentary": "Offers an unconditional 12% Havoc DMG and 12% Basic DMG boost when placed in the Main Echo slot, making it a solid choice for Havoc focused resonators who emphasize Basic damage and are looking to use the 5P Midnight Veil set bonus.",
+          "id": "330000110",
+          "name": "Lorelei",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "270%"
+              ],
+              "3": [
+                "315%"
+              ],
+              "4": [
+                "360%"
+              ],
+              "5": [
+                "405%"
+              ]
+            },
+            "template": "Transform into Lorelei and attack surrounding enemies, dealing {0} Havoc DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Havoc DMG Bonus and 12.00% Basic Attack DMG Bonus.\n\nCD: 25s."
+          },
+          "slug": "lorelei",
+          "sonata_groups": [
+            12
+          ]
+        },
+        {
+          "commentary": "Offers an unconditional 12% Havoc DMG and 12% Heavy Attack DMG boost when placed in the Main Echo slot, making it a solid choice for Havoc focused resonators who emphasize Heavy Attack damage and are looking to use the 5P Midnight Veil set bonus.",
+          "id": "330000150",
+          "name": "Nightmare: Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "27%"
+              ],
+              "3": [
+                "31.50%"
+              ],
+              "4": [
+                "36%"
+              ],
+              "5": [
+                "40.50%"
+              ]
+            },
+            "template": "Transform into Nightmare: Impermanence Heron and deliver up to 10 consecutive strikes to surrounding enemies, each dealing {0} Havoc DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Havoc DMG Bonus and 12.00% Heavy Attack DMG Bonus.\n\nCD: 25s."
+          },
+          "slug": "nightmare-impermanence-heron",
+          "sonata_groups": [
+            12
+          ]
+        }
+      ],
+      "performance_pct": 2.0,
+      "set_id": 12,
+      "set_name": "Midnight Veil",
+      "set_slug": "midnight-veil",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": "Sun-sinking Eclipse",
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Basic Attack or Heavy Attack, Havoc DMG increases by 7.5%, stacking up to four times for 15s.",
+        "three_piece": null,
+        "two_piece": "Havoc DMG increases by 10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Offers a 10% unconditional Havoc DMG% boost and up to an additional 30% Havoc DMG% after you land 4 Basic or Heavy Attacks for a grand total of 40% additional Havoc damage after fully ramped.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_6.webp",
+      "main_echoes": [
+        {
+          "commentary": "One of the strongest burst damage Echoes in the game that also generates a sizeable chunk of Resonance Energy. What makes this Echo strong is that its damage is delivered in a massive 360 degree area around the target it fixates on and is immediately swap cancellable the second it's used with 0 downsides. When using this Echo, always use it and immediately switch out so it deals it's damage and finishes its animation while the caster of the Echo is off the field. Due to this fact this Echo is normally used outside of characters burst windows.",
+          "id": "340000070",
+          "name": "Dreamless",
+          "rarity": 3,
+          "skill": {
+            "scaling": {
+              "1": [
+                "33.80%",
+                "169.00%",
+                "41.90%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "2": [
+                "38.87%",
+                "194.35%",
+                "48.19%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "3": [
+                "43.94%",
+                "219.70%",
+                "54.47%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "4": [
+                "49.01%",
+                "245.05%",
+                "60.76%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "5": [
+                "54.08%",
+                "270.40%",
+                "67.04%",
+                "12%",
+                "12%",
+                "15",
+                "25"
+              ]
+            },
+            "template": "Transform into Dreamless and perform 6 consecutive attacks. The first 5 attacks deal {0} Havoc DMG each, and the last attack deal {1} Havoc DMG. The DMG of this Echo Skill is increased by 50% during the first 5s after Rover-Havoc casts Resonance Liberation.\n\nCD: 20s."
+          },
+          "slug": "dreamless",
+          "sonata_groups": [
+            6
+          ]
+        }
+      ],
+      "performance_pct": null,
+      "set_id": 6,
+      "set_name": "Havoc Eclipse",
+      "set_slug": "havoc-eclipse",
+      "set_type": "standard",
+      "type": "special"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK",
-        "Heavy DMG%",
-        "Resonance Skill DMG%"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Havoc DMG",
+        "Havoc DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Changli's signature weapon that's not only fantastic for her but also usable on all damage-focused Sword users who have a large portion of their damage originating from Resonance Skill damage. Offers a huge main stat of CRIT DMG% granting excellent scaling, 12% permanent ATK% and up to 56% increased Resonance Skill DMG% which should be at or close to full power during the bulk of your rotation when opening with one or two resonance skills.",
-        "dupe_rank": "R1",
-        "percentage_performance": "105.70%",
-        "weapon_base_info": {
-          "effect_description": "ATK increased by {0}. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives {1} additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Gacha"
-        },
-        "weapon_name": "Blazing Brilliance"
-      },
-      {
-        "commentary_details": "Camellya's signature weapon is usable by all Basic Attack focused Sword wielding characters, but clearly designed with her in mind due to a lot of its power locked behind spending Concerto mid-rotation - something only Camellya can do. Offers a decent amount of ATK%, CRIT RATE% and Basic Attack DMG for all characters but a huge Basic Attack DMG bonus after spending Concerto. ",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.34%",
-        "weapon_base_info": {
-          "effect_description": "Increase ATK by {0}. When dealing Basic Attack DMG, the wielder gains {1} Basic Attack DMG Bonus for 14s. This effect can be triggered once per second, stacking up to 3 times. When the wielder's Concerto Energy is consumed, gain {2} Basic DMG Bonus for 10s. This effect can be triggered once per second and ends when the wielder is switched off the field.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Gacha"
-        },
-        "weapon_name": "Red Spring"
-      },
-      {
-        "commentary_details": "Outstanding Sword choice, offering significantly higher base damage due to its 5â rarity, as well as a stackable ATK% buff almost every character can effortlessly get 1 stack of (but with 2 also being easily achievable by most when played correctly). Additionally has a good amount of Energy Regen, which on most characters will allow one sub-stat of Energy Regen to be allocated elsewhere to increase damage even further. Best Sword choice across the board with only S5 4â Swords having a chance to compete with it.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When Resonance Skill is released, increases ATK by {1}, stacking up to 2 time(s). This effect lasts for 10s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Emerald of Genesis"
-      },
-      {
-        "commentary_details": "Exceptional all-around generic Sword gaining its bonus close to unconditionally as most Resonators almost always aim to make use of their Intro skill and very few characters spend more than 15 seconds on field during their duration.",
-        "dupe_rank": "R5",
-        "percentage_performance": "81.08%",
-        "weapon_base_info": {
-          "effect_description": "When Intro Skill is released, increases ATK by {0}, lasting for {1}.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Commando of Conviction"
-      },
-      {
-        "commentary_details": "Often inferior to Commando of Conviction for DPS, this sword is still a great F2P 4* option for characters who need the energy boost. Realistically however, only consider this option over Commando of Conviction if you have energy problems on your character. ",
-        "dupe_rank": "R5",
-        "percentage_performance": "80.72%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Endless Collapse"
-      },
-      {
-        "commentary_details": "An amazing, completely free 4* option for characters who have extended field times, providing a rare CRIT Rate boost and loads of ATK. However, due to the nature of its buffs stacking up over time, this sword will deminish a lot in power if the wielder swaps out in less than 10 seconds. ",
-        "dupe_rank": "R5",
-        "percentage_performance": "79.70%",
-        "weapon_base_info": {
-          "effect_description": "Gain 1 stack of Hiss when dealing damage to the target, with 1 stack generated every 1s. Hiss: each stack increases the wielder's ATK by {0} for 3s, stacking up to 10 times. Switching off the wielder clears all stacks. Gaining 10 stacks increases the wielder's Crit. Rate by {1}.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Event"
-        },
-        "weapon_name": "Somnoire Anchor"
-      },
-      {
-        "commentary_details": "Powerful sword for Resonators spending minimal time on the field - the shorter the better. Best for Hybrid characters executing their rotation fast and infrequently, but less powerful on Main DPS characters that aim to spend extended time on field.",
-        "dupe_rank": "R5",
-        "percentage_performance": "78.53%",
-        "weapon_base_info": {
-          "effect_description": "Equipped Resonator gains 6 stack(s) of Oath upon entering the battlefield. Each stack increases ATK by {0}, up to 6 stacks. This effect can be triggered 1 time(s) every 12s. Oath reduces by 1 stack(s) every 2s. Equipped Resonator gains an additional <b>6</b> stack(s) of Oath upon defeating an enemy.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Lunar Cutter"
-      },
-      {
-        "commentary_details": "Sword option for Heavy and Basic ATK users with an easy to trigger passive - with the only downside being its 10 second time limit. For characters that use their Skill multiple times per rotation, this downside is a non-issue but for Main DPS characters who take up a lot of field time and don't use their skill often this sword can lose value. ",
-        "dupe_rank": "R5",
-        "percentage_performance": "78.29%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, increases Basic Attack DMG and Heavy Attack DMG by {0}, stacking up to 1 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s.",
-          "primary_stat_val": 387,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Lumingloss"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Danjin"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Heavy DMG%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Resonance Skill DMG%"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Havoc",
-      "name": "Danjin",
-      "rarity_stars": 4,
-      "slug": "danjin",
-      "updates": {
-        "last_major_build_patch": "3.8",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.8",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Sword"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK > Heavy DMG% > Resonance Skill DMG%"
+    }
+  },
+  "element": "Havoc",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 16500,
+      "note": null,
+      "raw": "16500+",
+      "stat": "HP"
     },
-    "example_teams": [
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phrolova"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "danjin"
-        },
-        "slot_3": {
-          "alternatives": [
-            "qiuyuan",
-            "cantarella",
-            "rover-havoc"
-          ],
-          "character_name": "lucilla"
-        },
-        "team_name": "Best Team",
-        "team_notes": "Ideally use Cantarella in the 2nd slot, Outro buffing Phrolova."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "camellya"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "danjin"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Camellya Team (Hybrid)",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "rover-havoc"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "danjin"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Havoc Rover (Hybrid)",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "danjin"
-        },
-        "slot_2": {
-          "alternatives": [
-            "roccia",
-            "mortefi"
-          ],
-          "character_name": "cantarella"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Best Team (Main DPS)",
-        "team_notes": "It is recommended to use Cantarella with Verina in this team â Shorekeeper takes extended field time that may result in cooldown issues."
-      }
+    {
+      "max": null,
+      "min": 1150,
+      "note": null,
+      "raw": "1150+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2200,
+      "min": 2000,
+      "note": null,
+      "raw": "2000-2200+",
+      "stat": "ATK"
+    },
+    {
+      "max": 80,
+      "min": 60,
+      "note": null,
+      "raw": "60-80%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 210,
+      "note": null,
+      "raw": "210-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": 110,
+      "min": 100,
+      "note": "Lower end estimated in a Phrolova+Cantarella team, Higher end estimated in a Havoc Rover+Shorekeeper team.",
+      "raw": "100%-110%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 70,
+      "min": 40,
+      "note": null,
+      "raw": "40-70%+",
+      "stat": "Havoc DMG Bonus"
+    }
+  ],
+  "game_id": "1602",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/danjin.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "Havoc DMG",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Danjin",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/danjin_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/danjin_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/danjin_icon.webp",
+    "introduction": "With a vengeful blade of condensed blood in hand, Ranger Danjin hunts down thieves and bandits for retribution. She journeys to distant lands in pursuit of justice.",
+    "videos": []
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Never best in slot anywhere. Expected of a 4-star, but still worth mentioning that most of her use cases are tied to Phrolova and she's only a F2P choice there;",
+      "Depletes her own HP mid-rotation. Restores it back with some extra leftover healing when played as a buffer, but can be vulnerable during her own rotation."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/danjin_full.webp",
-      "youtube_guide_embed_url": "",
-      "youtube_guide_full_url": ""
-    },
-    "minor_fortes": [
+    "pros": [
+      "Has access to fast rotations and decent general Havoc/ATK-oriented buffs;",
+      "Good Sequence nodes across the board, especially the S6;",
+      "The GOAT of soloing holograms at 1HP since the game's release."
+    ]
+  },
+  "prydwen_id": "cmoxpqede00bhoau0f2fe8b3v",
+  "rarity": 4,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+12%",
-        "stat_name": "Havoc DMG"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Never best in slot anywhere. Expected of a 4-star, but still worth mentioning that most of her use cases are tied to Phrolova and she's only a F2P choice there;",
-        "Depletes her own HP mid-rotation. Restores it back with some extra leftover healing when played as a buffer, but can be vulnerable during her own rotation."
-      ],
-      "pros": [
-        "Has access to fast rotations and decent general Havoc/ATK-oriented buffs;",
-        "Good Sequence nodes across the board, especially the S6;",
-        "The GOAT of soloing holograms at 1HP since the game's release."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "hybrid",
         "tower_of_adversity": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 6,
+          "sequence_display": null,
           "tags": [
             "S0 -1"
           ],
           "tier": "T3"
         },
+        "value": {
+          "marks": null,
+          "rating": 6,
+          "role": "hybrid",
+          "tags": [
+            "Free"
+          ],
+          "tier": "T3"
+        },
         "whimpering_wastes": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 6,
+          "sequence_display": null,
           "tags": [],
           "tier": "T3"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T3"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T3"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "When Danjin attacks a target with Resonance Skill's Incinerating Will, her ATK is increased by 5% for 6s, stacking up to 6 times. Danjin loses 1 stacks of this effect each time she takes damage.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 16500+",
-      "DEF: 1150+",
-      "ATK: 2000-2200+",
-      "CRIT Rate: 60-80%+",
-      "CRIT DMG: 210-260%+",
-      "Energy Regen: 100%-110%+Lower end estimated in a Phrolova+Cantarella team, Higher end estimated in a Havoc Rover+Shorekeeper team.",
-      "Havoc DMG Bonus: 40-70%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "When Danjin attacks a target with Resonance Skill's Incinerating Will, her damage dealt is increased by 20%.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "Resonance Liberation DMG Bonus is increased by 30%.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "When Danjin has more than 60 Ruby Blossom, her Crit. Rate is increased by 15%. This effect lasts until the end of Heavy Attack: Scatterbloom even after all \"Ruby Blossom\" is consumed when casting Heavy Attack: Chaoscleave.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "Danjin's Havoc DMG Bonus is increased by 15%, and further increased by another 15% when her HP is lower than 60%.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "Heavy Attack Chaoscleave increases the ATK of all team members by 20% for 20s.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "When Danjin attacks a target with Resonance Skill's Incinerating Will, her ATK is increased by 5% for 6s, stacking up to 6 times. Danjin loses 1 stacks of this effect each time she takes damage.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Danjin is a 4-star Sword Hybrid who buffs Havoc characters through her Outro and deals a good amount of personal damage throughout her rotation. She can accomplish meaningful goals both when doing a fast, buffing-oriented rotation and a longer, DPS-oriented one."
+        ]
       },
       {
-        "description": "When Danjin attacks a target with Resonance Skill's Incinerating Will, her damage dealt is increased by 20%.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "Danjin is one of the more complex 4-star characters in the game. That doesn't mean she isn't simple, all 4-stars are, but it does mean she has more combat options than other 4-star characters in the game. This works to her advantage, so it's definitely an upside. Let's establish the important elements one by one before structuring it into coherent rotations.",
+          "Danjin's Forte stacks up to 120 points, restored by casting her Resonance Skills, and enables her to cast a Forte Heavy Attack at either 60 or 120 points. This Forte Heavy Attack, called Chaoscleave, instantly restores a ton of Concerto for her (50, being one of the highest Concerto Energy generations from a single move), and can deal great amounts of damage at full power. It also heals 36% of her Max HP on cast.",
+          "This attack can be especially strong if followed by the special Basic Attack that combos from it, called Scatterbloom. A fully powered Chaoscleave+Scatterbloom combo is about 2.4x stronger than the half-powered one, but they restore the same amount of Concerto and Resonance Energy. In other words, the half-powered Chaoscleave will be prioritized for Hybrid buffer use (which is how you should be using Danjin meta-wise), while the fully powered one can be utilized as a DPS alongside the Scatterbloom attack if you want to adopt that playstyle.",
+          "Her Resonance Skill is also the other key part of her kit. It has no cooldown. When using any Skill, Danjin loses 3% of her Max HP on cast. In practice, this means her Forte Heavy Attack restores more HP than she consumes as a buffer, while as a DPS, she will deplete her HP significantly as her rotation progresses. She has access to 3 different Skill combos, based on what stage of her Basic Attack the Skill is pressed in:",
+          "Carmine Gleam: Base Skill, used either after Basic 1 or no Basics, two weak slashes that have the hidden property of comboing into her Basic 2. This is a very useful combo starter when you need a bit more Forte regeneration compared to Basic 1.",
+          "Crimson Erosion: After casting Basic 2, Dodge Counter or Intro, Skill can be pressed up to 2 times to perform this combo. Danjin attacks enemies in front with an X-slash. The second hit applies a mark on enemies that lasts for 12s and increases Danjin's DMG Bonus against that target by 20%.",
+          "Sanguine Pulse: After casting Basic 3, Skill can be pressed up to 3 times to perform this combo. Danjin chains 3 attacks that restore a large amount of Forte and deal a great amount of damage. Best tool for restoring large amounts of Forte after her mark has been applied on enemies.",
+          "Her Outro gives 23% Havoc DMG Amplification to the incoming character for 14s, which expires on swap. This is a relatively small, but still meaningful boost for any Havoc DMG dealer, which enables Danjin to support them. Through her S6, she can also give 20% party-wide ATK when Chaoscleave has been cast.",
+          "Finally, while the rest of her passives and Sequence nodes all represent somewhat meaningful damage increases, one of her passives significantly increases her Dodge Counter strength. It now enhances the Crimson Erosion attacks that can follow it up, doubling Forte generation and HP consumption on top of adding 20% DMG Bonus to it. This makes her full Dodge Counter combo restore as much Forte as Sanguine Pulse, which can speed up her rotations against aggressive enemies.",
+          "In short, Danjin will always start her rotations with her Intro+Crimson Erosion combo. After that, she needs either 1 or 2 Sanguine Pulse combos to cast her half or full-power Chaoscleave, with or without Scatterbloom to follow up depending on your use case. Her Ultimate intervenes in the middle of her rotation to add some extra damage, and finally she can swap out after that. More complex combos can be crafted, and Dodge Counters can be incorporated, based on your ability to implement Quickswap or the type of enemy you're facing."
+        ]
       },
       {
-        "description": "Resonance Liberation DMG Bonus is increased by 30%.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "When Danjin has more than 60 Ruby Blossom, her Crit. Rate is increased by 15%. This effect lasts until the end of Heavy Attack: Scatterbloom even after all \"Ruby Blossom\" is consumed when casting Heavy Attack: Chaoscleave.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "Danjin's Havoc DMG Bonus is increased by 15%, and further increased by another 15% when her HP is lower than 60%.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "Heavy Attack Chaoscleave increases the ATK of all team members by 20% for 20s.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Danjin definitely has one of the most interesting meta histories in the game. From one of the best freely accessible damage dealers to a decent Havoc damage buffer, she's always been one of the reliable 4-star characters, particularly the more of her Sequence nodes get unlocked, in order to increase her damage and buffing capabilities together.",
+          "As things currently stand, her main justifiable use case is as a F2P buffer for Phrolova teams. She can buff Phrolova decently and serve as an easy and cheap replacement to Cantarella or Roccia on her team, as she fills a very similar role to them save for their ability to provide extra Echo Skill casts to Phrolova.",
+          "However, she still technically can be used as one of the strongest 4-star DPS characters alongside Chixia. While that title is frankly not too impressive, as all 4-stars are honestly very weak as damage dealers, she can get the job done for the lower difficulty endgames, like on Side Tower floors in Tower of Adversity, or even Endstate Matrix if temporary endgame buffs are in her favour. That being said, she is always much better used alongside Phrolova or any other premium Havoc DPS if possible - and as expected of a good 4-star, she is serviceable, but not best in slot in those teams.",
+          "In the case of Havoc damage dealers other than Phrollova, like Camellya or Yangyang: Xuanling - overall, other 4-stars exist that buff their respective damage types, being Sanhua and Mortefi, which makes Danjin's lower, but more general buffing potential than those two less appealing. Generally, she's serviceable, but not amazing. And for a basically-free, really old 4-star character? That's fine, and it's unreasonable to expect more from her.",
+          "In conclusion, Danjin is one of the better 4-stars in Wuthering Waves. As one of the very few old and free characters that managed to find a somewhat okay meta niche years following her release, she can have her use cases if your account fits the bill. Consider investing in her if you need a free Havoc buffer or an extra, pretty weak but still usable DPS for lower-difficulty endgame content."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Danjin is a 4-star Sword Hybrid who buffs Havoc characters through her Outro and deals a good amount of personal damage throughout her rotation. She can accomplish meaningful goals both when doing a fast, buffing-oriented rotation and a longer, DPS-oriented one."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "Danjin is one of the more complex 4-star characters in the game. That doesn't mean she isn't simple, all 4-stars are, but it does mean she has more combat options than other 4-star characters in the game. This works to her advantage, so it's definitely an upside. Let's establish the important elements one by one before structuring it into coherent rotations.",
-            "Danjin's Forte stacks up to 120 points, restored by casting her Resonance Skills, and enables her to cast a Forte Heavy Attack at either 60 or 120 points. This Forte Heavy Attack, called Chaoscleave, instantly restores a ton of Concerto for her (50, being one of the highest Concerto Energy generations from a single move), and can deal great amounts of damage at full power. It also heals 36% of her Max HP on cast.",
-            "This attack can be especially strong if followed by the special Basic Attack that combos from it, called Scatterbloom. A fully powered Chaoscleave+Scatterbloom combo is about 2.4x stronger than the half-powered one, but they restore the same amount of Concerto and Resonance Energy. In other words, the half-powered Chaoscleave will be prioritized for Hybrid buffer use (which is how you should be using Danjin meta-wise), while the fully powered one can be utilized as a DPS alongside the Scatterbloom attack if you want to adopt that playstyle.",
-            "Her Resonance Skill is also the other key part of her kit. It has no cooldown. When using any Skill, Danjin loses 3% of her Max HP on cast. In practice, this means her Forte Heavy Attack restores more HP than she consumes as a buffer, while as a DPS, she will deplete her HP significantly as her rotation progresses. She has access to 3 different Skill combos, based on what stage of her Basic Attack the Skill is pressed in:",
-            "Carmine Gleam: Base Skill, used either after Basic 1 or no Basics, two weak slashes that have the hidden property of comboing into her Basic 2. This is a very useful combo starter when you need a bit more Forte regeneration compared to Basic 1.",
-            "Crimson Erosion: After casting Basic 2, Dodge Counter or Intro, Skill can be pressed up to 2 times to perform this combo. Danjin attacks enemies in front with an X-slash. The second hit applies a mark on enemies that lasts for 12s and increases Danjin's DMG Bonus against that target by 20%.",
-            "Sanguine Pulse: After casting Basic 3, Skill can be pressed up to 3 times to perform this combo. Danjin chains 3 attacks that restore a large amount of Forte and deal a great amount of damage. Best tool for restoring large amounts of Forte after her mark has been applied on enemies.",
-            "Her Outro gives 23% Havoc DMG Amplification to the incoming character for 14s, which expires on swap. This is a relatively small, but still meaningful boost for any Havoc DMG dealer, which enables Danjin to support them. Through her S6, she can also give 20% party-wide ATK when Chaoscleave has been cast.",
-            "Finally, while the rest of her passives and Sequence nodes all represent somewhat meaningful damage increases, one of her passives significantly increases her Dodge Counter strength. It now enhances the Crimson Erosion attacks that can follow it up, doubling Forte generation and HP consumption on top of adding 20% DMG Bonus to it. This makes her full Dodge Counter combo restore as much Forte as Sanguine Pulse, which can speed up her rotations against aggressive enemies.",
-            "In short, Danjin will always start her rotations with her Intro+Crimson Erosion combo. After that, she needs either 1 or 2 Sanguine Pulse combos to cast her half or full-power Chaoscleave, with or without Scatterbloom to follow up depending on your use case. Her Ultimate intervenes in the middle of her rotation to add some extra damage, and finally she can swap out after that. More complex combos can be crafted, and Dodge Counters can be incorporated, based on your ability to implement Quickswap or the type of enemy you're facing."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Danjin definitely has one of the most interesting meta histories in the game. From one of the best freely accessible damage dealers to a decent Havoc damage buffer, she's always been one of the reliable 4-star characters, particularly the more of her Sequence nodes get unlocked, in order to increase her damage and buffing capabilities together.",
-            "As things currently stand, her main justifiable use case is as a F2P buffer for Phrolova teams. She can buff Phrolova decently and serve as an easy and cheap replacement to Cantarella or Roccia on her team, as she fills a very similar role to them save for their ability to provide extra Echo Skill casts to Phrolova.",
-            "However, she still technically can be used as one of the strongest 4-star DPS characters alongside Chixia. While that title is frankly not too impressive, as all 4-stars are honestly very weak as damage dealers, she can get the job done for the lower difficulty endgames, like on Side Tower floors in Tower of Adversity, or even Endstate Matrix if temporary endgame buffs are in her favour. That being said, she is always much better used alongside Phrolova or any other premium Havoc DPS if possible - and as expected of a good 4-star, she is serviceable, but not best in slot in those teams.",
-            "In the case of Havoc damage dealers other than Phrollova, like Camellya or Yangyang: Xuanling - overall, other 4-stars exist that buff their respective damage types, being Sanhua and Mortefi, which makes Danjin's lower, but more general buffing potential than those two less appealing. Generally, she's serviceable, but not amazing. And for a basically-free, really old 4-star character? That's fine, and it's unreasonable to expect more from her.",
-            "In conclusion, Danjin is one of the better 4-stars in Wuthering Waves. As one of the very few old and free characters that managed to find a somewhat okay meta niche years following her release, she can have her use cases if your account fits the bill. Consider investing in her if you need a free Havoc buffer or an extra, pretty weak but still usable DPS for lower-difficulty endgame content."
-          ]
-        }
-      ],
-      "summary": "Danjin is a 4-star Sword Hybrid who buffs Havoc characters through her Outro and deals a good amount of personal damage throughout her rotation. She can accomplish meaningful goals both when doing a fast, buffing-oriented rotation and a longer, DPS-oriented one."
-    },
+    "summary": "Danjin is a 4-star Sword Hybrid who buffs Havoc characters through her Outro and deals a good amount of personal damage throughout her rotation. She can accomplish meaningful goals both when doing a fast, buffing-oriented rotation and a longer, DPS-oriented one."
+  },
+  "rotations": {
+    "overview": "Danjin's one of the more complex 4-stars in Wuthering Waves. She can fulfill different combat roles based on what you want her to do, and she has rotations that cover all sorts of situations. We'll boil it down only to necessary information, but still explain what's needed in detail.",
     "rotations": [
       {
-        "rotation_name": "Standard Rotation: Hybrid",
+        "description": "Variable based on your use case, so we wrote Echo casts directly in her rotations where relevant. Echo assumed in Hybrid rotations is Impermanence Heron or its Nightmare variant based on Echo set choice (Moonlit/Midnight Veil), and Nightmare: Crownless on Havoc Eclipse in the DPS rotation.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "Standard, easy-to-implement combo that allows Danjin to quickly fill her Concerto gauge to allow the next character to be buffed by her Outro as quickly as possible.\n\nIf running Rejuvenating Glow with Bell-Borne Geochelone for the Phrolova/Cantarella team, delaying Ultimate until before Chaoscleave & Outro and casting Echo right before all of that is recommended.\n\nAs Basic 1 is slightly faster than Carmine Gleam as a combo starter and you don't need its extra Forte generation to get Danjin's Half Power Chaoscleave here, we prioritize it even if Carmine Gleam deals a bit of extra damage.",
+        "name": "Standard Rotation: Hybrid",
         "steps": [
           "Intro",
           "Skill: Crimson Erosion (2 times) (Cancel animation endlag via Echo)",
@@ -426,7 +578,8 @@
         ]
       },
       {
-        "rotation_name": "Optimized Rotation: Hybrid",
+        "description": "Much faster combo that completely skips having to cast the lengthy Sanguine Pulse attack string, but requires Danjin to implement a tiny bit of Quickswap. Each Crimson Erosion string can be performed during other characters' rotations for even faster loops, provided Danjin's team has enough Swap Cancel windows for her to utilize.",
+        "name": "Optimized Rotation: Hybrid",
         "steps": [
           "Skill: Carmine Gleam (Cancel animation endlag via Echo)",
           "Echo (Swap)",
@@ -441,7 +594,8 @@
         ]
       },
       {
-        "rotation_name": "Standard Rotation: DPS",
+        "description": "As a DPS, Danjin has a good combo she can do to exactly fill her Forte gauge to full, allowing her to unleash her highest-damaging attacks with a lot of Echo casts and good ramp-up on her passives/sequences/Echo set:\n\nHowever, keep in mind that all 4-star damage dealers are very weak compared to any premium damage dealers, including really old ones. Have low standards in terms of what you can expect from DPS Danjin performance-wise.",
+        "name": "Standard Rotation: DPS",
         "steps": [
           "Intro",
           "Skill: Crimson Erosion (2 times) (Cancel animation endlag via Echo)",
@@ -466,7 +620,21 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "Danjin is not too Quickswap-friendly, since her attack strings require her to stay on-field for quite a lot of the time to perform them in full. However, that doesn't mean it's impossible for her to utilize her teammates' Quickswap windows to weave some combos in-between; typically, her Crimson Erosion combo is perfect for that, but especially lengthy Quickswap windows can see her utilizing her Sanguine Pulse combo instead.",
+          "It's also possible, in some niche off-meta Dual DPS compositions like Havoc Rover/Danjin, to have Danjin doing her DPS rotation in-between another character's Quickswap windows. However, this is only ever restricted to even more off-meta compositions than usual for Danjin.",
+          "Lastly, if your DPS Danjin team rotation is really too short, like in a Sanhua/Verina composition for example, it's possible for Danjin to do a lot of pre-rotation Forte buildup. If you have enough Forte to cast a full power Chaoscleave/Scatterbloom by the time she Intros in, only the last Scatterbloom won't get buffed by 14s Outros by the time you do another full Forte gauge buildup on her dedicated on-field time. This can also allow her to utilize her Sequence nodes better for when full team buffs are set up, which is where a lot of benefit lies, but this doesn't see use in the overwhelming majority of teams (not to mention that any DPS Danjin team isn't the best meta-wise)."
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Forte Circuit",
@@ -474,585 +642,1163 @@
         "Res. Liberation",
         "Basic Attack",
         "Intro Skill"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackDanjin performs up to 3 consecutive attacks, dealing Havoc DMG.Heavy AttackDanjin combines her Forte with the blade in her hand and consumes Stamina to launch consecutive attacks, dealing Havoc DMG.Mid-air AttackConsumes Stamina to perform a mid-air Plunging Attack, dealing Havoc DMG.Dodge CounterUse Basic Attack after a successful Dodge to launch an attack, dealing Havoc DMG.Dodge Counter: Ruby ShadesAfter a successful Dodge Counter, Danjin can use the Resonance Skill Crimson Fragment to cast the Resonance Skill Crimson Erosion.",
-        "multipliers": [
-          {
-            "Lv1": "28.80%",
-            "Lv10": "57.26%",
-            "Lv2": "31.17%",
-            "Lv3": "33.53%",
-            "Lv4": "36.83%",
-            "Lv5": "39.20%",
-            "Lv6": "41.91%",
-            "Lv7": "45.69%",
-            "Lv8": "49.47%",
-            "Lv9": "53.25%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "29.60%",
-            "Lv10": "58.85%",
-            "Lv2": "32.03%",
-            "Lv3": "34.46%",
-            "Lv4": "37.86%",
-            "Lv5": "40.28%",
-            "Lv6": "43.08%",
-            "Lv7": "46.96%",
-            "Lv8": "50.84%",
-            "Lv9": "54.73%",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "40.00%",
-            "Lv10": "79.53%",
-            "Lv2": "43.28%",
-            "Lv3": "46.56%",
-            "Lv4": "51.16%",
-            "Lv5": "54.44%",
-            "Lv6": "58.21%",
-            "Lv7": "63.46%",
-            "Lv8": "68.70%",
-            "Lv9": "73.95%",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "18.67%*3",
-            "Lv10": "37.12%*3",
-            "Lv2": "20.20%*3",
-            "Lv3": "21.73%*3",
-            "Lv4": "23.88%*3",
-            "Lv5": "25.41%*3",
-            "Lv6": "27.17%*3",
-            "Lv7": "29.62%*3",
-            "Lv8": "32.06%*3",
-            "Lv9": "34.51%*3",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "49.60%",
-            "Lv10": "98.61%",
-            "Lv2": "53.67%",
-            "Lv3": "57.74%",
-            "Lv4": "63.43%",
-            "Lv5": "67.50%",
-            "Lv6": "72.18%",
-            "Lv7": "78.69%",
-            "Lv8": "85.19%",
-            "Lv9": "91.70%",
-            "Name": "Mid-air Attack Damage"
-          },
-          {
-            "Lv1": "32.00%*3",
-            "Lv10": "63.62%*3",
-            "Lv2": "34.63%*3",
-            "Lv3": "37.25%*3",
-            "Lv4": "40.93%*3",
-            "Lv5": "43.55%*3",
-            "Lv6": "46.57%*3",
-            "Lv7": "50.77%*3",
-            "Lv8": "54.96%*3",
-            "Lv9": "59.16%*3",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Heavy Attack Stamina Consumption"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-Air Attack Stamina Consumption"
-          }
-        ],
-        "name": "Execution",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "When casting Incinerating Will, each attack consumes 3% of Danjin's max HP. When Danjin's HP is less than 1%, this no longer consumes HP.Carmine GleamDanjin attacks the target, dealing Havoc DMG.Crimson ErosionAfter Basic Attack II, Dodge Counter or Intro Skill Vindication, use Resonance Skill to perform up to 2 consecutive strikes, dealing Havoc DMG. When Crimson Erosion II hits a target, apply Incinerating Will to it.Incinerating WillDanjin's damage dealt to targets marked with Incinerating Will is increased by 20%.Sanguine PulseUse Resonance Skill after Basic Attack III to perform up to 3 consecutive attacks, dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "19.20%*2",
-            "Lv10": "38.18%*2",
-            "Lv2": "20.78%*2",
-            "Lv3": "22.35%*2",
-            "Lv4": "24.56%*2",
-            "Lv5": "26.13%*2",
-            "Lv6": "27.94%*2",
-            "Lv7": "30.46%*2",
-            "Lv8": "32.98%*2",
-            "Lv9": "35.50%*2",
-            "Name": "Carmine Gleam Damage"
-          },
-          {
-            "Lv1": "32.40%*2",
-            "Lv10": "64.42%*2",
-            "Lv2": "35.06%*2",
-            "Lv3": "37.72%*2",
-            "Lv4": "41.44%*2",
-            "Lv5": "44.09%*2",
-            "Lv6": "47.15%*2",
-            "Lv7": "51.40%*2",
-            "Lv8": "55.65%*2",
-            "Lv9": "59.90%*2",
-            "Name": "Crimson Erosion Part 1 Damage"
-          },
-          {
-            "Lv1": "30.00%*2",
-            "Lv10": "59.65%*2",
-            "Lv2": "32.46%*2",
-            "Lv3": "34.92%*2",
-            "Lv4": "38.37%*2",
-            "Lv5": "40.83%*2",
-            "Lv6": "43.66%*2",
-            "Lv7": "47.59%*2",
-            "Lv8": "51.53%*2",
-            "Lv9": "55.47%*2",
-            "Name": "Crimson Erosion Part 2 Damage"
-          },
-          {
-            "Lv1": "28.20%*2",
-            "Lv10": "56.07%*2",
-            "Lv2": "30.52%*2",
-            "Lv3": "32.83%*2",
-            "Lv4": "36.07%*2",
-            "Lv5": "38.38%*2",
-            "Lv6": "41.04%*2",
-            "Lv7": "44.74%*2",
-            "Lv8": "48.44%*2",
-            "Lv9": "52.14%*2",
-            "Name": "Sanguine Pulse Part 1 Damage"
-          },
-          {
-            "Lv1": "21.60%*3",
-            "Lv10": "42.95%*3",
-            "Lv2": "23.38%*3",
-            "Lv3": "25.15%*3",
-            "Lv4": "27.63%*3",
-            "Lv5": "29.40%*3",
-            "Lv6": "31.44%*3",
-            "Lv7": "34.27%*3",
-            "Lv8": "37.10%*3",
-            "Lv9": "39.94%*3",
-            "Name": "Sanguine Pulse Part 2 Damage"
-          },
-          {
-            "Lv1": "32.40%*3",
-            "Lv10": "64.42%*3",
-            "Lv2": "35.06%*3",
-            "Lv3": "37.72%*3",
-            "Lv4": "41.44%*3",
-            "Lv5": "44.09%*3",
-            "Lv6": "47.15%*3",
-            "Lv7": "51.40%*3",
-            "Lv8": "55.65%*3",
-            "Lv9": "59.90%*3",
-            "Name": "Sanguine Pulse Part 3 Damage"
-          },
-          {
-            "Lv1": "12",
-            "Lv10": "12",
-            "Lv2": "12",
-            "Lv3": "12",
-            "Lv4": "12",
-            "Lv5": "12",
-            "Lv6": "12",
-            "Lv7": "12",
-            "Lv8": "12",
-            "Lv9": "12",
-            "Name": "Incinerating Will Duration"
-          },
-          {
-            "Lv1": "0",
-            "Lv10": "0",
-            "Lv2": "0",
-            "Lv3": "0",
-            "Lv4": "0",
-            "Lv5": "0",
-            "Lv6": "0",
-            "Lv7": "0",
-            "Lv8": "0",
-            "Lv9": "0",
-            "Name": "Cooldown"
-          }
-        ],
-        "name": "Crimson Fragment",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Danjin's anger intensifies as she frantically swings her dual blades, performing multiple rapid consecutive attacks, and 1 Scarlet Burst attack(s), dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "24.69%*8",
-            "Lv10": "49.09%*8",
-            "Lv2": "26.72%*8",
-            "Lv3": "28.74%*8",
-            "Lv4": "31.58%*8",
-            "Lv5": "33.60%*8",
-            "Lv6": "35.93%*8",
-            "Lv7": "39.17%*8",
-            "Lv8": "42.41%*8",
-            "Lv9": "45.64%*8",
-            "Name": "Continuous Attack Damage"
-          },
-          {
-            "Lv1": "197.50%",
-            "Lv10": "392.65%",
-            "Lv2": "213.70%",
-            "Lv3": "229.89%",
-            "Lv4": "252.57%",
-            "Lv5": "268.76%",
-            "Lv6": "287.39%",
-            "Lv7": "313.30%",
-            "Lv8": "339.21%",
-            "Lv9": "365.12%",
-            "Name": "Scarlet Burst Damage"
-          },
-          {
-            "Lv1": "16",
-            "Lv10": "16",
-            "Lv2": "16",
-            "Lv3": "16",
-            "Lv4": "16",
-            "Lv5": "16",
-            "Lv6": "16",
-            "Lv7": "16",
-            "Lv8": "16",
-            "Lv9": "16",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "100",
-            "Lv10": "100",
-            "Lv2": "100",
-            "Lv3": "100",
-            "Lv4": "100",
-            "Lv5": "100",
-            "Lv6": "100",
-            "Lv7": "100",
-            "Lv8": "100",
-            "Lv9": "100",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Crimson Bloom",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Heavy Attack: ChaoscleaveAfter accumulating 60 \"Ruby Blossom\", long press Basic Attack to consume all \"Ruby Blossom\" to cast Chaoscleave, dealing Havoc DMG, considered as Heavy Attack damage, and restoring HP to Danjin.If current \"Ruby Blossom\" exceeds 120, this consumes 120 \"Ruby Blossom\" to increase the damage multiplier of Chaoscleave and Scatterbloom performed this time. Heavy Attack: ScatterbloomUse Basic Attack after Heavy Attack Chaoscleave to launch Shatter to attack the target, dealing Havoc DMG, considered as Heavy Attack damage.Ruby BlossomDanjin obtains \"Ruby Blossom\" when using Resonance Skill Crimson Fragment.",
-        "multipliers": [
-          {
-            "Lv1": "30.00%*7",
-            "Lv10": "59.65%*7",
-            "Lv2": "32.46%*7",
-            "Lv3": "34.92%*7",
-            "Lv4": "38.37%*7",
-            "Lv5": "40.83%*7",
-            "Lv6": "43.66%*7",
-            "Lv7": "47.59%*7",
-            "Lv8": "51.53%*7",
-            "Lv9": "55.47%*7",
-            "Name": "Chaoscleave Damage"
-          },
-          {
-            "Lv1": "90%",
-            "Lv10": "179%",
-            "Lv2": "97%",
-            "Lv3": "105%",
-            "Lv4": "115%",
-            "Lv5": "122%",
-            "Lv6": "131%",
-            "Lv7": "143%",
-            "Lv8": "155%",
-            "Lv9": "166%",
-            "Name": "Scatterbloom Damage"
-          },
-          {
-            "Lv1": "72.00%*7",
-            "Lv10": "143.15%*7",
-            "Lv2": "77.91%*7",
-            "Lv3": "83.81%*7",
-            "Lv4": "92.08%*7",
-            "Lv5": "97.98%*7",
-            "Lv6": "104.77%*7",
-            "Lv7": "114.22%*7",
-            "Lv8": "123.66%*7",
-            "Lv9": "133.11%*7",
-            "Name": "Full Energy Chaoscleave Damage"
-          },
-          {
-            "Lv1": "216.00%",
-            "Lv10": "429.43%",
-            "Lv2": "233.72%",
-            "Lv3": "251.43%",
-            "Lv4": "276.23%",
-            "Lv5": "293.94%",
-            "Lv6": "314.31%",
-            "Lv7": "342.65%",
-            "Lv8": "370.98%",
-            "Lv9": "399.32%",
-            "Name": "Full Energy Scatterbloom Damage"
-          },
-          {
-            "Lv1": "36",
-            "Lv10": "36",
-            "Lv2": "36",
-            "Lv3": "36",
-            "Lv4": "36",
-            "Lv5": "36",
-            "Lv6": "36",
-            "Lv7": "36",
-            "Lv8": "36",
-            "Lv9": "36",
-            "Name": "Chaoscleave Healing"
-          },
-          {
-            "Lv1": "50",
-            "Lv10": "50",
-            "Lv2": "50",
-            "Lv3": "50",
-            "Lv4": "50",
-            "Lv5": "50",
-            "Lv6": "50",
-            "Lv7": "50",
-            "Lv8": "50",
-            "Lv9": "50",
-            "Name": "Chaoscleave Con. Energy Regen"
-          }
-        ],
-        "name": "Serene Vigil",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "The damage of the Resonance Skill Crimson Erosion triggered by Dodge Counter: Ruby Shades is increased by 20%. The HP cost and stacks of \"Ruby Blossom\" recovered are doubled.",
-        "multipliers": [],
-        "name": "Crimson Light",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "After casting the Resonance Skill Sanguine Pulse, Danjin's Heavy Attack damage is increased by 30% for 5s.",
-        "multipliers": [],
-        "name": "Overflow",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "With unwavering determination, Danjin unleashes a strike, dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "25.00%*4",
-            "Lv10": "49.71%*4",
-            "Lv2": "27.05%*4",
-            "Lv3": "29.10%*4",
-            "Lv4": "31.97%*4",
-            "Lv5": "34.02%*4",
-            "Lv6": "36.38%*4",
-            "Lv7": "39.66%*4",
-            "Lv8": "42.94%*4",
-            "Lv9": "46.22%*4",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Vindiction",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 23% Havoc DMG Deepen for 14 seconds or until the Character is switched.",
-        "multipliers": [],
-        "name": "Duality",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "phrolova"
-        ],
-        "commentary": "In Phrolova teams, Danjin is able to fill in nicely for any missing field time as she can adjust between long and short rotations depending on the situation. Besides, via her S6 she is able to give the party a nice ATK buff, she has good personal damage and she's able to amplify Phrolova's Havoc DMG via her Outro, making her one of the best 4-star pairings for Phrolova."
-      },
-      {
-        "characters": [
-          "camellya"
-        ],
-        "commentary": "One of Danjin's best Main DPS to support in her Hybrid playstyle. Huge Havoc DMG, the biggest AoE in the game and just a tiny bit of mental illness. Amazing pair despite Danjin falling behind slightly in Camellya teams compared to Roccia and Sanhua."
-      },
-      {
-        "characters": [
-          "rover-havoc"
-        ],
-        "commentary": "Easy to play in a hypercarry playstyle, but also usable in a Dual DPS semi-quickswap style, Havoc Rover and Danjin end up very flexible and strong together at all playing levels, all thanks to the general Havoc DMG buff Danjin provides on her Outro (Havoc Rover doing a lot of different DMG types)."
-      },
-      {
-        "characters": [
-          "cantarella"
-        ],
-        "commentary": "Cantarella is the first character to properly enable Danjin to function as a potent Main DPS. She replaces the imperfect alternative of Mortefi, by allowing Danjin to exploit her multiple damage types thanks to her Skill and Havoc DMG Amplify Outro. The two together make for the best 4-star Main DPS team in the game (especially with S6 on Danjin), approaching the strength of some 5-stars (while still performing slightly lower). However, be wary that Danjin's HP loss mechanic is especially accentuated when playing her as a Main DPS, so this team will take a lot of effort to learn."
-      },
-      {
-        "characters": [
-          "roccia"
-        ],
-        "commentary": "Roccia is a great option for Main DPS Danjin, sporting solid damage of her own, lots of grouping and a nice 20% Havoc and 25% Basic ATK DMG Amplify on her Outro on top of 200 Flat ATK on her Ultimate, buffs Danjin can make great use of."
-      },
-      {
-        "characters": [
-          "mortefi"
-        ],
-        "commentary": "The budget option if you want to play Main DPS Danjin and don't have premium 5-stars, amplifying Heavy Attacks (her main type as a Main DPS) by 38%. Providing additional buffs and personal damage with his Sequences, he dishes out some good off-field damage and buffs nicely, which is all Danjin needs. Surprisingly synergistic together thanks to Mortefi's S1 and Danjin's kit allowing him to make great use of his damage potential."
-      },
-      {
-        "characters": [
-          "verina"
-        ],
-        "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
-      },
-      {
-        "characters": [
-          "the-shorekeeper"
-        ],
-        "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nDanjin performs up to 3 consecutive attacks, dealing Havoc DMG.\n\nHeavy Attack\n\nDanjin combines her Forte with the blade in her hand and consumes Stamina to launch consecutive attacks, dealing Havoc DMG.\n\nMid-air Attack\n\nConsumes Stamina to perform a mid-air Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to launch an attack, dealing Havoc DMG.\n\nDodge Counter: Ruby Shades\n\nAfter a successful Dodge Counter, Danjin can use the Resonance Skill Crimson Fragment to cast the Resonance Skill Crimson Erosion.",
+      "multipliers": [
         {
-          "material_name": "Belle Poppy",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "28.80%",
+            "10": "57.26%",
+            "2": "31.17%",
+            "3": "33.53%",
+            "4": "36.83%",
+            "5": "39.20%",
+            "6": "41.91%",
+            "7": "45.69%",
+            "8": "49.47%",
+            "9": "53.25%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Strife Tacet Core",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "29.60%",
+            "10": "58.85%",
+            "2": "32.03%",
+            "3": "34.46%",
+            "4": "37.86%",
+            "5": "40.28%",
+            "6": "43.08%",
+            "7": "46.96%",
+            "8": "50.84%",
+            "9": "54.73%"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "Crude Ring",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "40.00%",
+            "10": "79.53%",
+            "2": "43.28%",
+            "3": "46.56%",
+            "4": "51.16%",
+            "5": "54.44%",
+            "6": "58.21%",
+            "7": "63.46%",
+            "8": "68.70%",
+            "9": "73.95%"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "Basic Ring",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "18.67%*3",
+            "10": "37.12%*3",
+            "2": "20.20%*3",
+            "3": "21.73%*3",
+            "4": "23.88%*3",
+            "5": "25.41%*3",
+            "6": "27.17%*3",
+            "7": "29.62%*3",
+            "8": "32.06%*3",
+            "9": "34.51%*3"
+          },
+          "name": "Heavy Attack Damage"
         },
         {
-          "material_name": "Improved Ring",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "49.60%",
+            "10": "98.61%",
+            "2": "53.67%",
+            "3": "57.74%",
+            "4": "63.43%",
+            "5": "67.50%",
+            "6": "72.18%",
+            "7": "78.69%",
+            "8": "85.19%",
+            "9": "91.70%"
+          },
+          "name": "Mid-air Attack Damage"
         },
         {
-          "material_name": "Tailored Ring",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "32.00%*3",
+            "10": "63.62%*3",
+            "2": "34.63%*3",
+            "3": "37.25%*3",
+            "4": "40.93%*3",
+            "5": "43.55%*3",
+            "6": "46.57%*3",
+            "7": "50.77%*3",
+            "8": "54.96%*3",
+            "9": "59.16%*3"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Heavy Attack Stamina Consumption"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-Air Attack Stamina Consumption"
         }
       ],
-      "skill_upgrades": [
+      "name": "Execution",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "When casting Incinerating Will, each attack consumes 3% of Danjin's max HP. When Danjin's HP is less than 1%, this no longer consumes HP.\n\nCarmine Gleam\n\nDanjin attacks the target, dealing Havoc DMG.\n\nCrimson Erosion\n\nAfter Basic Attack II, Dodge Counter or Intro Skill Vindication, use Resonance Skill to perform up to 2 consecutive strikes, dealing Havoc DMG. When Crimson Erosion II hits a target, apply Incinerating Will to it.\n\nIncinerating Will\n\nDanjin's damage dealt to targets marked with Incinerating Will is increased by 20%.\n\nSanguine Pulse\n\nUse Resonance Skill after Basic Attack III to perform up to 3 consecutive attacks, dealing Havoc DMG.",
+      "multipliers": [
         {
-          "material_name": "Unwarranted Feather",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "19.20%*2",
+            "10": "38.18%*2",
+            "2": "20.78%*2",
+            "3": "22.35%*2",
+            "4": "24.56%*2",
+            "5": "26.13%*2",
+            "6": "27.94%*2",
+            "7": "30.46%*2",
+            "8": "32.98%*2",
+            "9": "35.50%*2"
+          },
+          "name": "Carmine Gleam Damage"
         },
         {
-          "material_name": "Crude Ring",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "32.40%*2",
+            "10": "64.42%*2",
+            "2": "35.06%*2",
+            "3": "37.72%*2",
+            "4": "41.44%*2",
+            "5": "44.09%*2",
+            "6": "47.15%*2",
+            "7": "51.40%*2",
+            "8": "55.65%*2",
+            "9": "59.90%*2"
+          },
+          "name": "Crimson Erosion Part 1 Damage"
         },
         {
-          "material_name": "Basic Ring",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "30.00%*2",
+            "10": "59.65%*2",
+            "2": "32.46%*2",
+            "3": "34.92%*2",
+            "4": "38.37%*2",
+            "5": "40.83%*2",
+            "6": "43.66%*2",
+            "7": "47.59%*2",
+            "8": "51.53%*2",
+            "9": "55.47%*2"
+          },
+          "name": "Crimson Erosion Part 2 Damage"
         },
         {
-          "material_name": "Improved Ring",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "28.20%*2",
+            "10": "56.07%*2",
+            "2": "30.52%*2",
+            "3": "32.83%*2",
+            "4": "36.07%*2",
+            "5": "38.38%*2",
+            "6": "41.04%*2",
+            "7": "44.74%*2",
+            "8": "48.44%*2",
+            "9": "52.14%*2"
+          },
+          "name": "Sanguine Pulse Part 1 Damage"
         },
         {
-          "material_name": "Tailored Ring",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "21.60%*3",
+            "10": "42.95%*3",
+            "2": "23.38%*3",
+            "3": "25.15%*3",
+            "4": "27.63%*3",
+            "5": "29.40%*3",
+            "6": "31.44%*3",
+            "7": "34.27%*3",
+            "8": "37.10%*3",
+            "9": "39.94%*3"
+          },
+          "name": "Sanguine Pulse Part 2 Damage"
         },
         {
-          "material_name": "Inert Metallic Drip",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "32.40%*3",
+            "10": "64.42%*3",
+            "2": "35.06%*3",
+            "3": "37.72%*3",
+            "4": "41.44%*3",
+            "5": "44.09%*3",
+            "6": "47.15%*3",
+            "7": "51.40%*3",
+            "8": "55.65%*3",
+            "9": "59.90%*3"
+          },
+          "name": "Sanguine Pulse Part 3 Damage"
         },
         {
-          "material_name": "Reactive Metallic Drip",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "12",
+            "10": "12",
+            "2": "12",
+            "3": "12",
+            "4": "12",
+            "5": "12",
+            "6": "12",
+            "7": "12",
+            "8": "12",
+            "9": "12"
+          },
+          "name": "Incinerating Will Duration"
         },
         {
-          "material_name": "Polarized Metallic Drip",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "0",
+            "10": "0",
+            "2": "0",
+            "3": "0",
+            "4": "0",
+            "5": "0",
+            "6": "0",
+            "7": "0",
+            "8": "0",
+            "9": "0"
+          },
+          "name": "Cooldown"
+        }
+      ],
+      "name": "Crimson Fragment",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Danjin's anger intensifies as she frantically swings her dual blades, performing multiple rapid consecutive attacks, and 1 Scarlet Burst attack(s), dealing Havoc DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "24.69%*8",
+            "10": "49.09%*8",
+            "2": "26.72%*8",
+            "3": "28.74%*8",
+            "4": "31.58%*8",
+            "5": "33.60%*8",
+            "6": "35.93%*8",
+            "7": "39.17%*8",
+            "8": "42.41%*8",
+            "9": "45.64%*8"
+          },
+          "name": "Continuous Attack Damage"
         },
         {
-          "material_name": "Heterized Metallic Drip",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "197.50%",
+            "10": "392.65%",
+            "2": "213.70%",
+            "3": "229.89%",
+            "4": "252.57%",
+            "5": "268.76%",
+            "6": "287.39%",
+            "7": "313.30%",
+            "8": "339.21%",
+            "9": "365.12%"
+          },
+          "name": "Scarlet Burst Damage"
+        },
+        {
+          "levels": {
+            "1": "16",
+            "10": "16",
+            "2": "16",
+            "3": "16",
+            "4": "16",
+            "5": "16",
+            "6": "16",
+            "7": "16",
+            "8": "16",
+            "9": "16"
+          },
+          "name": "Cooldown"
+        },
+        {
+          "levels": {
+            "1": "100",
+            "10": "100",
+            "2": "100",
+            "3": "100",
+            "4": "100",
+            "5": "100",
+            "6": "100",
+            "7": "100",
+            "8": "100",
+            "9": "100"
+          },
+          "name": "Res. Energy Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Crimson Bloom",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Heavy Attack: Chaoscleave\n\nAfter accumulating 60 \"Ruby Blossom\", long press Basic Attack to consume all \"Ruby Blossom\" to cast Chaoscleave, dealing Havoc DMG, considered as Heavy Attack damage, and restoring HP to Danjin.\n\nIf current \"Ruby Blossom\" exceeds 120, this consumes 120 \"Ruby Blossom\" to increase the damage multiplier of Chaoscleave and Scatterbloom performed this time.\n\nHeavy Attack: Scatterbloom\n\nUse Basic Attack after Heavy Attack Chaoscleave to launch Shatter to attack the target, dealing Havoc DMG, considered as Heavy Attack damage.\n\nRuby Blossom\n\nDanjin obtains \"Ruby Blossom\" when using Resonance Skill Crimson Fragment.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "30.00%*7",
+            "10": "59.65%*7",
+            "2": "32.46%*7",
+            "3": "34.92%*7",
+            "4": "38.37%*7",
+            "5": "40.83%*7",
+            "6": "43.66%*7",
+            "7": "47.59%*7",
+            "8": "51.53%*7",
+            "9": "55.47%*7"
+          },
+          "name": "Chaoscleave Damage"
+        },
+        {
+          "levels": {
+            "1": "90%",
+            "10": "179%",
+            "2": "97%",
+            "3": "105%",
+            "4": "115%",
+            "5": "122%",
+            "6": "131%",
+            "7": "143%",
+            "8": "155%",
+            "9": "166%"
+          },
+          "name": "Scatterbloom Damage"
+        },
+        {
+          "levels": {
+            "1": "72.00%*7",
+            "10": "143.15%*7",
+            "2": "77.91%*7",
+            "3": "83.81%*7",
+            "4": "92.08%*7",
+            "5": "97.98%*7",
+            "6": "104.77%*7",
+            "7": "114.22%*7",
+            "8": "123.66%*7",
+            "9": "133.11%*7"
+          },
+          "name": "Full Energy Chaoscleave Damage"
+        },
+        {
+          "levels": {
+            "1": "216.00%",
+            "10": "429.43%",
+            "2": "233.72%",
+            "3": "251.43%",
+            "4": "276.23%",
+            "5": "293.94%",
+            "6": "314.31%",
+            "7": "342.65%",
+            "8": "370.98%",
+            "9": "399.32%"
+          },
+          "name": "Full Energy Scatterbloom Damage"
+        },
+        {
+          "levels": {
+            "1": "36",
+            "10": "36",
+            "2": "36",
+            "3": "36",
+            "4": "36",
+            "5": "36",
+            "6": "36",
+            "7": "36",
+            "8": "36",
+            "9": "36"
+          },
+          "name": "Chaoscleave Healing"
+        },
+        {
+          "levels": {
+            "1": "50",
+            "10": "50",
+            "2": "50",
+            "3": "50",
+            "4": "50",
+            "5": "50",
+            "6": "50",
+            "7": "50",
+            "8": "50",
+            "9": "50"
+          },
+          "name": "Chaoscleave Con. Energy Regen"
+        }
+      ],
+      "name": "Serene Vigil",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "The damage of the Resonance Skill Crimson Erosion triggered by Dodge Counter: Ruby Shades is increased by 20%. The HP cost and stacks of \"Ruby Blossom\" recovered are doubled.",
+      "multipliers": [],
+      "name": "Crimson Light",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "After casting the Resonance Skill Sanguine Pulse, Danjin's Heavy Attack damage is increased by 30% for 5s.",
+      "multipliers": [],
+      "name": "Overflow",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "With unwavering determination, Danjin unleashes a strike, dealing Havoc DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "25.00%*4",
+            "10": "49.71%*4",
+            "2": "27.05%*4",
+            "3": "29.10%*4",
+            "4": "31.97%*4",
+            "5": "34.02%*4",
+            "6": "36.38%*4",
+            "7": "39.66%*4",
+            "8": "42.94%*4",
+            "9": "46.22%*4"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Vindiction",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 23% Havoc DMG Deepen for 14 seconds or until the Character is switched.",
+      "multipliers": [],
+      "name": "Duality",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "danjin",
+  "source": {
+    "last_major_build_patch": "3.8",
+    "last_review_patch": "3.8",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/danjin"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Phrolova",
+          "slug": "phrolova"
+        }
+      ],
+      "commentary": "In Phrolova teams, Danjin is able to fill in nicely for any missing field time as she can adjust between long and short rotations depending on the situation. Besides, via her S6 she is able to give the party a nice ATK buff, she has good personal damage and she's able to amplify Phrolova's Havoc DMG via her Outro, making her one of the best 4-star pairings for Phrolova."
+    },
+    {
+      "characters": [
+        {
+          "name": "Camellya",
+          "slug": "camellya"
+        }
+      ],
+      "commentary": "One of Danjin's best Main DPS to support in her Hybrid playstyle. Huge Havoc DMG, the biggest AoE in the game and just a tiny bit of mental illness. Amazing pair despite Danjin falling behind slightly in Camellya teams compared to Roccia and Sanhua."
+    },
+    {
+      "characters": [
+        {
+          "name": "Rover (Havoc)",
+          "slug": "rover-havoc"
+        }
+      ],
+      "commentary": "Easy to play in a hypercarry playstyle, but also usable in a Dual DPS semi-quickswap style, Havoc Rover and Danjin end up very flexible and strong together at all playing levels, all thanks to the general Havoc DMG buff Danjin provides on her Outro (Havoc Rover doing a lot of different DMG types)."
+    },
+    {
+      "characters": [
+        {
+          "name": "Cantarella",
+          "slug": "cantarella"
+        }
+      ],
+      "commentary": "Cantarella is the first character to properly enable Danjin to function as a potent Main DPS. She replaces the imperfect alternative of Mortefi, by allowing Danjin to exploit her multiple damage types thanks to her Skill and Havoc DMG Amplify Outro. The two together make for the best 4-star Main DPS team in the game (especially with S6 on Danjin), approaching the strength of some 5-stars (while still performing slightly lower). However, be wary that Danjin's HP loss mechanic is especially accentuated when playing her as a Main DPS, so this team will take a lot of effort to learn."
+    },
+    {
+      "characters": [
+        {
+          "name": "Roccia",
+          "slug": "roccia"
+        }
+      ],
+      "commentary": "Roccia is a great option for Main DPS Danjin, sporting solid damage of her own, lots of grouping and a nice 20% Havoc and 25% Basic ATK DMG Amplify on her Outro on top of 200 Flat ATK on her Ultimate, buffs Danjin can make great use of."
+    },
+    {
+      "characters": [
+        {
+          "name": "Mortefi",
+          "slug": "mortefi"
+        }
+      ],
+      "commentary": "The budget option if you want to play Main DPS Danjin and don't have premium 5-stars, amplifying Heavy Attacks (her main type as a Main DPS) by 38%. Providing additional buffs and personal damage with his Sequences, he dishes out some good off-field damage and buffs nicely, which is all Danjin needs. Surprisingly synergistic together thanks to Mortefi's S1 and Danjin's kit allowing him to make great use of his damage potential."
+    },
+    {
+      "characters": [
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        }
+      ],
+      "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "Ideally use Cantarella in the 2nd slot, Outro buffing Phrolova.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Danjin",
+            "slug": "danjin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Qiuyuan",
+              "slug": "qiuyuan"
+            },
+            {
+              "name": "Cantarella",
+              "slug": "cantarella"
+            },
+            {
+              "name": "Rover (Havoc)",
+              "slug": "rover-havoc"
+            }
+          ],
+          "character": {
+            "name": "Lucilla",
+            "slug": "lucilla"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Yi KouJing",
-      "eng": "Sophie Colquhoun",
-      "jpn": "Miho Okasaki",
-      "kr": "Lee Hyeon-jin"
+    {
+      "name": "Camellya Team (Hybrid)",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Camellya",
+            "slug": "camellya"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Danjin",
+            "slug": "danjin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Havoc Rover (Hybrid)",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Havoc)",
+            "slug": "rover-havoc"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Danjin",
+            "slug": "danjin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Best Team (Main DPS)",
+      "notes": "It is recommended to use Cantarella with Verina in this team — Shorekeeper takes extended field time that may result in cooldown issues.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Danjin",
+            "slug": "danjin"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Roccia",
+              "slug": "roccia"
+            },
+            {
+              "name": "Mortefi",
+              "slug": "mortefi"
+            }
+          ],
+          "character": {
+            "name": "Cantarella",
+            "slug": "cantarella"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "6",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Belle Poppy",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Strife Tacet Core",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "Crude Ring",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "Basic Ring",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "Improved Ring",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "Tailored Ring",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Unwarranted Feather",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "Crude Ring",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "Basic Ring",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "Improved Ring",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "Tailored Ring",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Inert Metallic Drip",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Reactive Metallic Drip",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Polarized Metallic Drip",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Heterized Metallic Drip",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Yi KouJing",
+    "en": "Sophie Colquhoun",
+    "jp": "Miho Okasaki",
+    "kr": "Lee Hyeon-jin"
+  },
+  "weapon_type": "Sword",
+  "weapons": [
+    {
+      "commentary": "Changli's signature weapon that's not only fantastic for her but also usable on all damage-focused Sword users who have a large portion of their damage originating from Resonance Skill damage. Offers a huge main stat of CRIT DMG% granting excellent scaling, 12% permanent ATK% and up to 56% increased Resonance Skill DMG% which should be at or close to full power during the bulk of your rotation when opening with one or two resonance skills.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "ATK increased by 12%. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives 4% additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack.",
+        "template": "ATK increased by {0}. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives {1} additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack."
+      },
+      "id": "21020016",
+      "name": "Blazing Brilliance",
+      "performance": [
+        {
+          "pct": 105.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "blazing-brilliance",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Camellya's signature weapon is usable by all Basic Attack focused Sword wielding characters, but clearly designed with her in mind due to a lot of its power locked behind spending Concerto mid-rotation - something only Camellya can do. Offers a decent amount of ATK%, CRIT RATE% and Basic Attack DMG for all characters but a huge Basic Attack DMG bonus after spending Concerto.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "40%",
+            "50%",
+            "60%",
+            "70%",
+            "80%"
+          ]
+        ],
+        "rendered": "Increase ATK by 12%. When dealing Basic Attack DMG, the wielder gains 10% Basic Attack DMG Bonus for 14s. This effect can be triggered once per second, stacking up to 3 times. When the wielder's Concerto Energy is consumed, gain 40% Basic DMG Bonus for 10s. This effect can be triggered once per second and ends when the wielder is switched off the field.",
+        "template": "Increase ATK by {0}. When dealing Basic Attack DMG, the wielder gains {1} Basic Attack DMG Bonus for 14s. This effect can be triggered once per second, stacking up to 3 times. When the wielder's Concerto Energy is consumed, gain {2} Basic DMG Bonus for 10s. This effect can be triggered once per second and ends when the wielder is switched off the field."
+      },
+      "id": "21020026",
+      "name": "Red Spring",
+      "performance": [
+        {
+          "pct": 100.34,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "red-spring",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Outstanding Sword choice, offering significantly higher base damage due to its 5★ rarity, as well as a stackable ATK% buff almost every character can effortlessly get 1 stack of (but with 2 also being easily achievable by most when played correctly). Additionally has a good amount of Energy Regen, which on most characters will allow one sub-stat of Energy Regen to be allocated elsewhere to increase damage even further. Best Sword choice across the board with only S5 4★ Swords having a chance to compete with it.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "6%",
+            "7.5%",
+            "9%",
+            "10.5%",
+            "12%"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When Resonance Skill is released, increases ATK by 6%, stacking up to 2 time(s). This effect lasts for 10s.",
+        "template": "Increases Energy Regen by {0}. When Resonance Skill is released, increases ATK by {1}, stacking up to 2 time(s). This effect lasts for 10s."
+      },
+      "id": "21020015",
+      "name": "Emerald of Genesis",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "emerald-of-genesis",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Exceptional all-around generic Sword gaining its bonus close to unconditionally as most Resonators almost always aim to make use of their Intro skill and very few characters spend more than 15 seconds on field during their duration.",
+      "effect": {
+        "refinement_values": [
+          [
+            "15%",
+            "18.75%",
+            "22.5%",
+            "26.25%",
+            "30%"
+          ],
+          [
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ]
+        ],
+        "rendered": "When Intro Skill is released, increases ATK by 30%, lasting for 15.",
+        "template": "When Intro Skill is released, increases ATK by {0}, lasting for {1}."
+      },
+      "id": "21020044",
+      "name": "Commando of Conviction",
+      "performance": [
+        {
+          "pct": 81.08,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "commando-of-conviction",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Often inferior to Commando of Conviction for DPS, this sword is still a great F2P 4* option for characters who need the energy boost. Realistically however, only consider this option over Commando of Conviction if you have energy problems on your character.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21020084",
+      "name": "Endless Collapse",
+      "performance": [
+        {
+          "pct": 80.72,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "endless-collapse",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "An amazing, completely free 4* option for characters who have extended field times, providing a rare CRIT Rate boost and loads of ATK. However, due to the nature of its buffs stacking up over time, this sword will deminish a lot in power if the wielder swaps out in less than 10 seconds.",
+      "effect": {
+        "refinement_values": [
+          [
+            "2%",
+            "2.5%",
+            "3%",
+            "3.5%",
+            "4%"
+          ],
+          [
+            "6%",
+            "7.5%",
+            "9%",
+            "10.5%",
+            "12%"
+          ]
+        ],
+        "rendered": "Gain 1 stack of Hiss when dealing damage to the target, with 1 stack generated every 1s. Hiss: each stack increases the wielder's ATK by 4% for 3s, stacking up to 10 times. Switching off the wielder clears all stacks. Gaining 10 stacks increases the wielder's Crit. Rate by 12%.",
+        "template": "Gain 1 stack of Hiss when dealing damage to the target, with 1 stack generated every 1s. Hiss: each stack increases the wielder's ATK by {0} for 3s, stacking up to 10 times. Switching off the wielder clears all stacks. Gaining 10 stacks increases the wielder's Crit. Rate by {1}."
+      },
+      "id": "21020017",
+      "name": "Somnoire Anchor",
+      "performance": [
+        {
+          "pct": 79.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "somnoire-anchor",
+      "source": "Event",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Powerful sword for Resonators spending minimal time on the field - the shorter the better. Best for Hybrid characters executing their rotation fast and infrequently, but less powerful on Main DPS characters that aim to spend extended time on field.",
+      "effect": {
+        "refinement_values": [
+          [
+            "2%",
+            "2.5%",
+            "3%",
+            "3.5%",
+            "4%"
+          ]
+        ],
+        "rendered": "Equipped Resonator gains 6 stack(s) of Oath upon entering the battlefield. Each stack increases ATK by 4%, up to 6 stacks. This effect can be triggered 1 time(s) every 12s. Oath reduces by 1 stack(s) every 2s. Equipped Resonator gains an additional 6 stack(s) of Oath upon defeating an enemy.",
+        "template": "Equipped Resonator gains 6 stack(s) of Oath upon entering the battlefield. Each stack increases ATK by {0}, up to 6 stacks. This effect can be triggered 1 time(s) every 12s. Oath reduces by 1 stack(s) every 2s. Equipped Resonator gains an additional 6 stack(s) of Oath upon defeating an enemy."
+      },
+      "id": "21020064",
+      "name": "Lunar Cutter",
+      "performance": [
+        {
+          "pct": 78.53,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "lunar-cutter",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Sword option for Heavy and Basic ATK users with an easy to trigger passive - with the only downside being its 10 second time limit. For characters that use their Skill multiple times per rotation, this downside is a non-issue but for Main DPS characters who take up a lot of field time and don't use their skill often this sword can lose value.",
+      "effect": {
+        "refinement_values": [
+          [
+            "20%",
+            "31%",
+            "42%",
+            "53%",
+            "64%"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, increases Basic Attack DMG and Heavy Attack DMG by 64%, stacking up to 1 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s.",
+        "template": "When Resonance Skill is released, increases Basic Attack DMG and Heavy Attack DMG by {0}, stacking up to 1 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s."
+      },
+      "id": "21020074",
+      "name": "Lumingloss",
+      "performance": [
+        {
+          "pct": 78.29,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "lumingloss",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 387,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Sword"
+    }
+  ]
 }

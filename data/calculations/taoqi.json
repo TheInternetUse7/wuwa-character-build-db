@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 31265,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 7038,
+      "source": "Skill"
+    },
+    {
+      "damage": 27043,
+      "source": "Liberation"
+    },
+    {
+      "damage": 2903,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 4229,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Bell-Borne Geochelone",
+        "echo_main_stats": {
+          "cost_1": [
+            "DEF%",
+            "DEF%"
+          ],
+          "cost_3": [
+            "Havoc DMG",
+            "Havoc DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Rejuvenating Glow"
+        ],
+        "substats": "CRIT Rate (37.5%), CRIT DMG (75%), DEF (63.3%)",
+        "weapon": "Discord",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Taoqi",
+        "slug": "taoqi"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 60942,
+          "S1": 60942,
+          "S2": 66034,
+          "S3": 66034,
+          "S4": 66034,
+          "S5": 70678,
+          "S6": 72478
+        },
+        "dps": {
+          "S0": 7222,
+          "S1": 7222,
+          "S2": 7826,
+          "S3": 7826,
+          "S4": 7826,
+          "S5": 8376,
+          "S6": 8590
+        },
+        "time_seconds": 8.44
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "taoqi"
+}

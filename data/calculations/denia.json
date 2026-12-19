@@ -1,0 +1,246 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 10011,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 8174,
+      "source": "Skill"
+    },
+    {
+      "damage": 284485,
+      "source": "Liberation"
+    },
+    {
+      "damage": 7861,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 20558,
+      "source": "Echo"
+    },
+    {
+      "damage": 136776,
+      "source": "Fusion Burst"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Reminiscence: Denia",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Fusion DMG",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Chromatic Foam"
+        ],
+        "substats": "Energy Regen (18.3%), ATK (25.8%), CRIT Rate (40.4%), CRIT DMG (80.7%), Resonance Liberation DMG Bonus (8.6%)",
+        "weapon": "Forged Dwarf Star",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Denia",
+        "slug": "denia"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 10011,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 8174,
+          "source": "Skill"
+        },
+        {
+          "damage": 284485,
+          "source": "Liberation"
+        },
+        {
+          "damage": 7861,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 20558,
+          "source": "Echo"
+        },
+        {
+          "damage": 136776,
+          "source": "Fusion Burst"
+        }
+      ],
+      "name": "Fusion Burst",
+      "result": {
+        "damage": {
+          "S0": 467866,
+          "S1": 499536,
+          "S2": 660320,
+          "S3": 781438,
+          "S4": 818066,
+          "S5": 835647,
+          "S6": 1220321
+        },
+        "dps": {
+          "S0": 83102,
+          "S1": 88727,
+          "S2": 117285,
+          "S3": 168777,
+          "S4": 176688,
+          "S5": 180485,
+          "S6": 263568
+        },
+        "time_seconds": 5.63
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Aemeath",
+            "slug": "aemeath"
+          },
+          "echo_set": "Trailblazing Star",
+          "main_echo": "Sigillum",
+          "slot": 1,
+          "weapon": "Everbright Polestar"
+        },
+        {
+          "character": {
+            "name": "Chisa",
+            "slug": "chisa"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Kumokiri"
+        }
+      ]
+    },
+    {
+      "assumptions": {
+        "echo_main": "Voidwing Moth",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Fusion DMG",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Reel of Spliced Memories"
+        ],
+        "substats": "Energy Regen (27.5%), ATK (17.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), Resonance Liberation DMG Bonus (8.6%)",
+        "weapon": "Forged Dwarf Star",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Denia",
+        "slug": "denia"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 10493,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 8567,
+          "source": "Skill"
+        },
+        {
+          "damage": 305574,
+          "source": "Liberation"
+        },
+        {
+          "damage": 7876,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 13841,
+          "source": "Echo"
+        }
+      ],
+      "name": "Tune Strain",
+      "result": {
+        "damage": {
+          "S0": 346351,
+          "S1": 377494,
+          "S2": 437502,
+          "S3": 543188,
+          "S4": 574791,
+          "S5": 595607,
+          "S6": 941971
+        },
+        "dps": {
+          "S0": 61518,
+          "S1": 67050,
+          "S2": 77708,
+          "S3": 117319,
+          "S4": 124144,
+          "S5": 128640,
+          "S6": 203449
+        },
+        "time_seconds": 5.63
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Luuk Herssen",
+            "slug": "luuk-herssen"
+          },
+          "echo_set": "Rite of Gilded Revelation",
+          "main_echo": "Twin Nova: Nebulous Cannon",
+          "slot": 1,
+          "weapon": "Daybreaker's Spine"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "denia"
+}

@@ -1,0 +1,488 @@
+{
+  "count": 37,
+  "items": [
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Upon using Basic Attack or Heavy Attack, Glacio DMG increases by 10%, stacking up to three times, lasting for 15s.",
+        "three_piece": null,
+        "two_piece": "Glacio DMG increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_1.webp",
+      "id": 1,
+      "name": "Freezing Frost",
+      "slug": "freezing-frost",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Upon using Resonance Skill, Fusion DMG increases by 30% for 15s.",
+        "three_piece": null,
+        "two_piece": "Fusion DMG% increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_2.webp",
+      "id": 2,
+      "name": "Molten Rift",
+      "slug": "molten-rift",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Upon using Heavy Attack or Resonance Skill, Electro DMG increases by 15%, stacking up to 2 times, each stack lasting for 15s.",
+        "three_piece": null,
+        "two_piece": "Electro DMG increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_3.webp",
+      "id": 3,
+      "name": "Void Thunder",
+      "slug": "void-thunder",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Upon using Intro Skill, Aero DMG increases by 30% for 15s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG increase by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_4.webp",
+      "id": 4,
+      "name": "Sierra Gale",
+      "slug": "sierra-gale",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Upon using Intro Skill, Spectro DMG increases by 30% for 15s.",
+        "three_piece": null,
+        "two_piece": "Spectro DMG increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_5.webp",
+      "id": 5,
+      "name": "Celestial Light",
+      "slug": "celestial-light",
+      "type": "standard"
+    },
+    {
+      "aliases": "Sun-sinking Eclipse",
+      "bonuses": {
+        "five_piece": "Upon using Basic Attack or Heavy Attack, Havoc DMG increases by 7.5%, stacking up to four times for 15s.",
+        "three_piece": null,
+        "two_piece": "Havoc DMG increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_6.webp",
+      "id": 6,
+      "name": "Havoc Eclipse",
+      "slug": "havoc-eclipse",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Upon healing allies, increase ATK of the entire team by 15%, lasting 30s.",
+        "three_piece": null,
+        "two_piece": "Healing increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_7.webp",
+      "id": 7,
+      "name": "Rejuvenating Glow",
+      "slug": "rejuvenating-glow",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "id": 8,
+      "name": "Moonlit Clouds",
+      "slug": "moonlit-clouds",
+      "type": "standard"
+    },
+    {
+      "aliases": "Lingering Tunes",
+      "bonuses": {
+        "five_piece": "While on the field, ATK increases by 5% every 1.5s, stacking up to 4 times. Outro Skill DMG increases by 60%.",
+        "three_piece": null,
+        "two_piece": "ATK increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_9.webp",
+      "id": 9,
+      "name": "Endless Resonance",
+      "slug": "endless-resonance",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Casting Resonance Skill grants 22.5% Glacio DMG Bonus for 15s and casting Resonance Liberation increases Resonance Skill DMG by 18%, lasting for 5s. This effect stacks up to 2 times.",
+        "three_piece": null,
+        "two_piece": "Resonance Skill DMG +12%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_10.webp",
+      "id": 10,
+      "name": "Frosty Resolve",
+      "slug": "frosty-resolve",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Inflicting enemies with Spectro Frazzle increases Crit. Rate by 20% for 15s. Attacking enemies with 10 stacks of Spectro Frazzle grants 15% Spectro DMG Bonus for 15s.",
+        "three_piece": null,
+        "two_piece": "Spectro DMG +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_11.webp",
+      "id": 11,
+      "name": "Eternal Radiance",
+      "slug": "eternal-radiance",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "When Outro Skill is triggered, deal additional 480% Havoc DMG to surrounding enemies, considered Outro Skill DMG, and grant the incoming Resonator 15% Havoc DMG Bonus for 15s.",
+        "three_piece": null,
+        "two_piece": "Havoc DMG +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_12.webp",
+      "id": 12,
+      "name": "Midnight Veil",
+      "slug": "midnight-veil",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Increase the Resonator's Coordinated Attack DMG by 80%. Upon a critical hit of Coordinated Attack, increase the active Resonator's ATK by 20% for 4s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_13.webp",
+      "id": 13,
+      "name": "Empyrean Anthem",
+      "slug": "empyrean-anthem",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Increase the Resonator's ATK by 15%. Reaching 250% Energy Regen increases all Attribute DMG by 30% for the Resonator.",
+        "three_piece": null,
+        "two_piece": "Energy Regen +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_14.webp",
+      "id": 14,
+      "name": "Tidebreaking Courage",
+      "slug": "tidebreaking-courage",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Inflicting Aero Erosion upon enemies increases Aero DMG for all Resonators in the team by 15%, and for the Resonator triggering this effect by an additional 15%, lasting for 20s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_15.webp",
+      "id": 15,
+      "name": "Gusts of Welkin",
+      "slug": "gusts-of-welkin",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Casting Resonance Liberation grants all Resonators in the team 15% Fusion DMG Bonus and the caster 20% Resonance Liberation DMG Bonus, lasting for 35s.",
+        "three_piece": null,
+        "two_piece": "Fusion DMG + 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_16.webp",
+      "id": 16,
+      "name": "Flaming Clawprint",
+      "slug": "flaming-clawprint",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Hitting a target with Aero Erosion increases Crit. Rate by 10% and grants 30% Aero DMG Bonus, lasting for 10s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_17.webp",
+      "id": 17,
+      "name": "Windward Pilgrimage",
+      "slug": "windward-pilgrimage",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": null,
+        "three_piece": "Holding 0 Resonance Energy increases Crit. Rate by 20% and grants 35% Echo Skill DMG Bonus.",
+        "two_piece": null
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_18.webp",
+      "id": 18,
+      "name": "Dream of the Lost",
+      "slug": "dream-of-the-lost",
+      "type": "compact"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": null,
+        "three_piece": "Upon gaining a Shield, increase the Resonator's ATK by 6% and Crit. DMG by 4% for 4s. This effect can be triggered once every 0.5s and stacks up to 5 times.",
+        "two_piece": null
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_19.webp",
+      "id": 19,
+      "name": "Crown of Valor",
+      "slug": "crown-of-valor",
+      "type": "compact"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": null,
+        "three_piece": "Casting Echo Skill grants 30% Heavy Attack DMG Bonus to the caster for 4s. Additionally, all Resonators in the team gain 4% Echo Skill DMG Bonus for 30s, stacking up to 4 times. Echoes of the same name can only trigger this effect once. The record of Echo triggering this effect is cleared along with this effect. At 4 stacks, casting Echo Skill again resets the duration of this effect.",
+        "two_piece": null
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_20.webp",
+      "id": 20,
+      "name": "Law of Harmony",
+      "slug": "law-of-harmony",
+      "type": "compact"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": null,
+        "three_piece": "Dealing Echo Skill DMG increases Heavy Attack Crit. Rate by 20% for 6s. Dealing Heavy Attack DMG increases Echo Skill Crit. Rate by 20% for 6s. While both effects are active, gain 16% Fusion DMG Bonus.",
+        "two_piece": null
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_21.webp",
+      "id": 21,
+      "name": "Flamewing's Shadow",
+      "slug": "flamewings-shadow",
+      "type": "compact"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": null,
+        "three_piece": "Inflicting Havoc Bane increases the Resonator's ATK by 20% and grants 30% Resonance Liberation DMG Bonus for 5s.",
+        "two_piece": null
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_22.webp",
+      "id": 22,
+      "name": "Thread of Severed Fate",
+      "slug": "thread-of-severed-fate",
+      "type": "compact"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "When healing a Resonator in the team, every 1% of Off-Tune Buildup Rate grants a 0.2% ATK increase to all Resonators in the team for 4s, up to 25%. Effects of the same name cannot be stacked.",
+        "three_piece": null,
+        "two_piece": "Healing Bonus +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_23.webp",
+      "id": 23,
+      "name": "Halo of Starry Radiance",
+      "slug": "halo-of-starry-radiance",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Casting Outro Skill increases the ATK of the incoming Resonator by 15%, with each point of Tune Break Boost additionally increasing ATK by 0.3%, up to 15%. This effect lasts for 15s, or until the Resonator is switched out.",
+        "three_piece": null,
+        "two_piece": "Spectro DMG +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_24.webp",
+      "id": 24,
+      "name": "Pact of Neonlight Leap",
+      "slug": "pact-of-neonlight-leap",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Dealing Basic Attack DMG increases Spectro DMG by 10% for 5s, stacking up to 3 times. With 3 stacks, casting Resonance Liberation grants 40% Basic Attack DMG Bonus.",
+        "three_piece": null,
+        "two_piece": "Spectro DMG +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_25.webp",
+      "id": 25,
+      "name": "Rite of Gilded Revelation",
+      "slug": "rite-of-gilded-revelation",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Inflicting Fusion Burst or Tune Rupture - Shifting increases the Resonator's Crit. Rate by 20% and grants 20% Fusion DMG Bonus for 8s.",
+        "three_piece": null,
+        "two_piece": "Fusion DMG% increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_26.webp",
+      "id": 26,
+      "name": "Trailblazing Star",
+      "slug": "trailblazing-star",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "When the Resonator inflicts Fusion Burst on the enemies, they gain the following effects: Gain 10% Fusion DMG Bonus for 15s. While this effect is active, casting an Outro Skill grants the incoming Resonator 25% Fusion DMG Bonus for 15s.",
+        "three_piece": null,
+        "two_piece": "Fusion DMG% increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_27.webp",
+      "id": 27,
+      "name": "Chromatic Foam",
+      "slug": "chromatic-foam",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Dealing Echo Skill DMG to enemies increases the Resonator's Echo Skill Crit. Rate by 20%, and grants 15% Aero DMG Bonus for 5s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG increase by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_28.webp",
+      "id": 28,
+      "name": "Sound of True Name",
+      "slug": "sound-of-true-name",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Inflicting Tune Rupture - Shifting or Tune Strain - Shifting on enemies increases the Tune Break Boost of Resonators in the team by 20 for 30s. Effects of the same name do not stack.",
+        "three_piece": null,
+        "two_piece": "ATK increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_29.webp",
+      "id": 29,
+      "name": "Reel of Spliced Memories",
+      "slug": "reel-of-spliced-memories",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Inflicting Glacio Chafe on enemies increases Glacio DMG dealt by 10% for 15s. The Resonator gains the Snowfall effect for 15s, which can be triggered once every 25s. While Snowfall is active: Dealing Resonance Liberation DMG removes Snowfall and increases the Resonator's Crit. Rate by 25% for 6s. While the effect is active, dealing Resonance Liberation DMG extends its duration by 4s, triggered once every 0.5s, up to 6 times. Casting Outro Skill removes Snowfall and grants 25% Glacio DMG Bonus to the incoming Resonator for 15s. When Snowfall is removed, only one of the effects above can be triggered.",
+        "three_piece": null,
+        "two_piece": "Glacio DMG increases by 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_30.webp",
+      "id": 30,
+      "name": "Wishes of Quiet Snowfall",
+      "slug": "wishes-of-quiet-snowfall",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": null,
+        "three_piece": null,
+        "two_piece": "Inflicting Hack - Shifting on the target grants 35% Basic Attack DMG Bonus and Heavy Attack DMG Bonus for 15s."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/echo-sets/shadow-of-shattered-dreams.webp",
+      "id": 31,
+      "name": "Shadow of Shattered Dreams",
+      "slug": "shadow-of-shattered-dreams",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Upon inflicting Havoc Bane, gain Xuanling's Feather, which grants a 20% increase in Crit. Rate and 35% increase in Heavy Attack DMG Bonus to the Resonator, lasting 15s. Upon inflicting Glacio Chafe, gain Chongming's Feather, which grants a 0.1% increase in ATK to Resonators in the team for every 1% of the Resonator's Energy Regen, up to 25%, lasting 10s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen +10%"
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/echo-sets/song-of-feathered-trace.webp",
+      "id": 32,
+      "name": "Song of Feathered Trace",
+      "slug": "song-of-feathered-trace",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Inflicting Tune Strain - Shifting increases Crit. DMG by 20% and Aero DMG Bonus 30% for 15s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG +10%"
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/echo-sets/heart-of-evil-s-purge.webp",
+      "id": 33,
+      "name": "Heart of Evil's Purge",
+      "slug": "heart-of-evil-s-purge",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Upon gaining a Shield, gain 5% increase in Crit. Rate for 5s, max 4 stacks. This effect can be triggered every 0.5s. At max stacks, gain 15% Fusion DMG Bonus.",
+        "three_piece": null,
+        "two_piece": "HP +10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/echo-sets/lamp-of-nether-road.webp",
+      "id": 34,
+      "name": "Lamp of Nether Road",
+      "slug": "lamp-of-nether-road",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "When the Resonator inflicts Electro Flare on enemies, they gain the following effects: Gain 10% Electro DMG Bonus for 15s. While this effect is active, casting Outro Skill grants the incoming Resonator 25% Electro DMG Bonus for 15s.",
+        "three_piece": null,
+        "two_piece": "Electro DMG + 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/echo-sets/flash-of-electric-reflection.webp",
+      "id": 35,
+      "name": "Flash of Electric Reflection",
+      "slug": "flash-of-electric-reflection",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Inflicting Electro Flare on the target, obtaining Unison, or triggering Unison Response increases the Resonator's Crit. Rate by 15% and grants them 22.5% Electro DMG for 30s.",
+        "three_piece": null,
+        "two_piece": "Electro DMG + 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/echo-sets/heart-of-sworn-vigil.webp",
+      "id": 36,
+      "name": "Heart of Sworn Vigil",
+      "slug": "heart-of-sworn-vigil",
+      "type": "standard"
+    },
+    {
+      "aliases": null,
+      "bonuses": {
+        "five_piece": "Healing a Resonator in the team increases the ATK of all Resonators in the team by 10% for 30s. Effects of the same name cannot be stacked. While the effect is active, if the Resonator gains Unison or triggers Unison Response, their ATK is further increased by 15%.",
+        "three_piece": null,
+        "two_piece": "Healing + 10%."
+      },
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/echo-sets/flower-of-tinged-yearning.webp",
+      "id": 37,
+      "name": "Flower of Tinged Yearning",
+      "slug": "flower-of-tinged-yearning",
+      "type": "standard"
+    }
+  ],
+  "kind": "echo-sets",
+  "schema_version": 2
+}

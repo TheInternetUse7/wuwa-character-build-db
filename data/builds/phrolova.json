@@ -1,459 +1,421 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 35,
-      "crit_dmg": "150%",
-      "crit_rate": "13%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 93,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 862,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Best Echo set for Phrolova as it permanently gives her 20% CRIT Rate and 35% Echo Skill DMG Bonus, providing big boosts to the majority of her rotation. Additionally, this is a 3-piece set, meaning it can be combined with a 2-piece set effect of your choice. Only used on Phrolova as its effects can only be activated when the equipped character has 0 Resonance Energy, something only Phrolova can upkeep permanently. This set is best combined with your choice of:",
-        "main_echo_options": [
-          {
-            "echo_commentary": "A Transform Echo that is quick to cast but extends Phrolova's rotation by one second approximately, which is a worthy trade-off as it provides a 12% Havoc and 20% Echo Skill DMG Bonus when placed in the main slot.",
-            "echo_name": "Nightmare: Hecate"
-          }
+    "level_90": {
+      "atk": 438,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1137,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10775,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 490.56,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 13,
+      "def": 1137,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10775,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [
+        [
+          "Havoc Eclipse",
+          "Midnight Veil"
         ],
-        "percentage_performance": "100.00%",
-        "set_name": "Dream of the Lost"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
+        [
+          "Endless Resonance",
+          "Reel of Spliced Memories"
         ],
-        "cost_3": [
-          "Havoc DMG",
-          "Havoc DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
+        [
+          "Frosty Resolve"
         ]
+      ],
+      "bonuses": {
+        "five_piece": null,
+        "three_piece": "Holding 0 Resonance Energy increases Crit. Rate by 20% and grants 35% Echo Skill DMG Bonus.",
+        "two_piece": null
       },
-      "substats_priority": [
-        "CRIT RATE  CRIT DMG",
+      "commentary": "Best Echo set for Phrolova as it permanently gives her 20% CRIT Rate and 35% Echo Skill DMG Bonus, providing big boosts to the majority of her rotation. Additionally, this is a 3-piece set, meaning it can be combined with a 2-piece set effect of your choice. Only used on Phrolova as its effects can only be activated when the equipped character has 0 Resonance Energy, something only Phrolova can upkeep permanently. This set is best combined with your choice of:",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_18.webp",
+      "main_echoes": [
+        {
+          "commentary": "A Transform Echo that is quick to cast but extends Phrolova's rotation by one second approximately, which is a worthy trade-off as it provides a 12% Havoc and 20% Echo Skill DMG Bonus when placed in the main slot.",
+          "id": "6000115",
+          "name": "Nightmare: Hecate",
+          "rarity": 3,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "101.59%"
+              ],
+              "3": [
+                "118.52%"
+              ],
+              "4": [
+                "135.46%"
+              ],
+              "5": [
+                "152.39%"
+              ]
+            },
+            "template": "Transform into Nightmare: Hecate. Leap up and smash down, dealing 3 stages of damage, each dealing Havoc DMG equal to {0} of her ATK. The Resonator with the Echo equipped in the main slot gains 12.00% Havoc DMG Bonus and 20.00% Echo Skill DMG Bonus.\n\nCD: 25s."
+          },
+          "slug": "nightmare-hecate",
+          "sonata_groups": [
+            18
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 18,
+      "set_name": "Dream of the Lost",
+      "set_slug": "dream-of-the-lost",
+      "set_type": "compact",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "Skill DMG%",
-        "ATK"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Havoc DMG",
+        "Havoc DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Phrolova's Signature is her best weapon by a huge margin. The passive alone give ATK, Skill DMG Bonus, Echo Skill DMG Amplification AND DEF Ignore. Pair that with its good base stats, this weapon is her best option bar none.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Within 12s after dealing Echo Skill DMG, gain {1} Resonance Skill DMG Bonus and {1} Echo Skill DMG Amplification, and ignore {2} of the target's DEF when dealing damage.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Lethean Elegy"
-      },
-      {
-        "commentary_details": "Stringmaster is able to give Phrolova good base ATK but most importantly massive amounts of CRIT Rate, ATK% and DMG Bonus, with an even bigger ATK boost off-field which matches her playstyle. Unfortunately for Phrolova, she buffs her ATK by massive amounts already which dilutes this buff, so her Signature is still recommended over this.",
-        "dupe_rank": "R1",
-        "percentage_performance": "78.80%",
-        "weapon_base_info": {
-          "effect_description": "Increases the DMG Bonus by {0}. When dealing Resonance Skill DMG, increases ATK by {1}, stacking up to 2. This effect lasts for 5s. When the equipped Resonator is not on the field, increases their ATK by an additional {2}.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Limited"
-        },
-        "weapon_name": "Stringmaster"
-      },
-      {
-        "commentary_details": "Phrolova is able to fully take advantage of this weapon's Havoc RES Shred effect when casting her Forte Heavy Attack, as it is also counted as an Echo Skill on top of her own Echo Skill cast. Unfortunately for Phrolova, this means it only buffs a small portion of her rotation as her Forte Heavy Attack is one of the last abilities she does before switching out, and she doesn't benefit that much from the Basic Attack DMG part of this weapon's passive.",
-        "dupe_rank": "R1",
-        "percentage_performance": "77.20%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Echo Skill within 10s after casting Intro Skill or Basic Attacks grants 1 stacks of Gentle Dream. Echoes with the same name can only trigger this effect once, stacking up to 2 times, lasting for 10s. When reaching 2 stacks, casting Echo Skill no longer resets the duration of this effect. This effect activates up to once per 10s. Switching to another Resonator ends this effect early.<br />With 1 stacks: Grants {1} Basic Attack DMG Bonus.<br />With 2 stacks: Ignores {0} of the target's Havoc RES.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 72,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Whispers of Sirens"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT DMG stat stick for Phrolova who draws little benefit from this weapon's Basic ATK DMG-increasing effect.",
-        "dupe_rank": "R1",
-        "percentage_performance": "74.90%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Using Resonance Skill gives the equipped Resonator {0} Basic Attack DMG Bonus for 6s, stacking up to 3 times. When casting Outro Skill with 3 stacks, consume all stacks to give {1} DMG Bonus to the off-field Basic Attacks performed by the equipped Resonator, lasting for 27s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 72,
-          "source": "Gacha"
-        },
-        "weapon_name": "Rime-Draped Sprouts"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT Rate stat stick for Phrolova who draws little benefit from this weapon's Spectro Frazzle-related effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "73.30%",
-        "weapon_base_info": {
-          "effect_description": "Increase ATK by {0}. Dealing DMG to targets with Spectro Frazzle grants the wielder {1} Basic Attack DMG Bonus and {1} Heavy Attack DMG Bonus, stacking up to 3 times for 6s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by {2} for 30s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "Crit. Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Luminous Hymn"
-      },
-      {
-        "commentary_details": "The best permanent weapon option available for Phrolova, which unfortunately doesn't provide much for her beyond ATK% and Basic ATK DMG Bonus, both of which she doesn't draw much benefit from, further widening the gap between standard and Signature. Generally nowadays, we recommend just going for Phrolova's Signature.",
-        "dupe_rank": "R1",
-        "percentage_performance": "70.60%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When hitting a target with Basic Attacks, increases Basic Attack DMG Bonus by {1}, stacking up to {2} time(s). This effect lasts for {3}s and can be triggered 1 time(s) every 0.5s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 54,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Cosmic Ripples"
-      },
-      {
-        "commentary_details": "Best 4-star weapon, this Battle Pass exclusive gives good Base ATK to Phrolova while providing additional CRIT Rate. Additionally, its effect which increases ATK when casting Ultimate is good to buff Phrolova's off-field attacks, but unfortunately this buff will get diluted a lot by her 120% self-ATK buff when casting Ultimate which negates a lot of its benefits.",
-        "dupe_rank": "R5",
-        "percentage_performance": "64.70%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Liberation is released, increases the caster's ATK by {0}, lasting for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.2,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Augment"
-      },
-      {
-        "commentary_details": "This Battle Pass exclusive grants Phrolova with a nice CRIT DMG boost as well as extra ATK and Basic DMG when casting Skill. One of her better 4-star choices while not being ideal.",
-        "dupe_rank": "R5",
-        "percentage_performance": "65.50%",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Skill increases ATK by {0} and grants {0} Basic Attack DMG Bonus for 10s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 40.5,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Radiant Dawn"
-      },
-      {
-        "commentary_details": "One of the best 4-star weapons for Phrolova which simply gives Base ATK and ATK% with a further boost to ATK% when casting Resonance Skill, as its flat Energy boost is wasted on her. Falls behind the above weapon options due to a lack of good stats.",
-        "dupe_rank": "R5",
-        "percentage_performance": "63.50%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Fusion Accretion"
-      },
-      {
-        "commentary_details": "Best fully F2P-accessible option, selectable for free at the start of the game or obtained through gacha. Gives a lot of ATK% via its stats and its passive activated upon Intro, but doesn't provide anything else.",
-        "dupe_rank": "R5",
-        "percentage_performance": "62.20%",
-        "weapon_base_info": {
-          "effect_description": "When Intro Skill is released, increases the caster's ATK by {0} and HP by {1}, lasting for {2}s.",
-          "primary_stat_val": 387,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": ""
-        },
-        "weapon_name": "Jinzhou Keeper"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Phrolova"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT RATE"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Skill DMG%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Havoc",
-      "name": "Phrolova",
-      "rarity_stars": 5,
-      "slug": "phrolova",
-      "updates": {
-        "last_major_build_patch": "3",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.7",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Rectifier"
+      "raw": "CRIT RATE = CRIT DMG > ATK% > Skill DMG% > ATK"
+    }
+  },
+  "element": "Havoc",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15000,
+      "note": null,
+      "raw": "15000+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1100,
+      "note": null,
+      "raw": "1100+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2500,
+      "min": 2000,
+      "note": null,
+      "raw": "2000-2500+",
+      "stat": "ATK"
+    },
+    {
+      "max": null,
+      "min": 60,
+      "note": "(before Echo set bonuses)",
+      "raw": "60%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 215,
+      "note": "(before any Aftersound stacks)",
+      "raw": "215-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": null,
+      "min": 100,
+      "note": "Avoid any Energy Regen substats on Phrolova as her Ultimate does not cost any Energy.",
+      "raw": "100%",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 70,
+      "min": 30,
+      "note": null,
+      "raw": "30-70%+",
+      "stat": "Havoc DMG Bonus"
+    }
+  ],
+  "game_id": "1608",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/phrolova.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "CRIT Rate",
+      "unit": "pct",
+      "value": 8
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Phrolova",
+  "notes": {
+    "build": null,
+    "calculations": "Important! Phrolova's rotation time is calculated assuming that all of her off-field attacks are performed but not counted in her rotation time, which is something that we did for all off-field attackers as well (such as Zhezhi, or Cantarella for example). This significantly skews Phrolova's DPS number compared to on-field attackers and we'll once again remind you to not consider this number for meta assessment as per our disclaimers written above.\n\nAll calculations assume the following:\n\nHecate is already spawned in;\n\nPhrolova has her Enhanced Intro available (neither of these things are possible on the first rotation).\n\nAftersound Stacks are calculated in a specific manner: We did an average over 4 rotations of the amount of Aftersound stacks that can be accumulated by Phrolova and 2 Echo Skills from any teammates (no other buffs provided, opener with 10 stacks included). This number of stacks and Phrolova's overall damage can be boosted by Cantarella's presence on the team, as well as a higher number of rotations and Echoes with more than one use charge such as Nightmare: Crownless - we settled on this average over 4 rotations to reflect Phrolova's performance in the maximum amount of time to full clear Tower of Adversity / Whimpering Wastes in the widest variety of teams possible. For Enhanced Hecate attacks, the same rules apply; only 2 Echo casts from other teammates are considered, but Phrolova's damage can be enhanced by Cantarella as well as Echoes with multiple uses.\n\nSequence comments:\n\nS2 - This Sequence's performance is impacted by the way we chose to calculate Aftersound stacks, and its value may be increased or decreased depending on the amount of rotations Phrolova executes over the course of a battle (for this specific Sequence, more rotations = lower value).\n\nS3 - Due to the fact that Phrolova's opening rotation doesn't include Hecate, the value this sequence provides can vary. In longer fights with more rotations that have Hecate active, this sequence will perform better, on the contrary the less rotations are performed, the less Hecate is present over the fight, the lower this sequence's value is. Additionally, the more amplification you already have on Phrolova, the less impact the amplification this sequence will have (these calculations consider Phrolova's perfromance in a vacuum, adding more amplification will reduce it's value compared to what is displayed).\n\nS6 - Similar to S3, this sequence will reduce in value the less rotations Hecate is active for, meaning it'll be stronger in longer fights but weaker in shorter fights. The inverse would normally apply due to how Aftersound stack calculations are handled, but since S2 is already contributing heavily to this goal, this sequence is overall more impactful over longer fights.\n\nAnd since Phrolova is very reliant on her signature weapon, we have prepared her sequences calculations too:\n\nPhrolova with S1 Lethean Elegy\n\nS6 — 2,763,617 DMG (219,631 DPS) (287.4%)\n\nS5 — 1,817,187 DMG (144,416 DPS) (188.9%)",
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/phr_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/phrolova_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/phr_icon.webp",
+    "introduction": null,
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phrolova"
-        },
-        "slot_2": {
-          "alternatives": [
-            "cantarella"
-          ],
-          "character_name": "lucilla"
-        },
-        "slot_3": {
-          "alternatives": [
-            "roccia",
-            "the-shorekeeper",
-            "danjin"
-          ],
-          "character_name": "qiuyuan"
-        },
-        "team_name": "Team #1: Best Team",
-        "team_notes": "Lucilla is only best in the 2nd slot with Qiuyuan as the 3rd, and is not recommended with Shorekeeper. In general, unless with Qiuyuan she pivots to the 3rd slot with another character Outro buffing Phrolova."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phrolova"
-        },
-        "slot_2": {
-          "alternatives": [
-            "roccia",
-            "danjin"
-          ],
-          "character_name": "sigrika"
-        },
-        "slot_3": {
-          "alternatives": [
-            "the-shorekeeper",
-            "buling"
-          ],
-          "character_name": "qiuyuan"
-        },
-        "team_name": "Team #2: Alternative Teams",
-        "team_notes": "Only use Sigrika alongside Qiuyuan. Danjin + Roccia is also a possible pairing where Roccia moves to the third slot. "
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "yangyang-xuanling, galbrena, jiyan"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "phrolova"
-        },
-        "slot_3": {
-          "alternatives": [
-            "chisa",
-            "the-shorekeeper"
-          ],
-          "character_name": "suisui"
-        },
-        "team_name": "Team #3: Dual DPS",
-        "team_notes": "Suisui and Chisa are only best with Yangyang: Xuanling - else, prioritize Shorekeeper."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phoebe"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "phrolova"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "rover-spectro"
-        },
-        "team_name": "Team #4: Phoebe Dual DPS",
-        "team_notes": "Similar concept to Jiyan, with Spectro Rover acting as the Support. One of Phoebe's best teams assuming Phrolova has her Signature weapon."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phrolova"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "danjin"
-        },
-        "slot_3": {
-          "alternatives": [
-            "rover-havoc",
-            "buling"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Team #5: F2P Team",
-        "team_notes": ""
+        "embed_url": "https://www.youtube.com/embed/TcuvDXnOy00",
+        "url": "https://www.youtube.com/watch?v=TcuvDXnOy00"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Really bad permanent weapon options; Signature is really strongly recommended to compete;",
+      "Lacks damage numbers nowadays to be a sufficient Hypercarry DPS for Tower of Adversity, so she will have trouble dealing with that game mode without at least one of good gameplay, good investment, or good teammates surrounding her;",
+      "The pioneer of kits the size of the Empire State Building... RIP my easily read & understood characters."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/phrolova_full.webp",
-      "youtube_guide_embed_url": "https://www.youtube.com/embed/TcuvDXnOy00",
-      "youtube_guide_full_url": "https://www.youtube.com/watch?v=TcuvDXnOy00"
-    },
-    "minor_fortes": [
+    "pros": [
+      "The premier Whimpering Wastes character since her release. Hecate is the best crowd control utility in the game, she deals fantastic damage relative to her field time, as it happens both on and off-field at regular intervals;",
+      "No Energy Regen requirements make building her easy - also, teams are very easy to form around her because Havoc, Skill, and Echo damage are 3 damage types that have a ton of options for buffers;",
+      "Her Outro buff paired with good personal damage relative to her rotation time makes her a good secondary for some Havoc/Heavy ATK damage dealers (particularly considering her rotation time) - literally will never be stranded for teammates."
+    ]
+  },
+  "prydwen_id": "cmoxpqefh00c5oau09effyl51",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+8%",
-        "stat_name": "CRIT Rate"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Really bad permanent weapon options; Signature is really strongly recommended to compete;",
-        "Lacks damage numbers nowadays to be a sufficient Hypercarry DPS for Tower of Adversity, so she will have trouble dealing with that game mode without at least one of good gameplay, good investment, or good teammates surrounding her;",
-        "The pioneer of kits the size of the Empire State Building... RIP my easily read & understood characters."
-      ],
-      "pros": [
-        "The premier Whimpering Wastes character since her release. Hecate is the best crowd control utility in the game, she deals fantastic damage relative to her field time, as it happens both on and off-field at regular intervals;",
-        "No Energy Regen requirements make building her easy - also, teams are very easy to form around her because Havoc, Skill, and Echo damage are 3 damage types that have a ton of options for buffers;",
-        "Her Outro buff paired with good personal damage relative to her rotation time makes her a good secondary for some Havoc/Heavy ATK damage dealers (particularly considering her rotation time) - literally will never be stranded for teammates."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "dps",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 9,
+          "sequence_display": null,
           "tags": [
             "Echo"
           ],
           "tier": "T1"
         },
+        "value": {
+          "marks": null,
+          "rating": 10,
+          "role": "dps",
+          "tags": [
+            "Echo"
+          ],
+          "tier": "T0.5"
+        },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 11,
+          "sequence_display": null,
           "tags": [
             "Echo"
           ],
           "tier": "T0"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T1.5"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T0"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "The DMG Multiplier of Movement of Fate and Finality is increased by 80%.\n\nThe DMG Multiplier of Murmurs in a Haunting Dream is increased by 80%.\n\nIf Phrolova has less than 2 Volatile Notes when she is not in the Maestro state and stays out of combat for 4s, she gains Volatile Note - Cadenza until she has at least 2 Volatile Notes.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15000+",
-      "DEF: 1100+",
-      "ATK: 2000-2500+",
-      "CRIT Rate: 60%+ (before Echo set bonuses)",
-      "CRIT DMG: 215-260%+ (before any Aftersound stacks)",
-      "Energy Regen 100%Avoid any Energy Regen substats on Phrolova as her Ultimate does not cost any Energy.",
-      "Havoc DMG Bonus: 30-70%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "The DMG Multiplier of Scarlet Coda is increased by 75%. Aftersound now additionally increases the DMG Multiplier of Scarlet Coda by 75%.\n\nCasting Scarlet Coda grants 14 stacks of Aftersound.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "Echo Skill DMG is Amplified by 80%.\n\nCasting Scarlet Coda will convert all Volatile Notes to Volatile Notes - Cadenza in turn. Targets hit by Enhanced Attack - Hecate: Cadenza will have their ATK reduced by 20% for 15s.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "Casting Echo Skill grants 20% Attribute DMG Bonus for all Resonators in the team for 30s.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "Upon entering the Maestro state, generate a field to Stagnate the nearby targets, which lasts for 4s. Leaving the Maestro state or switching to other Resonators removes the Stagnation effect early.\n\nDamage taken during the Maestro state is reduced by 30%.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "The DMG Multiplier of Enhanced Attack - Hecate is increased by 24%.\n\nDuring Movement of Fate and Finality and Murmurs in a Haunting Dream, command Hecate to cast 1 Apparition of Beyond - Hecate, dealing Havoc DMG equal to 216.42% of Phrolova's ATK (considered Echo Skill DMG) and granting 8 stacks of Aftersound on hit.\n\nIf Phrolova is not the active Resonator during the Maestro state, targets take 40% more DMG from Hecate and Phrolova. If Phrolova is the active Resonator during the Maestro state, gain 60% Havoc DMG Bonus.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "The DMG Multiplier of Movement of Fate and Finality is increased by 80%.The DMG Multiplier of Murmurs in a Haunting Dream is increased by 80%.If Phrolova has less than 2 Volatile Notes when she is not in the Maestro state and stays out of combat for 4s, she gains Volatile Note - Cadenza until she has at least 2 Volatile Notes.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Phrolova is a 5-star Havoc Rectifier DPS character best known for how meta-defining her release was. Phrolova is the gold standard of Whimpering Wastes; she's almost defined by her presence in that specific endgame. Her kit focuses on everything ideal for WhiWa, on and off-field long-range attacks with quick in-and-out rotations, constant and evenly spread-out damage, and most importantly, the most impressive Crowd Control utility in the game in the form of her most important mechanic, Hecate, summoned via her Ultimate. Phrolova's entire kit sums up to accessing that Ultimate as quickly as possible, and consequently making the most of it."
+        ]
       },
       {
-        "description": "The DMG Multiplier of Scarlet Coda is increased by 75%. Aftersound now additionally increases the DMG Multiplier of Scarlet Coda by 75%.Casting Scarlet Coda grants 14 stacks of Aftersound.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Music Theory",
+        "paragraphs": [
+          "The text in this section is optional to read; it won't really help you understand Phrolova's kit any better, but we initially wrote it when making Phrolova's review and thought it had some cool enough fun facts about the way Phrolova's Forte is designed for you to read if you're interested. So here you go:",
+          "Everything you need to keep track of in battle while playing Phrolova are a few key attacks you'll access at certain points in her rotation, as well as her Forte gauge which resembles sheet music! So let's analyze it and talk about music theory. Phrolova is playing a melody in treble clef, visible on her Forte gauge. This clef is used to sheet higher-pitched sounds (above the middle C on a piano). This clef is the most commonly used as it covers sheets for a wide variety of popular instruments including a lot of well-known string, wood and brass instruments such as, who could've known, the violin! That's the thing Phrolova plays! But, she also uses a wand iconic of orchestra conductors to command Hecate, her partner who does attacks depending on the kind of notes she's playing. She plays 3 quarter notes (also known as crotchets) in every bar. This is a time signature commonly used for Waltz Dancing! Kuro did really cool references to this character's interests when designing her Forte, so props to them for that.",
+          "Regardless, in the Wuthering Waves world, this translates to about 1.5 to 3 seconds per Hecate attack (depending on whether it's enhanced or not). Given our prior analysis on top of the fact she's playing 6 notes total over a minimum of 9s (and a max of 18s!), we're pretty sure she's playing the slowest string of random notes known to mankind. Also, when you actually see Phrolova play the violin in-game, not only is she holding it super far away from her chin, which isn't how you play the violin at all, but she's playing the same notes over and over and somehow the background music sounds different. We honestly think she has superpowers if she's supposed to be the one playing that."
+        ]
       },
       {
-        "description": "Echo Skill DMG is Amplified by 80%.Casting Scarlet Coda will convert all Volatile Notes to Volatile Notes - Cadenza in turn. Targets hit by Enhanced Attack - Hecate: Cadenza will have their ATK reduced by 20% for 15s.",
-        "name": "Sequence Node 3",
-        "node": "S3"
+        "heading": "Key Mechanics",
+        "paragraphs": [
+          "Phrolova can actually play different melodies depending on how you operate her rotations in game. She acquires notes in a few manners, and has 3 different types of notes she can play.",
+          "String note: This is acquired by performing Basic Attack 3 or Enhanced Basic Attack and it has the effect of stagnating enemies;",
+          "Wind note: This is acquired by performing Skill or Enhanced Skill and it has the effect of grouping enemies;",
+          "Cadenza note: This is acquired twice per rotation by using any Intro or Echo Skill and it has the effects of both Wind and String notes at once.",
+          "We mentioned Phrolova has enhanced Basic Attacks and Skills. She accesses them by casting Basic Attack 3 or Skill. Her enhanced Basic Attack gives higher damage while her enhanced Skill is better at controlling multiple enemies, so what kind of note you choose with your Enhanced attacks should depend on what kind of encounter you're facing, but in practice sticking to Enhanced Basics with most Phrolova compositions is fine - feel free to experiment with Enhanced Skills in Whimpering Wastes though.",
+          "It's also worth noting some notes simply won't be changeable as they'll be acquired by doing Basic 3's and Skills which are the quickest way of accessing Phrolova's Ultimate — which is your end goal, so you should always be rotating in that manner.",
+          "Speaking of her Ultimate, it has a strict 25s cooldown as it requires a Forte Heavy Attack to be cast before using it. It costs 0 Resonance Energy and Phrolova does not have any Resonance Energy of her own. It also summons Hecate to play the notes Phrolova accumulated in sequence, automatically as she is off-field. Phrolova's Ultimate gives her a massive 120% off-field self-ATK buff, and in total Hecate's damage represents about half of her total damage (the rest being dealt on-field). Most importantly, Hecate will attack with slower and weaker regular attacks unless other teammates cast unique Echo Skills, queuing up 1 faster & stronger enhanced Hecate attack per unique Echo Skill cast.",
+          "While Phrolova attacks with Hecate, she gains stacks of Aftersound each time, increasing her CRIT DMG by 2.5% up to a cap of 24 (she also gains 10 stacks when entering battle). Additionally, each stack of Aftersound increases the DMG Multiplier of her Forte Heavy Attack by 82.55% (additive). Each stack exceeding the cap of 24 will increase CRIT DMG by 1% (Not having this fully stacked right away is what makes her first rotation much weaker than the following ones). This extra CRIT DMG keeps ramping up as long as Phrolova isn't out of combat, meaning she keeps getting stronger as the battle goes on. This can add up to temporary endgame buffs such as the one in Tower of Adversity 3 & 4, where she really starts dealing huge damage towards the end of the fight.",
+          "Lastly, Phrolova's Outro amplifies Havoc DMG and Heavy Attack DMG by 20% and 25% respectively for 1 character, and queues up 2 extra Enhanced Hecate attacks to perform next.4"
+        ]
       },
       {
-        "description": "Casting Echo Skill grants 20% Attribute DMG Bonus for all Resonators in the team for 30s.",
-        "name": "Sequence Node 4",
-        "node": "S4"
+        "heading": "Rotation Concepts",
+        "paragraphs": [
+          "By what we explained earlier, Phrolova's goal is pretty clear: get your 6 notes up via Basic 3's and Skills (3 total), cast your Forte Heavy Attack, finish all of that off with your Ultimate, Hecate does off-field attacks while you're out. There's however more to consider, such as how to access that quickly:",
+          "Basic 3 can be immediately cast after Intro. Without Intro available, Phrolova's rotation requires more Basic Attacks, but it is best to cast her Ultimate first and have her start as the first member of your party in the rotation (to maximize uptime on off-field attacks and access her Enhanced Intro).",
+          "Switching her in from any other character while in combat immediately starts her at Basic 2, skipping Basic 1 entirely.",
+          "Her Intro has 2 variants, one being accessed without having cast her Ultimate, another with having cast it prior. The latter is significantly stronger than the former in terms of damage and acts as her Ultimate finisher and this instantly ends her Ultimate stance.",
+          "So essentially, the idea for her rotation is:",
+          "For most compositions, start your rotation with Phrolova by switching her in from any other character to cast Basic 2 and Basic 3. If an Intro is available, do Intro into Basic 3. In compositions with a general Support like Shorekeeper, Phrolova will still rotate last (provided you're not in Whimpering Wastes and your Ultimates are available).",
+          "Do Enhanced attacks after every Basic 3 and Skill. After doing this 3 times, you'll have generated enough notes to cast her Forte Heavy and unlock her Ultimate.",
+          "Finish the rotation off with your Ultimate then switch out, don't forget to use your Echo during her rotation as well (typically best used after an Enhanced attack)."
+        ]
       },
       {
-        "description": "Upon entering the Maestro state, generate a field to Stagnate the nearby targets, which lasts for 4s. Leaving the Maestro state or switching to other Resonators removes the Stagnation effect early.Damage taken during the Maestro state is reduced by 30%.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "The DMG Multiplier of Enhanced Attack - Hecate is increased by 24%.During Movement of Fate and Finality and Murmurs in a Haunting Dream, command Hecate to cast 1 Apparition of Beyond - Hecate, dealing Havoc DMG equal to 216.42% of Phrolova's ATK (considered Echo Skill DMG) and granting 8 stacks of Aftersound on hit.If Phrolova is not the active Resonator during the Maestro state, targets take 40% more DMG from Hecate and Phrolova. If Phrolova is the active Resonator during the Maestro state, gain 60% Havoc DMG Bonus.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Phrolova is probably the most meta-relevant damage dealer from the 2.x version, Rinascita, and to this day retains use cases across basically all accounts that own her. She has the major downside of her Signature weapon being basically a requirement due to how much worse the permanent weapon options are for Rectifier damage dealers in general, but outside of that, Phrolova has practically no flaws, other than being part of a generation of damage dealers that's simply weaker than the current standard.",
+          "Indeed, Phrolova being a late 2.x character simply does not compare to modern late 3.x characters like Hsin, Qingxiao or Yangyang: Xuanling in single-target damage output. This is her biggest and only real issue beyond her Signature weapon requirement. And that's because Hecate is an insane Crowd Control utility, capable of keeping enemies stunned as long as Hecate casts enhanced attacks, or group them together essentially permanently in Whimpering Wastes. And that last part is particularly important.",
+          "Phrolova in Whimpering Wastes has been meta-defining since her release. As the Echo Skill engine kept getting expanded upon following her release with the likes of Qiuyuan, Sigrika and Lucilla, Phrolova has kept on acquiring new teammates that raised her ceiling in both gamemodes. While outshined by several options in Yangyang: Xuanling teams, her being a Havoc/Heavy Attack damage dealer also enables her to get carried as a Support in single-target-oriented teams; and all of this has good chances to remain true in the long term, though not guaranteed. Last but not least, she has 3 different avenues for teammates to buff her, being Havoc DMG, Echo Skill DMG & Echo Skill Casts, as well as Resonance Skill DMG. All three, added on top of generalist Supports, give her a huge variety of team options, and at the strictest minimum, Danjin+Buling will still allow her to get clearing scores in Endstate Matrix if literally all characters on your account are taken but them (even if that's very difficult to make happen).",
+          "In conclusion, Phrolova is an excellent damage dealer to this day and the best-surviving DPS of the 2.x cast. Her notorious performance in Whimpering Wastes has led her to still retain a top spot in the meta of today, and although her numbers are weaker than the most modern DPS generations, that hasn't stopped her from still seeing frequent use on all accounts, old and new, that chose her."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Phrolova is a 5-star Havoc Rectifier DPS character best known for how meta-defining her release was. Phrolova is the gold standard of Whimpering Wastes; she's almost defined by her presence in that specific endgame. Her kit focuses on everything ideal for WhiWa, on and off-field long-range attacks with quick in-and-out rotations, constant and evenly spread-out damage, and most importantly, the most impressive Crowd Control utility in the game in the form of her most important mechanic, Hecate, summoned via her Ultimate. Phrolova's entire kit sums up to accessing that Ultimate as quickly as possible, and consequently making the most of it."
-          ]
-        },
-        {
-          "heading": "Music Theory",
-          "paragraphs": [
-            "The text in this section is optional to read; it won't really help you understand Phrolova's kit any better, but we initially wrote it when making Phrolova's review and thought it had some cool enough fun facts about the way Phrolova's Forte is designed for you to read if you're interested. So here you go:",
-            "Everything you need to keep track of in battle while playing Phrolova are a few key attacks you'll access at certain points in her rotation, as well as her Forte gauge which resembles sheet music! So let's analyze it and talk about music theory. Phrolova is playing a melody in treble clef, visible on her Forte gauge. This clef is used to sheet higher-pitched sounds (above the middle C on a piano). This clef is the most commonly used as it covers sheets for a wide variety of popular instruments including a lot of well-known string, wood and brass instruments such as, who could've known, the violin! That's the thing Phrolova plays! But, she also uses a wand iconic of orchestra conductors to command Hecate, her partner who does attacks depending on the kind of notes she's playing. She plays 3 quarter notes (also known as crotchets) in every bar. This is a time signature commonly used for Waltz Dancing! Kuro did really cool references to this character's interests when designing her Forte, so props to them for that.",
-            "Regardless, in the Wuthering Waves world, this translates to about 1.5 to 3 seconds per Hecate attack (depending on whether it's enhanced or not). Given our prior analysis on top of the fact she's playing 6 notes total over a minimum of 9s (and a max of 18s!), we're pretty sure she's playing the slowest string of random notes known to mankind. Also, when you actually see Phrolova play the violin in-game, not only is she holding it super far away from her chin, which isn't how you play the violin at all, but she's playing the same notes over and over and somehow the background music sounds different. We honestly think she has superpowers if she's supposed to be the one playing that."
-          ]
-        },
-        {
-          "heading": "Key Mechanics",
-          "paragraphs": [
-            "Phrolova can actually play different melodies depending on how you operate her rotations in game. She acquires notes in a few manners, and has 3 different types of notes she can play.",
-            "String note: This is acquired by performing Basic Attack 3 or Enhanced Basic Attack and it has the effect of stagnating enemies;",
-            "Wind note: This is acquired by performing Skill or Enhanced Skill and it has the effect of grouping enemies;",
-            "Cadenza note: This is acquired twice per rotation by using any Intro or Echo Skill and it has the effects of both Wind and String notes at once.",
-            "We mentioned Phrolova has enhanced Basic Attacks and Skills. She accesses them by casting Basic Attack 3 or Skill. Her enhanced Basic Attack gives higher damage while her enhanced Skill is better at controlling multiple enemies, so what kind of note you choose with your Enhanced attacks should depend on what kind of encounter you're facing, but in practice sticking to Enhanced Basics with most Phrolova compositions is fine - feel free to experiment with Enhanced Skills in Whimpering Wastes though.",
-            "It's also worth noting some notes simply won't be changeable as they'll be acquired by doing Basic 3's and Skills which are the quickest way of accessing Phrolova's Ultimate — which is your end goal, so you should always be rotating in that manner.",
-            "Speaking of her Ultimate, it has a strict 25s cooldown as it requires a Forte Heavy Attack to be cast before using it. It costs 0 Resonance Energy and Phrolova does not have any Resonance Energy of her own. It also summons Hecate to play the notes Phrolova accumulated in sequence, automatically as she is off-field. Phrolova's Ultimate gives her a massive 120% off-field self-ATK buff, and in total Hecate's damage represents about half of her total damage (the rest being dealt on-field). Most importantly, Hecate will attack with slower and weaker regular attacks unless other teammates cast unique Echo Skills, queuing up 1 faster & stronger enhanced Hecate attack per unique Echo Skill cast.",
-            "While Phrolova attacks with Hecate, she gains stacks of Aftersound each time, increasing her CRIT DMG by 2.5% up to a cap of 24 (she also gains 10 stacks when entering battle). Additionally, each stack of Aftersound increases the DMG Multiplier of her Forte Heavy Attack by 82.55% (additive). Each stack exceeding the cap of 24 will increase CRIT DMG by 1% (Not having this fully stacked right away is what makes her first rotation much weaker than the following ones). This extra CRIT DMG keeps ramping up as long as Phrolova isn't out of combat, meaning she keeps getting stronger as the battle goes on. This can add up to temporary endgame buffs such as the one in Tower of Adversity 3 & 4, where she really starts dealing huge damage towards the end of the fight.",
-            "Lastly, Phrolova's Outro amplifies Havoc DMG and Heavy Attack DMG by 20% and 25% respectively for 1 character, and queues up 2 extra Enhanced Hecate attacks to perform next.4"
-          ]
-        },
-        {
-          "heading": "Rotation Concepts",
-          "paragraphs": [
-            "By what we explained earlier, Phrolova's goal is pretty clear: get your 6 notes up via Basic 3's and Skills (3 total), cast your Forte Heavy Attack, finish all of that off with your Ultimate, Hecate does off-field attacks while you're out. There's however more to consider, such as how to access that quickly:",
-            "Basic 3 can be immediately cast after Intro. Without Intro available, Phrolova's rotation requires more Basic Attacks, but it is best to cast her Ultimate first and have her start as the first member of your party in the rotation (to maximize uptime on off-field attacks and access her Enhanced Intro).",
-            "Switching her in from any other character while in combat immediately starts her at Basic 2, skipping Basic 1 entirely.",
-            "Her Intro has 2 variants, one being accessed without having cast her Ultimate, another with having cast it prior. The latter is significantly stronger than the former in terms of damage and acts as her Ultimate finisher and this instantly ends her Ultimate stance.",
-            "So essentially, the idea for her rotation is:",
-            "For most compositions, start your rotation with Phrolova by switching her in from any other character to cast Basic 2 and Basic 3. If an Intro is available, do Intro into Basic 3. In compositions with a general Support like Shorekeeper, Phrolova will still rotate last (provided you're not in Whimpering Wastes and your Ultimates are available).",
-            "Do Enhanced attacks after every Basic 3 and Skill. After doing this 3 times, you'll have generated enough notes to cast her Forte Heavy and unlock her Ultimate.",
-            "Finish the rotation off with your Ultimate then switch out, don't forget to use your Echo during her rotation as well (typically best used after an Enhanced attack)."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Phrolova is probably the most meta-relevant damage dealer from the 2.x version, Rinascita, and to this day retains use cases across basically all accounts that own her. She has the major downside of her Signature weapon being basically a requirement due to how much worse the permanent weapon options are for Rectifier damage dealers in general, but outside of that, Phrolova has practically no flaws, other than being part of a generation of damage dealers that's simply weaker than the current standard.",
-            "Indeed, Phrolova being a late 2.x character simply does not compare to modern late 3.x characters like Hsin, Qingxiao or Yangyang: Xuanling in single-target damage output. This is her biggest and only real issue beyond her Signature weapon requirement. And that's because Hecate is an insane Crowd Control utility, capable of keeping enemies stunned as long as Hecate casts enhanced attacks, or group them together essentially permanently in Whimpering Wastes. And that last part is particularly important.",
-            "Phrolova in Whimpering Wastes has been meta-defining since her release. As the Echo Skill engine kept getting expanded upon following her release with the likes of Qiuyuan, Sigrika and Lucilla, Phrolova has kept on acquiring new teammates that raised her ceiling in both gamemodes. While outshined by several options in Yangyang: Xuanling teams, her being a Havoc/Heavy Attack damage dealer also enables her to get carried as a Support in single-target-oriented teams; and all of this has good chances to remain true in the long term, though not guaranteed. Last but not least, she has 3 different avenues for teammates to buff her, being Havoc DMG, Echo Skill DMG & Echo Skill Casts, as well as Resonance Skill DMG. All three, added on top of generalist Supports, give her a huge variety of team options, and at the strictest minimum, Danjin+Buling will still allow her to get clearing scores in Endstate Matrix if literally all characters on your account are taken but them (even if that's very difficult to make happen).",
-            "In conclusion, Phrolova is an excellent damage dealer to this day and the best-surviving DPS of the 2.x cast. Her notorious performance in Whimpering Wastes has led her to still retain a top spot in the meta of today, and although her numbers are weaker than the most modern DPS generations, that hasn't stopped her from still seeing frequent use on all accounts, old and new, that chose her."
-          ]
-        }
-      ],
-      "summary": "Phrolova is a 5-star Havoc Rectifier DPS character best known for how meta-defining her release was. Phrolova is the gold standard of Whimpering Wastes; she's almost defined by her presence in that specific endgame. Her kit focuses on everything ideal for WhiWa, on and off-field long-range attacks with quick in-and-out rotations, constant and evenly spread-out damage, and most importantly, the most impressive Crowd Control utility in the game in the form of her most important mechanic, Hecate, summoned via her Ultimate. Phrolova's entire kit sums up to accessing that Ultimate as quickly as possible, and consequently making the most of it."
-    },
+    "summary": "Phrolova is a 5-star Havoc Rectifier DPS character best known for how meta-defining her release was. Phrolova is the gold standard of Whimpering Wastes; she's almost defined by her presence in that specific endgame. Her kit focuses on everything ideal for WhiWa, on and off-field long-range attacks with quick in-and-out rotations, constant and evenly spread-out damage, and most importantly, the most impressive Crowd Control utility in the game in the form of her most important mechanic, Hecate, summoned via her Ultimate. Phrolova's entire kit sums up to accessing that Ultimate as quickly as possible, and consequently making the most of it."
+  },
+  "rotations": {
+    "overview": "Phrolova's rotation goal is to build up 6 notes as quickly as possible through her Basic Attacks and Skills in order to cast her Heavy: Scarlet Coda to access her Ultimate and switch out. Below are the most optimal ways to achieve this goal.",
     "rotations": [
       {
-        "rotation_name": "Opener Rotation",
+        "description": "Use Nightmare: Hecate after her second Enhanced Attack (as there's nothing other than a Dash to cancel it with otherwise). This is directly written into her rotations; in niche situations/team compositions, it's also possible to Swap Cancel it when cast.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "In teams without a generalist Support like Shorekeeper, Phrolova is always best used by doing her rotation first (particularly important in Whimpering Wastes' First Half where no Resonance Energy is granted, as her Ultimate doesn't require any to cast). She may rotate like so:\n\nAt S1 and higher, Phrolova can and should skip her final Basic 123 → Dash → Forte Basic combo and cast Heavy: Scarlet Coda much quicker, since she generates 2 extra Notes through the S1. This allows for faster Openers (Loops remain unchanged, even in the first rotation, in order to consistently meet Support character cooldowns).\n\nOptionally, if you want to privilege Forte Skills instead of Forte Basics, you can remove any Dash Cancels and cancel the animation of the Forte Skill when the portal opens in the animation instead (about half a second into the animation) to preserve its damage.",
+        "name": "Opener Rotation",
         "steps": [
           "Switch in from any other character in combat",
           "Basic 2",
@@ -474,7 +436,8 @@
         ]
       },
       {
-        "rotation_name": "Loop Rotation",
+        "description": "Easiest rotation to perform, doable once any Intro is available (should be prioritized when Phrolova's Intro: Suite of Immortality is accessible as it deals a lot of damage on cast).\n\nOptionally, if you want to privilege Forte Skills instead of Forte Basics, you can remove any Dash Cancels and cancel the animation of the Forte Skill when the portal opens in the animation instead (about half a second into the animation) to preserve its damage.",
+        "name": "Loop Rotation",
         "steps": [
           "Intro: Suite of Immortality",
           "Basic 3 (Interrupt on first hit via Dash)",
@@ -494,7 +457,8 @@
         ]
       },
       {
-        "rotation_name": "4 Forte Rotation",
+        "description": "Rotation extension for Phrolova in teams that rotate in less than 25 seconds (her Ultimate's cooldown). Should only be used on Loop Rotations as the Opener should be executed as quickly as possible. Anything over 4 Forte will result in any active Outro buffs on Phrolova expiring on the last hit of her Scarlet Coda though, which you really don't want to happen.\n\nAs usual, the same concept can be used with Forte Skills, though this tends to not be recommended as Phrolova's rotation starts getting really long at that point (Forte Basics can be cancelled quicker than Forte Skills, leading to faster rotations by about 0.2s per Forte).",
+        "name": "4 Forte Rotation",
         "steps": [
           "Intro: Suite of Immortality",
           "Basic 3 (Interrupt on first hit via Dash)",
@@ -519,7 +483,12 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": []
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "Skill and Intro can be skipped when levelling to save on resources at a minimal damage loss.",
       "order": [
         "Res. Liberation",
@@ -527,570 +496,1336 @@
         "Forte Circuit",
         "Intro Skill",
         "Res. Skill"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackPerform up to 3 consecutive attacks, dealing Havoc DMG.When performing Basic Attack Stage 3, enter Reincarnate state.Heavy AttackConsume STA to attack the target, dealing Havoc DMG.Press Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.Scarlet CodaPhrolova enters the Compose state every 25s.When the following 3 conditions are met, Heavy Attack is replaced with Scarlet Coda.Has 6 Volatile Notes.In the Compose state.Not in the Resolving Chord state.Scarlet Coda: Consume STA to deal Havoc DMG, Stagnating and pulling in nearby targets. This instance of damage is considered Resonance Skill DMG.Each stack of Aftersound additionally increases the DMG Multiplier of this instance of damage.Casting this skill is considered as casting Echo Skill.Casting this skill sends Compose state into cooldown and activates the Resolving Chord state.Mid-air AttackConsume STA to perform a Plunging Attack, dealing Havoc DMG.Dodge CounterPress Normal Attack after a successful Dodge to attack the target, dealing Havoc DMG.Press Normal Attack shortly after casting this skill to cast Basic Attack Stage 3.",
-        "multipliers": [
-          {
-            "Lv1": "26.88%*2",
-            "Lv10": "53.45%*2",
-            "Lv2": "29.09%*2",
-            "Lv3": "31.29%*2",
-            "Lv4": "34.38%*2",
-            "Lv5": "36.58%*2",
-            "Lv6": "39.12%*2",
-            "Lv7": "42.64%*2",
-            "Lv8": "46.17%*2",
-            "Lv9": "49.70%*2",
-            "Name": "Stage 1 DMG"
-          },
-          {
-            "Lv1": "48.00%",
-            "Lv10": "95.43%",
-            "Lv2": "51.94%",
-            "Lv3": "55.88%",
-            "Lv4": "61.39%",
-            "Lv5": "65.32%",
-            "Lv6": "69.85%",
-            "Lv7": "76.15%",
-            "Lv8": "82.44%",
-            "Lv9": "88.74%",
-            "Name": "Stage 2 DMG"
-          },
-          {
-            "Lv1": "16.44%*6",
-            "Lv10": "32.69%*6",
-            "Lv2": "17.79%*6",
-            "Lv3": "19.14%*6",
-            "Lv4": "21.03%*6",
-            "Lv5": "22.38%*6",
-            "Lv6": "23.93%*6",
-            "Lv7": "26.08%*6",
-            "Lv8": "28.24%*6",
-            "Lv9": "30.40%*6",
-            "Name": "Stage 3 DMG"
-          },
-          {
-            "Lv1": "40.16%*2",
-            "Lv10": "79.85%*2",
-            "Lv2": "43.46%*2",
-            "Lv3": "46.75%*2",
-            "Lv4": "51.36%*2",
-            "Lv5": "54.65%*2",
-            "Lv6": "58.44%*2",
-            "Lv7": "63.71%*2",
-            "Lv8": "68.98%*2",
-            "Lv9": "74.25%*2",
-            "Name": "Heavy Attack DMG"
-          },
-          {
-            "Lv1": "16.61%*2+6.23%*8+249.03%",
-            "Lv10": "33.01%*2+12.38%*8+495.10%",
-            "Lv2": "17.97%*2+6.74%*8+269.46%",
-            "Lv3": "19.33%*2+7.25%*8+289.88%",
-            "Lv4": "21.24%*2+7.97%*8+318.46%",
-            "Lv5": "22.60%*2+8.48%*8+338.89%",
-            "Lv6": "24.16%*2+9.06%*8+362.37%",
-            "Lv7": "26.34%*2+9.88%*8+395.04%",
-            "Lv8": "28.52%*2+10.70%*8+427.71%",
-            "Lv9": "30.70%*2+11.51%*8+460.39%",
-            "Name": "Scarlet Coda DMG"
-          },
-          {
-            "Lv1": "41.53%",
-            "Lv10": "82.55%",
-            "Lv2": "44.90%",
-            "Lv3": "48.36%",
-            "Lv4": "53.13%",
-            "Lv5": "56.50%",
-            "Lv6": "60.38%",
-            "Lv7": "65.88%",
-            "Lv8": "71.32%",
-            "Lv9": "76.75%",
-            "Name": "DMG Multiplier Increase per Aftersound"
-          },
-          {
-            "Lv1": "64.00%",
-            "Lv10": "127.24%",
-            "Lv2": "69.25%",
-            "Lv3": "74.50%",
-            "Lv4": "81.85%",
-            "Lv5": "87.10%",
-            "Lv6": "93.13%",
-            "Lv7": "101.53%",
-            "Lv8": "109.92%",
-            "Lv9": "118.32%",
-            "Name": "Mid-air Attack DMG"
-          },
-          {
-            "Lv1": "61.36%",
-            "Lv10": "121.99%",
-            "Lv2": "66.40%",
-            "Lv3": "71.43%",
-            "Lv4": "78.47%",
-            "Lv5": "83.50%",
-            "Lv6": "89.29%",
-            "Lv7": "97.34%",
-            "Lv8": "105.39%",
-            "Lv9": "113.44%",
-            "Name": "Dodge Counter DMG"
-          },
-          {
-            "Lv1": "40",
-            "Lv10": "40",
-            "Lv2": "40",
-            "Lv3": "40",
-            "Lv4": "40",
-            "Lv5": "40",
-            "Lv6": "40",
-            "Lv7": "40",
-            "Lv8": "40",
-            "Lv9": "40",
-            "Name": "Scarlet Coda Concerto Regen"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack STA Cost"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Scarlet Coda STA Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-air Attack STA Cost"
-          }
-        ],
-        "name": "Movement of Life and Death",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Attack the target and deal Havoc DMG.Casting this skill sends Phrolova into Reincarnate.",
-        "multipliers": [
-          {
-            "Lv1": "53.30%*2",
-            "Lv10": "105.97%*2",
-            "Lv2": "57.68%*2",
-            "Lv3": "62.05%*2",
-            "Lv4": "68.17%*2",
-            "Lv5": "72.54%*2",
-            "Lv6": "77.56%*2",
-            "Lv7": "84.55%*2",
-            "Lv8": "91.55%*2",
-            "Lv9": "98.54%*2",
-            "Name": "Skill DMG"
-          },
-          {
-            "Lv1": "12",
-            "Lv10": "12",
-            "Lv2": "12",
-            "Lv3": "12",
-            "Lv4": "12",
-            "Lv5": "12",
-            "Lv6": "12",
-            "Lv7": "12",
-            "Lv8": "12",
-            "Lv9": "12",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Whispers in a Fleeting Dream",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Waltz of Forsaken DepthsPhrolova's max Resonance Energy is 0. Waltz of Forsaken Depths does not consume Resonance Energy.When in the Resolving Chord state, Waltz of Forsaken Depths becomes available.Casting this skill ends the Resolving Chord state, and Phrolova enters the Maestro state for 24s.MaestroGain 120% ATK increase.Phrolova floats in the air and commands Hecate to fight. Hecate will share Phrolova's stats and statuses, and damage dealt by Hecate will be considered coming from Phrolova. Hecate's attacks will not remove the target's Hazy Dream state.During this period, Phrolova plays the Volatile Notes in turn. Each Volatile Note holds for 4s.If Phrolova is the active Resonator on the field, she can give the following cues to Hecate. Any damage taken by Hecate in this state affects Phrolova as well.Cue - Basic Attack: Press Normal Attack to command Hecate to cast Basic Attack - Hecate. When Phrolova is the active Resonator on the field, for every 2 times Hecate casts Basic Attack - Hecate, the next Basic Attack - Hecate is replaced with Enhanced Attack - Hecate.Cue - Dodge: Press Dodge to command Hecate to dodge an attack. Hecate takes no damage from a hit successfully Dodged.Cue - Reset: Press Jump to reset Hecate's position.Cue - Curtain Call: Press Resonance Liberation to command Hecate to cast Curtain Call and end the Maestro state.When Phrolova is not the active Resonator, Hecate takes no damage and automatically casts Basic Attack - Hecate to attack the target. When Resonators in the team cast Echo Skill, Hecate casts Enhanced Attack - Hecate to attack the target. This effect can be triggered up to 10 times in total during Phrolova's Maestro state. Echoes of the same name can trigger this effect 1 times.Switching back to Phrolova ends Maestro state.Ending Maestro state removes all Volatile Notes.Basic Attack - HecatePerform up to 2 consecutive attacks, dealing Havoc DMG (considered Echo Skill DMG).Enhanced Attack - Hecate: StringsWhen Phrolova plays Volatile Note - Strings, Hecate casts Enhanced Attack - Hecate: Strings when casting Enhanced Attack - Hecate, dealing Havoc DMG and Stagnating the targets (considered Echo Skill DMG).Enhanced Attack - Hecate: WindsWhen Phrolova plays Volatile Note - Winds, Hecate casts Enhanced Attack - Hecate: Winds when casting Enhanced Attack - Hecate, dealing Havoc DMG, pulling the targets in (considered Echo Skill DMG).Enhanced Attack - Hecate: CadenzaWhen Phrolova plays Volatile Note - Cadenza, Hecate casts Enhanced Attack - Hecate: Cadenza when casting Enhanced Attack - Hecate, dealing Havoc DMG, Stagnating and pulling the targets in (considered Echo Skill DMG).Curtain CallCurtain Call can be cast via the following 5 ways, Stagnating the targets and dealing Havoc DMG.When Phrolova is the active Resonator on the field, end the Maestro state.When Phrolova is in the Maestro state, switch to Phrolova without casting Intro Skill.When Phrolova is not the active Resonator and the Maestro state ends, switch to Phrolova without casting Intro Skill.When Phrolova is in the Maestro state, press Resonance Liberation.When Phrolova is in the Resolving Chord state, hold Resonance Liberation.When in Resolving Chord state, casting Curtain Call removes all Volatile Notes and ends the Resolving Chord state.",
-        "multipliers": [
-          {
-            "Lv1": "14.00%",
-            "Lv10": "27.84%",
-            "Lv2": "15.15%",
-            "Lv3": "16.30%",
-            "Lv4": "17.91%",
-            "Lv5": "19.06%",
-            "Lv6": "20.38%",
-            "Lv7": "22.21%",
-            "Lv8": "24.05%",
-            "Lv9": "25.89%",
-            "Name": "Basic Attack - Hecate Stage 1 DMG"
-          },
-          {
-            "Lv1": "7.00%*2",
-            "Lv10": "13.92%*2",
-            "Lv2": "7.58%*2",
-            "Lv3": "8.15%*2",
-            "Lv4": "8.96%*2",
-            "Lv5": "9.53%*2",
-            "Lv6": "10.19%*2",
-            "Lv7": "11.11%*2",
-            "Lv8": "12.03%*2",
-            "Lv9": "12.95%*2",
-            "Name": "Basic Attack - Hecate Stage 2 DMG"
-          },
-          {
-            "Lv1": "52.50%+122.50%",
-            "Lv10": "104.38%+243.55%",
-            "Lv2": "56.81%+132.55%",
-            "Lv3": "61.11%+142.59%",
-            "Lv4": "67.14%+156.66%",
-            "Lv5": "71.45%+166.70%",
-            "Lv6": "76.40%+178.25%",
-            "Lv7": "83.29%+194.33%",
-            "Lv8": "90.17%+210.40%",
-            "Lv9": "97.06%+226.47%",
-            "Name": "Enhanced Attack - Hecate: Strings DMG"
-          },
-          {
-            "Lv1": "49.88%+116.38%",
-            "Lv10": "99.16%+231.37%",
-            "Lv2": "53.97%+125.92%",
-            "Lv3": "58.06%+135.47%",
-            "Lv4": "63.79%+148.83%",
-            "Lv5": "67.87%+158.37%",
-            "Lv6": "72.58%+169.34%",
-            "Lv7": "79.12%+184.61%",
-            "Lv8": "85.67%+199.88%",
-            "Lv9": "92.21%+215.15%",
-            "Name": "Enhanced Attack - Hecate: Winds DMG"
-          },
-          {
-            "Lv1": "52.50%+122.50%",
-            "Lv10": "104.38%+243.55%",
-            "Lv2": "56.81%+132.55%",
-            "Lv3": "61.11%+142.59%",
-            "Lv4": "67.14%+156.66%",
-            "Lv5": "71.45%+166.70%",
-            "Lv6": "76.40%+178.25%",
-            "Lv7": "83.29%+194.33%",
-            "Lv8": "90.17%+210.40%",
-            "Lv9": "97.06%+226.47%",
-            "Name": "Enhanced Attack - Hecate: Cadenza DMG"
-          },
-          {
-            "Lv1": "234.00%",
-            "Lv10": "465.22%",
-            "Lv2": "253.19%",
-            "Lv3": "272.38%",
-            "Lv4": "299.24%",
-            "Lv5": "318.43%",
-            "Lv6": "340.50%",
-            "Lv7": "371.20%",
-            "Lv8": "401.90%",
-            "Lv9": "432.60%",
-            "Name": "Curtain Call DMG"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Waltz of Forsaken Depths Concerto Regen"
-          },
-          {
-            "Lv1": "24s",
-            "Lv10": "24s",
-            "Lv2": "24s",
-            "Lv3": "24s",
-            "Lv4": "24s",
-            "Lv5": "24s",
-            "Lv6": "24s",
-            "Lv7": "24s",
-            "Lv8": "24s",
-            "Lv9": "24s",
-            "Name": "Waltz of Forsaken Depths Duration"
-          }
-        ],
-        "name": "Waltz of Forsaken Depths",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Basic Attack - Movement of Fate and FinalityWhen in Reincarnate, press Normal Attack on the ground to cast Movement of Fate and Finality, which Stagnates the target, dealing Havoc DMG (considered Resonance Skill DMG) and ending Reincarnate afterward.Resonance Skill - Murmurs in a Haunting DreamWhen in Reincarnate, press Resonance Skill on the ground to cast Murmurs in a Haunting Dream, dealing Havoc DMG (considered Resonance Skill DMG) and ending Reincarnate afterward.AftersoundPhrolova can hold up to 24 stacks of Aftersound.When Phrolova is not the active Resonator, casting Enhanced Attack - Hecate: Strings, Enhanced Attack - Hecate: Winds, and Enhanced Attack - Hecate: Cadenza grants 1 stacks of Aftersound.When Phrolova is out of combat, all stacks of Aftersound are removed every 30s.Volatile NotePhrolova can hold up to 6 Volatile Notes. When Volatile Notes reach the max number, gaining new Volatile Notes moves all Volatile Notes one slot to the left, and the leftmost Volatile Note - Strings or Volatile Note - Winds will be removed.Hitting a target with Basic Attack Stage 3 or Movement of Fate and Finality grants 1 Volatile Note - Strings.Hitting a target with Resonance Skill Whispers in a Fleeting Dream or Resonance Skill Murmurs in a Haunting Dream grants 1 Volatile Note - Winds.When Inherent Skill - Accidental is activated, casting Suite of Quietus, Suite of Immortality, or Echo Skill grants 1 Volatile Note - Cadenza.Phrolova cannot obtain Volatile Notes during Resolving Chord.",
-        "multipliers": [
-          {
-            "Lv1": "19.05%*4+59.27%*3",
-            "Lv10": "37.88%*4+117.83%*3",
-            "Lv2": "20.62%*4+64.13%*3",
-            "Lv3": "22.18%*4+68.99%*3",
-            "Lv4": "24.37%*4+75.80%*3",
-            "Lv5": "25.93%*4+80.66%*3",
-            "Lv6": "27.72%*4+86.24%*3",
-            "Lv7": "30.22%*4+94.02%*3",
-            "Lv8": "32.72%*4+101.80%*3",
-            "Lv9": "35.22%*4+109.57%*3",
-            "Name": "Movement of Fate and Finality DMG"
-          },
-          {
-            "Lv1": "11.67%*4+23.34%+163.38%",
-            "Lv10": "23.21%*4+46.41%+324.82%",
-            "Lv2": "12.63%*4+25.26%+176.78%",
-            "Lv3": "13.59%*4+27.17%+190.18%",
-            "Lv4": "14.93%*4+29.85%+208.94%",
-            "Lv5": "15.89%*4+31.77%+222.33%",
-            "Lv6": "16.99%*4+33.97%+237.74%",
-            "Lv7": "18.52%*4+37.03%+259.17%",
-            "Lv8": "20.05%*4+40.09%+280.61%",
-            "Lv9": "21.58%*4+43.15%+302.05%",
-            "Name": "Murmurs in a Haunting Dream DMG"
-          }
-        ],
-        "name": "Rhapsody of a New World",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "Casting Echo Skill grants increased resistance to interruption and reduces damage taken by 30% for 15s.After casting Suite of Quietus, Suite of Immortality, and Echo Skill, the next Volatile Note becomes Volatile Note - Cadenza.",
-        "multipliers": [],
-        "name": "Accidental",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "Obtain 10 stacks of Aftersound upon entering battle. This effect cannot be triggered again within 4s after exiting the combat state. For every 1 stacks of Aftersound, Crit. DMG is increased by 2.5%.When Aftersound reaches the max, each new stack of Aftersound increases Phrolova's Crit. DMG by 1%, up to 100%. The increased Crit. DMG is removed when Aftersound stacks are cleared.",
-        "multipliers": [],
-        "name": "Octet",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Suite of QuietusAttack the target, dealing Havoc DMG.Press Normal Attack shortly after casting this skill to cast Basic Attack Stage 3.Suite of ImmortalityWhen in the Maestro state, the next Suite of Quietus is replaced with Suite of Immortality. This replacement is cancelled if Curtain Call is cast while in this state. Suite of Immortality deals Havoc DMG (considered Resonance Skill DMG) and Stagnates the target.Press Normal Attack shortly after casting this skill to cast Basic Attack Stage 3.",
-        "multipliers": [
-          {
-            "Lv1": "40.55%+60.82%",
-            "Lv10": "80.61%+120.91%",
-            "Lv2": "43.87%+65.81%",
-            "Lv3": "47.20%+70.79%",
-            "Lv4": "51.85%+77.78%",
-            "Lv5": "55.18%+82.76%",
-            "Lv6": "59.00%+88.50%",
-            "Lv7": "64.32%+96.48%",
-            "Lv8": "69.64%+104.46%",
-            "Lv9": "74.96%+112.44%",
-            "Name": "Suite of Quietus DMG"
-          },
-          {
-            "Lv1": "300.00%",
-            "Lv10": "596.43%",
-            "Lv2": "324.60%",
-            "Lv3": "349.20%",
-            "Lv4": "383.64%",
-            "Lv5": "408.24%",
-            "Lv6": "436.53%",
-            "Lv7": "475.89%",
-            "Lv8": "515.25%",
-            "Lv9": "554.61%",
-            "Name": "Suite of Immortality DMG"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Suite of Quietus Concerto Regen"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Suite of Immortality Concerto Regen"
-          }
-        ],
-        "name": "Suite of Quietus",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "The incoming Resonator gains 20% Havoc DMG Amplification and 25% Heavy Attack DMG Amplification for 14s or until they are switched out.If Phrolova is in Maestro state when she casts this skill, Hecate additionally casts Enhanced Attack - Hecate 2 times when Phrolova is switched off the field while in the same Maestro state duration.",
-        "multipliers": [],
-        "name": "Unfinished Piece",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "lucilla",
-          "cantarella",
-          "sigrika",
-          "lynae"
-        ],
-        "commentary": "Phrolova's best 2nd slot partners are listed here, each work well for different reasons: Lucilla can increase the whole party's Echo DMG and do high personal damage on her own, particularly useful with Qiuyuan or as a 3rd slot teammate without him. Cantarella works on her own as she also sports multiple Echo Skill casts and a strong Outro buff to increase Phrolova's on-field damage. Sigrika works well with Qiuyuan or Lucilla to fully activate her kit as a dual DPS option, and lastly Lynae does too as a general buffer for Phrolova and her whole team without extra Echo Skill casts."
-      },
-      {
-        "characters": [
-          "qiuyuan",
-          "roccia",
-          "danjin"
-        ],
-        "commentary": "These are all of the best 3rd slot teammates for Phrolova in order of who's strongest. Danjin and Roccia can also be used in the second slot provided Cantarella isn't available. They are all fantastic recipients of Phrolova's Outro as they deal a good chunk of Heavy Attack damage. Qiuyuan has multiple Echo Skill casts and buffs team-wide Echo Skill DMG which makes him the best choice. Roccia is also fantastic as she fully benefits from Phrolova's Outro and has an extra Echo Skill cast with her Magic Box, and Danjin is the last option but still very strong due to having a good Outro, a short rotation, and party-wide buffing via her S6."
-      },
-      {
-        "characters": [
-          "yangyang-xuanling",
-          "galbrena",
-          "phoebe",
-          "jiyan"
-        ],
-        "commentary": "Yangyang: Xuanling, Galbrena, Jiyan and Phoebe are Heavy Attack damage dealers and Phrolova is a Heavy Attack damage amplifier (in the case of Yangyang, she also amplifies her Havoc DMG). While Phrolova would traditionally not be relegated to the role of a buffer for a DPS, and indeed she is built like a DPS no matter what, Phrolova has the ability to buff the damage of these characters while dealing her own big amounts of damage off-field,  and also provide the best Crowd Control utility in the game in the form of Hecate, making these pairings quite strong, particularly with Yangyang: Xuanling who takes full advantage of her Outro!"
-      },
-      {
-        "characters": [
-          "the-shorekeeper",
-          "verina"
-        ],
-        "commentary": "These are all of Phrolova's 3rd slot teammate options. Shorekeeper is the best for all ATK and CRIT-scaling DPS due to her super high buffs for a short rotation time. Buling and Verina still do present themselves as good F2P alternatives because Buling trades team-wide ATK buffs for Skill DMG buffs to Phrolova and more personal damage for slightly higher rotation times, while Verina retains a good amount of buffs for one of the shortest rotation times in the game. Especially at S6, Buling can hence even be stronger than Verina in most Phrolova teams."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nPerform up to 3 consecutive attacks, dealing Havoc DMG.\n\nWhen performing Basic Attack Stage 3, enter Reincarnate state.\n\nHeavy Attack\n\nConsume STA to attack the target, dealing Havoc DMG.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack Stage 2.\n\nScarlet Coda\n\nPhrolova enters the Compose state every 25s.\n\nWhen the following 3 conditions are met, Heavy Attack is replaced with Scarlet Coda.\n\nHas 6 Volatile Notes.\n\nIn the Compose state.\n\nNot in the Resolving Chord state.\n\nScarlet Coda: Consume STA to deal Havoc DMG, Stagnating and pulling in nearby targets. This instance of damage is considered Resonance Skill DMG.\n\nEach stack of Aftersound additionally increases the DMG Multiplier of this instance of damage.\n\nCasting this skill is considered as casting Echo Skill.\n\nCasting this skill sends Compose state into cooldown and activates the Resolving Chord state.\n\nMid-air Attack\n\nConsume STA to perform a Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\n\nPress Normal Attack after a successful Dodge to attack the target, dealing Havoc DMG.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack Stage 3.",
+      "multipliers": [
         {
-          "material_name": "Afterlife",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "26.88%*2",
+            "10": "53.45%*2",
+            "2": "29.09%*2",
+            "3": "31.29%*2",
+            "4": "34.38%*2",
+            "5": "36.58%*2",
+            "6": "39.12%*2",
+            "7": "42.64%*2",
+            "8": "46.17%*2",
+            "9": "49.70%*2"
+          },
+          "name": "Stage 1 DMG"
         },
         {
-          "material_name": "Truth in Lies",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "48.00%",
+            "10": "95.43%",
+            "2": "51.94%",
+            "3": "55.88%",
+            "4": "61.39%",
+            "5": "65.32%",
+            "6": "69.85%",
+            "7": "76.15%",
+            "8": "82.44%",
+            "9": "88.74%"
+          },
+          "name": "Stage 2 DMG"
         },
         {
-          "material_name": "LF Polygon Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "16.44%*6",
+            "10": "32.69%*6",
+            "2": "17.79%*6",
+            "3": "19.14%*6",
+            "4": "21.03%*6",
+            "5": "22.38%*6",
+            "6": "23.93%*6",
+            "7": "26.08%*6",
+            "8": "28.24%*6",
+            "9": "30.40%*6"
+          },
+          "name": "Stage 3 DMG"
         },
         {
-          "material_name": "MF Polygon Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "40.16%*2",
+            "10": "79.85%*2",
+            "2": "43.46%*2",
+            "3": "46.75%*2",
+            "4": "51.36%*2",
+            "5": "54.65%*2",
+            "6": "58.44%*2",
+            "7": "63.71%*2",
+            "8": "68.98%*2",
+            "9": "74.25%*2"
+          },
+          "name": "Heavy Attack DMG"
         },
         {
-          "material_name": "HF Polygon Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "16.61%*2+6.23%*8+249.03%",
+            "10": "33.01%*2+12.38%*8+495.10%",
+            "2": "17.97%*2+6.74%*8+269.46%",
+            "3": "19.33%*2+7.25%*8+289.88%",
+            "4": "21.24%*2+7.97%*8+318.46%",
+            "5": "22.60%*2+8.48%*8+338.89%",
+            "6": "24.16%*2+9.06%*8+362.37%",
+            "7": "26.34%*2+9.88%*8+395.04%",
+            "8": "28.52%*2+10.70%*8+427.71%",
+            "9": "30.70%*2+11.51%*8+460.39%"
+          },
+          "name": "Scarlet Coda DMG"
         },
         {
-          "material_name": "FF Polygon Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "41.53%",
+            "10": "82.55%",
+            "2": "44.90%",
+            "3": "48.36%",
+            "4": "53.13%",
+            "5": "56.50%",
+            "6": "60.38%",
+            "7": "65.88%",
+            "8": "71.32%",
+            "9": "76.75%"
+          },
+          "name": "DMG Multiplier Increase per Aftersound"
+        },
+        {
+          "levels": {
+            "1": "64.00%",
+            "10": "127.24%",
+            "2": "69.25%",
+            "3": "74.50%",
+            "4": "81.85%",
+            "5": "87.10%",
+            "6": "93.13%",
+            "7": "101.53%",
+            "8": "109.92%",
+            "9": "118.32%"
+          },
+          "name": "Mid-air Attack DMG"
+        },
+        {
+          "levels": {
+            "1": "61.36%",
+            "10": "121.99%",
+            "2": "66.40%",
+            "3": "71.43%",
+            "4": "78.47%",
+            "5": "83.50%",
+            "6": "89.29%",
+            "7": "97.34%",
+            "8": "105.39%",
+            "9": "113.44%"
+          },
+          "name": "Dodge Counter DMG"
+        },
+        {
+          "levels": {
+            "1": "40",
+            "10": "40",
+            "2": "40",
+            "3": "40",
+            "4": "40",
+            "5": "40",
+            "6": "40",
+            "7": "40",
+            "8": "40",
+            "9": "40"
+          },
+          "name": "Scarlet Coda Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack STA Cost"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Scarlet Coda STA Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-air Attack STA Cost"
         }
       ],
-      "skill_upgrades": [
+      "name": "Movement of Life and Death",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Attack the target and deal Havoc DMG.\n\nCasting this skill sends Phrolova into Reincarnate.",
+      "multipliers": [
         {
-          "material_name": "The Netherworld's Stare",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "53.30%*2",
+            "10": "105.97%*2",
+            "2": "57.68%*2",
+            "3": "62.05%*2",
+            "4": "68.17%*2",
+            "5": "72.54%*2",
+            "6": "77.56%*2",
+            "7": "84.55%*2",
+            "8": "91.55%*2",
+            "9": "98.54%*2"
+          },
+          "name": "Skill DMG"
         },
         {
-          "material_name": "LF Polygon Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "12",
+            "10": "12",
+            "2": "12",
+            "3": "12",
+            "4": "12",
+            "5": "12",
+            "6": "12",
+            "7": "12",
+            "8": "12",
+            "9": "12"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "MF Polygon Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Whispers in a Fleeting Dream",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Waltz of Forsaken Depths\n\nPhrolova's max Resonance Energy is 0. Waltz of Forsaken Depths does not consume Resonance Energy.\n\nWhen in the Resolving Chord state, Waltz of Forsaken Depths becomes available.\n\nCasting this skill ends the Resolving Chord state, and Phrolova enters the Maestro state for 24s.\n\nMaestro\n\nGain 120% ATK increase.\n\nPhrolova floats in the air and commands Hecate to fight. Hecate will share Phrolova's stats and statuses, and damage dealt by Hecate will be considered coming from Phrolova. Hecate's attacks will not remove the target's Hazy Dream state.\n\nDuring this period, Phrolova plays the Volatile Notes in turn. Each Volatile Note holds for 4s.\n\nIf Phrolova is the active Resonator on the field, she can give the following cues to Hecate. Any damage taken by Hecate in this state affects Phrolova as well.\n\nCue - Basic Attack: Press Normal Attack to command Hecate to cast Basic Attack - Hecate. When Phrolova is the active Resonator on the field, for every 2 times Hecate casts Basic Attack - Hecate, the next Basic Attack - Hecate is replaced with Enhanced Attack - Hecate.\n\nCue - Dodge: Press Dodge to command Hecate to dodge an attack. Hecate takes no damage from a hit successfully Dodged.\n\nCue - Reset: Press Jump to reset Hecate's position.\n\nCue - Curtain Call: Press Resonance Liberation to command Hecate to cast Curtain Call and end the Maestro state.\n\nWhen Phrolova is not the active Resonator, Hecate takes no damage and automatically casts Basic Attack - Hecate to attack the target. When Resonators in the team cast Echo Skill, Hecate casts Enhanced Attack - Hecate to attack the target. This effect can be triggered up to 10 times in total during Phrolova's Maestro state. Echoes of the same name can trigger this effect 1 times.\n\nSwitching back to Phrolova ends Maestro state.\n\nEnding Maestro state removes all Volatile Notes.\n\nBasic Attack - Hecate\n\nPerform up to 2 consecutive attacks, dealing Havoc DMG (considered Echo Skill DMG).\n\nEnhanced Attack - Hecate: Strings\n\nWhen Phrolova plays Volatile Note - Strings, Hecate casts Enhanced Attack - Hecate: Strings when casting Enhanced Attack - Hecate, dealing Havoc DMG and Stagnating the targets (considered Echo Skill DMG).\n\nEnhanced Attack - Hecate: Winds\n\nWhen Phrolova plays Volatile Note - Winds, Hecate casts Enhanced Attack - Hecate: Winds when casting Enhanced Attack - Hecate, dealing Havoc DMG, pulling the targets in (considered Echo Skill DMG).\n\nEnhanced Attack - Hecate: Cadenza\n\nWhen Phrolova plays Volatile Note - Cadenza, Hecate casts Enhanced Attack - Hecate: Cadenza when casting Enhanced Attack - Hecate, dealing Havoc DMG, Stagnating and pulling the targets in (considered Echo Skill DMG).\n\nCurtain Call\n\nCurtain Call can be cast via the following 5 ways, Stagnating the targets and dealing Havoc DMG.\n\nWhen Phrolova is the active Resonator on the field, end the Maestro state.\n\nWhen Phrolova is in the Maestro state, switch to Phrolova without casting Intro Skill.\n\nWhen Phrolova is not the active Resonator and the Maestro state ends, switch to Phrolova without casting Intro Skill.\n\nWhen Phrolova is in the Maestro state, press Resonance Liberation.\n\nWhen Phrolova is in the Resolving Chord state, hold Resonance Liberation.\n\nWhen in Resolving Chord state, casting Curtain Call removes all Volatile Notes and ends the Resolving Chord state.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "14.00%",
+            "10": "27.84%",
+            "2": "15.15%",
+            "3": "16.30%",
+            "4": "17.91%",
+            "5": "19.06%",
+            "6": "20.38%",
+            "7": "22.21%",
+            "8": "24.05%",
+            "9": "25.89%"
+          },
+          "name": "Basic Attack - Hecate Stage 1 DMG"
         },
         {
-          "material_name": "HF Polygon Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "7.00%*2",
+            "10": "13.92%*2",
+            "2": "7.58%*2",
+            "3": "8.15%*2",
+            "4": "8.96%*2",
+            "5": "9.53%*2",
+            "6": "10.19%*2",
+            "7": "11.11%*2",
+            "8": "12.03%*2",
+            "9": "12.95%*2"
+          },
+          "name": "Basic Attack - Hecate Stage 2 DMG"
         },
         {
-          "material_name": "FF Polygon Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "52.50%+122.50%",
+            "10": "104.38%+243.55%",
+            "2": "56.81%+132.55%",
+            "3": "61.11%+142.59%",
+            "4": "67.14%+156.66%",
+            "5": "71.45%+166.70%",
+            "6": "76.40%+178.25%",
+            "7": "83.29%+194.33%",
+            "8": "90.17%+210.40%",
+            "9": "97.06%+226.47%"
+          },
+          "name": "Enhanced Attack - Hecate: Strings DMG"
         },
         {
-          "material_name": "Lento Helix",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "49.88%+116.38%",
+            "10": "99.16%+231.37%",
+            "2": "53.97%+125.92%",
+            "3": "58.06%+135.47%",
+            "4": "63.79%+148.83%",
+            "5": "67.87%+158.37%",
+            "6": "72.58%+169.34%",
+            "7": "79.12%+184.61%",
+            "8": "85.67%+199.88%",
+            "9": "92.21%+215.15%"
+          },
+          "name": "Enhanced Attack - Hecate: Winds DMG"
         },
         {
-          "material_name": "Adagio Helix",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "52.50%+122.50%",
+            "10": "104.38%+243.55%",
+            "2": "56.81%+132.55%",
+            "3": "61.11%+142.59%",
+            "4": "67.14%+156.66%",
+            "5": "71.45%+166.70%",
+            "6": "76.40%+178.25%",
+            "7": "83.29%+194.33%",
+            "8": "90.17%+210.40%",
+            "9": "97.06%+226.47%"
+          },
+          "name": "Enhanced Attack - Hecate: Cadenza DMG"
         },
         {
-          "material_name": "Andante Helix",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "234.00%",
+            "10": "465.22%",
+            "2": "253.19%",
+            "3": "272.38%",
+            "4": "299.24%",
+            "5": "318.43%",
+            "6": "340.50%",
+            "7": "371.20%",
+            "8": "401.90%",
+            "9": "432.60%"
+          },
+          "name": "Curtain Call DMG"
         },
         {
-          "material_name": "Presto Helix",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Waltz of Forsaken Depths Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "24s",
+            "10": "24s",
+            "2": "24s",
+            "3": "24s",
+            "4": "24s",
+            "5": "24s",
+            "6": "24s",
+            "7": "24s",
+            "8": "24s",
+            "9": "24s"
+          },
+          "name": "Waltz of Forsaken Depths Duration"
+        }
+      ],
+      "name": "Waltz of Forsaken Depths",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Basic Attack - Movement of Fate and Finality\n\nWhen in Reincarnate, press Normal Attack on the ground to cast Movement of Fate and Finality, which Stagnates the target, dealing Havoc DMG (considered Resonance Skill DMG) and ending Reincarnate afterward.\n\nResonance Skill - Murmurs in a Haunting Dream\n\nWhen in Reincarnate, press Resonance Skill on the ground to cast Murmurs in a Haunting Dream, dealing Havoc DMG (considered Resonance Skill DMG) and ending Reincarnate afterward.\n\nAftersound\n\nPhrolova can hold up to 24 stacks of Aftersound.\n\nWhen Phrolova is not the active Resonator, casting Enhanced Attack - Hecate: Strings, Enhanced Attack - Hecate: Winds, and Enhanced Attack - Hecate: Cadenza grants 1 stacks of Aftersound.\n\nWhen Phrolova is out of combat, all stacks of Aftersound are removed every 30s.\n\nVolatile Note\n\nPhrolova can hold up to 6 Volatile Notes. When Volatile Notes reach the max number, gaining new Volatile Notes moves all Volatile Notes one slot to the left, and the leftmost Volatile Note - Strings or Volatile Note - Winds will be removed.\n\nHitting a target with Basic Attack Stage 3 or Movement of Fate and Finality grants 1 Volatile Note - Strings.\n\nHitting a target with Resonance Skill Whispers in a Fleeting Dream or Resonance Skill Murmurs in a Haunting Dream grants 1 Volatile Note - Winds.\n\nWhen Inherent Skill - Accidental is activated, casting Suite of Quietus, Suite of Immortality, or Echo Skill grants 1 Volatile Note - Cadenza.\n\nPhrolova cannot obtain Volatile Notes during Resolving Chord.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "19.05%*4+59.27%*3",
+            "10": "37.88%*4+117.83%*3",
+            "2": "20.62%*4+64.13%*3",
+            "3": "22.18%*4+68.99%*3",
+            "4": "24.37%*4+75.80%*3",
+            "5": "25.93%*4+80.66%*3",
+            "6": "27.72%*4+86.24%*3",
+            "7": "30.22%*4+94.02%*3",
+            "8": "32.72%*4+101.80%*3",
+            "9": "35.22%*4+109.57%*3"
+          },
+          "name": "Movement of Fate and Finality DMG"
+        },
+        {
+          "levels": {
+            "1": "11.67%*4+23.34%+163.38%",
+            "10": "23.21%*4+46.41%+324.82%",
+            "2": "12.63%*4+25.26%+176.78%",
+            "3": "13.59%*4+27.17%+190.18%",
+            "4": "14.93%*4+29.85%+208.94%",
+            "5": "15.89%*4+31.77%+222.33%",
+            "6": "16.99%*4+33.97%+237.74%",
+            "7": "18.52%*4+37.03%+259.17%",
+            "8": "20.05%*4+40.09%+280.61%",
+            "9": "21.58%*4+43.15%+302.05%"
+          },
+          "name": "Murmurs in a Haunting Dream DMG"
+        }
+      ],
+      "name": "Rhapsody of a New World",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "Casting Echo Skill grants increased resistance to interruption and reduces damage taken by 30% for 15s.\n\nAfter casting Suite of Quietus, Suite of Immortality, and Echo Skill, the next Volatile Note becomes Volatile Note - Cadenza.",
+      "multipliers": [],
+      "name": "Accidental",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "Obtain 10 stacks of Aftersound upon entering battle. This effect cannot be triggered again within 4s after exiting the combat state. For every 1 stacks of Aftersound, Crit. DMG is increased by 2.5%.\n\nWhen Aftersound reaches the max, each new stack of Aftersound increases Phrolova's Crit. DMG by 1%, up to 100%. The increased Crit. DMG is removed when Aftersound stacks are cleared.",
+      "multipliers": [],
+      "name": "Octet",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Suite of Quietus\n\nAttack the target, dealing Havoc DMG.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack Stage 3.\n\nSuite of Immortality\n\nWhen in the Maestro state, the next Suite of Quietus is replaced with Suite of Immortality. This replacement is cancelled if Curtain Call is cast while in this state. Suite of Immortality deals Havoc DMG (considered Resonance Skill DMG) and Stagnates the target.\n\nPress Normal Attack shortly after casting this skill to cast Basic Attack Stage 3.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "40.55%+60.82%",
+            "10": "80.61%+120.91%",
+            "2": "43.87%+65.81%",
+            "3": "47.20%+70.79%",
+            "4": "51.85%+77.78%",
+            "5": "55.18%+82.76%",
+            "6": "59.00%+88.50%",
+            "7": "64.32%+96.48%",
+            "8": "69.64%+104.46%",
+            "9": "74.96%+112.44%"
+          },
+          "name": "Suite of Quietus DMG"
+        },
+        {
+          "levels": {
+            "1": "300.00%",
+            "10": "596.43%",
+            "2": "324.60%",
+            "3": "349.20%",
+            "4": "383.64%",
+            "5": "408.24%",
+            "6": "436.53%",
+            "7": "475.89%",
+            "8": "515.25%",
+            "9": "554.61%"
+          },
+          "name": "Suite of Immortality DMG"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Suite of Quietus Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Suite of Immortality Concerto Regen"
+        }
+      ],
+      "name": "Suite of Quietus",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "The incoming Resonator gains 20% Havoc DMG Amplification and 25% Heavy Attack DMG Amplification for 14s or until they are switched out.\n\nIf Phrolova is in Maestro state when she casts this skill, Hecate additionally casts Enhanced Attack - Hecate 2 times when Phrolova is switched off the field while in the same Maestro state duration.",
+      "multipliers": [],
+      "name": "Unfinished Piece",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "phrolova",
+  "source": {
+    "last_major_build_patch": "3",
+    "last_review_patch": "3.7",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/phrolova"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Lucilla",
+          "slug": "lucilla"
+        },
+        {
+          "name": "Cantarella",
+          "slug": "cantarella"
+        },
+        {
+          "name": "Sigrika",
+          "slug": "sigrika"
+        },
+        {
+          "name": "Lynae",
+          "slug": "lynae"
+        }
+      ],
+      "commentary": "Phrolova's best 2nd slot partners are listed here, each work well for different reasons: Lucilla can increase the whole party's Echo DMG and do high personal damage on her own, particularly useful with Qiuyuan or as a 3rd slot teammate without him. Cantarella works on her own as she also sports multiple Echo Skill casts and a strong Outro buff to increase Phrolova's on-field damage. Sigrika works well with Qiuyuan or Lucilla to fully activate her kit as a dual DPS option, and lastly Lynae does too as a general buffer for Phrolova and her whole team without extra Echo Skill casts."
+    },
+    {
+      "characters": [
+        {
+          "name": "Qiuyuan",
+          "slug": "qiuyuan"
+        },
+        {
+          "name": "Roccia",
+          "slug": "roccia"
+        },
+        {
+          "name": "Danjin",
+          "slug": "danjin"
+        }
+      ],
+      "commentary": "These are all of the best 3rd slot teammates for Phrolova in order of who's strongest. Danjin and Roccia can also be used in the second slot provided Cantarella isn't available. They are all fantastic recipients of Phrolova's Outro as they deal a good chunk of Heavy Attack damage. Qiuyuan has multiple Echo Skill casts and buffs team-wide Echo Skill DMG which makes him the best choice. Roccia is also fantastic as she fully benefits from Phrolova's Outro and has an extra Echo Skill cast with her Magic Box, and Danjin is the last option but still very strong due to having a good Outro, a short rotation, and party-wide buffing via her S6."
+    },
+    {
+      "characters": [
+        {
+          "name": "Yangyang Xuanling",
+          "slug": "yangyang-xuanling"
+        },
+        {
+          "name": "Galbrena",
+          "slug": "galbrena"
+        },
+        {
+          "name": "Phoebe",
+          "slug": "phoebe"
+        },
+        {
+          "name": "Jiyan",
+          "slug": "jiyan"
+        }
+      ],
+      "commentary": "Yangyang: Xuanling, Galbrena, Jiyan and Phoebe are Heavy Attack damage dealers and Phrolova is a Heavy Attack damage amplifier (in the case of Yangyang, she also amplifies her Havoc DMG). While Phrolova would traditionally not be relegated to the role of a buffer for a DPS, and indeed she is built like a DPS no matter what, Phrolova has the ability to buff the damage of these characters while dealing her own big amounts of damage off-field, and also provide the best Crowd Control utility in the game in the form of Hecate, making these pairings quite strong, particularly with Yangyang: Xuanling who takes full advantage of her Outro!"
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        },
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "These are all of Phrolova's 3rd slot teammate options. Shorekeeper is the best for all ATK and CRIT-scaling DPS due to her super high buffs for a short rotation time. Buling and Verina still do present themselves as good F2P alternatives because Buling trades team-wide ATK buffs for Skill DMG buffs to Phrolova and more personal damage for slightly higher rotation times, while Verina retains a good amount of buffs for one of the shortest rotation times in the game. Especially at S6, Buling can hence even be stronger than Verina in most Phrolova teams."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Team #1: Best Team",
+      "notes": "Lucilla is only best in the 2nd slot with Qiuyuan as the 3rd, and is not recommended with Shorekeeper. In general, unless with Qiuyuan she pivots to the 3rd slot with another character Outro buffing Phrolova.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Cantarella",
+              "slug": "cantarella"
+            }
+          ],
+          "character": {
+            "name": "Lucilla",
+            "slug": "lucilla"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Roccia",
+              "slug": "roccia"
+            },
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Danjin",
+              "slug": "danjin"
+            }
+          ],
+          "character": {
+            "name": "Qiuyuan",
+            "slug": "qiuyuan"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "",
-      "eng": "",
-      "jpn": "",
-      "kr": ""
+    {
+      "name": "Team #2: Alternative Teams",
+      "notes": "Only use Sigrika alongside Qiuyuan. Danjin + Roccia is also a possible pairing where Roccia moves to the third slot.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Roccia",
+              "slug": "roccia"
+            },
+            {
+              "name": "Danjin",
+              "slug": "danjin"
+            }
+          ],
+          "character": {
+            "name": "Sigrika",
+            "slug": "sigrika"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Buling",
+              "slug": "buling"
+            }
+          ],
+          "character": {
+            "name": "Qiuyuan",
+            "slug": "qiuyuan"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #3: Dual DPS",
+      "notes": "Suisui and Chisa are only best with Yangyang: Xuanling - else, prioritize Shorekeeper.",
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Galbrena",
+              "slug": "galbrena"
+            },
+            {
+              "name": "Jiyan",
+              "slug": "jiyan"
+            }
+          ],
+          "character": {
+            "name": "Yangyang Xuanling",
+            "slug": "yangyang-xuanling"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Chisa",
+              "slug": "chisa"
+            },
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            }
+          ],
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #4: Phoebe Dual DPS",
+      "notes": "Similar concept to Jiyan, with Spectro Rover acting as the Support. One of Phoebe's best teams assuming Phrolova has her Signature weapon.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #5: F2P Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Danjin",
+            "slug": "danjin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Rover (Havoc)",
+              "slug": "rover-havoc"
+            },
+            {
+              "name": "Buling",
+              "slug": "buling"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "42",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Afterlife",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Truth in Lies",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Polygon Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Polygon Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Polygon Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Polygon Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "The Netherworld's Stare",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Polygon Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Polygon Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Polygon Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Polygon Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Lento Helix",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Adagio Helix",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Andante Helix",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Presto Helix",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": null,
+    "en": null,
+    "jp": null,
+    "kr": null
+  },
+  "weapon_type": "Rectifier",
+  "weapons": [
+    {
+      "commentary": "Phrolova's Signature is her best weapon by a huge margin. The passive alone give ATK, Skill DMG Bonus, Echo Skill DMG Amplification AND DEF Ignore. Pair that with its good base stats, this weapon is her best option bar none.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "32%",
+            "40%",
+            "48%",
+            "56%",
+            "64%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Within 12s after dealing Echo Skill DMG, gain 32% Resonance Skill DMG Bonus and 32% Echo Skill DMG Amplification, and ignore 8% of the target's DEF when dealing damage.",
+        "template": "ATK is increased by {0}. Within 12s after dealing Echo Skill DMG, gain {1} Resonance Skill DMG Bonus and {1} Echo Skill DMG Amplification, and ignore {2} of the target's DEF when dealing damage."
+      },
+      "id": "21050066",
+      "name": "Lethean Elegy",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "lethean-elegy",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Stringmaster is able to give Phrolova good base ATK but most importantly massive amounts of CRIT Rate, ATK% and DMG Bonus, with an even bigger ATK boost off-field which matches her playstyle. Unfortunately for Phrolova, she buffs her ATK by massive amounts already which dilutes this buff, so her Signature is still recommended over this.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ]
+        ],
+        "rendered": "Increases the DMG Bonus by 12%. When dealing Resonance Skill DMG, increases ATK by 12%, stacking up to 2. This effect lasts for 5s. When the equipped Resonator is not on the field, increases their ATK by an additional 12%.",
+        "template": "Increases the DMG Bonus by {0}. When dealing Resonance Skill DMG, increases ATK by {1}, stacking up to 2. This effect lasts for 5s. When the equipped Resonator is not on the field, increases their ATK by an additional {2}."
+      },
+      "id": "21050016",
+      "name": "Stringmaster",
+      "performance": [
+        {
+          "pct": 78.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "stringmaster",
+      "source": "Limited",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Phrolova is able to fully take advantage of this weapon's Havoc RES Shred effect when casting her Forte Heavy Attack, as it is also counted as an Echo Skill on top of her own Echo Skill cast. Unfortunately for Phrolova, this means it only buffs a small portion of her rotation as her Forte Heavy Attack is one of the last abilities she does before switching out, and she doesn't benefit that much from the Basic Attack DMG part of this weapon's passive.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "40%",
+            "50%",
+            "60%",
+            "70%",
+            "80%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Echo Skill within 10s after casting Intro Skill or Basic Attacks grants 1 stacks of Gentle Dream. Echoes with the same name can only trigger this effect once, stacking up to 2 times, lasting for 10s. When reaching 2 stacks, casting Echo Skill no longer resets the duration of this effect. This effect activates up to once per 10s. Switching to another Resonator ends this effect early. With 1 stacks: Grants 40% Basic Attack DMG Bonus. With 2 stacks: Ignores 12% of the target's Havoc RES.",
+        "template": "Increases ATK by {0}. Casting Echo Skill within 10s after casting Intro Skill or Basic Attacks grants 1 stacks of Gentle Dream. Echoes with the same name can only trigger this effect once, stacking up to 2 times, lasting for 10s. When reaching 2 stacks, casting Echo Skill no longer resets the duration of this effect. This effect activates up to once per 10s. Switching to another Resonator ends this effect early. With 1 stacks: Grants {1} Basic Attack DMG Bonus. With 2 stacks: Ignores {0} of the target's Havoc RES."
+      },
+      "id": "21050056",
+      "name": "Whispers of Sirens",
+      "performance": [
+        {
+          "pct": 77.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "whispers-of-sirens",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 72
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Simple ATK and CRIT DMG stat stick for Phrolova who draws little benefit from this weapon's Basic ATK DMG-increasing effect.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "52%",
+            "65%",
+            "78%",
+            "91%",
+            "104%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Using Resonance Skill gives the equipped Resonator 12% Basic Attack DMG Bonus for 6s, stacking up to 3 times. When casting Outro Skill with 3 stacks, consume all stacks to give 52% DMG Bonus to the off-field Basic Attacks performed by the equipped Resonator, lasting for 27s.",
+        "template": "Increases ATK by {0}. Using Resonance Skill gives the equipped Resonator {0} Basic Attack DMG Bonus for 6s, stacking up to 3 times. When casting Outro Skill with 3 stacks, consume all stacks to give {1} DMG Bonus to the off-field Basic Attacks performed by the equipped Resonator, lasting for 27s."
+      },
+      "id": "21050026",
+      "name": "Rime-Draped Sprouts",
+      "performance": [
+        {
+          "pct": 74.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "rime-draped-sprouts",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 72
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Simple ATK and CRIT Rate stat stick for Phrolova who draws little benefit from this weapon's Spectro Frazzle-related effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "14%",
+            "17.5%",
+            "21%",
+            "24.5%",
+            "28%"
+          ],
+          [
+            "30%",
+            "37.5%",
+            "45%",
+            "52.5%",
+            "60%"
+          ]
+        ],
+        "rendered": "Increase ATK by 12%. Dealing DMG to targets with Spectro Frazzle grants the wielder 14% Basic Attack DMG Bonus and 14% Heavy Attack DMG Bonus, stacking up to 3 times for 6s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by 30% for 30s. Effects of the same name cannot be stacked.",
+        "template": "Increase ATK by {0}. Dealing DMG to targets with Spectro Frazzle grants the wielder {1} Basic Attack DMG Bonus and {1} Heavy Attack DMG Bonus, stacking up to 3 times for 6s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by {2} for 30s. Effects of the same name cannot be stacked."
+      },
+      "id": "21050046",
+      "name": "Luminous Hymn",
+      "performance": [
+        {
+          "pct": 73.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "luminous-hymn",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "Crit. Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "The best permanent weapon option available for Phrolova, which unfortunately doesn't provide much for her beyond ATK% and Basic ATK DMG Bonus, both of which she doesn't draw much benefit from, further widening the gap between standard and Signature. Generally nowadays, we recommend just going for Phrolova's Signature.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "3.2%",
+            "4%",
+            "4.8%",
+            "5.6%",
+            "6.4%"
+          ],
+          [
+            "5",
+            "5",
+            "5",
+            "5",
+            "5"
+          ],
+          [
+            "8",
+            "8",
+            "8",
+            "8",
+            "8"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When hitting a target with Basic Attacks, increases Basic Attack DMG Bonus by 3.2%, stacking up to 5 time(s). This effect lasts for 8s and can be triggered 1 time(s) every 0.5s.",
+        "template": "Increases Energy Regen by {0}. When hitting a target with Basic Attacks, increases Basic Attack DMG Bonus by {1}, stacking up to {2} time(s). This effect lasts for {3}s and can be triggered 1 time(s) every 0.5s."
+      },
+      "id": "21050015",
+      "name": "Cosmic Ripples",
+      "performance": [
+        {
+          "pct": 70.6,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "cosmic-ripples",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 54
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Best 4-star weapon, this Battle Pass exclusive gives good Base ATK to Phrolova while providing additional CRIT Rate. Additionally, its effect which increases ATK when casting Ultimate is good to buff Phrolova's off-field attacks, but unfortunately this buff will get diluted a lot by her 120% self-ATK buff when casting Ultimate which negates a lot of its benefits.",
+      "effect": {
+        "refinement_values": [
+          [
+            "15%",
+            "23.25%",
+            "31.5%",
+            "39.75%",
+            "48%"
+          ]
+        ],
+        "rendered": "When Resonance Liberation is released, increases the caster's ATK by 48%, lasting for 15s.",
+        "template": "When Resonance Liberation is released, increases the caster's ATK by {0}, lasting for 15s."
+      },
+      "id": "21050074",
+      "name": "Augment",
+      "performance": [
+        {
+          "pct": 64.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "augment",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.2
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "This Battle Pass exclusive grants Phrolova with a nice CRIT DMG boost as well as extra ATK and Basic DMG when casting Skill. One of her better 4-star choices while not being ideal.",
+      "effect": {
+        "refinement_values": [
+          [
+            "9%",
+            "13.9%",
+            "18.9%",
+            "23.8%",
+            "28.8%"
+          ]
+        ],
+        "rendered": "Casting Resonance Skill increases ATK by 28.8% and grants 28.8% Basic Attack DMG Bonus for 10s.",
+        "template": "Casting Resonance Skill increases ATK by {0} and grants {0} Basic Attack DMG Bonus for 10s."
+      },
+      "id": "21050104",
+      "name": "Radiant Dawn",
+      "performance": [
+        {
+          "pct": 65.5,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "radiant-dawn",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 40.5
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "One of the best 4-star weapons for Phrolova which simply gives Base ATK and ATK% with a further boost to ATK% when casting Resonance Skill, as its flat Energy boost is wasted on her. Falls behind the above weapon options due to a lack of good stats.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21050084",
+      "name": "Fusion Accretion",
+      "performance": [
+        {
+          "pct": 63.5,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "fusion-accretion",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Best fully F2P-accessible option, selectable for free at the start of the game or obtained through gacha. Gives a lot of ATK% via its stats and its passive activated upon Intro, but doesn't provide anything else.",
+      "effect": {
+        "refinement_values": [
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ]
+        ],
+        "rendered": "When Intro Skill is released, increases the caster's ATK by 16% and HP by 20%, lasting for 15s.",
+        "template": "When Intro Skill is released, increases the caster's ATK by {0} and HP by {1}, lasting for {2}s."
+      },
+      "id": "21050044",
+      "name": "Jinzhou Keeper",
+      "performance": [
+        {
+          "pct": 62.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "jinzhou-keeper",
+      "source": null,
+      "stats": {
+        "base_atk": 387,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Rectifier"
+    }
+  ]
 }

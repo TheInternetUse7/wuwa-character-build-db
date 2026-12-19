@@ -1,259 +1,436 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 18,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 128,
-      "elemental_dmg_bonus": "1.12%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 716,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Healing% boost and an most importantly a 15% ATK% boost for the entire team, lasting 30 seconds whenever you heal yourself or any of your allies. This bonus can be triggered by character abilities and weapon effects, is easy to keep active 100% of the time and is a big help for all party members.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Simple summon Echo that can be cast any time (ideally right before the wielder's Outro), granting 10% ATK to the team for 20s (sufficient for 2 other teammates' rotation times if cast right before Outro) as well as 10% Energy Regen to the wielder to help with Energy requirements.\n",
-            "echo_name": "Fallacy of No Return"
-          }
-        ],
-        "percentage_performance": "1",
-        "set_name": "Rejuvenating Glow"
-      },
-      {
-        "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
-            "echo_name": "Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "",
-        "set_name": "Moonlit Clouds"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "DEF%",
-          "DEF%"
-        ],
-        "cost_3": [
-          "Energy Regen / Havoc DMG%",
-          "Energy Regen / Havoc DMG"
-        ],
-        "cost_4": [
-          "DEF%"
-        ]
-      },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
-        "DEF%",
-        "DEF"
-      ]
+    "level_90": {
+      "atk": 225,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1564,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 8950,
+      "max_energy": 125
     },
-    "best_weapons": [
-      {
-        "commentary_details": "A close-to necessary option for Taoqi if you have it, enabling her to cut down on a lot of her annoying rotation time issues. The higher the refinement, the more time you can shave off her rotation. By far and ahead the biggest contribution to your team DPS by virtue of not having a character who does little damage on the field for too long.",
-        "dupe_rank": "R5",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, restores Concerto Energy by {0}. This effect can be triggered 1 time every 20s.",
-          "primary_stat_val": 337,
-          "rarity": 4,
-          "secondary_stat_name": "Energy Reg.",
-          "secondary_stat_val": 51.8,
-          "source": ""
-        },
-        "weapon_name": "Discord"
+    "level_90_with_minor_fortes": {
+      "atk": 225,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1801.73,
+      "elemental_dmg_bonus_pct": 12,
+      "healing_bonus_pct": 0,
+      "hp": 8950,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon healing allies, increase ATK of the entire team by 15%, lasting 30s.",
+        "three_piece": null,
+        "two_piece": "Healing increases by 10%."
       },
-      {
-        "commentary_details": "The next best in line option for Taoqi - a completely free option acquired via exploration that boosts her DEF% and as such the bulk of her damage while providing no rotational advantage.",
-        "dupe_rank": "R5",
-        "percentage_performance": "107.54%",
-        "weapon_base_info": {
-          "effect_description": "When Intro Skill is released, increases ATK by {0} and DEF by {1}, lasting for {2}s.",
-          "primary_stat_val": 337,
-          "rarity": 4,
-          "secondary_stat_name": "DEF",
-          "secondary_stat_val": 61.5,
-          "source": ""
-        },
-        "weapon_name": "Dauntless Evernight"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Taoqi"
-      ],
-      "element": "Havoc",
-      "name": "Taoqi",
-      "rarity_stars": 4,
-      "slug": "taoqi",
-      "updates": {
-        "last_major_build_patch": "2.3",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "2.1",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Broadblade"
-    },
-    "example_teams": [
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "carlotta"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "taoqi"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Best Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "jinhsi"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "taoqi"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "verina"
-        },
-        "team_name": "Jinhsi Nuke Team",
-        "team_notes": ""
-      }
-    ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/taoqi_full.webp",
-      "youtube_guide_embed_url": "",
-      "youtube_guide_full_url": ""
-    },
-    "minor_fortes": [
-      {
-        "bonus_value": "+12%",
-        "stat_name": "Havoc DMG"
-      },
-      {
-        "bonus_value": "+15.2%",
-        "stat_name": "DEF%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Has one of the longest support rotations in the game;",
-        "Little to no use of her sequences to the rest of her team, unlike many other available supports;",
-        "Has some of the slowest attack animations of any character in the game, opening her up to being interrupted by enemy attacks;",
-        "Has no place in the meta aside from contributing to big Jinhsi & Carlotta nukes, a niche which is not viable."
-      ],
-      "pros": [
-        "Provides shields and damage reduction to the team through her skill while they are active, which persist after switching;",
-        "Has a powerful Resonance Skill amplification Outro skill buff;",
-        "Has an innate parry which generates Concerto energy and reduces damage from big hits while requiring little timing."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
-        "tower_of_adversity": {
-          "tags": [],
-          "tier": "T4"
-        },
-        "whimpering_wastes": {
-          "tags": [],
-          "tier": "T4"
-        }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T4"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
-      }
-    },
-    "recommended_endgame_stats_target": [
-      "HP: 15000+",
-      "DEF: 1150+",
-      "ATK: 1800-2200+",
-      "CRIT Rate: 60-80%+",
-      "CRIT DMG: 210-260%+",
-      "Energy Regen: 100%-126%+On Moonlit Clouds Taoqi requires no Energy Regen at S5, Before S5 the estimate is 126% in a Carlotta+Shorekeeper team.",
-      "Havoc DMG Bonus: 30-60%+"
-    ],
-    "resonance_chain_dupes": [
-      {
-        "description": "Forte Circuit Power Shift's Shield is increased by 40%.",
-        "name": "Sequence Node 1",
-        "node": "S1"
-      },
-      {
-        "description": "The Crit. Rate and Crit. DMG of Resonance Liberation Unmovable is increased by 20% and 20%, respectively.",
-        "name": "Sequence Node 2",
-        "node": "S2"
-      },
-      {
-        "description": "The duration of Resonance Skill Rocksteady Shield is extended to 30s.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "When Taoqi successfully triggers Heavy Attack Strategic Parry, she restores 25% HP and increases her DEF by 50% for 5s. This can be triggered once every 15 seconds.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "The damage of Forte Circuit Power Shift is increased by 50%. When Forte Circuit Power Shift hits a target, restore 20 Resonance Energy.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "The damage of Taoqi's Basic Attack and Heavy Attack is increased by 40% while the Shield granted by Resonance Skill Rocksteady Shield holds.",
-        "name": "Sequence Node 6",
-        "node": "S6"
-      }
-    ],
-    "review": {
-      "sections": [
+      "commentary": "Offers a 10% unconditional Healing% boost and an most importantly a 15% ATK% boost for the entire team, lasting 30 seconds whenever you heal yourself or any of your allies. This bonus can be triggered by character abilities and weapon effects, is easy to keep active 100% of the time and is a big help for all party members.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_7.webp",
+      "main_echoes": [
         {
-          "heading": "Summary",
-          "paragraphs": [
-            "Taoqi is a 4-star Broadblade Havoc support who acts as a Skill DMG Amplifier and Shielder. Sporting one of the beefiest buffing Outro skills in the game, she is found to be desirable buff-wise for any Resonance Skill DMG-focused characters. But then, why is she bottom tier? Let's delve into some specifics.",
-            "Taoqi's main niche, as said in the introduction, and the most important part of her kit by far, is her Outro skill. It amplifies the incoming character's Resonance Skill DMG by 38%. This buff is absolutely massive: we have two characters in this game that scale almost entirely off of Resonance Skill DMG, Jinhsi and Carlotta. They also happen to be some of the best DPS characters in the game currently. In itself, this is enough to justify her position on a team with either of two of the best characters in the game. So it really calls into question why she's a bottom tier character. For that, we need to talk about the rest of her kit, starting with her Forte Circuit.",
-            "Her Forte Circuit allows her to consume her Damage Reduction shields generated by her Resonance Skill (which we cover later) in order to cast Timed Counters, that generate some Concerto Energy and a notable amount of Resonance Energy. However, this requires you to cast your Heavy Attack or Intro Skill prior, assuming you have some shields left. Your Heavy Attack causes Taoqi to stand still for 3 seconds waiting to receive an attack, the DMG of which will be reduced by 35% after which she will cast Strategic Parry, causing a minor amount of damage, Concerto Energy and Resonance Energy to be generated. So without parries or a Forte circuit to show for, all she has left is her Basic Attacks, her Skill and her Ultimate.",
-            "This is inherently problematic for many reasons: first, in the case you want to use it after her Strategic Parry, it requires you to get hit. This means, for starters, that you can write Taoqi off for any Hologram content where enemies will almost always oneshot you, so you can't get hit in the first place as the DMG reduction is too small without a Bell-Borne Geochelone Echo involved (which is suboptimal for DPS because you forfeit the amazing Impermanence Heron or Fallacy of No Return's damage boosts for it). However, it also means enemies HAVE to attack you for it to activate quickly (which is necessary to retain good DPS and clear endgame content in the required amount of time), something that's very unreliable. It's therefore not something you can consider in every rotation.",
-            "Additionally, when comparing Taoqi to any character, Parrying or Dodging manually generates a chunk of Concerto Energy quickly, consistently and easily, which Taoqi can also do and often ends up being ironically preferable over her Strategic Parries, simply because it's more consistent and much easier (her Strategic Parries having an awkward wind-up time unlike regular dodges, which makes it difficult to get used to and optimize).",
-            "Finally, for after an Intro Skill, you need to have shields pre-generated. You therefore need to cast her Skill pre-rotation as a result, something that not only the average player wouldn't do, but also that you need to not get hit with your generalist Support before casting your Intro with Taoqi for this to work in its entirety, meaning it won't be consistent once again and can't be considered for standard rotations. This means her Forte Circuit, in her standard rotations, can be disregarded pretty much entirely. Which could already look like pretty bad news, since a lot of characters' kits revolve around their Forte circuit. However, this is far from killing a character's viability in itself.",
-            "Her Ultimate is not good for a support: it simply does damage based on her DEF. Taoqi is not aiming to do crazy amounts of damage: all that she wants is to amplify the next character in line's damage and provide survivability to the team. As that works towards neither goal, it is only useful in providing Concerto energy for her - which, thankfully, it does well, so her Ultimate is pretty necessary and very much wanted, but is a lot of wasted potential in its effect. It nonetheless means building some Energy Regen on her is a requirement.",
-            "Her Resonance Skill actually holds some support capability: it recovers a huge chunk of Taoqi's own health and provides 15% all-type damage reduction that can apply to your whole party in the form of 3 consumable shields that expire upon taking a hit, while doing some damage and generating a good chunk of Concerto, all at once almost instantly on a 15 second cooldown. Which might unfortunately be the only not completely flawed part of her kit, beyond the fact that it only heals Taoqi herself and she typically won't be the one tanking hits, as your DPS will most often be the one taking damage. Nevertheless, it isn't a terrible ability.",
-            "However, being a heavy Broadblade user, she suffers from very long Basic Attack animations, which have a lot of wind-up and leave her vulnerable to being interrupted, not to mention in this game the shields she generates do not remedy this issue at all; chances are you'll have to dodge and interrupt your string - which, all things considered, really isn't that bad because the basics don't do damage as they scale off of ATK - or you'll take a hit, be staggered and have your attack string reset anyways due to the really long animations. Subsequently, this makes her Concerto rotation difficult to finish and her Outro (the most desirable part of her kit) difficult to access.",
-            "All in all, as much as this whole review has been practically doomposting Taoqi, she does hold a single niche, which is being able to amplify and contribute to big nukes to any Resonance Skill DMG focused characters, and as of right now that's mostly Jinhsi. Taoqi is indeed one of the characters that can provide the biggest buffs to your Jinhsi's insane nuking capabilities and that leads to huge Damage Per Screenshot moments. However, that is not a viable meta niche as Taoqi doesn't do much damage and takes a while to access her potent buffs, ruining her potential to contribute to an overall team's DPS. All of these factors explain why Taoqi is a bottom tier character in the meta. But hey, if you like Taoqi, by all means play her! Jinhsi is good enough that you can actually clear all the hardest endgame content with Taoqi on the team, so don't let this review affect your will to play her because you like her all too much! What matters at the end of the day is that you have fun playing characters you like, and we at Prydwen aren't here to discourage that at all.",
-            "To summarize, while Taoqi is a bottom-tier character due to her kit fundamentally not being viable in the meta, she nevertheless allows for some big Jinhsi nuke numbers - just make sure to run her on Moonlit Clouds, Outro into your Jinhsi, and you're good to go. Maybe Taoqi will find her ideal partner to support in the future, but as of Patch 1.4, that has unfortunately yet to happen. All of these factors amount to one conclusion: Taoqi has too many flaws to see effective meta use. Unless? Because she does hold a single niche, all thanks to her Outro being ever so valuable. Two of the best DPS characters in the game do Resonance Skill DMG almost exclusively: Carlotta and Jinhsi. She's directly compared to the premium Zhezhi, who outclasses Taoqi by far for a multitude of reasons, from higher damage, to shorter, more consistent rotations, to a more cohesive kit, and so on. Zhezhi even has Coordinated Attacks to contribute more to Jinhsi teams, where Taoqi doesn't. Lumi on the other hand is a fairer comparison: she's also 4 star, has the same 38% Skill DMG Amplify Outro buff, and a more cohesive kit than Taoqi. However, she has an even longer rotation time despite accessing similar buffs, so the two are comparable, but Taoqi ends up usually contributing to more team DPS due to her Outro buff lasting 14 seconds compared to Lumi's 10, and her rotation being slightly shorter while remaining fairly lengthy.",
-            "So all in all, she isn't the worst character in the game, compared to what some might believe, and she holds some genuine use in Jinhsi and Carlotta teams - where, once again, due to her rotations taking too long, some options will be preferred - but you are more than free to play her if you simply like her or want to see really big damage numbers on your Jinhsi and Carlotta. Those two DPS characters are strong enough in themselves to clear any form of content in the game, so as long as they have supports that make sense - a category Taoqi falls into, thus you'll be able to easily clear anything the game throws at you.",
-            "In conclusion, Taoqi isn't a perfect character and understandably bottom tier due to a lack of a cohesive kit and suffering a lot of comparison to stronger options. However, one part of her kit, her Outro skill, is really advantageous for some of the best DPS characters in the game and as a result, she ends up being very usable in teams that'll easily clear any of the endgame's content. While outclassed, she is by no means unusable, so go ahead and play her if you like her or simply want big damage numbers!"
+          "commentary": "Simple summon Echo that can be cast any time (ideally right before the wielder's Outro), granting 10% ATK to the team for 20s (sufficient for 2 other teammates' rotation times if cast right before Outro) as well as 10% Energy Regen to the wielder to help with Energy requirements.",
+          "id": "6000060",
+          "name": "Fallacy of No Return",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "2": [
+                "11.4%",
+                "1.14%",
+                "14.25%"
+              ],
+              "3": [
+                "12.88%",
+                "1.29%",
+                "16.11%"
+              ],
+              "4": [
+                "14.37%",
+                "1.44%",
+                "17.97%"
+              ],
+              "5": [
+                "15.86%",
+                "1.58%",
+                "19.82%"
+              ]
+            },
+            "template": "Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to {0} of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for 20s.\n\nHold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to {1} of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to {2} of max HP.\n\nCD: 20s."
+          },
+          "slug": "fallacy-of-no-return",
+          "sonata_groups": [
+            7
           ]
         }
       ],
-      "summary": "Taoqi is a 4-star Broadblade Havoc support who acts as a Skill DMG Amplifier and Shielder. Sporting one of the beefiest buffing Outro skills in the game, she is found to be desirable buff-wise for any Resonance Skill DMG-focused characters. But then, why is she bottom tier? Let's delve into some specifics."
+      "performance_pct": 1.0,
+      "set_id": 7,
+      "set_name": "Rejuvenating Glow",
+      "set_slug": "rejuvenating-glow",
+      "set_type": "standard",
+      "type": "best"
     },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
+      },
+      "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "main_echoes": [
+        {
+          "commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
+          "id": "330000030",
+          "name": "Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "194.10%",
+                "34.83%",
+                "25"
+              ],
+              "2": [
+                "223.22%",
+                "40.05%",
+                "25"
+              ],
+              "3": [
+                "252.33%",
+                "45.28%",
+                "25"
+              ],
+              "4": [
+                "281.45%",
+                "50.50%",
+                "25"
+              ],
+              "5": [
+                "310.56%",
+                "55.73%",
+                "25"
+              ]
+            },
+            "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
+          },
+          "slug": "impermanence-heron",
+          "sonata_groups": [
+            8
+          ]
+        }
+      ],
+      "performance_pct": null,
+      "set_id": 8,
+      "set_name": "Moonlit Clouds",
+      "set_slug": "moonlit-clouds",
+      "set_type": "standard",
+      "type": "special"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
+        "DEF%",
+        "DEF%"
+      ],
+      "cost_3": [
+        "Energy Regen / Havoc DMG%",
+        "Energy Regen / Havoc DMG"
+      ],
+      "cost_4": [
+        "DEF%"
+      ]
+    },
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "DEF%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "DEF"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > DEF% > DEF"
+    }
+  },
+  "element": "Havoc",
+  "endgame_stat_notes": [
+    "Keep in mind that even when optimized, Taoqi deals very low personal damage, meaning investing in her damage is fully skippable. Energy Regen requirements are by far the most important stat shown."
+  ],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15000,
+      "note": null,
+      "raw": "15000+",
+      "stat": "HP"
+    },
+    {
+      "max": null,
+      "min": 1150,
+      "note": null,
+      "raw": "1150+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2200,
+      "min": 1800,
+      "note": null,
+      "raw": "1800-2200+",
+      "stat": "ATK"
+    },
+    {
+      "max": 80,
+      "min": 60,
+      "note": null,
+      "raw": "60-80%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 210,
+      "note": null,
+      "raw": "210-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": 126,
+      "min": 100,
+      "note": "On Moonlit Clouds Taoqi requires no Energy Regen at S5, Before S5 the estimate is 126% in a Carlotta+Shorekeeper team.",
+      "raw": "100%-126%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 60,
+      "min": 30,
+      "note": null,
+      "raw": "30-60%+",
+      "stat": "Havoc DMG Bonus"
+    }
+  ],
+  "game_id": "1601",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/taoqi.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "Havoc DMG",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "DEF%",
+      "unit": "pct",
+      "value": 15.2
+    }
+  ],
+  "name": "Taoqi",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/taoqi_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/taoqi_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/taoqi_icon.webp",
+    "introduction": "Taoqi is the director of border defense at the Ministry of Development. Despite her seemingly laid-back demeanor, she consistently proves to be a dependable and supportive individual, always lending her hand to those in need. Taoqi is not only a reliable colleague, but also a trustworthy friend that people can confide in.",
+    "videos": []
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Has one of the longest support rotations in the game;",
+      "Little to no use of her sequences to the rest of her team, unlike many other available supports;",
+      "Has some of the slowest attack animations of any character in the game, opening her up to being interrupted by enemy attacks;",
+      "Has no place in the meta aside from contributing to big Jinhsi & Carlotta nukes, a niche which is not viable."
+    ],
+    "pros": [
+      "Provides shields and damage reduction to the team through her skill while they are active, which persist after switching;",
+      "Has a powerful Resonance Skill amplification Outro skill buff;",
+      "Has an innate parry which generates Concerto energy and reduces damage from big hits while requiring little timing."
+    ]
+  },
+  "prydwen_id": "cmoxpqegl00cjoau0efv7qfpg",
+  "rarity": 4,
+  "ratings": {
+    "roles": [
+      {
+        "role": "hybrid",
+        "tower_of_adversity": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
+          "tags": [],
+          "tier": "T4"
+        },
+        "value": {
+          "marks": null,
+          "rating": 5,
+          "role": "hybrid",
+          "tags": [
+            "Free"
+          ],
+          "tier": "T4"
+        },
+        "whimpering_wastes": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
+          "tags": [],
+          "tier": "T4"
+        }
+      }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Forte Circuit Power Shift's Shield is increased by 40%.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
+    },
+    {
+      "description": "The Crit. Rate and Crit. DMG of Resonance Liberation Unmovable is increased by 20% and 20%, respectively.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "The duration of Resonance Skill Rocksteady Shield is extended to 30s.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "When Taoqi successfully triggers Heavy Attack Strategic Parry, she restores 25% HP and increases her DEF by 50% for 5s. This can be triggered once every 15 seconds.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "The damage of Forte Circuit Power Shift is increased by 50%. When Forte Circuit Power Shift hits a target, restore 20 Resonance Energy.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "The damage of Taoqi's Basic Attack and Heavy Attack is increased by 40% while the Shield granted by Resonance Skill Rocksteady Shield holds.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
+      {
+        "heading": "Summary",
+        "paragraphs": [
+          "Taoqi is a 4-star Broadblade Havoc support who acts as a Skill DMG Amplifier and Shielder. Sporting one of the beefiest buffing Outro skills in the game, she is found to be desirable buff-wise for any Resonance Skill DMG-focused characters. But then, why is she bottom tier? Let's delve into some specifics.",
+          "Taoqi's main niche, as said in the introduction, and the most important part of her kit by far, is her Outro skill. It amplifies the incoming character's Resonance Skill DMG by 38%. This buff is absolutely massive: we have two characters in this game that scale almost entirely off of Resonance Skill DMG, Jinhsi and Carlotta. They also happen to be some of the best DPS characters in the game currently. In itself, this is enough to justify her position on a team with either of two of the best characters in the game. So it really calls into question why she's a bottom tier character. For that, we need to talk about the rest of her kit, starting with her Forte Circuit.",
+          "Her Forte Circuit allows her to consume her Damage Reduction shields generated by her Resonance Skill (which we cover later) in order to cast Timed Counters, that generate some Concerto Energy and a notable amount of Resonance Energy. However, this requires you to cast your Heavy Attack or Intro Skill prior, assuming you have some shields left. Your Heavy Attack causes Taoqi to stand still for 3 seconds waiting to receive an attack, the DMG of which will be reduced by 35% after which she will cast Strategic Parry, causing a minor amount of damage, Concerto Energy and Resonance Energy to be generated. So without parries or a Forte circuit to show for, all she has left is her Basic Attacks, her Skill and her Ultimate.",
+          "This is inherently problematic for many reasons: first, in the case you want to use it after her Strategic Parry, it requires you to get hit. This means, for starters, that you can write Taoqi off for any Hologram content where enemies will almost always oneshot you, so you can't get hit in the first place as the DMG reduction is too small without a Bell-Borne Geochelone Echo involved (which is suboptimal for DPS because you forfeit the amazing Impermanence Heron or Fallacy of No Return's damage boosts for it). However, it also means enemies HAVE to attack you for it to activate quickly (which is necessary to retain good DPS and clear endgame content in the required amount of time), something that's very unreliable. It's therefore not something you can consider in every rotation.",
+          "Additionally, when comparing Taoqi to any character, Parrying or Dodging manually generates a chunk of Concerto Energy quickly, consistently and easily, which Taoqi can also do and often ends up being ironically preferable over her Strategic Parries, simply because it's more consistent and much easier (her Strategic Parries having an awkward wind-up time unlike regular dodges, which makes it difficult to get used to and optimize).",
+          "Finally, for after an Intro Skill, you need to have shields pre-generated. You therefore need to cast her Skill pre-rotation as a result, something that not only the average player wouldn't do, but also that you need to not get hit with your generalist Support before casting your Intro with Taoqi for this to work in its entirety, meaning it won't be consistent once again and can't be considered for standard rotations. This means her Forte Circuit, in her standard rotations, can be disregarded pretty much entirely. Which could already look like pretty bad news, since a lot of characters' kits revolve around their Forte circuit. However, this is far from killing a character's viability in itself.",
+          "Her Ultimate is not good for a support: it simply does damage based on her DEF. Taoqi is not aiming to do crazy amounts of damage: all that she wants is to amplify the next character in line's damage and provide survivability to the team. As that works towards neither goal, it is only useful in providing Concerto energy for her - which, thankfully, it does well, so her Ultimate is pretty necessary and very much wanted, but is a lot of wasted potential in its effect. It nonetheless means building some Energy Regen on her is a requirement.",
+          "Her Resonance Skill actually holds some support capability: it recovers a huge chunk of Taoqi's own health and provides 15% all-type damage reduction that can apply to your whole party in the form of 3 consumable shields that expire upon taking a hit, while doing some damage and generating a good chunk of Concerto, all at once almost instantly on a 15 second cooldown. Which might unfortunately be the only not completely flawed part of her kit, beyond the fact that it only heals Taoqi herself and she typically won't be the one tanking hits, as your DPS will most often be the one taking damage. Nevertheless, it isn't a terrible ability.",
+          "However, being a heavy Broadblade user, she suffers from very long Basic Attack animations, which have a lot of wind-up and leave her vulnerable to being interrupted, not to mention in this game the shields she generates do not remedy this issue at all; chances are you'll have to dodge and interrupt your string - which, all things considered, really isn't that bad because the basics don't do damage as they scale off of ATK - or you'll take a hit, be staggered and have your attack string reset anyways due to the really long animations. Subsequently, this makes her Concerto rotation difficult to finish and her Outro (the most desirable part of her kit) difficult to access.",
+          "All in all, as much as this whole review has been practically doomposting Taoqi, she does hold a single niche, which is being able to amplify and contribute to big nukes to any Resonance Skill DMG focused characters, and as of right now that's mostly Jinhsi. Taoqi is indeed one of the characters that can provide the biggest buffs to your Jinhsi's insane nuking capabilities and that leads to huge Damage Per Screenshot moments. However, that is not a viable meta niche as Taoqi doesn't do much damage and takes a while to access her potent buffs, ruining her potential to contribute to an overall team's DPS. All of these factors explain why Taoqi is a bottom tier character in the meta. But hey, if you like Taoqi, by all means play her! Jinhsi is good enough that you can actually clear all the hardest endgame content with Taoqi on the team, so don't let this review affect your will to play her because you like her all too much! What matters at the end of the day is that you have fun playing characters you like, and we at Prydwen aren't here to discourage that at all.",
+          "To summarize, while Taoqi is a bottom-tier character due to her kit fundamentally not being viable in the meta, she nevertheless allows for some big Jinhsi nuke numbers - just make sure to run her on Moonlit Clouds, Outro into your Jinhsi, and you're good to go. Maybe Taoqi will find her ideal partner to support in the future, but as of Patch 1.4, that has unfortunately yet to happen. All of these factors amount to one conclusion: Taoqi has too many flaws to see effective meta use. Unless? Because she does hold a single niche, all thanks to her Outro being ever so valuable. Two of the best DPS characters in the game do Resonance Skill DMG almost exclusively: Carlotta and Jinhsi. She's directly compared to the premium Zhezhi, who outclasses Taoqi by far for a multitude of reasons, from higher damage, to shorter, more consistent rotations, to a more cohesive kit, and so on. Zhezhi even has Coordinated Attacks to contribute more to Jinhsi teams, where Taoqi doesn't. Lumi on the other hand is a fairer comparison: she's also 4 star, has the same 38% Skill DMG Amplify Outro buff, and a more cohesive kit than Taoqi. However, she has an even longer rotation time despite accessing similar buffs, so the two are comparable, but Taoqi ends up usually contributing to more team DPS due to her Outro buff lasting 14 seconds compared to Lumi's 10, and her rotation being slightly shorter while remaining fairly lengthy.",
+          "So all in all, she isn't the worst character in the game, compared to what some might believe, and she holds some genuine use in Jinhsi and Carlotta teams - where, once again, due to her rotations taking too long, some options will be preferred - but you are more than free to play her if you simply like her or want to see really big damage numbers on your Jinhsi and Carlotta. Those two DPS characters are strong enough in themselves to clear any form of content in the game, so as long as they have supports that make sense - a category Taoqi falls into, thus you'll be able to easily clear anything the game throws at you.",
+          "In conclusion, Taoqi isn't a perfect character and understandably bottom tier due to a lack of a cohesive kit and suffering a lot of comparison to stronger options. However, one part of her kit, her Outro skill, is really advantageous for some of the best DPS characters in the game and as a result, she ends up being very usable in teams that'll easily clear any of the endgame's content. While outclassed, she is by no means unusable, so go ahead and play her if you like her or simply want big damage numbers!"
+        ]
+      }
+    ],
+    "summary": "Taoqi is a 4-star Broadblade Havoc support who acts as a Skill DMG Amplifier and Shielder. Sporting one of the beefiest buffing Outro skills in the game, she is found to be desirable buff-wise for any Resonance Skill DMG-focused characters. But then, why is she bottom tier? Let's delve into some specifics."
+  },
+  "rotations": {
+    "overview": "Due to the fact Taoqi is primarily defined by her outro ability, but has fairly limited concerto and resonance energy generating tools, her rotations aren't quite as defined as other characters. Because of this Taoqi is a character that benefits substantially from gaining bonus Concerto energy wherever possible.Echo Usage: Taoqi has two categories of Echo Choices available to her. When using the more proactive Moonlit Clouds set and Impermanence Heron Echo use it at the end of her rotation before her outro and perform a swap cancel. When running the more passive Rejuvenating Glow set and either the Bellborne or Fallacy Echo use it as needed but ensure it's active during your main DPS's damaging window.",
     "rotations": [
       {
-        "rotation_name": "SAMPLE TAOQI ROTATION",
+        "description": "As mentioned above Taoqi's rotations aren't clear cut but below is a fixed rotation that can be performed as long as some preparation is made beforehand.\n\nBefore starting the rotation perform a set of preparatory attacks in order to generate concerto energy. Note: if you are using a concerto generating weapon like Discord one or even all of these pre-rotation attacks may be skipped.",
+        "name": "SAMPLE TAOQI ROTATION",
         "steps": [
           "Basic P1 (pre-rotation)",
           "Basic P2 (pre-rotation)",
@@ -272,7 +449,12 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": []
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Forte Circuit",
@@ -280,561 +462,807 @@
         "Res. Liberation",
         "Basic Attack",
         "Intro Skill"
-      ]
+      ],
+      "role": "Support"
     },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackTaoqi performs up to 4 continuous attacks, dealing Havoc DMG.Heavy AttackTaoqi consumes Stamina and enters Rocksteady Defense state.Rocksteady DefenseTaoqi's damage taken is reduced by 35%.When Taoqi is attacked during Rocksteady Defense, she will cast Strategic ParryStrategic Parry is automatically cast after Rocksteady Defense lasts for 3sIf Taoqi is attacked when casting Resonance Skill Rocksteady Shield, Strategic Parry is automatically cast. Strategic ParryAttack the target, dealing Havoc DMG.Mid-air AttackConsumes Stamina to perform a Mid-Air Plunging Attack, dealing Havoc DMG.Dodge CounterUse Basic Attack after a successful Dodge to attack the target, dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "45.34%",
-            "Lv10": "90.15%",
-            "Lv2": "49.06%",
-            "Lv3": "52.78%",
-            "Lv4": "57.99%",
-            "Lv5": "61.70%",
-            "Lv6": "65.98%",
-            "Lv7": "71.93%",
-            "Lv8": "77.88%",
-            "Lv9": "83.83%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "42.67%",
-            "Lv10": "84.84%",
-            "Lv2": "46.17%",
-            "Lv3": "49.67%",
-            "Lv4": "54.57%",
-            "Lv5": "58.07%",
-            "Lv6": "62.09%",
-            "Lv7": "67.69%",
-            "Lv8": "73.29%",
-            "Lv9": "78.89%",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "56.00%",
-            "Lv10": "111.34%",
-            "Lv2": "60.60%",
-            "Lv3": "65.19%",
-            "Lv4": "71.62%",
-            "Lv5": "76.21%",
-            "Lv6": "81.49%",
-            "Lv7": "88.84%",
-            "Lv8": "96.18%",
-            "Lv9": "103.53%",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "136.00%",
-            "Lv10": "270.39%",
-            "Lv2": "147.16%",
-            "Lv3": "158.31%",
-            "Lv4": "173.92%",
-            "Lv5": "185.07%",
-            "Lv6": "197.90%",
-            "Lv7": "215.74%",
-            "Lv8": "233.58%",
-            "Lv9": "251.43%",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "110.84%",
-            "Lv10": "220.37%",
-            "Lv2": "119.93%",
-            "Lv3": "129.02%",
-            "Lv4": "141.75%",
-            "Lv5": "150.84%",
-            "Lv6": "161.29%",
-            "Lv7": "175.83%",
-            "Lv8": "190.37%",
-            "Lv9": "204.91%",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "35%",
-            "Lv10": "35%",
-            "Lv2": "35%",
-            "Lv3": "35%",
-            "Lv4": "35%",
-            "Lv5": "35%",
-            "Lv6": "35%",
-            "Lv7": "35%",
-            "Lv8": "35%",
-            "Lv9": "35%",
-            "Name": "Heavy Attack Damage Reduction"
-          },
-          {
-            "Lv1": "39.59% DEF",
-            "Lv10": "78.70% DEF",
-            "Lv2": "42.84% DEF",
-            "Lv3": "46.08% DEF",
-            "Lv4": "50.63% DEF",
-            "Lv5": "53.87% DEF",
-            "Lv6": "57.61% DEF",
-            "Lv7": "62.80% DEF",
-            "Lv8": "67.99% DEF",
-            "Lv9": "73.19% DEF",
-            "Name": "Strategic Parry Damage"
-          },
-          {
-            "Lv1": "62%",
-            "Lv10": "123.27%",
-            "Lv2": "67.09%",
-            "Lv3": "72.17%",
-            "Lv4": "79.29%",
-            "Lv5": "84.37%",
-            "Lv6": "90.22%",
-            "Lv7": "98.36%",
-            "Lv8": "106.49%",
-            "Lv9": "114.62%",
-            "Name": "Mid-Air Attack Damage"
-          },
-          {
-            "Lv1": "125%",
-            "Lv10": "248.52%",
-            "Lv2": "135.25%",
-            "Lv3": "145.50%",
-            "Lv4": "159.85%",
-            "Lv5": "170.10%",
-            "Lv6": "181.89%",
-            "Lv7": "198.29%",
-            "Lv8": "214.69%",
-            "Lv9": "231.09%",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Heavy Attack Stamina Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-Air Attack Stamina Cost"
-          }
-        ],
-        "name": "Concealed Edge",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Taoqi deals Havoc DMG to surrounding targets, generating 3 Rocksteady Shield and restoring HP to Taoqi. If attacked when casting Fortified Defense, Strategic Parry will be automatically cast.Rocksteady ShieldWhen the on-field character is attacked, 1 Rocksteady Shield is consumed to reduce the damage taken.",
-        "multipliers": [
-          {
-            "Lv1": "67.86% DEF",
-            "Lv10": "134.92% DEF",
-            "Lv2": "73.43% DEF",
-            "Lv3": "78.99% DEF",
-            "Lv4": "86.78% DEF",
-            "Lv5": "92.35% DEF",
-            "Lv6": "98.75% DEF",
-            "Lv7": "107.65% DEF",
-            "Lv8": "116.55% DEF",
-            "Lv9": "125.46% DEF",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "950+45.00% DEF",
-            "Lv10": "1805+94.50% DEF",
-            "Lv2": "1064+46.80% DEF",
-            "Lv3": "1187+48.60% DEF",
-            "Lv4": "1330+51.30% DEF",
-            "Lv5": "1501+54.90% DEF",
-            "Lv6": "1662+58.50% DEF",
-            "Lv7": "1691+65.25% DEF",
-            "Lv8": "1729+72.90% DEF",
-            "Lv9": "1757+81.00% DEF",
-            "Name": "HP recovery"
-          },
-          {
-            "Lv1": "15.00%",
-            "Lv10": "15.00%",
-            "Lv2": "15.00%",
-            "Lv3": "15.00%",
-            "Lv4": "15.00%",
-            "Lv5": "15.00%",
-            "Lv6": "15.00%",
-            "Lv7": "15.00%",
-            "Lv8": "15.00%",
-            "Lv9": "15.00%",
-            "Name": "Rocksteady Shield Damage Reduction"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Fortified Defense",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Launch an attack based on Taoqi's DEF on the target, dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "226.20% DEF",
-            "Lv10": "449.71% DEF",
-            "Lv2": "244.75% DEF",
-            "Lv3": "263.30% DEF",
-            "Lv4": "289.27% DEF",
-            "Lv5": "307.82% DEF",
-            "Lv6": "329.15% DEF",
-            "Lv7": "358.83% DEF",
-            "Lv8": "388.50% DEF",
-            "Lv9": "418.18% DEF",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "16",
-            "Lv10": "16",
-            "Lv2": "16",
-            "Lv3": "16",
-            "Lv4": "16",
-            "Lv5": "16",
-            "Lv6": "16",
-            "Lv7": "16",
-            "Lv8": "16",
-            "Lv9": "16",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Unmovable",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Timed CountersWhen carrying \"Resolving Caliber\", use Basic Attack after Heavy Attack: Strategic Parry or Intro Skill: Defense Formation to cast Timed Counters, performing up to 3 consecutive attacks, dealing Havoc DMG, considered as Basic Attack damage.Timed Counters consume 1 \"Resolving Caliber\" upon hitting an enemy to grant a shield. After casting the Intro Skill Defense Formation, using Basic Attack can directly cast Timed Counters.Resolving CaliberTaoqi can hold up to 3 Resolving Caliber. Basic Attack IV will consume all of Taoqi's Rocksteady Shields to obtain that many \"Resolving Caliber\".\nWhile Rocksteady Shield exists, when the on-field character is attacked, 1 Rocksteady Shield will be consumed, and \"Resolving Caliber\" is recovered. After Rocksteady Shield ends, all remaining Rocksteady Shield will be consumed to grant that many \"Resolving Caliber\".",
-        "multipliers": [
-          {
-            "Lv1": "43.36% DEF",
-            "Lv10": "86.20% DEF",
-            "Lv2": "46.92% DEF",
-            "Lv3": "50.47% DEF",
-            "Lv4": "55.45% DEF",
-            "Lv5": "59.00% DEF",
-            "Lv6": "63.09% DEF",
-            "Lv7": "68.78% DEF",
-            "Lv8": "74.47% DEF",
-            "Lv9": "80.16% DEF",
-            "Name": "Timed Counters Part 1 Damage"
-          },
-          {
-            "Lv1": "55.80% DEF",
-            "Lv10": "110.93% DEF",
-            "Lv2": "60.38% DEF",
-            "Lv3": "64.95% DEF",
-            "Lv4": "71.36% DEF",
-            "Lv5": "75.93% DEF",
-            "Lv6": "81.19% DEF",
-            "Lv7": "88.51% DEF",
-            "Lv8": "95.83% DEF",
-            "Lv9": "103.16% DEF",
-            "Name": "Timed Counters Part 2 Damage"
-          },
-          {
-            "Lv1": "73.14% DEF",
-            "Lv10": "145.41% DEF",
-            "Lv2": "79.14% DEF",
-            "Lv3": "85.14% DEF",
-            "Lv4": "93.53% DEF",
-            "Lv5": "99.53% DEF",
-            "Lv6": "106.43% DEF",
-            "Lv7": "116.02% DEF",
-            "Lv8": "125.62% DEF",
-            "Lv9": "135.22% DEF",
-            "Name": "Timed Counters Part 3 Damage"
-          },
-          {
-            "Lv1": "300+11.25% DEF",
-            "Lv10": "570+23.62% DEF",
-            "Lv2": "336+11.7% DEF",
-            "Lv3": "375+12.15% DEF",
-            "Lv4": "420+12.82% DEF",
-            "Lv5": "474+13.72% DEF",
-            "Lv6": "525+14.62% DEF",
-            "Lv7": "534+16.31% DEF",
-            "Lv8": "546+18.22% DEF",
-            "Lv9": "555+20.25% DEF",
-            "Name": "Timed Counters Part 1 Shield"
-          },
-          {
-            "Lv1": "450+16.87% DEF",
-            "Lv10": "855+35.43% DEF",
-            "Lv2": "504+17.55% DEF",
-            "Lv3": "562+18.22% DEF",
-            "Lv4": "630+19.23% DEF",
-            "Lv5": "711+20.58% DEF",
-            "Lv6": "787+21.93% DEF",
-            "Lv7": "801+24.46% DEF",
-            "Lv8": "819+27.33% DEF",
-            "Lv9": "832+30.37% DEF",
-            "Name": "Timed Counters Part 2 Shield"
-          },
-          {
-            "Lv1": "750+28.12% DEF",
-            "Lv10": "1425+59.06% DEF",
-            "Lv2": "840+29.25% DEF",
-            "Lv3": "937+30.37% DEF",
-            "Lv4": "1050+32.06% DEF",
-            "Lv5": "1185+34.31% DEF",
-            "Lv6": "1312+36.56% DEF",
-            "Lv7": "1335+40.78% DEF",
-            "Lv8": "1365+45.56% DEF",
-            "Lv9": "1387+50.62% DEF",
-            "Name": "Timed Counters Part 3 Shield"
-          },
-          {
-            "Lv1": "18",
-            "Lv10": "18",
-            "Lv2": "18",
-            "Lv3": "18",
-            "Lv4": "18",
-            "Lv5": "18",
-            "Lv6": "18",
-            "Lv7": "18",
-            "Lv8": "18",
-            "Lv9": "18",
-            "Name": "Shield Duration"
-          }
-        ],
-        "name": "Power Shift",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "During the duration of the Resonance Skill Rocksteady Shield, the Character's DEF is increased by 15%.",
-        "multipliers": [],
-        "name": "Steadfast Protection ",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "After Heavy Attack: Strategic Parry is successfully triggered, 25 Stamina is recovered.",
-        "multipliers": [],
-        "name": "Unyielding",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Attack the target, dealing Havoc DMG.",
-        "multipliers": [
-          {
-            "Lv1": "105.00%",
-            "Lv10": "208.76%",
-            "Lv2": "113.61%",
-            "Lv3": "122.22%",
-            "Lv4": "134.28%",
-            "Lv5": "142.89%",
-            "Lv6": "152.79%",
-            "Lv7": "166.57%",
-            "Lv8": "180.34%",
-            "Lv9": "194.12%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Defense Formation",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 38% Resonance Skill DMG Deepen for 14 seconds or until the character is switched.",
-        "multipliers": [],
-        "name": "Iron Will",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "carlotta"
-        ],
-        "commentary": "By far Taoqi's best DPS to support, as almost all of her damage is Resonance Skill DMG, which Taoqi amplifies by 38% on Outro, making the pair very natural. It's far from Carlotta's best team because Taoqi takes too long to get her buffs off, meaning it's only a good pair for nuke teams. But it's still viable enough to clear all content (as Carlotta is just that strong)."
-      },
-      {
-        "characters": [
-          "jinhsi"
-        ],
-        "commentary": "Taoqi can also support Jinhsi to deal great nuke DMG via Jinhsi's Skill decently you pair the two with Verina to make sure Forte stacks can be generated (Coordinated Attacks boost Forte stack generation immensely and are necessary for good Jinhsi nukes, something Taoqi doesn't have). It's far from meta but leads to good damage per screenshot."
-      },
-      {
-        "characters": [
-          "verina"
-        ],
-        "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
-      },
-      {
-        "characters": [
-          "the-shorekeeper"
-        ],
-        "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+    {
+      "commentary": "",
+      "order": [
+        "Res. Liberation",
+        "Forte Circuit",
+        "Res. Skill",
+        "Basic Attack",
+        "Intro Skill"
+      ],
+      "role": "DPS"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nTaoqi performs up to 4 continuous attacks, dealing Havoc DMG.\n\nHeavy Attack\n\nTaoqi consumes Stamina and enters Rocksteady Defense state.\n\nRocksteady Defense\n\nTaoqi's damage taken is reduced by 35%.\n\nWhen Taoqi is attacked during Rocksteady Defense, she will cast Strategic Parry\n\nStrategic Parry is automatically cast after Rocksteady Defense lasts for 3s\n\nIf Taoqi is attacked when casting Resonance Skill Rocksteady Shield, Strategic Parry is automatically cast.\n\nStrategic Parry\n\nAttack the target, dealing Havoc DMG.\n\nMid-air Attack\n\nConsumes Stamina to perform a Mid-Air Plunging Attack, dealing Havoc DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Havoc DMG.",
+      "multipliers": [
         {
-          "material_name": "Iris",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "45.34%",
+            "10": "90.15%",
+            "2": "49.06%",
+            "3": "52.78%",
+            "4": "57.99%",
+            "5": "61.70%",
+            "6": "65.98%",
+            "7": "71.93%",
+            "8": "77.88%",
+            "9": "83.83%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Gold-Dissolving Feather",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "42.67%",
+            "10": "84.84%",
+            "2": "46.17%",
+            "3": "49.67%",
+            "4": "54.57%",
+            "5": "58.07%",
+            "6": "62.09%",
+            "7": "67.69%",
+            "8": "73.29%",
+            "9": "78.89%"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "56.00%",
+            "10": "111.34%",
+            "2": "60.60%",
+            "3": "65.19%",
+            "4": "71.62%",
+            "5": "76.21%",
+            "6": "81.49%",
+            "7": "88.84%",
+            "8": "96.18%",
+            "9": "103.53%"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "136.00%",
+            "10": "270.39%",
+            "2": "147.16%",
+            "3": "158.31%",
+            "4": "173.92%",
+            "5": "185.07%",
+            "6": "197.90%",
+            "7": "215.74%",
+            "8": "233.58%",
+            "9": "251.43%"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "110.84%",
+            "10": "220.37%",
+            "2": "119.93%",
+            "3": "129.02%",
+            "4": "141.75%",
+            "5": "150.84%",
+            "6": "161.29%",
+            "7": "175.83%",
+            "8": "190.37%",
+            "9": "204.91%"
+          },
+          "name": "Heavy Attack Damage"
         },
         {
-          "material_name": "FF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "35%",
+            "10": "35%",
+            "2": "35%",
+            "3": "35%",
+            "4": "35%",
+            "5": "35%",
+            "6": "35%",
+            "7": "35%",
+            "8": "35%",
+            "9": "35%"
+          },
+          "name": "Heavy Attack Damage Reduction"
+        },
+        {
+          "levels": {
+            "1": "39.59% DEF",
+            "10": "78.70% DEF",
+            "2": "42.84% DEF",
+            "3": "46.08% DEF",
+            "4": "50.63% DEF",
+            "5": "53.87% DEF",
+            "6": "57.61% DEF",
+            "7": "62.80% DEF",
+            "8": "67.99% DEF",
+            "9": "73.19% DEF"
+          },
+          "name": "Strategic Parry Damage"
+        },
+        {
+          "levels": {
+            "1": "62%",
+            "10": "123.27%",
+            "2": "67.09%",
+            "3": "72.17%",
+            "4": "79.29%",
+            "5": "84.37%",
+            "6": "90.22%",
+            "7": "98.36%",
+            "8": "106.49%",
+            "9": "114.62%"
+          },
+          "name": "Mid-Air Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "125%",
+            "10": "248.52%",
+            "2": "135.25%",
+            "3": "145.50%",
+            "4": "159.85%",
+            "5": "170.10%",
+            "6": "181.89%",
+            "7": "198.29%",
+            "8": "214.69%",
+            "9": "231.09%"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Heavy Attack Stamina Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-Air Attack Stamina Cost"
         }
       ],
-      "skill_upgrades": [
+      "name": "Concealed Edge",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Taoqi deals Havoc DMG to surrounding targets, generating 3 Rocksteady Shield and restoring HP to Taoqi. If attacked when casting Fortified Defense, Strategic Parry will be automatically cast.\n\nRocksteady Shield\n\nWhen the on-field character is attacked, 1 Rocksteady Shield is consumed to reduce the damage taken.",
+      "multipliers": [
         {
-          "material_name": "Unwarranted Feather",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "67.86% DEF",
+            "10": "134.92% DEF",
+            "2": "73.43% DEF",
+            "3": "78.99% DEF",
+            "4": "86.78% DEF",
+            "5": "92.35% DEF",
+            "6": "98.75% DEF",
+            "7": "107.65% DEF",
+            "8": "116.55% DEF",
+            "9": "125.46% DEF"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "LF Howler Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "950+45.00% DEF",
+            "10": "1805+94.50% DEF",
+            "2": "1064+46.80% DEF",
+            "3": "1187+48.60% DEF",
+            "4": "1330+51.30% DEF",
+            "5": "1501+54.90% DEF",
+            "6": "1662+58.50% DEF",
+            "7": "1691+65.25% DEF",
+            "8": "1729+72.90% DEF",
+            "9": "1757+81.00% DEF"
+          },
+          "name": "HP recovery"
         },
         {
-          "material_name": "MF Howler Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "15.00%",
+            "10": "15.00%",
+            "2": "15.00%",
+            "3": "15.00%",
+            "4": "15.00%",
+            "5": "15.00%",
+            "6": "15.00%",
+            "7": "15.00%",
+            "8": "15.00%",
+            "9": "15.00%"
+          },
+          "name": "Rocksteady Shield Damage Reduction"
         },
         {
-          "material_name": "HF Howler Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "FF Howler Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Fortified Defense",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Launch an attack based on Taoqi's DEF on the target, dealing Havoc DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "226.20% DEF",
+            "10": "449.71% DEF",
+            "2": "244.75% DEF",
+            "3": "263.30% DEF",
+            "4": "289.27% DEF",
+            "5": "307.82% DEF",
+            "6": "329.15% DEF",
+            "7": "358.83% DEF",
+            "8": "388.50% DEF",
+            "9": "418.18% DEF"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "Waveworn Residue 210",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "16",
+            "10": "16",
+            "2": "16",
+            "3": "16",
+            "4": "16",
+            "5": "16",
+            "6": "16",
+            "7": "16",
+            "8": "16",
+            "9": "16"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "Waveworn Residue 226",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Res. Energy Cost"
         },
         {
-          "material_name": "Waveworn Residue 235",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Unmovable",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Timed Counters\n\nWhen carrying \"Resolving Caliber\", use Basic Attack after Heavy Attack: Strategic Parry or Intro Skill: Defense Formation to cast Timed Counters, performing up to 3 consecutive attacks, dealing Havoc DMG, considered as Basic Attack damage.\n\nTimed Counters consume 1 \"Resolving Caliber\" upon hitting an enemy to grant a shield. After casting the Intro Skill Defense Formation, using Basic Attack can directly cast Timed Counters.\n\nResolving Caliber\n\nTaoqi can hold up to 3 Resolving Caliber. Basic Attack IV will consume all of Taoqi's Rocksteady Shields to obtain that many \"Resolving Caliber\".\nWhile Rocksteady Shield exists, when the on-field character is attacked, 1 Rocksteady Shield will be consumed, and \"Resolving Caliber\" is recovered. After Rocksteady Shield ends, all remaining Rocksteady Shield will be consumed to grant that many \"Resolving Caliber\".",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "43.36% DEF",
+            "10": "86.20% DEF",
+            "2": "46.92% DEF",
+            "3": "50.47% DEF",
+            "4": "55.45% DEF",
+            "5": "59.00% DEF",
+            "6": "63.09% DEF",
+            "7": "68.78% DEF",
+            "8": "74.47% DEF",
+            "9": "80.16% DEF"
+          },
+          "name": "Timed Counters Part 1 Damage"
         },
         {
-          "material_name": "Waveworn Residue 239",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "55.80% DEF",
+            "10": "110.93% DEF",
+            "2": "60.38% DEF",
+            "3": "64.95% DEF",
+            "4": "71.36% DEF",
+            "5": "75.93% DEF",
+            "6": "81.19% DEF",
+            "7": "88.51% DEF",
+            "8": "95.83% DEF",
+            "9": "103.16% DEF"
+          },
+          "name": "Timed Counters Part 2 Damage"
+        },
+        {
+          "levels": {
+            "1": "73.14% DEF",
+            "10": "145.41% DEF",
+            "2": "79.14% DEF",
+            "3": "85.14% DEF",
+            "4": "93.53% DEF",
+            "5": "99.53% DEF",
+            "6": "106.43% DEF",
+            "7": "116.02% DEF",
+            "8": "125.62% DEF",
+            "9": "135.22% DEF"
+          },
+          "name": "Timed Counters Part 3 Damage"
+        },
+        {
+          "levels": {
+            "1": "300+11.25% DEF",
+            "10": "570+23.62% DEF",
+            "2": "336+11.7% DEF",
+            "3": "375+12.15% DEF",
+            "4": "420+12.82% DEF",
+            "5": "474+13.72% DEF",
+            "6": "525+14.62% DEF",
+            "7": "534+16.31% DEF",
+            "8": "546+18.22% DEF",
+            "9": "555+20.25% DEF"
+          },
+          "name": "Timed Counters Part 1 Shield"
+        },
+        {
+          "levels": {
+            "1": "450+16.87% DEF",
+            "10": "855+35.43% DEF",
+            "2": "504+17.55% DEF",
+            "3": "562+18.22% DEF",
+            "4": "630+19.23% DEF",
+            "5": "711+20.58% DEF",
+            "6": "787+21.93% DEF",
+            "7": "801+24.46% DEF",
+            "8": "819+27.33% DEF",
+            "9": "832+30.37% DEF"
+          },
+          "name": "Timed Counters Part 2 Shield"
+        },
+        {
+          "levels": {
+            "1": "750+28.12% DEF",
+            "10": "1425+59.06% DEF",
+            "2": "840+29.25% DEF",
+            "3": "937+30.37% DEF",
+            "4": "1050+32.06% DEF",
+            "5": "1185+34.31% DEF",
+            "6": "1312+36.56% DEF",
+            "7": "1335+40.78% DEF",
+            "8": "1365+45.56% DEF",
+            "9": "1387+50.62% DEF"
+          },
+          "name": "Timed Counters Part 3 Shield"
+        },
+        {
+          "levels": {
+            "1": "18",
+            "10": "18",
+            "2": "18",
+            "3": "18",
+            "4": "18",
+            "5": "18",
+            "6": "18",
+            "7": "18",
+            "8": "18",
+            "9": "18"
+          },
+          "name": "Shield Duration"
+        }
+      ],
+      "name": "Power Shift",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "During the duration of the Resonance Skill Rocksteady Shield, the Character's DEF is increased by 15%.",
+      "multipliers": [],
+      "name": "Steadfast Protection",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "After Heavy Attack: Strategic Parry is successfully triggered, 25 Stamina is recovered.",
+      "multipliers": [],
+      "name": "Unyielding",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Attack the target, dealing Havoc DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "105.00%",
+            "10": "208.76%",
+            "2": "113.61%",
+            "3": "122.22%",
+            "4": "134.28%",
+            "5": "142.89%",
+            "6": "152.79%",
+            "7": "166.57%",
+            "8": "180.34%",
+            "9": "194.12%"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Defense Formation",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 38% Resonance Skill DMG Deepen for 14 seconds or until the character is switched.",
+      "multipliers": [],
+      "name": "Iron Will",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "taoqi",
+  "source": {
+    "last_major_build_patch": "2.3",
+    "last_review_patch": "2.1",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/taoqi"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Carlotta",
+          "slug": "carlotta"
+        }
+      ],
+      "commentary": "By far Taoqi's best DPS to support, as almost all of her damage is Resonance Skill DMG, which Taoqi amplifies by 38% on Outro, making the pair very natural. It's far from Carlotta's best team because Taoqi takes too long to get her buffs off, meaning it's only a good pair for nuke teams. But it's still viable enough to clear all content (as Carlotta is just that strong)."
+    },
+    {
+      "characters": [
+        {
+          "name": "Jinhsi",
+          "slug": "jinhsi"
+        }
+      ],
+      "commentary": "Taoqi can also support Jinhsi to deal great nuke DMG via Jinhsi's Skill decently you pair the two with Verina to make sure Forte stacks can be generated (Coordinated Attacks boost Forte stack generation immensely and are necessary for good Jinhsi nukes, something Taoqi doesn't have). It's far from meta but leads to good damage per screenshot."
+    },
+    {
+      "characters": [
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        }
+      ],
+      "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Carlotta",
+            "slug": "carlotta"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Taoqi",
+            "slug": "taoqi"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Kiyo",
-      "eng": "Clare Louise Connoll",
-      "jpn": "Hina Yomiya ",
-      "kr": "Lee Sae-a "
+    {
+      "name": "Jinhsi Nuke Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jinhsi",
+            "slug": "jinhsi"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Taoqi",
+            "slug": "taoqi"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Verina",
+            "slug": "verina"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "3",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Iris",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Gold-Dissolving Feather",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Unwarranted Feather",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 210",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 226",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 235",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 239",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Kiyo",
+    "en": "Clare Louise Connoll",
+    "jp": "Hina Yomiya",
+    "kr": "Lee Sae-a"
+  },
+  "weapon_type": "Broadblade",
+  "weapons": [
+    {
+      "commentary": "A close-to necessary option for Taoqi if you have it, enabling her to cut down on a lot of her annoying rotation time issues. The higher the refinement, the more time you can shave off her rotation. By far and ahead the biggest contribution to your team DPS by virtue of not having a character who does little damage on the field for too long.",
+      "effect": {
+        "refinement_values": [
+          [
+            "8",
+            "10",
+            "12",
+            "14",
+            "16"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, restores Concerto Energy by 16. This effect can be triggered 1 time every 20s.",
+        "template": "When Resonance Skill is released, restores Concerto Energy by {0}. This effect can be triggered 1 time every 20s."
+      },
+      "id": "21010024",
+      "name": "Discord",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "discord",
+      "source": null,
+      "stats": {
+        "base_atk": 337,
+        "secondary_stat": "Energy Reg.",
+        "secondary_stat_value": 51.8
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "The next best in line option for Taoqi - a completely free option acquired via exploration that boosts her DEF% and as such the bulk of her damage while providing no rotational advantage.",
+      "effect": {
+        "refinement_values": [
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ],
+          [
+            "15%",
+            "18.75%",
+            "22.5%",
+            "6.25%",
+            "30%"
+          ],
+          [
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ]
+        ],
+        "rendered": "When Intro Skill is released, increases ATK by 16% and DEF by 30%, lasting for 15s.",
+        "template": "When Intro Skill is released, increases ATK by {0} and DEF by {1}, lasting for {2}s."
+      },
+      "id": "21010044",
+      "name": "Dauntless Evernight",
+      "performance": [
+        {
+          "pct": 107.54,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "dauntless-evernight",
+      "source": null,
+      "stats": {
+        "base_atk": 337,
+        "secondary_stat": "DEF",
+        "secondary_stat_value": 61.5
+      },
+      "type": "Broadblade"
+    }
+  ]
 }

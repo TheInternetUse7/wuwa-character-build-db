@@ -1,0 +1,250 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 151021,
+      "source": "Basic"
+    },
+    {
+      "damage": 463904,
+      "source": "Heavy"
+    },
+    {
+      "damage": 13133,
+      "source": "Skill"
+    },
+    {
+      "damage": 181976,
+      "source": "Liberation"
+    },
+    {
+      "damage": 20195,
+      "source": "Intro"
+    },
+    {
+      "damage": 190566,
+      "source": "Outro"
+    },
+    {
+      "damage": 38202,
+      "source": "Echo"
+    },
+    {
+      "damage": 24659,
+      "source": "Spectro Frazzle"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Mourning Aix",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Spectro DMG",
+            "Spectro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Eternal Radiance"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Heavy Attack DMG Bonus (8.6%)",
+        "weapon": "Luminous Hymn",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Phoebe",
+        "slug": "phoebe"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 151021,
+          "source": "Basic"
+        },
+        {
+          "damage": 463904,
+          "source": "Heavy"
+        },
+        {
+          "damage": 13133,
+          "source": "Skill"
+        },
+        {
+          "damage": 181976,
+          "source": "Liberation"
+        },
+        {
+          "damage": 20195,
+          "source": "Intro"
+        },
+        {
+          "damage": 190566,
+          "source": "Outro"
+        },
+        {
+          "damage": 38202,
+          "source": "Echo"
+        },
+        {
+          "damage": 24659,
+          "source": "Spectro Frazzle"
+        }
+      ],
+      "name": "Absolution",
+      "result": {
+        "damage": {
+          "S0": 1083655,
+          "S1": 1198992,
+          "S2": 1397843,
+          "S3": 1749824,
+          "S4": 1941509,
+          "S5": 2018965,
+          "S6": 2545937
+        },
+        "dps": {
+          "S0": 93822,
+          "S1": 103808,
+          "S2": 121025,
+          "S3": 151499,
+          "S4": 168096,
+          "S5": 174802,
+          "S6": 187201
+        },
+        "time_seconds": 11.6
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "echo_set": "Pact of Neonlight Leap",
+          "main_echo": "Hyvatia",
+          "slot": 1,
+          "weapon": "Spectrum Blaster"
+        },
+        {
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Blazing Brilliance"
+        }
+      ]
+    },
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Spectro DMG",
+            "Spectro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "Energy Regen (9.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Heavy Attack DMG Bonus (8.6%)",
+        "weapon": "Luminous Hymn",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Phoebe",
+        "slug": "phoebe"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 54309,
+          "source": "Basic"
+        },
+        {
+          "damage": 43116,
+          "source": "Heavy"
+        },
+        {
+          "damage": 13247,
+          "source": "Skill"
+        },
+        {
+          "damage": 28315,
+          "source": "Liberation"
+        },
+        {
+          "damage": 13350,
+          "source": "Intro"
+        },
+        {
+          "damage": 35488,
+          "source": "Outro"
+        },
+        {
+          "damage": 12125,
+          "source": "Echo"
+        },
+        {
+          "damage": 18050,
+          "source": "Spectro Frazzle"
+        }
+      ],
+      "name": "Confession",
+      "result": {
+        "damage": {
+          "S0": 226833,
+          "S1": 272667,
+          "S2": 292697,
+          "S3": 400056,
+          "S4": 409807,
+          "S5": 431461,
+          "S6": 545705
+        },
+        "dps": {
+          "S0": 31993,
+          "S1": 38457,
+          "S2": 41283,
+          "S3": 56425,
+          "S4": 57800,
+          "S5": 60854,
+          "S6": 76968
+        },
+        "time_seconds": 7.09
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Zani",
+            "slug": "zani"
+          },
+          "echo_set": "Eternal Radiance",
+          "main_echo": "Capitaneus",
+          "slot": 1,
+          "weapon": "Blazing Justice"
+        },
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Variation"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "phoebe"
+}

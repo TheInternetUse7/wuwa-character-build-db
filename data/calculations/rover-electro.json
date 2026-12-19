@@ -1,0 +1,250 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 38507,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 150282,
+      "source": "Skill"
+    },
+    {
+      "damage": 86445,
+      "source": "Liberation"
+    },
+    {
+      "damage": 11635,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 1054,
+      "source": "Echo"
+    },
+    {
+      "damage": 11765,
+      "source": "Electro Flare"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Soulfrayer",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Electro DMG",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Flash of Electric Reflection"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Skill DMG Bonus (8.6%)",
+        "weapon": "Blazing Brilliance",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Rover (Electro)",
+        "slug": "rover-electro"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 38507,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 150282,
+          "source": "Skill"
+        },
+        {
+          "damage": 86445,
+          "source": "Liberation"
+        },
+        {
+          "damage": 11635,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 1054,
+          "source": "Echo"
+        },
+        {
+          "damage": 11765,
+          "source": "Electro Flare"
+        }
+      ],
+      "name": "Hybrid",
+      "result": {
+        "damage": {
+          "S0": 317687,
+          "S1": 317687,
+          "S2": 317687,
+          "S3": 344364,
+          "S4": 361653,
+          "S5": 384081,
+          "S6": 484081
+        },
+        "dps": {
+          "S0": 41311,
+          "S1": 41311,
+          "S2": 41311,
+          "S3": 44780,
+          "S4": 47029,
+          "S5": 49945,
+          "S6": 49945
+        },
+        "time_seconds": 7.69
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Hsin",
+            "slug": "hsin"
+          },
+          "echo_set": "Heart of Sworn Vigil",
+          "main_echo": "Reminiscence: Suhsin the Inevitable",
+          "slot": 1,
+          "weapon": "Blooming Jadehaven"
+        },
+        {
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "echo_set": "Song of Feathered Trace",
+          "main_echo": "Forbidden Bastion",
+          "slot": 2,
+          "weapon": "Firstlight's Herald"
+        }
+      ]
+    },
+    {
+      "assumptions": {
+        "echo_main": "Reminiscence: Suhsin the Inevitable",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Heart of Sworn Vigil"
+        ],
+        "substats": "Energy Regen (9.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Skill DMG Bonus (17.2%)",
+        "weapon": "Blazing Brilliance",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Rover (Electro)",
+        "slug": "rover-electro"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 0,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 1109942,
+          "source": "Skill"
+        },
+        {
+          "damage": 189945,
+          "source": "Liberation"
+        },
+        {
+          "damage": 40805,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 33420,
+          "source": "Echo"
+        },
+        {
+          "damage": 12076,
+          "source": "Electro Flare"
+        }
+      ],
+      "name": "DPS",
+      "result": {
+        "damage": {
+          "S0": 1400907,
+          "S1": 1400097,
+          "S2": 1403960,
+          "S3": 1448552,
+          "S4": 1486541,
+          "S5": 1665301,
+          "S6": 1858694
+        },
+        "dps": {
+          "S0": 86104,
+          "S1": 86104,
+          "S2": 86291,
+          "S3": 89032,
+          "S4": 91367,
+          "S5": 102354,
+          "S6": 114241
+        },
+        "time_seconds": 16.27
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "echo_set": "Pact of Neonlight Leap",
+          "main_echo": "Hyvatia",
+          "slot": 1,
+          "weapon": "Spectrum Blaster"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "rover-electro"
+}

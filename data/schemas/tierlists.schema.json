@@ -1,0 +1,224 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheInternetUse7/wuwa-character-build-db/main/data/schemas/tierlists.schema.json",
+  "title": "Wuthering Waves Tier List v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "kind", "config"],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "kind": { "type": "string", "enum": ["endgame", "value", "teams"] },
+    "config": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "slug",
+        "patch_version",
+        "last_updated",
+        "tiers",
+        "docs"
+      ],
+      "properties": {
+        "name": { "type": "string" },
+        "slug": { "$ref": "#/$defs/nullableString" },
+        "patch_version": { "$ref": "#/$defs/nullableString" },
+        "last_updated": { "$ref": "#/$defs/nullableString" },
+        "tiers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "label", "min_rating", "color"],
+            "properties": {
+              "name": { "type": "string" },
+              "label": { "type": "string" },
+              "min_rating": { "type": "number" },
+              "color": { "type": "string" }
+            }
+          }
+        },
+        "docs": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "about",
+            "criteria",
+            "ratings_info",
+            "tags_info",
+            "changelog",
+            "disclaimer"
+          ],
+          "properties": {
+            "about": { "$ref": "#/$defs/nullableString" },
+            "criteria": { "$ref": "#/$defs/nullableString" },
+            "ratings_info": { "$ref": "#/$defs/nullableString" },
+            "tags_info": { "$ref": "#/$defs/nullableString" },
+            "changelog": { "$ref": "#/$defs/nullableString" },
+            "disclaimer": { "$ref": "#/$defs/nullableString" }
+          }
+        }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["slug", "name", "rarity", "element", "weapon_type", "roles"],
+        "properties": {
+          "slug": { "type": "string", "minLength": 1 },
+          "name": { "type": "string" },
+          "rarity": { "$ref": "#/$defs/nullableInteger" },
+          "element": { "type": "string" },
+          "weapon_type": { "type": "string" },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["role", "tower_of_adversity", "whimpering_wastes"],
+              "properties": {
+                "role": { "type": "string" },
+                "tower_of_adversity": { "$ref": "#/$defs/modeRating" },
+                "whimpering_wastes": { "$ref": "#/$defs/modeRating" },
+                "overall": { "$ref": "#/$defs/modeRating" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "teams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "element", "ratings", "slots", "background_image_url"],
+        "properties": {
+          "id": { "$ref": "#/$defs/nullableInteger" },
+          "name": { "type": "string" },
+          "element": { "$ref": "#/$defs/nullableString" },
+          "ratings": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["tower_of_adversity", "whimpering_wastes"],
+            "properties": {
+              "tower_of_adversity": { "$ref": "#/$defs/teamRating" },
+              "whimpering_wastes": { "$ref": "#/$defs/teamRating" }
+            }
+          },
+          "slots": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["slot", "character", "alternatives"],
+              "properties": {
+                "slot": { "type": "integer", "minimum": 1, "maximum": 3 },
+                "character": { "$ref": "#/$defs/characterRef" },
+                "alternatives": {
+                  "type": "array",
+                  "items": { "$ref": "#/$defs/characterRef" }
+                }
+              }
+            }
+          },
+          "background_image_url": { "$ref": "#/$defs/nullableString" }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "kind": { "enum": ["endgame", "value"] } },
+        "required": ["kind"]
+      },
+      "then": {
+        "required": ["characters"],
+        "not": { "required": ["teams"] }
+      }
+    },
+    {
+      "if": {
+        "properties": { "kind": { "const": "teams" } },
+        "required": ["kind"]
+      },
+      "then": {
+        "required": ["teams"],
+        "not": { "required": ["characters"] }
+      }
+    },
+    {
+      "if": {
+        "properties": { "kind": { "const": "value" } },
+        "required": ["kind"]
+      },
+      "then": {
+        "properties": {
+          "characters": {
+            "items": {
+              "properties": {
+                "roles": {
+                  "items": { "required": ["overall"] }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "nullableString": { "type": ["string", "null"] },
+    "nullableInteger": { "type": ["integer", "null"] },
+    "stringArray": { "type": "array", "items": { "type": "string" } },
+    "nullableStringArray": {
+      "anyOf": [{ "type": "null" }, { "$ref": "#/$defs/stringArray" }]
+    },
+    "characterRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "name"],
+      "properties": {
+        "slug": { "type": "string" },
+        "name": { "type": "string" }
+      }
+    },
+    "modeRating": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rating",
+        "tier",
+        "tags",
+        "marks",
+        "expert",
+        "expert_column",
+        "dupes",
+        "sequence_display"
+      ],
+      "properties": {
+        "rating": { "$ref": "#/$defs/nullableInteger" },
+        "tier": { "$ref": "#/$defs/nullableString" },
+        "tags": { "$ref": "#/$defs/stringArray" },
+        "marks": { "$ref": "#/$defs/nullableStringArray" },
+        "expert": { "type": "boolean" },
+        "expert_column": { "$ref": "#/$defs/nullableString" },
+        "dupes": { "$ref": "#/$defs/nullableString" },
+        "sequence_display": { "$ref": "#/$defs/nullableString" }
+      }
+    },
+    "teamRating": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rating", "tier", "tags"],
+      "properties": {
+        "rating": { "$ref": "#/$defs/nullableInteger" },
+        "tier": { "$ref": "#/$defs/nullableString" },
+        "tags": { "$ref": "#/$defs/stringArray" }
+      }
+    }
+  }
+}

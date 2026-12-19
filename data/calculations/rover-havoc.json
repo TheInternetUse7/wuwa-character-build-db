@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 137177,
+      "source": "Basic"
+    },
+    {
+      "damage": 14974,
+      "source": "Heavy"
+    },
+    {
+      "damage": 80530,
+      "source": "Skill"
+    },
+    {
+      "damage": 113642,
+      "source": "Liberation"
+    },
+    {
+      "damage": 9381,
+      "source": "Intro"
+    },
+    {
+      "damage": 31051,
+      "source": "Outro"
+    },
+    {
+      "damage": 47480,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Dreamless",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Havoc DMG",
+            "Havoc DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Havoc Eclipse"
+        ],
+        "substats": "ATK (50%), CRIT Rate (37.5%), CRIT DMG (75%)",
+        "weapon": "Emerald of Genesis",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Rover (Havoc)",
+        "slug": "rover-havoc"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 318979,
+          "S1": 326821,
+          "S2": 326821,
+          "S3": 326821,
+          "S4": 356337,
+          "S5": 370391,
+          "S6": 434236
+        },
+        "dps": {
+          "S0": 28228,
+          "S1": 28922,
+          "S2": 28922,
+          "S3": 28922,
+          "S4": 31534,
+          "S5": 32778,
+          "S6": 38428
+        },
+        "time_seconds": 11.3
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "rover-havoc"
+}

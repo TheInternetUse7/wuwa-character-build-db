@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 77512,
+      "source": "Basic"
+    },
+    {
+      "damage": 18657,
+      "source": "Heavy"
+    },
+    {
+      "damage": 122048,
+      "source": "Skill"
+    },
+    {
+      "damage": 632024,
+      "source": "Liberation"
+    },
+    {
+      "damage": 20030,
+      "source": "Intro"
+    },
+    {
+      "damage": 28888,
+      "source": "Outro"
+    },
+    {
+      "damage": 49236,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Thundering Mephis",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Void Thunder"
+        ],
+        "substats": "Energy Regen (9.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Liberation DMG Bonus (17.2%)",
+        "weapon": "Moongazer's Sigil",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Xiangli Yao",
+        "slug": "xiangli-yao"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 978201,
+          "S1": 1121686,
+          "S2": 1219122,
+          "S3": 1341359,
+          "S4": 1385201,
+          "S5": 1751086,
+          "S6": 2094834
+        },
+        "dps": {
+          "S0": 73383,
+          "S1": 84147,
+          "S2": 91457,
+          "S3": 100627,
+          "S4": 103916,
+          "S5": 131364,
+          "S6": 157151
+        },
+        "time_seconds": 13.3
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "echo_set": "Pact of Neonlight Leap",
+          "main_echo": "Hyvatia",
+          "slot": 1,
+          "weapon": "Spectrum Blaster"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "xiangli-yao"
+}

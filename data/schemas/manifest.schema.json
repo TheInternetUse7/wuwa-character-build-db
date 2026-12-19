@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheInternetUse7/wuwa-character-build-db/main/data/schemas/manifest.schema.json",
+  "title": "Wuthering Waves Database Manifest v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "api_version",
+    "counts",
+    "hash_scope",
+    "files"
+  ],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "api_version": { "type": "string" },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["characters", "builds", "calculations", "tierlists", "catalogs"],
+      "properties": {
+        "characters": { "type": "integer", "minimum": 0 },
+        "builds": { "type": "integer", "minimum": 0 },
+        "calculations": { "type": "integer", "minimum": 0 },
+        "tierlists": { "type": "integer", "minimum": 0 },
+        "catalogs": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "hash_scope": { "const": "standard" },
+    "files": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["sha256", "bytes"],
+        "properties": {
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+          "bytes": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

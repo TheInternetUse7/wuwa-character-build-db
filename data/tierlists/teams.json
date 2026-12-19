@@ -1,0 +1,2009 @@
+{
+  "config": {
+    "docs": {
+      "about": "We offer separate tier lists that assess characters based on different criteria due to the diversity of character traits and abilities that different contents require in order to beat them. As a result, we recommend that you check all of the tier lists we offer before concluding on a character's full position in the game's meta. The better they perform in a variety of game modes, the more valuable they are overall.\n\nOur Team Tier Lists focus on the performance of full meta teams within the game's hardest content, Tower of Adversity (ToA) and Whimpering Wastes (WhiWa), grading their peak potential at different levels of play. Off-meta teams are not considered; we strictly focus on the performance of the best teams of all characters in the game and put their performances up against one another.\n\nImportant! Teammates are ordered from left to right, top to bottom within a team slot based on strength. Teams are ordered alphabetically within a tier.",
+      "changelog": "12/Nov/2026\n\nRefer to the individual Tier List Changelog for details on any changes not explained in detail here (view the entry of the corresponding DPS character).\n\nTeammate Changes:\n\nUpdated teammates for: Galbrena Hypercarry, Brant Hypercarry, Sigrika Hypercarry, Hsin Unison, Jinhsi Unison.\n\nToA Changes:\n\nElectro Rover Hypercarry: Added as T2 .\n\nAemeath Mono Fusion: Expert +1 Tag removed. Even with Quickswap added as a factor, not only does Aemeath Mono Fusion not get higher scores than Galbrena Mono Fusion, but also it doesn't allow her to get up to T0.5 level. Denia is a necessary addition to Aemeath's team to make this happen, at which point it just becomes some variant of Fusion Burst.\n\nBrant Hypercarry: Expert +1 Tag added.\n\nWhiWa Changes:\n\nElectro Rover Hypercarry: Added as T4 .\n\nAemeath Mono Fusion: Expert +1 Tag removed. Same logic as the ToA Tier List.\n\nJinhsi Unison: T2 → T1 .\n\nAugusta Hypercarry, Galbrena Hypercarry, Xuanling Hypercarry: T1 → T1.5 . Expert +1 was also given to Xuanling Hypercarry.\n\nLuuk Hypercarry: T1 → T2 .\n\nCartethyia Hypercarry: T1.5 → T2 .\n\nLucy Hypercarry, Suoming Hypercarry: T2 → T3 .\n\nCamellya Hypercarry, Jiyan Mono Aero: T3 → T4 .\n\nZani Hypercarry: Expert +2 Tag removed.\n\n21/Oct/2026\n\nRefer to individual Tier List Changelog for precisions on any changes not explained in detail here (view the entry of the corresponding DPS character).\n\nToA Changes:\n\nHsin Unison: T1.5 → T0 and Watchlist removed. Super good team thanks to Suoming's release, now at the top of the meta.\n\nSuoming Hypercarry: Added as T0.5 .\n\nJinhsi Unison: Added as T1.5 , Expert +1 Tag added. New team made for the Jinhsi/Hsin duo specifically, to show that it can work while being relatively suboptimal in terms of performance when compared to other Hsin teams. We also removed Jinhsi from Hsin Unison teams for this occasion.\n\nGalbrena Hypercarry: Expert +1 Tag removed.\n\nLucy Hypercarry: Expert +1 Tag added.\n\nBrant Hypercarry: Expert +1 Tag removed.\n\nPhrolova Dual DPS: Removed from Tier List. We do not deem these Phrolova teams good enough compared to use cases in teams like Xuanling Hypercarry or Phrolova Echo; overall, there is little reason to use Phrolova in these teams and we deemed them too off-meta to be worth the inclusion.\n\nWhiWa Changes:\n\nHsin Unison: T2 → T0. Same as ToA.\n\nSuoming Hypercarry: Added as T2.\n\nJinhsi Unison: Added as T2 . Same as ToA.\n\nHsin Flare: T1 → T0.5 . Thanks to the latest rotation optimizations for Hsin, her scoring ceiling in the Flare team is very good when using all kinds of supports like Shorekeeper for CRIT consistency, Buling for F2P-friendliness, or Suisui for the highest damage per rotation possible. This warrants a tier upgrade as Hsin Flare performs similarly to Qingxiao now.\n\nPhrolova Dual DPS: Removed from Tier List. We do not deem these Phrolova teams good enough compared to Phrolova Echo teams; overall, there is little reason to use Phrolova in Dual DPS and we deemed it too off-meta to be worth the inclusion.\n\nZani Hypercarry: T2 → T3 and Expert +1 → Expert +2. Simple bug fix from last TIer List iteration - did not sync up with the last regular Tier List adjustments.\n\n30/Sep/2026\n\nMoving forward, we'll keep future Changelogs like the previous one, where we only explain things that aren't already explained by looking at the relevant DPS Changelog entries on the regular Tier List. Hence, we'll note to refer to the changelog on that Tier List for more information in the future. As usual, any teams that are not explained by that changelog will be given a more detailed explanation here.\n\nAdditionally, Meta Lines were renamed to Current Meta (T0 & T0.5), Good Teams (T1 & T1.5), and Off-Meta (T2-T4). This change was made because we thought it gave a better depiction of the current state of the WuWa meta and the way our tiers are organized. Otherwise, no more stalling; let's detail what changed.\n\nToA Changes\n\nHsin Flare: Added as T0.5 .\n\nHsin Unison: Added as T1.5 with Watchlist (Up). Currently, Hsin's best and only Unison secondary is Jinhsi, but she displays really subpar performance with her, comparable to her F2P Flare team with Electro Rover and Buling. Overall, the Unison archetype is highly likely to get expanded upon in the future, so we'd recommend looking at future Tier List updates to see how this team evolves before drawing any conclusions.\n\nAemeath Rupture: T0 → T0.5 .\n\nWhiWa Changes\n\nHsin Flare: Added as T1 .\n\nHsin Unison: Added as T2 . Same reasoning as the ToA Tier List.",
+      "criteria": "Criteria\n\nThe Team Tier List has no categories and instead rates full teams. We aim to compare teams against one another while ensuring that all meta-relevant teams are ranked for each character, and to include as many viable, but unique team archetypes that encompass the full character cast if possible (or at least the ones that are meta-relevant).\n\nA team can have multiple characters filling the same slot or same purpose. In those instances, alternatives will be listed as long as they are worth considering for a similar degree of performance than what is listed on our Tier List. But remember that the lower down the list of alternatives you go, the more a team's Tier List placement is subject to be lowered compared to what is shown on Prydwen.\n\nTeam placements are determined by performance of the team within their respective gamemode, Tower of Adversity or Whimpering Wastes depending on the Tier List you view.\n\nThe characters listed aren't the only ones that are viable for a given character's team, but are the ones capable of outputting the most damage. For more information on alternatives and their performance against one another, please refer to individual character pages, where we go in-depth on their Teams & Synergies. Finally, keep in mind lower tier characters are less likely to appear in the case of a much lower performance in regards to team damage output/effectiveness in the gamemode graded by the Tier List viewed.\n\nFor character-specific Criteria, refer to our general Tier List.\n\nAbout Skill Ceilings\n\nWe cannot expect players reading the Tier List to play like AI, inputting every action as quickly as theoretically possible, perfectly optimized for maximum DPS, and without any mistakes. This means we at a baseline can only compromise and consider the most powerful Swap Cancels and Animation Cancels (think switching out of animations that are several seconds long and easy-to-input Animation Cancels), and generally speaking the characters will be judged using the rotations that serve as the baseline for calculations on the character pages in an order that makes sense given their role on the team. We do this in an attempt to try to portray a Tier List that will be as accurate as possible to the majority of our readers.\n\nSpecial tags\n\nMore complex techniques and skill need to be taken into account in some capacity, since a Tier List needs to grade characters or teams when played optimally. Hence, those cases will be reserved for a special tag, called Expert, which can alter team performance when played at a more optimized level (still different from theoretical perfection, but closer to practical perfection with the purpose of clearing endgame contents in mind - which means speedrun-exclusive techniques still won't be considered). This will not affect the team's base position on the Tier List, but teams with the tag could be considered to be able to perform higher depending on player skill. On the Team Tier List, a specific teammate may be the team's reason for obtaining the Expert Tag due to enabling a separate, more advanced playstyle - the best teammate is still determined based on highest baseline performance, however for more information on Expert teammates and alternative playstyles, we strongly recommend visiting the characters' individual \"Gameplay & Teams\" sections for more information.\n\nFinally, some teams may be put on a Watchlist in the case that their placement is subject to fluctuation but not finalized. Such teams will be marked with a Watchlist tag, which may cause them to either go Up or Down 1 tier on the Tier List based on specification. We welcome your feedback about the performance and future Tier List placement of watchlisted teams on our Discord server!",
+      "disclaimer": null,
+      "ratings_info": "Meta Lines\n\nMeta Lines categorize each section of the tier list into a power bracket. Here are the three brackets:\n\nCurrent Meta - The teams in this bracket are the best of the best, and generally have the highest performance when played at their peak. They will allow for the most comfortable clears for both casuals and experts, consistently displaying high performance across a wide variety of encounters and battle scenarios within the specifications of the gamemode.\n\nGood Teams - Teams in this bracket still have the capabilities required to clear endgame contents with relative ease, however they're lacking something when compared to Apex Teams. This can be for a wide variety of reasons, but common themes are a lower degree of performance, a much higher barrier to entry which makes them less casual-friendly, or an inability to succeed in the widest variety of battle scenarios possible, only specializing in specific kinds of encounters.\n\nOff-Meta - Teams in this bracket start displaying much lower performance, especially when compared to the top tier teams. They have one or more fundamental flaw(s) that make them comparatively worse than higher-tier teams, or they have multiple smaller flaws that add up together. More often than not, they cover a niche that's filled by another higher-tier team that performs much easier than them. They're played noticeably less and will require higher maintenance to perform due to not being on the same standard.",
+      "tags_info": null
+    },
+    "last_updated": "2026-11-13",
+    "name": "WuWa Team Tier List",
+    "patch_version": "3.6 Patch",
+    "slug": "wuwa-team-tier-list",
+    "tiers": [
+      {
+        "color": "#EF5350",
+        "label": "T0 Tier",
+        "min_rating": 11,
+        "name": "T0"
+      },
+      {
+        "color": "#ec6563",
+        "label": "T0.5 Tier",
+        "min_rating": 10,
+        "name": "T0.5"
+      },
+      {
+        "color": "#ffa967",
+        "label": "T1 Tier",
+        "min_rating": 9,
+        "name": "T1"
+      },
+      {
+        "color": "#ffbe7c",
+        "label": "T1.5 Tier",
+        "min_rating": 8,
+        "name": "T1.5"
+      },
+      {
+        "color": "#FED4A0",
+        "label": "T2 Tier",
+        "min_rating": 7,
+        "name": "T2"
+      },
+      {
+        "color": "#BFFF7F",
+        "label": "T3 Tier",
+        "min_rating": 6,
+        "name": "T3"
+      },
+      {
+        "color": "#9DF89D",
+        "label": "T4 Tier",
+        "min_rating": 5,
+        "name": "T4"
+      }
+    ]
+  },
+  "kind": "teams",
+  "schema_version": 2,
+  "teams": [
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_aemeath.webp",
+      "element": "Fusion",
+      "id": 1,
+      "name": "Aemeath Fusion Burst",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 10,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T0.5"
+        },
+        "whimpering_wastes": {
+          "rating": 10,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T0.5"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Aemeath",
+            "slug": "aemeath"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Denia",
+            "slug": "denia"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Suisui",
+              "slug": "suisui"
+            },
+            {
+              "name": "Lupa",
+              "slug": "lupa"
+            }
+          ],
+          "character": {
+            "name": "Chisa",
+            "slug": "chisa"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_aemeath.webp",
+      "element": "Fusion",
+      "id": 2,
+      "name": "Aemeath Mono Fusion",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 9,
+          "tags": [],
+          "tier": "T1"
+        },
+        "whimpering_wastes": {
+          "rating": 6,
+          "tags": [],
+          "tier": "T3"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Aemeath",
+            "slug": "aemeath"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Brant",
+              "slug": "brant"
+            },
+            {
+              "name": "Changli",
+              "slug": "changli"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_aemeath.webp",
+      "element": "Fusion",
+      "id": 3,
+      "name": "Aemeath Rupture",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 10,
+          "tags": [],
+          "tier": "T0.5"
+        },
+        "whimpering_wastes": {
+          "rating": 6,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T3"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Aemeath",
+            "slug": "aemeath"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_augusta.webp",
+      "element": "Electro",
+      "id": 4,
+      "name": "Augusta Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 9,
+          "tags": [],
+          "tier": "T1"
+        },
+        "whimpering_wastes": {
+          "rating": 8,
+          "tags": [],
+          "tier": "T1.5"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Augusta",
+            "slug": "augusta"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Lynae",
+              "slug": "lynae"
+            },
+            {
+              "name": "Mortefi",
+              "slug": "mortefi"
+            }
+          ],
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_brant.webp",
+      "element": "Fusion",
+      "id": 5,
+      "name": "Brant Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 7,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T2"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Brant",
+            "slug": "brant"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Mornye",
+              "slug": "mornye"
+            }
+          ],
+          "character": {
+            "name": "Denia",
+            "slug": "denia"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_calcharo.webp",
+      "element": "Electro",
+      "id": 6,
+      "name": "Calcharo Dual DPS",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 5,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T4"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Calcharo",
+            "slug": "calcharo"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Xiangli Yao",
+            "slug": "xiangli-yao"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_camellya.webp",
+      "element": "Havoc",
+      "id": 7,
+      "name": "Camellya Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 6,
+          "tags": [],
+          "tier": "T3"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Camellya",
+            "slug": "camellya"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Roccia",
+              "slug": "roccia"
+            },
+            {
+              "name": "Sanhua",
+              "slug": "sanhua"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_carlotta.webp",
+      "element": "Glacio",
+      "id": 8,
+      "name": "Carlotta Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 8,
+          "tags": [],
+          "tier": "T1.5"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Carlotta",
+            "slug": "carlotta"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Zhezhi",
+              "slug": "zhezhi"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_cartethyia.webp",
+      "element": "Aero",
+      "id": 9,
+      "name": "Cartethyia Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 9,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T1"
+        },
+        "whimpering_wastes": {
+          "rating": 7,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T2"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Cartethyia",
+            "slug": "cartethyia"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Rover (Aero)",
+              "slug": "rover-aero"
+            }
+          ],
+          "character": {
+            "name": "Chisa",
+            "slug": "chisa"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_chixia.webp",
+      "element": "Fusion",
+      "id": 10,
+      "name": "Chixia Mono Fusion",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Chixia",
+            "slug": "chixia"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Mornye",
+              "slug": "mornye"
+            }
+          ],
+          "character": {
+            "name": "Brant",
+            "slug": "brant"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_encore.webp",
+      "element": "Fusion",
+      "id": 11,
+      "name": "Encore Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 6,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T3"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Encore",
+            "slug": "encore"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Brant",
+              "slug": "brant"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_galbrena.webp",
+      "element": "Fusion",
+      "id": 12,
+      "name": "Galbrena Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 9,
+          "tags": [],
+          "tier": "T1"
+        },
+        "whimpering_wastes": {
+          "rating": 8,
+          "tags": [],
+          "tier": "T1.5"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Galbrena",
+            "slug": "galbrena"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Lynae",
+              "slug": "lynae"
+            },
+            {
+              "name": "Lucilla",
+              "slug": "lucilla"
+            },
+            {
+              "name": "Qiuyuan",
+              "slug": "qiuyuan"
+            }
+          ],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Denia",
+              "slug": "denia"
+            },
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Lily",
+              "slug": "lily"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_rover.webp",
+      "element": "Havoc",
+      "id": 13,
+      "name": "Havoc Rover Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Havoc)",
+            "slug": "rover-havoc"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Roccia",
+              "slug": "roccia"
+            },
+            {
+              "name": "Danjin",
+              "slug": "danjin"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_hiyuki.webp",
+      "element": "Glacio",
+      "id": 14,
+      "name": "Hiyuki Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 11,
+          "tags": [],
+          "tier": "T0"
+        },
+        "whimpering_wastes": {
+          "rating": 11,
+          "tags": [],
+          "tier": "T0"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Hiyuki",
+            "slug": "hiyuki"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Lynae",
+              "slug": "lynae"
+            }
+          ],
+          "character": {
+            "name": "Lucilla",
+            "slug": "lucilla"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Chisa",
+              "slug": "chisa"
+            },
+            {
+              "name": "Mornye",
+              "slug": "mornye"
+            }
+          ],
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_hsin.webp",
+      "element": "Electro",
+      "id": 15,
+      "name": "Hsin Flare",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 10,
+          "tags": [],
+          "tier": "T0.5"
+        },
+        "whimpering_wastes": {
+          "rating": 10,
+          "tags": [],
+          "tier": "T0.5"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Hsin",
+            "slug": "hsin"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Electro)",
+            "slug": "rover-electro"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Chisa",
+              "slug": "chisa"
+            },
+            {
+              "name": "Buling",
+              "slug": "buling"
+            }
+          ],
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_hsin.webp",
+      "element": "Electro",
+      "id": 16,
+      "name": "Hsin Unison",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 11,
+          "tags": [],
+          "tier": "T0"
+        },
+        "whimpering_wastes": {
+          "rating": 11,
+          "tags": [],
+          "tier": "T0"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Hsin",
+            "slug": "hsin"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Suoming",
+            "slug": "suoming"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Lily",
+            "slug": "lily"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_iuno.webp",
+      "element": "Aero",
+      "id": 17,
+      "name": "Iuno Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 9,
+          "tags": [],
+          "tier": "T1"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Ciaccona",
+              "slug": "ciaccona"
+            },
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_jingran.webp",
+      "element": "Fusion",
+      "id": 18,
+      "name": "Jingran Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 11,
+          "tags": [],
+          "tier": "T0"
+        },
+        "whimpering_wastes": {
+          "rating": 9,
+          "tags": [],
+          "tier": "T1"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jingran",
+            "slug": "jingran"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Mortefi",
+              "slug": "mortefi"
+            }
+          ],
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Lupa",
+              "slug": "lupa"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_jinhsi.webp",
+      "element": "Spectro",
+      "id": 19,
+      "name": "Jinhsi Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 6,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T3"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jinhsi",
+            "slug": "jinhsi"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Yinlin",
+              "slug": "yinlin"
+            }
+          ],
+          "character": {
+            "name": "Zhezhi",
+            "slug": "zhezhi"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_jinhsi.webp",
+      "element": "Spectro",
+      "id": 20,
+      "name": "Jinhsi Unison",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 8,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T1.5"
+        },
+        "whimpering_wastes": {
+          "rating": 9,
+          "tags": [],
+          "tier": "T1"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jinhsi",
+            "slug": "jinhsi"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Hsin",
+            "slug": "hsin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Lily",
+              "slug": "lily"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_jiyan.webp",
+      "element": "Aero",
+      "id": 21,
+      "name": "Jiyan Dual DPS",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 6,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T3"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jiyan",
+            "slug": "jiyan"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_jiyan.webp",
+      "element": "Aero",
+      "id": 22,
+      "name": "Jiyan Mono Aero",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 7,
+          "tags": [],
+          "tier": "T2"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jiyan",
+            "slug": "jiyan"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_lingyang.webp",
+      "element": "Glacio",
+      "id": 23,
+      "name": "Lingyang Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 6,
+          "tags": [],
+          "tier": "T3"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lingyang",
+            "slug": "lingyang"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Zhezhi",
+              "slug": "zhezhi"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_lucy.webp",
+      "element": "Spectro",
+      "id": 24,
+      "name": "Lucy Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 9,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T1"
+        },
+        "whimpering_wastes": {
+          "rating": 6,
+          "tags": [],
+          "tier": "T3"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lucy",
+            "slug": "lucy"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rebecca",
+            "slug": "rebecca"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_luuk.webp",
+      "element": "Spectro",
+      "id": 25,
+      "name": "Luuk Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 10,
+          "tags": [],
+          "tier": "T0.5"
+        },
+        "whimpering_wastes": {
+          "rating": 7,
+          "tags": [],
+          "tier": "T2"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Luuk Herssen",
+            "slug": "luuk-herssen"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Lynae",
+              "slug": "lynae"
+            },
+            {
+              "name": "Sanhua",
+              "slug": "sanhua"
+            }
+          ],
+          "character": {
+            "name": "Denia",
+            "slug": "denia"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_phoebe.webp",
+      "element": "Spectro",
+      "id": 26,
+      "name": "Phoebe Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 7,
+          "tags": [],
+          "tier": "T2"
+        },
+        "whimpering_wastes": {
+          "rating": 1,
+          "tags": [],
+          "tier": null
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Chisa",
+              "slug": "chisa"
+            },
+            {
+              "name": "Mortefi",
+              "slug": "mortefi"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_phoebe.webp",
+      "element": "Spectro",
+      "id": 27,
+      "name": "Phoebe Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 1,
+          "tags": [],
+          "tier": null
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Chisa",
+              "slug": "chisa"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_phrolova.webp",
+      "element": "Havoc",
+      "id": 28,
+      "name": "Phrolova Echo",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 9,
+          "tags": [],
+          "tier": "T1"
+        },
+        "whimpering_wastes": {
+          "rating": 11,
+          "tags": [],
+          "tier": "T0"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Cantarella",
+              "slug": "cantarella"
+            },
+            {
+              "name": "Sigrika",
+              "slug": "sigrika"
+            },
+            {
+              "name": "Lynae",
+              "slug": "lynae"
+            }
+          ],
+          "character": {
+            "name": "Lucilla",
+            "slug": "lucilla"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Roccia",
+              "slug": "roccia"
+            },
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            }
+          ],
+          "character": {
+            "name": "Qiuyuan",
+            "slug": "qiuyuan"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_qingxiao.webp",
+      "element": "Aero",
+      "id": 29,
+      "name": "Qingxiao Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 11,
+          "tags": [],
+          "tier": "T0"
+        },
+        "whimpering_wastes": {
+          "rating": 10,
+          "tags": [],
+          "tier": "T0.5"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Qingxiao",
+            "slug": "qingxiao"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Lynae",
+              "slug": "lynae"
+            }
+          ],
+          "character": {
+            "name": "Denia",
+            "slug": "denia"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_sigrika.webp",
+      "element": "Aero",
+      "id": 30,
+      "name": "Sigrika Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 10,
+          "tags": [],
+          "tier": "T0.5"
+        },
+        "whimpering_wastes": {
+          "rating": 11,
+          "tags": [],
+          "tier": "T0"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Sigrika",
+            "slug": "sigrika"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Lucilla",
+              "slug": "lucilla"
+            }
+          ],
+          "character": {
+            "name": "Qiuyuan",
+            "slug": "qiuyuan"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Lily",
+              "slug": "lily"
+            }
+          ],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_suoming.webp",
+      "element": "Electro",
+      "id": 31,
+      "name": "Suoming Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 10,
+          "tags": [],
+          "tier": "T0.5"
+        },
+        "whimpering_wastes": {
+          "rating": 6,
+          "tags": [],
+          "tier": "T3"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Suoming",
+            "slug": "suoming"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Sanhua",
+              "slug": "sanhua"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_galbrena.webp",
+      "element": "Fusion",
+      "id": 32,
+      "name": "Tri-DPS Fusion",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 8,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T1.5"
+        },
+        "whimpering_wastes": {
+          "rating": 6,
+          "tags": [],
+          "tier": "T3"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Changli",
+              "slug": "changli"
+            }
+          ],
+          "character": {
+            "name": "Galbrena",
+            "slug": "galbrena"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Brant",
+            "slug": "brant"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_xiangli.webp",
+      "element": "Electro",
+      "id": 33,
+      "name": "Xiangli Yao Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 6,
+          "tags": [],
+          "tier": "T3"
+        },
+        "whimpering_wastes": {
+          "rating": 5,
+          "tags": [],
+          "tier": "T4"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Xiangli Yao",
+            "slug": "xiangli-yao"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Yinlin",
+              "slug": "yinlin"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_yangyang_xuanling.webp",
+      "element": "Havoc",
+      "id": 34,
+      "name": "Xuanling Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 11,
+          "tags": [],
+          "tier": "T0"
+        },
+        "whimpering_wastes": {
+          "rating": 8,
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T1.5"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Yangyang Xuanling",
+            "slug": "yangyang-xuanling"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Rebecca",
+              "slug": "rebecca"
+            },
+            {
+              "name": "Phrolova",
+              "slug": "phrolova"
+            },
+            {
+              "name": "Lynae",
+              "slug": "lynae"
+            }
+          ],
+          "character": {
+            "name": "Chisa",
+            "slug": "chisa"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Chisa",
+              "slug": "chisa"
+            }
+          ],
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "background_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/teams/team_zani.webp",
+      "element": "Spectro",
+      "id": 35,
+      "name": "Zani Hypercarry",
+      "ratings": {
+        "tower_of_adversity": {
+          "rating": 7,
+          "tags": [
+            "Expert +2"
+          ],
+          "tier": "T2"
+        },
+        "whimpering_wastes": {
+          "rating": 6,
+          "tags": [],
+          "tier": "T3"
+        }
+      },
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Zani",
+            "slug": "zani"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            }
+          ],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
+        }
+      ]
+    }
+  ]
+}

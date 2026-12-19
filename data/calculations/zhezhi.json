@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 246540,
+      "source": "Basic"
+    },
+    {
+      "damage": 15131,
+      "source": "Heavy"
+    },
+    {
+      "damage": 17940,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 14958,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 15833,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Glacio DMG",
+            "Glacio DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "Energy Regen (18.3%) ATK (25.8%), CRIT Rate (40.4%), CRIT DMG (80.7%), Basic Attack DMG Bonus (8.6%)",
+        "weapon": "Rime-Draped Sprouts",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Zhezhi",
+        "slug": "zhezhi"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 310402,
+          "S1": 341225,
+          "S2": 374479,
+          "S3": 429253,
+          "S4": 453597,
+          "S5": 566381,
+          "S6": 670207
+        },
+        "dps": {
+          "S0": 55428,
+          "S1": 60933,
+          "S2": 66871,
+          "S3": 76652,
+          "S4": 80999,
+          "S5": 101139,
+          "S6": 119679
+        },
+        "time_seconds": 7.02
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Carlotta",
+            "slug": "carlotta"
+          },
+          "echo_set": "Frosty Resolve",
+          "main_echo": "Sentry Construct",
+          "slot": 1,
+          "weapon": "The Last Dance"
+        },
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Stellar Symphony"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "zhezhi"
+}

@@ -1,328 +1,382 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 30,
-      "crit_dmg": "166%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 98,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 979,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Best set for Aero Erosion supports. Allows characters that can apply Aero Erosion to gain a total of 40% Aero DMG Bonus, an equivalent to Sierra Gale. However, it gains an edge over this set by being able to give 15% of that Aero DMG Bonus to the whole team for 20s, providing both offensive and supportive benefits. This set is only favoured on Ciaccona if an Aero Main DPS is present in the team. Use Moonlit Clouds if this doesn't apply.",
-        "main_echo_options": [
-          {
-            "echo_commentary": " This Echo provides a free decent amount of Aero DMG when casting Outro Skill in all situations, provides 12% Aero DMG Bonus to Ciaccona and while its Transform Active Skill is not used in Ciaccona's rotations, it is the best Main Echo she has, albeit by a very small difference when compared to Reminiscence: Fleurdelys (pick what has the best substats, or use Fleurdelys if Ciaccona uses Lux & Umbra as her weapon as explained above!)",
-            "echo_name": "Nightmare: Kelpie"
-          }
-        ],
-        "percentage_performance": "100.00%",
-        "set_name": "Gusts of Welkin"
+    "level_90": {
+      "atk": 375,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1198,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 12238,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 420,
+      "crit_dmg_pct": 166,
+      "crit_rate_pct": 5,
+      "def": 1198,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 12238,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Inflicting Aero Erosion upon enemies increases Aero DMG for all Resonators in the team by 15%, and for the Resonator triggering this effect by an additional 15%, lasting for 20s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG +10%."
       },
-      {
-        "commentary": "Best set for Ciaccona in all non-Aero teams. This set sacrifices Ciaccona's personal damage in order to provide higher buffing to a single character. It provides an extra 10% Energy Regen to the wielder unconditionally and gives 22.5% ATK to the incoming character for 15s after casting Outro skill, making it one of the strongest sets to buff any ATK-scaling DPS.                                                                                                                                                                                        ",
-        "main_echo_options": [
-          {
-            "echo_commentary": "The best and only real option 5P Moonlit Clouds has, as it grants an extra 12% DMG Bonus on top of the ATK boost to the next character that Moonlit Clouds would usually give. Additionally restores a lot of Energy to the caster when it deals damage. On Ciaccona, this Echo should either be used before her rotation starts or it can be instantly interrupted at any point via a Dash - this way, no Energy or damage is generated but the buff will still apply to the incoming character.",
-            "echo_name": "Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "75.35%",
-        "set_name": "Moonlit Clouds"
+      "commentary": "Best set for Aero Erosion supports. Allows characters that can apply Aero Erosion to gain a total of 40% Aero DMG Bonus, an equivalent to Sierra Gale. However, it gains an edge over this set by being able to give 15% of that Aero DMG Bonus to the whole team for 20s, providing both offensive and supportive benefits. This set is only favoured on Ciaccona if an Aero Main DPS is present in the team. Use Moonlit Clouds if this doesn't apply.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_15.webp",
+      "main_echoes": [
+        {
+          "commentary": "This Echo provides a free decent amount of Aero DMG when casting Outro Skill in all situations, provides 12% Aero DMG Bonus to Ciaccona and while its Transform Active Skill is not used in Ciaccona's rotations, it is the best Main Echo she has, albeit by a very small difference when compared to Reminiscence: Fleurdelys (pick what has the best substats, or use Fleurdelys if Ciaccona uses Lux & Umbra as her weapon as explained above!)",
+          "id": "6000113",
+          "name": "Nightmare: Kelpie",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "270%"
+              ],
+              "3": [
+                "315%"
+              ],
+              "4": [
+                "360%"
+              ],
+              "5": [
+                "405%"
+              ]
+            },
+            "template": "Transform into Nightmare: Kelpie to attack nearby targets, dealing {0} Glacio DMG. The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Aero DMG Bonus. Switching out the Resonator with Outro Skill summons Nightmares: Kelpie to deal 405.00% Aero DMG.\n\nCD: 25s."
+          },
+          "slug": "nightmare-kelpie",
+          "sonata_groups": [
+            15,
+            17
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 15,
+      "set_name": "Gusts of Welkin",
+      "set_slug": "gusts-of-welkin",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
       },
-      {
-        "commentary": "Used with Main DPS Ciaccona. Best set for Aero Main DPS characters who can apply Aero Erosion or have an Aero Erosion applier on the team. Grants 10% Aero DMG Bonus and an extra 30% Aero DMG Bonus as well as 10% CRIT Rate for 10s when attacking targets inflicted with Aero Erosion. Offers an extra 10% CRIT Rate over the other Aero sets such as Gusts of Welkin or Sierra Gale, providing extra overall damage so long as Aero Erosion is present on the enemy.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "This Echo provides a free decent amount of Aero DMG when casting Outro Skill in all situations, provides 12% Aero DMG Bonus to Ciaccona and while its Transform Active Skill is not used in Ciaccona's rotations, it is the best Main Echo she has, albeit by a very small difference when compared to Reminiscence: Fleurdelys (pick what has the best substats!)",
-            "echo_name": "Nightmare: Kelpie"
-          }
-        ],
-        "percentage_performance": "",
-        "set_name": "Windward Pilgrimage"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Aero DMG",
-          "Aero DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
+      "commentary": "Best set for Ciaccona in all non-Aero teams. This set sacrifices Ciaccona's personal damage in order to provide higher buffing to a single character. It provides an extra 10% Energy Regen to the wielder unconditionally and gives 22.5% ATK to the incoming character for 15s after casting Outro skill, making it one of the strongest sets to buff any ATK-scaling DPS.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "main_echoes": [
+        {
+          "commentary": "The best and only real option 5P Moonlit Clouds has, as it grants an extra 12% DMG Bonus on top of the ATK boost to the next character that Moonlit Clouds would usually give. Additionally restores a lot of Energy to the caster when it deals damage. On Ciaccona, this Echo should either be used before her rotation starts or it can be instantly interrupted at any point via a Dash - this way, no Energy or damage is generated but the buff will still apply to the incoming character.",
+          "id": "330000030",
+          "name": "Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "194.10%",
+                "34.83%",
+                "25"
+              ],
+              "2": [
+                "223.22%",
+                "40.05%",
+                "25"
+              ],
+              "3": [
+                "252.33%",
+                "45.28%",
+                "25"
+              ],
+              "4": [
+                "281.45%",
+                "50.50%",
+                "25"
+              ],
+              "5": [
+                "310.56%",
+                "55.73%",
+                "25"
+              ]
+            },
+            "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
+          },
+          "slug": "impermanence-heron",
+          "sonata_groups": [
+            8
+          ]
+        }
+      ],
+      "performance_pct": 75.35,
+      "set_id": 8,
+      "set_name": "Moonlit Clouds",
+      "set_slug": "moonlit-clouds",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Hitting a target with Aero Erosion increases Crit. Rate by 10% and grants 30% Aero DMG Bonus, lasting for 10s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG +10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Used with Main DPS Ciaccona. Best set for Aero Main DPS characters who can apply Aero Erosion or have an Aero Erosion applier on the team. Grants 10% Aero DMG Bonus and an extra 30% Aero DMG Bonus as well as 10% CRIT Rate for 10s when attacking targets inflicted with Aero Erosion. Offers an extra 10% CRIT Rate over the other Aero sets such as Gusts of Welkin or Sierra Gale, providing extra overall damage so long as Aero Erosion is present on the enemy.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_17.webp",
+      "main_echoes": [
+        {
+          "commentary": "This Echo provides a free decent amount of Aero DMG when casting Outro Skill in all situations, provides 12% Aero DMG Bonus to Ciaccona and while its Transform Active Skill is not used in Ciaccona's rotations, it is the best Main Echo she has, albeit by a very small difference when compared to Reminiscence: Fleurdelys (pick what has the best substats!)",
+          "id": "6000113",
+          "name": "Nightmare: Kelpie",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "270%"
+              ],
+              "3": [
+                "315%"
+              ],
+              "4": [
+                "360%"
+              ],
+              "5": [
+                "405%"
+              ]
+            },
+            "template": "Transform into Nightmare: Kelpie to attack nearby targets, dealing {0} Glacio DMG. The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Aero DMG Bonus. Switching out the Resonator with Outro Skill summons Nightmares: Kelpie to deal 405.00% Aero DMG.\n\nCD: 25s."
+          },
+          "slug": "nightmare-kelpie",
+          "sonata_groups": [
+            15,
+            17
+          ]
+        }
+      ],
+      "performance_pct": null,
+      "set_id": 17,
+      "set_name": "Windward Pilgrimage",
+      "set_slug": "windward-pilgrimage",
+      "set_type": "standard",
+      "type": "special"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Aero DMG",
+        "Aero DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "The best option overall for Ciaccona not only from a personal damage perspective but also from a team damage perspective as this weapon shreds the Aero RES of enemies by 10%, which is particularly useful in Aero teams. Still outclasses all other options in any teams thanks to its big personal damage boost.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Inflicting Aero Erosion on the target gives {1} Aero DMG Bonus for 10s. Hitting targets with Aero Erosion reduces their Aero RES by {2} for 20s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Woodland Aria"
-      },
-      {
-        "commentary_details": "An amazing generalist permanently available pistol that can universally improve the wearer's ATK, DMG Bonus and CRIT DMG. Can get close to a lot of character signatures and is overall a must-have for most accounts. Better than Static Mist in compositions that don't benefit from its ATK buff such as Cartethyia's team.",
-        "dupe_rank": "R1",
-        "percentage_performance": "87.30%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. When a Resonator in the team casts a Tune Break skill, it grants {1} All-Attribute DMG Bonus to the wielder for 14s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Phasic Homogenizer"
-      },
-      {
-        "commentary_details": "Lynae's Signature weapon can proivde extra Basic Attack DMG to Ciaccona and also has a lot of CRIT Rate and ATK for her to benefit from, however she cannot trigger the party-wide buff this weapon provides which makes it generally worse than the permanent banner weapons.",
-        "dupe_rank": "R1",
-        "percentage_performance": "84.20%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Intro Skill or hitting the target with Basic Attack increases the wielder's Basic Attack DMG by {1} for 4s. Each time the wielder inflicts Tune Rupture - Shifting or Tune Strain - Shifting during Basic Attacks, all DMG dealt by Resonators in the team is increased by {2} for 30s, up to 3 stacks. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Spectrum Blaster"
-      },
-      {
-        "commentary_details": "Best Echo with this weapon is Reminiscence: Fleurdelys. Galbrena's Signature has a good Base ATK and CRIT DMG boosts, but can also amplify Heavy Attack DMG and Echo Skill DMG when both damage types are triggered close to one another alongside an extra DEF Ignore buff. Ciaccona takes a solid damage increase from the Heavy Attack DMG Amplify and DEF Ignore towards the end of her rotation if she uses her Echo Skill while her Forte Heavy Attack is about to cast, making it a great alternative overall.",
-        "dupe_rank": "R1",
-        "percentage_performance": "84.10%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Upon dealing Echo Skill DMG, gain {1} Heavy Attack DMG Amplification for 6s. Upon dealing Heavy Attack DMG, gain {1} Echo Skill DMG Amplification for 6s. DMG Amplification on each attack is capped at {1}. While both effects are active, dealing damage ignores {2} of the target's DEF.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Lux & Umbra"
-      },
-      {
-        "commentary_details": "While Ciaccona takes full advantage of this weapon's passive thanks to her really short rotation, Skill DMG is the most negligible part of her damage types which makes this weapon mostly an atk and CRIT DMG stat-stick. Still a good choice for personal damage overall.",
-        "dupe_rank": "R1",
-        "percentage_performance": "80.20%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Every time Intro Skill or Resonance Liberation is cast, Resonance Skill DMG Bonus increases by {1} for 5s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 72,
-          "source": "Rate-up"
-        },
-        "weapon_name": "The Last Dance"
-      },
-      {
-        "commentary_details": "Can outclass Phasic Homogenizer in ATK-scaling teams thanks to team buffing. One of the 2 best permanently available options for Ciaccona, which makes her give 10% ATK to the next character she Outros into and also provides her with high Base ATK, CRIT Rate and some Energy Regen, making her take full advantage of the weapon's passive.",
-        "dupe_rank": "R1",
-        "percentage_performance": "79.30%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When Outro Skill is released, increases the switched-in Resonator's ATK by {1}, stacking up to 1 time(s). This effect lasts for 14s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Static Mist"
-      },
-      {
-        "commentary_details": "Best 4-star and F2P no-gacha option for Ciaccona, this Rinascita craftable synergizes well with her ability to apply Aero Erosion constantly on enemies, allowing her to take full advantage of this weapon's massive ATK increase. Still lower than other options because it only provides ATK (and 4-stars have lower Base ATK than 5-stars too which makes increasing ATK% less effective).",
-        "dupe_rank": "R5",
-        "percentage_performance": "72.70%",
-        "weapon_base_info": {
-          "effect_description": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Crafting"
-        },
-        "weapon_name": "Romance in Farewell"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Ciaccona"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Aero",
-      "name": "Ciaccona",
-      "rarity_stars": 5,
-      "slug": "ciaccona",
-      "updates": {
-        "last_major_build_patch": "3",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.7",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Pistols"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK"
+    }
+  },
+  "element": "Aero",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 16500,
+      "note": null,
+      "raw": "16500+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1150,
+      "note": null,
+      "raw": "1150+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2200,
+      "min": 2000,
+      "note": null,
+      "raw": "2000-2200+",
+      "stat": "ATK"
+    },
+    {
+      "max": 80,
+      "min": 55,
+      "note": null,
+      "raw": "55-80%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 280,
+      "min": 225,
+      "note": null,
+      "raw": "225-280%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": null,
+      "min": 115,
+      "note": null,
+      "raw": "115%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 80,
+      "min": 30,
+      "note": null,
+      "raw": "30-80%+",
+      "stat": "Aero DMG Bonus"
+    }
+  ],
+  "game_id": "1407",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/ciaccona.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "CRIT DMG",
+      "unit": "pct",
+      "value": 16
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Ciaccona",
+  "notes": {
+    "build": null,
+    "calculations": "Rotation time after Sequences: Post S3: 4.12s.",
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/cia_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/ciaccona_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/cia_icon.webp",
+    "introduction": null,
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "sigrika"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "qiuyuan"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "ciaccona"
-        },
-        "team_name": "Team #1: Best Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "cartethyia"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "ciaccona"
-        },
-        "slot_3": {
-          "alternatives": [
-            "rover-aero",
-            "the-shorekeeper"
-          ],
-          "character_name": "chisa"
-        },
-        "team_name": "Team #2: Cartethyia Team",
-        "team_notes": "Chisa is only stronger than Aero Rover with her Signature. Shorekeeper is also mostly usable in the third slot in Whimpering Wastes since Aero Erosion won't have time to ramp up to 6."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "jiyan"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "iuno"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "ciaccona"
-        },
-        "team_name": "Team #3: Jiyan Iuno Dual DPS",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "iuno, sigrika, jiyan"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "ciaccona"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "rover-aero"
-        },
-        "team_name": "Team #4: Other Aero Teams",
-        "team_notes": "Iuno + Lynae + Ciaccona is also one of DPS Iuno's strongest teams by far, exceeding the teams shown here if you have access to it."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phoebe, zani"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "ciaccona"
-        },
-        "slot_3": {
-          "alternatives": [
-            "the-shorekeeper"
-          ],
-          "character_name": "rover-aero"
-        },
-        "team_name": "Team #5: Spectro Frazzle Teams",
-        "team_notes": "Shorekeeper will only really see use on DPS Phoebe teams in Whimpering Wastes, however it is DPS Phoebe's best Whimpering Wastes team and is worth mentioning."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "ciaccona"
-        },
-        "slot_2": {
-          "alternatives": [
-            "sanhua"
-          ],
-          "character_name": "lynae"
-        },
-        "slot_3": {
-          "alternatives": [
-            "chisa",
-            "the-shorekeeper"
-          ],
-          "character_name": "mornye"
-        },
-        "team_name": "Team #6: Main DPS Ciaccona",
-        "team_notes": ""
+        "embed_url": "https://www.youtube.com/embed/ILyz6x5_A7M",
+        "url": "https://www.youtube.com/watch?v=ILyz6x5_A7M"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Her value effectively dies as a Best In Slot alongside Aero Erosion, which hasn't received any new damage dealer since Cartethyia. The team still deals high damage in Quickswap, but the baseline performance for that team has fallen out of fashion a long time ago;",
+      "Can apply Spectro Frazzle, but that's effectively useless because it hasn't received updates for a very long time and is long since powercrept;",
+      "Signature weapon is a strong party-wide utility and you can lose out on a lot of her value if you skip it;",
+      "Very low Sequence value across the board, vertical investment isn't really an option on her beyond getting her Signature weapon."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/ciaccona_full.webp",
-      "youtube_guide_embed_url": "https://www.youtube.com/embed/ILyz6x5_A7M",
-      "youtube_guide_full_url": "https://www.youtube.com/watch?v=ILyz6x5_A7M"
-    },
-    "minor_fortes": [
+    "pros": [
+      "Good general Aero buffs party-wide and low rotation time for good personal damage can make her a valid 3rd slot option for Aero damage dealers;",
+      "Access to Aero Erosion allows for explicit synergy with Cartethyia;",
+      "Very quickswap-friendly, optimization ceiling is big in a variety of teams."
+    ]
+  },
+  "prydwen_id": "cmoxpqed900bfoau02r7qbx2c",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+16%",
-        "stat_name": "CRIT DMG"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Her value effectively dies as a Best In Slot alongside Aero Erosion, which hasn't received any new damage dealer since Cartethyia. The team still deals high damage in Quickswap, but the baseline performance for that team has fallen out of fashion a long time ago;",
-        "Can apply Spectro Frazzle, but that's effectively useless because it hasn't received updates for a very long time and is long since powercrept;",
-        "Signature weapon is a strong party-wide utility and you can lose out on a lot of her value if you skip it;",
-        "Very low Sequence value across the board, vertical investment isn't really an option on her beyond getting her Signature weapon."
-      ],
-      "pros": [
-        "Good general Aero buffs party-wide and low rotation time for good personal damage can make her a valid 3rd slot option for Aero damage dealers;",
-        "Access to Aero Erosion allows for explicit synergy with Cartethyia;",
-        "Very quickswap-friendly, optimization ceiling is big in a variety of teams."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "hybrid",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": true,
+          "expert_column": null,
+          "marks": [
+            "expert"
+          ],
+          "rating": 9,
+          "sequence_display": null,
           "tags": [
             "Erosion",
             "Frazzle",
@@ -330,113 +384,137 @@
           ],
           "tier": "T1"
         },
+        "value": {
+          "marks": [
+            "expert"
+          ],
+          "rating": 6,
+          "role": "hybrid",
+          "tags": [
+            "Erosion",
+            "Frazzle",
+            "Expert +1"
+          ],
+          "tier": "T3"
+        },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 8,
+          "sequence_display": null,
           "tags": [
             "Erosion",
             "Frazzle"
           ],
           "tier": "T1.5"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T1.5"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T3"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Casting Resonance Skill Harmonic Allegro grants Ciaccona immunity to interruption for 3s. Casting Basic Attack increases Ciaccona's ATK by 35% for 10s.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 16500+",
-      "DEF: 1150+",
-      "ATK: 2000-2200+",
-      "CRIT Rate: 55-80%+",
-      "CRIT DMG: 225-280%+",
-      "Energy Regen: 115%+",
-      "Aero DMG Bonus: 30-80%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "During Resonance Liberation Singer's Triple Cadenza, Resonators in the team gain 40% Aero DMG Bonus.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "Casting Basic Attack Stage 4 additionally grants 1 segments of Musical Essence. Resonance Skill Harmonic Allegro gains 1 more charge.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "Ciaccona ignores 45% of the targets' DEF when dealing damage with Heavy Attack Quadruple Downbeat.\n\nCiaccona ignores 45% of the targets' DEF when dealing Resonance Liberation DMG.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "Gain 40% Resonance Liberation DMG Bonus.\n\nDMG taken by Resonators within and around the range of Resonance Liberation Singer's Triple Cadenza is reduced by 30%.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "When in Solo Concert, Ciaccona or Ensemble Sylph deals Aero DMG equal to 220% of Ciaccona's ATK to nearby targets, considered Resonance Liberation DMG.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Casting Resonance Skill Harmonic Allegro grants Ciaccona immunity to interruption for 3s. Casting Basic Attack increases Ciaccona's ATK by 35% for 10s.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Ciaccona is a 5-star Aero Pistol DPS whose primary point of interest is her ability to apply Aero Erosion (mostly via her Ultimate). She can also apply Spectro Frazzle through it, though that's quite underutilized nowadays. She also amplifies Aero Erosion DMG and boosts Aero DMG in several ways, and is characterized by her ability to rotate quickly while dealing good damage and providing good party-wide buffs."
+        ]
       },
       {
-        "description": "During Resonance Liberation Singer's Triple Cadenza, Resonators in the team gain 40% Aero DMG Bonus.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics",
+        "paragraphs": [
+          "Ciaccona's rotations revolve around building up to her Forte and finishing her rotation off with her Ultimate. This is because her Forte has 3 charges, building it up fully allows her to cast a Forte Heavy Attack that restores significant amounts of Concerto quickly. On the other hand, Ciaccona's Ultimate glues her in place and significantly limits her on-field actions. If swapped out and swapped back in, the Ultimate gets cancelled. In other words: build up towards her Forte Heavy, finish her rotation off with her Ultimate.",
+          "Ciaccona applies 1 stack of Aero Erosion through the following Skills:",
+          "Intro",
+          "Basic 4",
+          "Skill",
+          "Forte Heavy",
+          "Ultimate (1 stack every 1.6s) → Can also be switched to Spectro Frazzle after about 0.5s of extra field time if needed (nowadays not really utilized in any of Ciaccona's best use cases).",
+          "Ciaccona's Forte is restored through casting her Basic 4 or Intro (1/3 stacks per). Basic 4 can additionally be finished by something called an \"Ensemble Sylph\" if interrupted early. They act as \"ghosts\" of Ciaccona's silhouette that finish Basic 4's and upkeep buffs in her stead. Indeed, these same Ensemble Sylphs provide 24% Aero DMG Bonus for the whole team when generated, for an indefinite amount of time.",
+          "Finally, Ciaccona's Outro amplifies the Aero Erosion DMG of the whole team by 100% for 30s, which doesn't expire upon switching between characters. If her Signature weapon is owned, it also shreds enemy Aero RES by 10% upon applying and hitting an enemy with Aero Erosion (this can easily be upkept permanently in a fight)."
+        ]
       },
       {
-        "description": "Casting Basic Attack Stage 4 additionally grants 1 segments of Musical Essence. Resonance Skill Harmonic Allegro gains 1 more charge.",
-        "name": "Sequence Node 3",
-        "node": "S3"
+        "heading": "Rotation Concepts",
+        "paragraphs": [
+          "Ciaccona has a lot of combos and cancels that are all used in her rotations to make the most of the speed her kit provides her. Notably, we make use of the following properties:",
+          "Ciaccona's Basic 4 can be freely interrupted on cast and fully finished by her Ensemble Sylphs;",
+          "Ciaccona's Intro leads her to start her Basic chain from Basic 3;",
+          "Ciaconna's Mid-air Attack 1 and 2 (her plunge) combo immediately into her Basic 4;",
+          "Ciaccona's Forte Heavy Attack can be animation cancelled by her Ultimate as soon as the projectile is shot from her gun. The rest of the damage will occur during the Ultimate animation;",
+          "If switched into combat from mid-air, Ciaccona will immediately plunge downwards (Mid-air Attack 2). This combos into her Basic 4 almost instantly if close to the ground.",
+          "Outside of this, her Skill gives her a big burst of instant Concerto, and so does her Forte Heavy Attack, so we want to cast them after an Intro and fully charging up her Forte Heavy. Alongside her Ultimate, this generates enough Concerto to Outro extremely fast, leading Ciaccona to be one of the fastest Hybrid characters in the game."
+        ]
       },
       {
-        "description": "Ciaccona ignores 45% of the targets' DEF when dealing damage with Heavy Attack Quadruple Downbeat.Ciaccona ignores 45% of the targets' DEF when dealing Resonance Liberation DMG.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "Gain 40% Resonance Liberation DMG Bonus.DMG taken by Resonators within and around the range of Resonance Liberation Singer's Triple Cadenza is reduced by 30%.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "When in Solo Concert, Ciaccona or Ensemble Sylph deals Aero DMG equal to 220% of Ciaccona's ATK to nearby targets, considered Resonance Liberation DMG.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "In the meta, Ciaccona has a meta niche completely carved out for her. Her value essentially dies alongside that of Aero Erosion, since that's her best use case as the only source of Aero Erosion application other than Cartethyia (a main damage dealer). The issue is, Cartethyia is the only DPS that revolves around this mechanic. While her and Ciaccona were intended to play together from the get-go, the team dates from version 2.4 (2.8 if you include Chisa, but she was barely an upgrade to the on-release team). In other words: the team is quite outdated by today's standards.",
+          "One of the Aero Erosion team's huge strengths is its affinity for Quickswap. Ciaccona can cast more than one Forte Heavy per rotation if the rest of the team's Swap Cancel windows are fully properly utilized, sometimes 2, 3 or even 4 Forte Heavies can be cast per full team loop depending on how experienced the player is. If the Aero Erosion team is fully mastered, to this day, it's a highly meta-relevant team. However, for more than 99% of the playerbase, that team is quite outdated and will face issues in endgame content when played at a baseline level.",
+          "Hence, Ciaccona can still find uses for more casual players as 3rd slot in Aero DPS teams. We see this in teams like Qingxiao/Lynae/Ciaccona, Iuno/Lynae/Ciaccona or Sigrika/Qiuyuan/Ciaccona. This is because she retains high personal damage and party-wide buffs, through her Echo Set Gusts of Welkin, giving 15% Aero DMG Bonus to the team, her permanent 24% Aero DMG Bonus through her Ensemble Sylphs, and most importantly of all, her Signature weapon. Indeed, 10% Aero RES shred is a very rare buff that Ciaccona is lucky to provide, especially considering all of her buffs are very easy to upkeep permanently when properly played. However, it's dependent on that bit of extra investment to actually own her Signature weapon, before she can utilize the full extent of her party-wide buffing strength. On the other hand, her Spectro Frazzle mode sees no use in endgame content nowadays, and was mostly a thing to give her some teams to play on her release before Cartethyia released. It's long since powercrept and sees no use in the top Spectro Frazzle teams though, where Phoebe and Spectro Rover are heavily favoured over her.",
+          "In conclusion, Ciaccona is still a meta-relevant character for the Aero Erosion team with Cartethyia. Outside of this, she can still find use as a 3rd slot Support to Aero DPS teams, but this is heavily dependent on owning her Signature weapon in order to be worth considering. The Cartethyia team has also fallen out of fashion for the majority of players in the game. So while Ciaccona still has her strengths, she is generally not a recommended pull for new players, and casual players in general. Consider carefully before choosing to pull her: make sure she's surrounded by the correct teammates, has her Signature if used in the 3rd slot, and is played properly in the Aero Erosion team to keep up with the meta."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Ciaccona is a 5-star Aero Pistol DPS whose primary point of interest is her ability to apply Aero Erosion (mostly via her Ultimate). She can also apply Spectro Frazzle through it, though that's quite underutilized nowadays. She also amplifies Aero Erosion DMG and boosts Aero DMG in several ways, and is characterized by her ability to rotate quickly while dealing good damage and providing good party-wide buffs."
-          ]
-        },
-        {
-          "heading": "Key Mechanics",
-          "paragraphs": [
-            "Ciaccona's rotations revolve around building up to her Forte and finishing her rotation off with her Ultimate. This is because her Forte has 3 charges, building it up fully allows her to cast a Forte Heavy Attack that restores significant amounts of Concerto quickly. On the other hand, Ciaccona's Ultimate glues her in place and significantly limits her on-field actions. If swapped out and swapped back in, the Ultimate gets cancelled. In other words: build up towards her Forte Heavy, finish her rotation off with her Ultimate.",
-            "Ciaccona applies 1 stack of Aero Erosion through the following Skills:",
-            "Intro",
-            "Basic 4",
-            "Skill",
-            "Forte Heavy",
-            "Ultimate (1 stack every 1.6s) â Can also be switched to Spectro Frazzle after about 0.5s of extra field time if needed (nowadays not really utilized in any of Ciaccona's best use cases).",
-            "Ciaccona's Forte is restored through casting her Basic 4 or Intro (1/3 stacks per). Basic 4 can additionally be finished by something called an \"Ensemble Sylph\" if interrupted early. They act as \"ghosts\" of Ciaccona's silhouette that finish Basic 4's and upkeep buffs in her stead. Indeed, these same Ensemble Sylphs provide 24% Aero DMG Bonus for the whole team when generated, for an indefinite amount of time.",
-            "Finally, Ciaccona's Outro amplifies the Aero Erosion DMG of the whole team by 100% for 30s, which doesn't expire upon switching between characters. If her Signature weapon is owned, it also shreds enemy Aero RES by 10% upon applying and hitting an enemy with Aero Erosion (this can easily be upkept permanently in a fight)."
-          ]
-        },
-        {
-          "heading": "Rotation Concepts",
-          "paragraphs": [
-            "Ciaccona has a lot of combos and cancels that are all used in her rotations to make the most of the speed her kit provides her. Notably, we make use of the following properties:",
-            "Ciaccona's Basic 4 can be freely interrupted on cast and fully finished by her Ensemble Sylphs;",
-            "Ciaccona's Intro leads her to start her Basic chain from Basic 3;",
-            "Ciaconna's Mid-air Attack 1 and 2 (her plunge) combo immediately into her Basic 4;",
-            "Ciaccona's Forte Heavy Attack can be animation cancelled by her Ultimate as soon as the projectile is shot from her gun. The rest of the damage will occur during the Ultimate animation;",
-            "If switched into combat from mid-air, Ciaccona will immediately plunge downwards (Mid-air Attack 2). This combos into her Basic 4 almost instantly if close to the ground.",
-            "Outside of this, her Skill gives her a big burst of instant Concerto, and so does her Forte Heavy Attack, so we want to cast them after an Intro and fully charging up her Forte Heavy. Alongside her Ultimate, this generates enough Concerto to Outro extremely fast, leading Ciaccona to be one of the fastest Hybrid characters in the game."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "In the meta, Ciaccona has a meta niche completely carved out for her. Her value essentially dies alongside that of Aero Erosion, since that's her best use case as the only source of Aero Erosion application other than Cartethyia (a main damage dealer). The issue is, Cartethyia is the only DPS that revolves around this mechanic. While her and Ciaccona were intended to play together from the get-go, the team dates from version 2.4 (2.8 if you include Chisa, but she was barely an upgrade to the on-release team). In other words: the team is quite outdated by today's standards.",
-            "One of the Aero Erosion team's huge strengths is its affinity for Quickswap. Ciaccona can cast more than one Forte Heavy per rotation if the rest of the team's Swap Cancel windows are fully properly utilized, sometimes 2, 3 or even 4 Forte Heavies can be cast per full team loop depending on how experienced the player is. If the Aero Erosion team is fully mastered, to this day, it's a highly meta-relevant team. However, for more than 99% of the playerbase, that team is quite outdated and will face issues in endgame content when played at a baseline level.",
-            "Hence, Ciaccona can still find uses for more casual players as 3rd slot in Aero DPS teams. We see this in teams like Qingxiao/Lynae/Ciaccona, Iuno/Lynae/Ciaccona or Sigrika/Qiuyuan/Ciaccona. This is because she retains high personal damage and party-wide buffs, through her Echo Set Gusts of Welkin, giving 15% Aero DMG Bonus to the team, her permanent 24% Aero DMG Bonus through her Ensemble Sylphs, and most importantly of all, her Signature weapon. Indeed, 10% Aero RES shred is a very rare buff that Ciaccona is lucky to provide, especially considering all of her buffs are very easy to upkeep permanently when properly played. However, it's dependent on that bit of extra investment to actually own her Signature weapon, before she can utilize the full extent of her party-wide buffing strength. On the other hand, her Spectro Frazzle mode sees no use in endgame content nowadays, and was mostly a thing to give her some teams to play on her release before Cartethyia released. It's long since powercrept and sees no use in the top Spectro Frazzle teams though, where Phoebe and Spectro Rover are heavily favoured over her.",
-            "In conclusion, Ciaccona is still a meta-relevant character for the Aero Erosion team with Cartethyia. Outside of this, she can still find use as a 3rd slot Support to Aero DPS teams, but this is heavily dependent on owning her Signature weapon in order to be worth considering. The Cartethyia team has also fallen out of fashion for the majority of players in the game. So while Ciaccona still has her strengths, she is generally not a recommended pull for new players, and casual players in general. Consider carefully before choosing to pull her: make sure she's surrounded by the correct teammates, has her Signature if used in the 3rd slot, and is played properly in the Aero Erosion team to keep up with the meta."
-          ]
-        }
-      ],
-      "summary": "Ciaccona is a 5-star Aero Pistol DPS whose primary point of interest is her ability to apply Aero Erosion (mostly via her Ultimate). She can also apply Spectro Frazzle through it, though that's quite underutilized nowadays. She also amplifies Aero Erosion DMG and boosts Aero DMG in several ways, and is characterized by her ability to rotate quickly while dealing good damage and providing good party-wide buffs."
-    },
+    "summary": "Ciaccona is a 5-star Aero Pistol DPS whose primary point of interest is her ability to apply Aero Erosion (mostly via her Ultimate). She can also apply Spectro Frazzle through it, though that's quite underutilized nowadays. She also amplifies Aero Erosion DMG and boosts Aero DMG in several ways, and is characterized by her ability to rotate quickly while dealing good damage and providing good party-wide buffs."
+  },
+  "rotations": {
+    "overview": "In most cases, Ciaccona's rotation goal is to build towards her Forte Heavy Attack as quickly as possible by gaining 3 Forte stacks: 1 through her Intro and 2 through 2 Basic 4's. To do this, she has a lot of animation cancels we strongly recommend executing, even at a baseline level, to make her a very fast secondary character.",
     "rotations": [
       {
-        "rotation_name": "Standard Rotation",
+        "description": "Skip using Nightmare: Kelpie's active Echo cast and only rely on the Summon executed upon Outro. If on Reminiscence: Fleurdelys, cast it at any point in her rotation (try to activate her self-buffs and other team buffs before using it on the first rotation though).\n\nIf you want to use Ciaccona on Frazzle mode, make sure to switch to it after her Ultimate before her Outro. This adds about 0.5s of rotation time.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "Used in most cases in most teams if an Intro is available.\n\nAt S6, we still end up using the above rotation because the S3-S5 rotation barely saves any time and the extra multiplier on Basic 4's at S6 is too advantageous to pass up.",
+        "name": "Standard Rotation",
         "steps": [
           "Intro",
           "Basic 3",
@@ -452,7 +530,8 @@
         ]
       },
       {
-        "rotation_name": "Standard Opener Rotation",
+        "description": "If using Ciaccona as a 3rd slot, she can start the team's rotation without an Intro like so:\n\nAt S3 and higher, you can remove 1 Jump, Mid-Air Attack, Basic 4 string from the above rotation to speed it up significantly.",
+        "name": "Standard Opener Rotation",
         "steps": [
           "Jump",
           "Basic: Mid-air Attack 1",
@@ -473,7 +552,8 @@
         ]
       },
       {
-        "rotation_name": "S3-S5 Rotation",
+        "description": "The rotation below is faster than the standard one at S3-S5 by making use of the extra Skill charge and Forte generation provided by the S3. Not utilized at S6 because of much lower damage than the standard rotation.",
+        "name": "S3-S5 Rotation",
         "steps": [
           "Intro",
           "Basic 3",
@@ -485,7 +565,8 @@
         ]
       },
       {
-        "rotation_name": "S0-S2 DPS Rotation",
+        "description": "If you want to play Ciaccona as a Main DPS with Sanhua, she can use the rotation below to cast multiple Forte Heavies per on-field rotation and deal more damage (generally not recommended and off-meta, but we included it to be complete):\n\nTo optimize the Opener rotation, at the very start of the fight, Ciaccona can cast Jump, Mid-air 1-2, Basic 4 and Ultimate (Swap), to immediately give the party 24% Aero DMG Bonus (including herself) and start ramping up some Ultimate/Aero Erosion damage.",
+        "name": "S0-S2 DPS Rotation",
         "steps": [
           "Intro",
           "Basic 3",
@@ -515,7 +596,8 @@
         ]
       },
       {
-        "rotation_name": "S3+ DPS Rotation",
+        "description": "Same concept as the above rotation, but utilizes extra Forte generation from S3 to cast 3 Forte Heavies. Makes the most sense to use at S6, where Ciaccona gains sufficient Basic 4 damage multipliers to compete with other main damage dealers, but can be used beforehand too.\n\nTo optimize the Opener rotation, at the very start of the fight, Ciaccona can cast Jump, Mid-air 1-2, Basic 4 and Ultimate (Swap), to immediately give the party 24% Aero DMG Bonus (including herself) and start ramping up some Ultimate/Aero Erosion damage.",
+        "name": "S3+ DPS Rotation",
         "steps": [
           "Intro",
           "Basic 3",
@@ -547,7 +629,22 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "Ciaconna is a very Quickswap-friendly character, much like the rest of the Aero Erosion team members. In her specific case, the best Quickswap she has access to involves her swapping in combat in mid-air in order to immediately cast her Mid-air 2 (the plunging attack) and follow up with a Basic 4 in record times.",
+          "With that being said, her Heavy: Quadruple Downbeat is also a good Swap Cancel window (particularly good following a Jump Cancel Basic 4), and generally speaking she can weave in Jump → Mid-Air 1-2 → Basic 4 Combos to deal some good damage during other characters' Quickswap windows. This can also allow her to cast more than one Heavy: Quadruple Downbeat per rotation, so long as she generates the necessary Forte stacks.",
+          "It's also possible to switch out of a Jump Mid-air 1 and cast Mid-air 2 upon coming back, though this is an extremely tight window used by the most advanced players only.",
+          "Mix and match these Quickswap combos to create fast and high-damaging Quickswap team rotations!"
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "Skill and Intro can be skipped when levelling to save on resources at a minimal damage loss.",
       "order": [
         "Res. Liberation",
@@ -555,530 +652,1159 @@
         "Forte Circuit",
         "Intro Skill",
         "Res. Skill"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackPerform up to 4 consecutive attacks, dealing Aero DMG. Basic Attack Stage 4 inflicts 1 stack of Aero Erosion upon the target hit.When the first three stages of Ciaccona's Basic Attack are interrupted by dodging, press Basic Attack in time to resume the attack cycle and cast the corresponding Basic Attack stage.After Basic Attack Stage 4, Ciaccona starts a Solo Concert. If Ciaccona's Basic Attack Stage 4 or Solo Concert ends early (proactively or being interrupted), an Ensemble Sylph is generated.Solo ConcertWhen Ciaccona or Ensemble Sylph performs Solo Concert, they give 24% Aero DMG Bonus to all nearby Resonators in the team. This effect is not stackable.Ensemble SylphUp to 2 Ensemble Sylphs may exist simultaneously.If Ciaccona's Basic Attack Stage 4 is interrupted, the Ensemble Sylphs generated will finish the attack for Ciaccona and enter Solo Concert.If Ciaccona's Solo Concert is interrupted, the Ensemble Sylphs generated will continue the Solo Concert for Ciaccona.Aside from the two situations mentioned above, Ensemble Sylphs generated by Resonance Skill will finish Ciaccona's current attack without entering Solo Concert.Heavy AttackConsume STA to jump into mid-air and attack the target, dealing Aero DMG.Aimed AttackPress Aim to enter Aiming Mode to fire charged shots, dealing Aero DMG, considered Heavy Attack DMG.Mid-air AttackConsume STA to perform up to 2 consecutive attacks, dealing Aero DMG.Press Normal Attack after Mid-air Attack Stage 2 to cast Basic Attack Stage 4.Dodge CounterFollow up successful Dodges with Basic Attack to attack the target, dealing Aero DMG.",
-        "multipliers": [
-          {
-            "Lv1": "28.70%",
-            "Lv10": "57.06%",
-            "Lv2": "31.06%",
-            "Lv3": "33.41%",
-            "Lv4": "36.71%",
-            "Lv5": "39.06%",
-            "Lv6": "41.77%",
-            "Lv7": "45.53%",
-            "Lv8": "49.30%",
-            "Lv9": "53.06%",
-            "Name": "Stage 1 DMG"
-          },
-          {
-            "Lv1": "24.60% + 12.30%*2 + 32.80%",
-            "Lv10": "48.91% + 24.46%*2 + 65.21%",
-            "Lv2": "26.62% + 13.31%*2 + 35.49%",
-            "Lv3": "28.64% + 14.32%*2 + 38.18%",
-            "Lv4": "31.46% + 15.73%*2 + 41.95%",
-            "Lv5": "33.48% + 16.74%*2 + 44.64%",
-            "Lv6": "35.80% + 17.90%*2 + 47.73%",
-            "Lv7": "39.03% + 19.52%*2 + 52.04%",
-            "Lv8": "42.26% + 21.13%*2 + 56.34%",
-            "Lv9": "45.48% + 22.74%*2 + 60.64%",
-            "Name": "Stage 2 DMG"
-          },
-          {
-            "Lv1": "16.61%*4",
-            "Lv10": "33.02%*4",
-            "Lv2": "17.97%*4",
-            "Lv3": "19.33%*4",
-            "Lv4": "21.24%*4",
-            "Lv5": "22.60%*4",
-            "Lv6": "24.17%*4",
-            "Lv7": "26.35%*4",
-            "Lv8": "28.52%*4",
-            "Lv9": "30.70%*4",
-            "Name": "Stage 3 DMG"
-          },
-          {
-            "Lv1": "30.75%*4",
-            "Lv10": "61.14%*4",
-            "Lv2": "33.28%*4",
-            "Lv3": "35.80%*4",
-            "Lv4": "39.33%*4",
-            "Lv5": "41.85%*4",
-            "Lv6": "44.75%*4",
-            "Lv7": "48.78%*4",
-            "Lv8": "52.82%*4",
-            "Lv9": "56.85%*4",
-            "Name": "Stage 4 DMG"
-          },
-          {
-            "Lv1": "54.12%",
-            "Lv10": "107.60%",
-            "Lv2": "58.56%",
-            "Lv3": "63.00%",
-            "Lv4": "69.21%",
-            "Lv5": "73.65%",
-            "Lv6": "78.76%",
-            "Lv7": "85.86%",
-            "Lv8": "92.96%",
-            "Lv9": "100.06%",
-            "Name": "Heavy Attack DMG"
-          },
-          {
-            "Lv1": "16.40%",
-            "Lv10": "32.61%",
-            "Lv2": "17.75%",
-            "Lv3": "19.09%",
-            "Lv4": "20.98%",
-            "Lv5": "22.32%",
-            "Lv6": "23.87%",
-            "Lv7": "26.02%",
-            "Lv8": "28.17%",
-            "Lv9": "30.32%",
-            "Name": "Aimed Shot DMG"
-          },
-          {
-            "Lv1": "36.90%",
-            "Lv10": "73.37%",
-            "Lv2": "39.93%",
-            "Lv3": "42.96%",
-            "Lv4": "47.19%",
-            "Lv5": "50.22%",
-            "Lv6": "53.70%",
-            "Lv7": "58.54%",
-            "Lv8": "63.38%",
-            "Lv9": "68.22%",
-            "Name": "Fully Charged Aimed Shot DMG"
-          },
-          {
-            "Lv1": "27.88%*2",
-            "Lv10": "55.43%*2",
-            "Lv2": "30.17%*2",
-            "Lv3": "32.46%*2",
-            "Lv4": "35.66%*2",
-            "Lv5": "37.94%*2",
-            "Lv6": "40.57%*2",
-            "Lv7": "44.23%*2",
-            "Lv8": "47.89%*2",
-            "Lv9": "51.55%*2",
-            "Name": "Mid-air Attack Stage 1 DMG"
-          },
-          {
-            "Lv1": "12.30%*4",
-            "Lv10": "24.46%*4",
-            "Lv2": "13.31%*4",
-            "Lv3": "14.32%*4",
-            "Lv4": "15.73%*4",
-            "Lv5": "16.74%*4",
-            "Lv6": "17.90%*4",
-            "Lv7": "19.52%*4",
-            "Lv8": "21.13%*4",
-            "Lv9": "22.74%*4",
-            "Name": "Mid-air Attack Stage 2 DMG"
-          },
-          {
-            "Lv1": "28.76%*4",
-            "Lv10": "57.17%*4",
-            "Lv2": "31.12%*4",
-            "Lv3": "33.48%*4",
-            "Lv4": "36.78%*4",
-            "Lv5": "39.13%*4",
-            "Lv6": "41.85%*4",
-            "Lv7": "45.62%*4",
-            "Lv8": "49.39%*4",
-            "Lv9": "53.16%*4",
-            "Name": "Dodge Counter DMG"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack STA Cost"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Mid-air Attack Stage 1 STA Cost"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Mid-air Attack Stage 2 STA Cost"
-          }
-        ],
-        "name": "Quadruple Time Steps",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Move a certain distance, dealing Aero DMG and inflicting 1 stack of Aero Erosion on the target upon hit.Press Normal Attack in time to cast Basic Attack Stage 2.When Ciaccona interrupts Basic Attack, Heavy Attack, Mid-air Attack, or Solo Concert with Resonance Skill, an Ensemble Sylph is generated.Ciaccona's Resonance Skill can be cast in mid-air.",
-        "multipliers": [
-          {
-            "Lv1": "20.32%*4",
-            "Lv10": "40.39%*4",
-            "Lv2": "21.98%*4",
-            "Lv3": "23.65%*4",
-            "Lv4": "25.98%*4",
-            "Lv5": "27.65%*4",
-            "Lv6": "29.56%*4",
-            "Lv7": "32.23%*4",
-            "Lv8": "34.89%*4",
-            "Lv9": "37.56%*4",
-            "Name": "Skill DMG"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Harmonic Allegro",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Ciaccona and Ensemble Sylphs perform an Improvised Symphonic Poem together, dealing Aero DMG once to the nearby targets and entering Recital.RecitalWhen in Recital, sound waves will periodically radiate around Ciaccona. When the sound wave overlaps with the circle indicator, press the green or yellow buttons to generate Symphonic Poem: Tonic of the corresponding color and recover a certain amount of Concerto Energy.During RecitalSwitching to another Resonator doesn't end Recital, but automatically generates a Symphonic Poem: Tonic matching the color of the last generated Tonic before switching. A green Symphonic Poem: Tonic is generated by default if no interaction input is given before switching to another Resonator.Ciaccona is immune to interruptions and takes 50% less DMG.Exit Recital by pressing Resonance Liberation again or switching Ciaccona back onto the field.Ensemble Sylphs can now directly grant Aero DMG Bonus provided by Solo Concert.Symphonic Poem: TonicGreen Tonic: Deal Aero DMG to nearby targets and inflict a stack of Aero Erosion on targets hit.Yellow Tonic: Deal Aero DMG to nearby targets and inflict a stack of Spectro Frazzle on targets hit.",
-        "multipliers": [
-          {
-            "Lv1": "553.50%",
-            "Lv10": "1100.42%",
-            "Lv2": "598.89%",
-            "Lv3": "644.28%",
-            "Lv4": "707.82%",
-            "Lv5": "753.21%",
-            "Lv6": "805.40%",
-            "Lv7": "878.02%",
-            "Lv8": "950.64%",
-            "Lv9": "1023.26%",
-            "Name": "Improvised Symphonic Poem Skill DMG"
-          },
-          {
-            "Lv1": "3.08%*20",
-            "Lv10": "6.12%*20",
-            "Lv2": "3.33%*20",
-            "Lv3": "3.58%*20",
-            "Lv4": "3.94%*20",
-            "Lv5": "4.19%*20",
-            "Lv6": "4.48%*20",
-            "Lv7": "4.88%*20",
-            "Lv8": "5.29%*20",
-            "Lv9": "5.69%*20",
-            "Name": "Symphonic Poem: Tonic DMG"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Resonance Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Concerto Regen"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Successful Interaction Concerto Regen"
-          }
-        ],
-        "name": "Singer's Triple Cadenza",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Heavy Attack - Quadruple DownbeatWhen there are 3 segments of Musical Essence, Heavy Attack is replaced with Heavy Attack - Quadruple Downbeat.Consume all Musical Essence to shoot Downbeat Notes forward to deal Aero DMG, pulling in the nearby targets and inflicting 1 stack of Aero Erosion on the target hit.Heavy Attack - Quadruple Downbeat can be cast in mid-air close to the ground.Musical EssenceCiaccona can hold up to 3 segments of Musical Essence.Casting Basic Attack Stage 4 or Intro Skill recovers 1 segment of Musical Essence.",
-        "multipliers": [
-          {
-            "Lv1": "15.80%*10 + 157.95%",
-            "Lv10": "31.41%*10 + 314.03%",
-            "Lv2": "17.10%*10 + 170.91%",
-            "Lv3": "18.39%*10 + 183.86%",
-            "Lv4": "20.20%*10 + 201.99%",
-            "Lv5": "21.50%*10 + 214.94%",
-            "Lv6": "22.99%*10 + 229.84%",
-            "Lv7": "25.06%*10 + 250.56%",
-            "Lv8": "27.13%*10 + 271.28%",
-            "Lv9": "29.21%*10 + 292.01%",
-            "Name": "Quadruple Downbeat DMG"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Symphony of Wind and Verse",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "Casting Resonance Liberation Singer's Triple Cadenza grants Ciaccona a Shield equal to 100% of her Max HP for 4s. Switching out Ciaccona removes the Shield.",
-        "multipliers": [],
-        "name": "Interlude Tune",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "Increase Heavy Attack - Quadruple Downbeat's DMG by 30%.",
-        "multipliers": [],
-        "name": "Winds of Rinascita",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Attack the target to deal Aero DMG and inflict a stack of Aero Erosion.Follow up with Basic Attack in time to cast Basic Attack Stage 3.",
-        "multipliers": [
-          {
-            "Lv1": "95.12%",
-            "Lv10": "189.11%",
-            "Lv2": "102.92%",
-            "Lv3": "110.72%",
-            "Lv4": "121.64%",
-            "Lv5": "129.44%",
-            "Lv6": "138.41%",
-            "Lv7": "150.89%",
-            "Lv8": "163.37%",
-            "Lv9": "175.85%",
-            "Name": "Skill DMG"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Roaming with the Wind",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Aero Erosion DMG dealt to targets near the active Resonator is Amplified by 100% for 30s.",
-        "multipliers": [],
-        "name": "Windcalling Tune",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "cartethyia",
-          "sigrika",
-          "iuno",
-          "jiyan"
-        ],
-        "commentary": "Ciaccona is at her best in Aero Erosion or Aero damage-focused teams, whether in the second or the third slot. This is because she provides universal Aero DMG buffs, and a coveted Aero RES Shred with her Signature weapon alongside solid personal damage and a quick rotation which makes her good in all Aero-based teams; she also has off-field Aero Erosion application which makes her the best partner for Cartethyia by far. Overall she is a very flexible character for all Aero teams in the game."
-      },
-      {
-        "characters": [
-          "phoebe",
-          "zani"
-        ],
-        "commentary": "Ciaccona is also appreciated in Spectro Frazzle-based teams since she can switch from applying Aero Erosion off-field to Spectro Frazzle. This makes her the only possible partner for Absolution Phoebe to function in Whimpering Wastes, and she is also a fine alrernative to Zani teams if Phoebe isn't available, since she can allow for Zani to extend her rotation to cast 3 powerful Nightfall attacks instead of 2 without Phoebe involved. However, outside of Absolution Phoebe in Whimpering Wastes, there's always a choice that outclasses her in Spectro Frazzle teams."
-      },
-      {
-        "characters": [
-          "sanhua"
-        ],
-        "commentary": "If you want to play Ciaccona as a Main DPS, Sanhua is your best option, enabling this playstyle by providing a massive 38% Basic ATK DMG Amplification, good ATK% and DMG% buffs via S6 and Echo sets as well as having a lightning fast rotation to allow Ciaccona to have the highest field time possible. Easily the best option to use Ciaccona as an on-field DPS."
-      },
-      {
-        "characters": [
-          "chisa",
-          "rover-aero",
-          "rover-spectro",
-          "the-shorekeeper",
-          "verina"
-        ],
-        "commentary": "Ciaccona's long list of Support choices is a byproduct of her huge team flexibility. Chisa and Aero Rover both see use in teams with Cartethyia to enable Aero Erosion to ramp up to 6; Aero Rover is also used alongside Main DPS Iuno for general Aero buffs; Spectro Rover is used with Zani and Phoebe for higher Spectro Frazzle application; lastly, Shorekeeper and Verina are your best generalist bets. Pick and choose based on your team and what's available, Ciaccona works well with all of them!"
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Aero DMG. Basic Attack Stage 4 inflicts 1 stack of Aero Erosion upon the target hit.\n\nWhen the first three stages of Ciaccona's Basic Attack are interrupted by dodging, press Basic Attack in time to resume the attack cycle and cast the corresponding Basic Attack stage.\n\nAfter Basic Attack Stage 4, Ciaccona starts a Solo Concert. If Ciaccona's Basic Attack Stage 4 or Solo Concert ends early (proactively or being interrupted), an Ensemble Sylph is generated.\n\nSolo Concert\n\nWhen Ciaccona or Ensemble Sylph performs Solo Concert, they give 24% Aero DMG Bonus to all nearby Resonators in the team. This effect is not stackable.\n\nEnsemble Sylph\n\nUp to 2 Ensemble Sylphs may exist simultaneously.\n\nIf Ciaccona's Basic Attack Stage 4 is interrupted, the Ensemble Sylphs generated will finish the attack for Ciaccona and enter Solo Concert.\n\nIf Ciaccona's Solo Concert is interrupted, the Ensemble Sylphs generated will continue the Solo Concert for Ciaccona.\n\nAside from the two situations mentioned above, Ensemble Sylphs generated by Resonance Skill will finish Ciaccona's current attack without entering Solo Concert.\n\nHeavy Attack\n\nConsume STA to jump into mid-air and attack the target, dealing Aero DMG.\n\nAimed Attack\n\nPress Aim to enter Aiming Mode to fire charged shots, dealing Aero DMG, considered Heavy Attack DMG.\n\nMid-air Attack\n\nConsume STA to perform up to 2 consecutive attacks, dealing Aero DMG.\n\nPress Normal Attack after Mid-air Attack Stage 2 to cast Basic Attack Stage 4.\n\nDodge Counter\n\nFollow up successful Dodges with Basic Attack to attack the target, dealing Aero DMG.",
+      "multipliers": [
         {
-          "material_name": "Golden Fleece",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "28.70%",
+            "10": "57.06%",
+            "2": "31.06%",
+            "3": "33.41%",
+            "4": "36.71%",
+            "5": "39.06%",
+            "6": "41.77%",
+            "7": "45.53%",
+            "8": "49.30%",
+            "9": "53.06%"
+          },
+          "name": "Stage 1 DMG"
         },
         {
-          "material_name": "Blazing Bone",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "24.60% + 12.30%*2 + 32.80%",
+            "10": "48.91% + 24.46%*2 + 65.21%",
+            "2": "26.62% + 13.31%*2 + 35.49%",
+            "3": "28.64% + 14.32%*2 + 38.18%",
+            "4": "31.46% + 15.73%*2 + 41.95%",
+            "5": "33.48% + 16.74%*2 + 44.64%",
+            "6": "35.80% + 17.90%*2 + 47.73%",
+            "7": "39.03% + 19.52%*2 + 52.04%",
+            "8": "42.26% + 21.13%*2 + 56.34%",
+            "9": "45.48% + 22.74%*2 + 60.64%"
+          },
+          "name": "Stage 2 DMG"
         },
         {
-          "material_name": "LF Tidal Residuum",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "16.61%*4",
+            "10": "33.02%*4",
+            "2": "17.97%*4",
+            "3": "19.33%*4",
+            "4": "21.24%*4",
+            "5": "22.60%*4",
+            "6": "24.17%*4",
+            "7": "26.35%*4",
+            "8": "28.52%*4",
+            "9": "30.70%*4"
+          },
+          "name": "Stage 3 DMG"
         },
         {
-          "material_name": "MF Tidal Residuum",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "30.75%*4",
+            "10": "61.14%*4",
+            "2": "33.28%*4",
+            "3": "35.80%*4",
+            "4": "39.33%*4",
+            "5": "41.85%*4",
+            "6": "44.75%*4",
+            "7": "48.78%*4",
+            "8": "52.82%*4",
+            "9": "56.85%*4"
+          },
+          "name": "Stage 4 DMG"
         },
         {
-          "material_name": "HF Tidal Residuum",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "54.12%",
+            "10": "107.60%",
+            "2": "58.56%",
+            "3": "63.00%",
+            "4": "69.21%",
+            "5": "73.65%",
+            "6": "78.76%",
+            "7": "85.86%",
+            "8": "92.96%",
+            "9": "100.06%"
+          },
+          "name": "Heavy Attack DMG"
         },
         {
-          "material_name": "FF Tidal Residuum",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "16.40%",
+            "10": "32.61%",
+            "2": "17.75%",
+            "3": "19.09%",
+            "4": "20.98%",
+            "5": "22.32%",
+            "6": "23.87%",
+            "7": "26.02%",
+            "8": "28.17%",
+            "9": "30.32%"
+          },
+          "name": "Aimed Shot DMG"
+        },
+        {
+          "levels": {
+            "1": "36.90%",
+            "10": "73.37%",
+            "2": "39.93%",
+            "3": "42.96%",
+            "4": "47.19%",
+            "5": "50.22%",
+            "6": "53.70%",
+            "7": "58.54%",
+            "8": "63.38%",
+            "9": "68.22%"
+          },
+          "name": "Fully Charged Aimed Shot DMG"
+        },
+        {
+          "levels": {
+            "1": "27.88%*2",
+            "10": "55.43%*2",
+            "2": "30.17%*2",
+            "3": "32.46%*2",
+            "4": "35.66%*2",
+            "5": "37.94%*2",
+            "6": "40.57%*2",
+            "7": "44.23%*2",
+            "8": "47.89%*2",
+            "9": "51.55%*2"
+          },
+          "name": "Mid-air Attack Stage 1 DMG"
+        },
+        {
+          "levels": {
+            "1": "12.30%*4",
+            "10": "24.46%*4",
+            "2": "13.31%*4",
+            "3": "14.32%*4",
+            "4": "15.73%*4",
+            "5": "16.74%*4",
+            "6": "17.90%*4",
+            "7": "19.52%*4",
+            "8": "21.13%*4",
+            "9": "22.74%*4"
+          },
+          "name": "Mid-air Attack Stage 2 DMG"
+        },
+        {
+          "levels": {
+            "1": "28.76%*4",
+            "10": "57.17%*4",
+            "2": "31.12%*4",
+            "3": "33.48%*4",
+            "4": "36.78%*4",
+            "5": "39.13%*4",
+            "6": "41.85%*4",
+            "7": "45.62%*4",
+            "8": "49.39%*4",
+            "9": "53.16%*4"
+          },
+          "name": "Dodge Counter DMG"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack STA Cost"
+        },
+        {
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Mid-air Attack Stage 1 STA Cost"
+        },
+        {
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Mid-air Attack Stage 2 STA Cost"
         }
       ],
-      "skill_upgrades": [
+      "name": "Quadruple Time Steps",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Move a certain distance, dealing Aero DMG and inflicting 1 stack of Aero Erosion on the target upon hit.\n\nPress Normal Attack in time to cast Basic Attack Stage 2.\n\nWhen Ciaccona interrupts Basic Attack, Heavy Attack, Mid-air Attack, or Solo Concert with Resonance Skill, an Ensemble Sylph is generated.\n\nCiaccona's Resonance Skill can be cast in mid-air.",
+      "multipliers": [
         {
-          "material_name": "When Irises Bloom",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "20.32%*4",
+            "10": "40.39%*4",
+            "2": "21.98%*4",
+            "3": "23.65%*4",
+            "4": "25.98%*4",
+            "5": "27.65%*4",
+            "6": "29.56%*4",
+            "7": "32.23%*4",
+            "8": "34.89%*4",
+            "9": "37.56%*4"
+          },
+          "name": "Skill DMG"
         },
         {
-          "material_name": "LF Tidal Residuum",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "MF Tidal Residuum",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Harmonic Allegro",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Ciaccona and Ensemble Sylphs perform an Improvised Symphonic Poem together, dealing Aero DMG once to the nearby targets and entering Recital.\n\nRecital\n\nWhen in Recital, sound waves will periodically radiate around Ciaccona. When the sound wave overlaps with the circle indicator, press the green or yellow buttons to generate Symphonic Poem: Tonic of the corresponding color and recover a certain amount of Concerto Energy.\n\nDuring Recital\n\nSwitching to another Resonator doesn't end Recital, but automatically generates a Symphonic Poem: Tonic matching the color of the last generated Tonic before switching. A green Symphonic Poem: Tonic is generated by default if no interaction input is given before switching to another Resonator.\n\nCiaccona is immune to interruptions and takes 50% less DMG.\n\nExit Recital by pressing Resonance Liberation again or switching Ciaccona back onto the field.\n\nEnsemble Sylphs can now directly grant Aero DMG Bonus provided by Solo Concert.\n\nSymphonic Poem: Tonic\n\nGreen Tonic: Deal Aero DMG to nearby targets and inflict a stack of Aero Erosion on targets hit.\n\nYellow Tonic: Deal Aero DMG to nearby targets and inflict a stack of Spectro Frazzle on targets hit.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "553.50%",
+            "10": "1100.42%",
+            "2": "598.89%",
+            "3": "644.28%",
+            "4": "707.82%",
+            "5": "753.21%",
+            "6": "805.40%",
+            "7": "878.02%",
+            "8": "950.64%",
+            "9": "1023.26%"
+          },
+          "name": "Improvised Symphonic Poem Skill DMG"
         },
         {
-          "material_name": "HF Tidal Residuum",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "3.08%*20",
+            "10": "6.12%*20",
+            "2": "3.33%*20",
+            "3": "3.58%*20",
+            "4": "3.94%*20",
+            "5": "4.19%*20",
+            "6": "4.48%*20",
+            "7": "4.88%*20",
+            "8": "5.29%*20",
+            "9": "5.69%*20"
+          },
+          "name": "Symphonic Poem: Tonic DMG"
         },
         {
-          "material_name": "FF Tidal Residuum",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "Impure Phlogiston",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Resonance Cost"
         },
         {
-          "material_name": "Extracted Phlogiston",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Concerto Regen"
         },
         {
-          "material_name": "Refined Phlogiston",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Successful Interaction Concerto Regen"
+        }
+      ],
+      "name": "Singer's Triple Cadenza",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Heavy Attack - Quadruple Downbeat\n\nWhen there are 3 segments of Musical Essence, Heavy Attack is replaced with Heavy Attack - Quadruple Downbeat.\n\nConsume all Musical Essence to shoot Downbeat Notes forward to deal Aero DMG, pulling in the nearby targets and inflicting 1 stack of Aero Erosion on the target hit.\n\nHeavy Attack - Quadruple Downbeat can be cast in mid-air close to the ground.\n\nMusical Essence\n\nCiaccona can hold up to 3 segments of Musical Essence.\n\nCasting Basic Attack Stage 4 or Intro Skill recovers 1 segment of Musical Essence.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "15.80%*10 + 157.95%",
+            "10": "31.41%*10 + 314.03%",
+            "2": "17.10%*10 + 170.91%",
+            "3": "18.39%*10 + 183.86%",
+            "4": "20.20%*10 + 201.99%",
+            "5": "21.50%*10 + 214.94%",
+            "6": "22.99%*10 + 229.84%",
+            "7": "25.06%*10 + 250.56%",
+            "8": "27.13%*10 + 271.28%",
+            "9": "29.21%*10 + 292.01%"
+          },
+          "name": "Quadruple Downbeat DMG"
         },
         {
-          "material_name": "Flawless Phlogiston",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Symphony of Wind and Verse",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "Casting Resonance Liberation Singer's Triple Cadenza grants Ciaccona a Shield equal to 100% of her Max HP for 4s. Switching out Ciaccona removes the Shield.",
+      "multipliers": [],
+      "name": "Interlude Tune",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "Increase Heavy Attack - Quadruple Downbeat's DMG by 30%.",
+      "multipliers": [],
+      "name": "Winds of Rinascita",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Attack the target to deal Aero DMG and inflict a stack of Aero Erosion.\n\nFollow up with Basic Attack in time to cast Basic Attack Stage 3.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "95.12%",
+            "10": "189.11%",
+            "2": "102.92%",
+            "3": "110.72%",
+            "4": "121.64%",
+            "5": "129.44%",
+            "6": "138.41%",
+            "7": "150.89%",
+            "8": "163.37%",
+            "9": "175.85%"
+          },
+          "name": "Skill DMG"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Roaming with the Wind",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Aero Erosion DMG dealt to targets near the active Resonator is Amplified by 100% for 30s.",
+      "multipliers": [],
+      "name": "Windcalling Tune",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "ciaccona",
+  "source": {
+    "last_major_build_patch": "3",
+    "last_review_patch": "3.7",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/ciaccona"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Cartethyia",
+          "slug": "cartethyia"
+        },
+        {
+          "name": "Sigrika",
+          "slug": "sigrika"
+        },
+        {
+          "name": "Iuno",
+          "slug": "iuno"
+        },
+        {
+          "name": "Jiyan",
+          "slug": "jiyan"
+        }
+      ],
+      "commentary": "Ciaccona is at her best in Aero Erosion or Aero damage-focused teams, whether in the second or the third slot. This is because she provides universal Aero DMG buffs, and a coveted Aero RES Shred with her Signature weapon alongside solid personal damage and a quick rotation which makes her good in all Aero-based teams; she also has off-field Aero Erosion application which makes her the best partner for Cartethyia by far. Overall she is a very flexible character for all Aero teams in the game."
+    },
+    {
+      "characters": [
+        {
+          "name": "Phoebe",
+          "slug": "phoebe"
+        },
+        {
+          "name": "Zani",
+          "slug": "zani"
+        }
+      ],
+      "commentary": "Ciaccona is also appreciated in Spectro Frazzle-based teams since she can switch from applying Aero Erosion off-field to Spectro Frazzle. This makes her the only possible partner for Absolution Phoebe to function in Whimpering Wastes, and she is also a fine alrernative to Zani teams if Phoebe isn't available, since she can allow for Zani to extend her rotation to cast 3 powerful Nightfall attacks instead of 2 without Phoebe involved. However, outside of Absolution Phoebe in Whimpering Wastes, there's always a choice that outclasses her in Spectro Frazzle teams."
+    },
+    {
+      "characters": [
+        {
+          "name": "Sanhua",
+          "slug": "sanhua"
+        }
+      ],
+      "commentary": "If you want to play Ciaccona as a Main DPS, Sanhua is your best option, enabling this playstyle by providing a massive 38% Basic ATK DMG Amplification, good ATK% and DMG% buffs via S6 and Echo sets as well as having a lightning fast rotation to allow Ciaccona to have the highest field time possible. Easily the best option to use Ciaccona as an on-field DPS."
+    },
+    {
+      "characters": [
+        {
+          "name": "Chisa",
+          "slug": "chisa"
+        },
+        {
+          "name": "Rover (Aero)",
+          "slug": "rover-aero"
+        },
+        {
+          "name": "Rover (Spectro)",
+          "slug": "rover-spectro"
+        },
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        },
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "Ciaccona's long list of Support choices is a byproduct of her huge team flexibility. Chisa and Aero Rover both see use in teams with Cartethyia to enable Aero Erosion to ramp up to 6; Aero Rover is also used alongside Main DPS Iuno for general Aero buffs; Spectro Rover is used with Zani and Phoebe for higher Spectro Frazzle application; lastly, Shorekeeper and Verina are your best generalist bets. Pick and choose based on your team and what's available, Ciaccona works well with all of them!"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Team #1: Best Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Sigrika",
+            "slug": "sigrika"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Qiuyuan",
+            "slug": "qiuyuan"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "",
-      "eng": "",
-      "jpn": "",
-      "kr": ""
+    {
+      "name": "Team #2: Cartethyia Team",
+      "notes": "Chisa is only stronger than Aero Rover with her Signature. Shorekeeper is also mostly usable in the third slot in Whimpering Wastes since Aero Erosion won't have time to ramp up to 6.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Cartethyia",
+            "slug": "cartethyia"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Rover (Aero)",
+              "slug": "rover-aero"
+            },
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            }
+          ],
+          "character": {
+            "name": "Chisa",
+            "slug": "chisa"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #3: Jiyan Iuno Dual DPS",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jiyan",
+            "slug": "jiyan"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #4: Other Aero Teams",
+      "notes": "Iuno + Lynae + Ciaccona is also one of DPS Iuno's strongest teams by far, exceeding the teams shown here if you have access to it.",
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Sigrika",
+              "slug": "sigrika"
+            },
+            {
+              "name": "Jiyan",
+              "slug": "jiyan"
+            }
+          ],
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Aero)",
+            "slug": "rover-aero"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #5: Spectro Frazzle Teams",
+      "notes": "Shorekeeper will only really see use on DPS Phoebe teams in Whimpering Wastes, however it is DPS Phoebe's best Whimpering Wastes team and is worth mentioning.",
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Zani",
+              "slug": "zani"
+            }
+          ],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            }
+          ],
+          "character": {
+            "name": "Rover (Aero)",
+            "slug": "rover-aero"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #6: Main DPS Ciaccona",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Sanhua",
+              "slug": "sanhua"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Chisa",
+              "slug": "chisa"
+            },
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "34",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Golden Fleece",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Blazing Bone",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Tidal Residuum",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Tidal Residuum",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Tidal Residuum",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Tidal Residuum",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "When Irises Bloom",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Tidal Residuum",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Tidal Residuum",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Tidal Residuum",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Tidal Residuum",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Impure Phlogiston",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Extracted Phlogiston",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Refined Phlogiston",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Flawless Phlogiston",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": null,
+    "en": null,
+    "jp": null,
+    "kr": null
+  },
+  "weapon_type": "Pistols",
+  "weapons": [
+    {
+      "commentary": "The best option overall for Ciaccona not only from a personal damage perspective but also from a team damage perspective as this weapon shreds the Aero RES of enemies by 10%, which is particularly useful in Aero teams. Still outclasses all other options in any teams thanks to its big personal damage boost.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ],
+          [
+            "10%",
+            "11.5%",
+            "13%",
+            "14.5%",
+            "16%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Inflicting Aero Erosion on the target gives 24% Aero DMG Bonus for 10s. Hitting targets with Aero Erosion reduces their Aero RES by 10% for 20s. Effects of the same name cannot be stacked.",
+        "template": "ATK is increased by {0}. Inflicting Aero Erosion on the target gives {1} Aero DMG Bonus for 10s. Hitting targets with Aero Erosion reduces their Aero RES by {2} for 20s. Effects of the same name cannot be stacked."
+      },
+      "id": "21030026",
+      "name": "Woodland Aria",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "woodland-aria",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "An amazing generalist permanently available pistol that can universally improve the wearer's ATK, DMG Bonus and CRIT DMG. Can get close to a lot of character signatures and is overall a must-have for most accounts. Better than Static Mist in compositions that don't benefit from its ATK buff such as Cartethyia's team.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "20%",
+            "22.5%",
+            "25%",
+            "27.5%",
+            "30%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. When a Resonator in the team casts a Tune Break skill, it grants 20% All-Attribute DMG Bonus to the wielder for 14s.",
+        "template": "Increases ATK by {0}. When a Resonator in the team casts a Tune Break skill, it grants {1} All-Attribute DMG Bonus to the wielder for 14s."
+      },
+      "id": "21030045",
+      "name": "Phasic Homogenizer",
+      "performance": [
+        {
+          "pct": 87.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "phasic-homogenizer",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Lynae's Signature weapon can proivde extra Basic Attack DMG to Ciaccona and also has a lot of CRIT Rate and ATK for her to benefit from, however she cannot trigger the party-wide buff this weapon provides which makes it generally worse than the permanent banner weapons.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "36%",
+            "45%",
+            "54%",
+            "63%",
+            "72%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Intro Skill or hitting the target with Basic Attack increases the wielder's Basic Attack DMG by 36% for 4s. Each time the wielder inflicts Tune Rupture - Shifting or Tune Strain - Shifting during Basic Attacks, all DMG dealt by Resonators in the team is increased by 8% for 30s, up to 3 stacks. Effects of the same name cannot be stacked.",
+        "template": "Increases ATK by {0}. Casting Intro Skill or hitting the target with Basic Attack increases the wielder's Basic Attack DMG by {1} for 4s. Each time the wielder inflicts Tune Rupture - Shifting or Tune Strain - Shifting during Basic Attacks, all DMG dealt by Resonators in the team is increased by {2} for 30s, up to 3 stacks. Effects of the same name cannot be stacked."
+      },
+      "id": "21030046",
+      "name": "Spectrum Blaster",
+      "performance": [
+        {
+          "pct": 84.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "spectrum-blaster",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Best Echo with this weapon is Reminiscence: Fleurdelys. Galbrena's Signature has a good Base ATK and CRIT DMG boosts, but can also amplify Heavy Attack DMG and Echo Skill DMG when both damage types are triggered close to one another alongside an extra DEF Ignore buff. Ciaccona takes a solid damage increase from the Heavy Attack DMG Amplify and DEF Ignore towards the end of her rotation if she uses her Echo Skill while her Forte Heavy Attack is about to cast, making it a great alternative overall.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Upon dealing Echo Skill DMG, gain 24% Heavy Attack DMG Amplification for 6s. Upon dealing Heavy Attack DMG, gain 24% Echo Skill DMG Amplification for 6s. DMG Amplification on each attack is capped at 24%. While both effects are active, dealing damage ignores 8% of the target's DEF.",
+        "template": "ATK is increased by {0}. Upon dealing Echo Skill DMG, gain {1} Heavy Attack DMG Amplification for 6s. Upon dealing Heavy Attack DMG, gain {1} Echo Skill DMG Amplification for 6s. DMG Amplification on each attack is capped at {1}. While both effects are active, dealing damage ignores {2} of the target's DEF."
+      },
+      "id": "21030036",
+      "name": "Lux & Umbra",
+      "performance": [
+        {
+          "pct": 84.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "lux-umbra",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "While Ciaccona takes full advantage of this weapon's passive thanks to her really short rotation, Skill DMG is the most negligible part of her damage types which makes this weapon mostly an atk and CRIT DMG stat-stick. Still a good choice for personal damage overall.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "48%",
+            "60%",
+            "72%",
+            "84%",
+            "96%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Every time Intro Skill or Resonance Liberation is cast, Resonance Skill DMG Bonus increases by 48% for 5s.",
+        "template": "Increases ATK by {0}. Every time Intro Skill or Resonance Liberation is cast, Resonance Skill DMG Bonus increases by {1} for 5s."
+      },
+      "id": "21030016",
+      "name": "The Last Dance",
+      "performance": [
+        {
+          "pct": 80.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "the-last-dance",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 72
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Can outclass Phasic Homogenizer in ATK-scaling teams thanks to team buffing. One of the 2 best permanently available options for Ciaccona, which makes her give 10% ATK to the next character she Outros into and also provides her with high Base ATK, CRIT Rate and some Energy Regen, making her take full advantage of the weapon's passive.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When Outro Skill is released, increases the switched-in Resonator's ATK by 10%, stacking up to 1 time(s). This effect lasts for 14s.",
+        "template": "Increases Energy Regen by {0}. When Outro Skill is released, increases the switched-in Resonator's ATK by {1}, stacking up to 1 time(s). This effect lasts for 14s."
+      },
+      "id": "21030015",
+      "name": "Static Mist",
+      "performance": [
+        {
+          "pct": 79.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "static-mist",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Best 4-star and F2P no-gacha option for Ciaccona, this Rinascita craftable synergizes well with her ability to apply Aero Erosion constantly on enemies, allowing her to take full advantage of this weapon's massive ATK increase. Still lower than other options because it only provides ATK (and 4-stars have lower Base ATK than 5-stars too which makes increasing ATK% less effective).",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by 8% for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
+        "template": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times."
+      },
+      "id": "21030094",
+      "name": "Romance in Farewell",
+      "performance": [
+        {
+          "pct": 72.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "romance-in-farewell",
+      "source": "Crafting",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Pistols"
+    }
+  ]
 }

@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 0,
+      "source": "Basic"
+    },
+    {
+      "damage": 112842,
+      "source": "Heavy"
+    },
+    {
+      "damage": 0,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 0,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 84514,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Aero DMG",
+            "Aero DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "Energy Regen (9.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Heavy Attack DMG Bonus (17.2%)",
+        "weapon": "Emerald Sentence",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Qiuyuan",
+        "slug": "qiuyuan"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 197355,
+          "S1": 227512,
+          "S2": 256740,
+          "S3": 313702,
+          "S4": 340219,
+          "S5": 368496,
+          "S6": 432571
+        },
+        "dps": {
+          "S0": 31079,
+          "S1": 35828,
+          "S2": 40431,
+          "S3": 49401,
+          "S4": 53577,
+          "S5": 58030,
+          "S6": 68121
+        },
+        "time_seconds": 6.35
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Sigrika",
+            "slug": "sigrika"
+          },
+          "echo_set": "Sound of True Name",
+          "main_echo": "Nameless Explorer",
+          "slot": 1,
+          "weapon": "Solsworn Ciphers"
+        },
+        {
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "echo_set": "Gusts of Welkin",
+          "main_echo": "Nightmare: Kelpie",
+          "slot": 2,
+          "weapon": "Woodland Aria"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "qiuyuan"
+}

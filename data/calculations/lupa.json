@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 21245,
+      "source": "Basic"
+    },
+    {
+      "damage": 5234,
+      "source": "Heavy"
+    },
+    {
+      "damage": 47861,
+      "source": "Skill"
+    },
+    {
+      "damage": 301241,
+      "source": "Liberation"
+    },
+    {
+      "damage": 0,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 20937,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Lioness of Glory",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Flaming Clawprint"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Liberation DMG Bonus (8.6%)",
+        "weapon": "Wildfire Mark",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Lupa",
+        "slug": "lupa"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 396518,
+          "S1": 459691,
+          "S2": 530681,
+          "S3": 689205,
+          "S4": 833934,
+          "S5": 867356,
+          "S6": 1000897
+        },
+        "dps": {
+          "S0": 55225,
+          "S1": 64023,
+          "S2": 73910,
+          "S3": 95989,
+          "S4": 116146,
+          "S5": 120801,
+          "S6": 139400
+        },
+        "time_seconds": 7.18
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Aemeath",
+            "slug": "aemeath"
+          },
+          "echo_set": "Trailblazing Star",
+          "main_echo": "Sigillum",
+          "slot": 1,
+          "weapon": "Everbright Polestar"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "lupa"
+}

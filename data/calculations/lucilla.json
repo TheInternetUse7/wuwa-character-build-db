@@ -1,0 +1,246 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 215816,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 52882,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 9035,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 25373,
+      "source": "Echo"
+    },
+    {
+      "damage": 386150,
+      "source": "Glacio Bite"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Glommoth",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Glacio DMG",
+            "Glacio DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Wishes of Quiet Snowfall"
+        ],
+        "substats": "Energy Regen (9.2%), ATK (25.8%), CRIT Rate (40.4%), CRIT DMG (80.7%), Basic Attack DMG Bonus (17.2%)",
+        "weapon": "Freeze Frame",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Lucilla",
+        "slug": "lucilla"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 215816,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 52882,
+          "source": "Skill"
+        },
+        {
+          "damage": 0,
+          "source": "Liberation"
+        },
+        {
+          "damage": 9035,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 25373,
+          "source": "Echo"
+        },
+        {
+          "damage": 386150,
+          "source": "Glacio Bite"
+        }
+      ],
+      "name": "Glacio Chafe",
+      "result": {
+        "damage": {
+          "S0": 689256,
+          "S1": 732855,
+          "S2": 861555,
+          "S3": 971058,
+          "S4": 975660,
+          "S5": 995026,
+          "S6": 1483183
+        },
+        "dps": {
+          "S0": 91534,
+          "S1": 97324,
+          "S2": 114416,
+          "S3": 128958,
+          "S4": 129569,
+          "S5": 132141,
+          "S6": 196969
+        },
+        "time_seconds": 7.53
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Hiyuki",
+            "slug": "hiyuki"
+          },
+          "echo_set": "Wishes of Quiet Snowfall",
+          "main_echo": "Reminiscence: Threnodian - Voidborne Construct",
+          "slot": 1,
+          "weapon": "Frostburn"
+        },
+        {
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "echo_set": "Song of Feathered Trace",
+          "main_echo": "Forbidden Bastion",
+          "slot": 2,
+          "weapon": "Firstlight's Herald"
+        }
+      ]
+    },
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Glacio DMG",
+            "Glacio DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "Energy Regen (9.2%), ATK (25.8%), CRIT Rate (40.4%), CRIT DMG (80.7%), Basic Attack DMG Bonus (17.2%)",
+        "weapon": "Freeze Frame",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Lucilla",
+        "slug": "lucilla"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 41801,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 35690,
+          "source": "Skill"
+        },
+        {
+          "damage": 0,
+          "source": "Liberation"
+        },
+        {
+          "damage": 6060,
+          "source": "Intro"
+        },
+        {
+          "damage": 0,
+          "source": "Outro"
+        },
+        {
+          "damage": 166569,
+          "source": "Echo"
+        }
+      ],
+      "name": "Echo",
+      "result": {
+        "damage": {
+          "S0": 250120,
+          "S1": 270971,
+          "S2": 334013,
+          "S3": 470020,
+          "S4": 474796,
+          "S5": 497838,
+          "S6": 1054865
+        },
+        "dps": {
+          "S0": 33216,
+          "S1": 35985,
+          "S2": 44357,
+          "S3": 62419,
+          "S4": 62921,
+          "S5": 66113,
+          "S6": 140088
+        },
+        "time_seconds": 7.53
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Sigrika",
+            "slug": "sigrika"
+          },
+          "echo_set": "Sound of True Name",
+          "main_echo": "Nameless Explorer",
+          "slot": 1,
+          "weapon": "Solsworn Ciphers"
+        },
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Stellar Symphony"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "lucilla"
+}

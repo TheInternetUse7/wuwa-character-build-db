@@ -1,388 +1,490 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 21,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 88,
-      "elemental_dmg_bonus": "1.12%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 788,
       "max_energy": 150
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Aero DMG% boost and an additional 30% Aero DMG% after using the intro lasting 15 seconds for a grand total of 40% additional Aero damage for most of your damage window.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Offers an unconditional 12% Aero DMG and Heavy ATK boost when used as the Main Echo, and additionally is a Summon-type echo making it easy to use in any character's rotation, which often makes it the best option for any character using the set.",
-            "echo_name": "Nightmare: Feilian Beringal"
-          }
-        ],
-        "percentage_performance": "1",
-        "set_name": "Sierra Gale"
-      },
-      {
-        "commentary": "Only use this set with Ciaccona on the team. Best set for Aero Main DPS characters who can apply Aero Erosion or have an Aero Erosion applier on the team. Grants 10% Aero DMG Bonus and an extra 30% Aero DMG Bonus as well as 10% CRIT Rate for 10s when attacking targets inflicted with Aero Erosion. Offers an extra 10% CRIT Rate over the other Aero sets such as Gusts of Welkin or Sierra Gale, providing extra overall damage so long as Aero Erosion is present on the enemy.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "This Echo provides a free decent amount of Aero DMG when casting Outro Skill in all situations, provides 12% Aero DMG Bonus to Aalto and while its Transform Active Skill is not used in Aalto's rotations, it is the best Main Echo he has, albeit by a very small difference when compared to Reminiscence: Fleurdelys (pick what has the best substats!)",
-            "echo_name": "Nightmare: Kelpie"
-          }
-        ],
-        "percentage_performance": "2",
-        "set_name": "Windward Pilgrimage"
-      },
-      {
-        "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
-            "echo_name": "Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "",
-        "set_name": "Moonlit Clouds"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Aero DMG",
-          "Aero DMG > Energy Regen"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
-      },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
-        "ATK%",
-        "ATK ≥ Basic Attack DMG%",
-        "Resonance Skill DMG%"
-      ]
+    "level_90": {
+      "atk": 263,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1076,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 9850,
+      "max_energy": 150
     },
-    "best_weapons": [
-      {
-        "commentary_details": "The best weapon for most DPS Pistol characters, Carlotta's Signature is fantastic it provides lots of ATK, CRIT DMG and Skill DMG Bonus, which are good stats overall that Aalto can use well (although the Skill DMG isn't ideal, it's still acceptable).",
-        "dupe_rank": "R1",
-        "percentage_performance": "102.60%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Every time Intro Skill or Resonance Liberation is cast, Resonance Skill DMG Bonus increases by {1} for 5s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 72,
-          "source": "Rate-up"
-        },
-        "weapon_name": "The Last Dance"
+    "level_90_with_minor_fortes": {
+      "atk": 294.56,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1076,
+      "elemental_dmg_bonus_pct": 12,
+      "healing_bonus_pct": 0,
+      "hp": 9850,
+      "max_energy": 150
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Intro Skill, Aero DMG increases by 30% for 15s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG increase by 10%."
       },
-      {
-        "commentary_details": "Simple ATK and CRIT Rate stat-stick for Aalto, who does not benefit from this weapon's effects triggered upon applying Aero Erosion.",
-        "dupe_rank": "R1",
-        "percentage_performance": "101.00%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Inflicting Aero Erosion on the target gives {1} Aero DMG Bonus for 10s. Hitting targets with Aero Erosion reduces their Aero RES by {2} for 20s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Woodland Aria"
-      },
-      {
-        "commentary_details": "Best weapon for Hybrid Aalto. Static Mist is a fantastic weapon for Pistol buffers since it provides an ATK% buff to the next character who Intros into the field making it give an extra buff to the Moonlit Clouds Echo set; additionally it provides high Base ATK & CRIT Rate for good personal damage and provides Energy Regen to alleviate Energy costs. Fantastic weapon for buffing characters overall.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When Outro Skill is released, increases the switched-in Resonator's ATK by {1}, stacking up to 1 time(s). This effect lasts for 14s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Static Mist"
-      },
-      {
-        "commentary_details": "This weapon is a good 4-star for characters who need extra Energy thanks to its passive which restores some; however while this is the case for Hybrid Aalto, DPS Aalto tends to not need Energy Regen which causes this weapon's effectiveness to dwindle.",
-        "dupe_rank": "R5",
-        "percentage_performance": "85.50%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Relativistic Jet"
-      },
-      {
-        "commentary_details": "ATK and Skill DMG stat-stick, pretty simple weapon overall and not too effective for Aalto as a result of its low base stats from being 4-star.",
-        "dupe_rank": "R5",
-        "percentage_performance": "80.40%",
-        "weapon_base_info": {
-          "effect_description": "When Intro Skill is released, increases Resonance Skill DMG Bonus by {0} for {1}s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Undying Flame"
-      },
-      {
-        "commentary_details": "Due to this Battle Pass exclusive's low base ATK and Skill DMG-focused effect, its performance isn't as strong as some other available 4-stars but it remains usable.",
-        "dupe_rank": "R5",
-        "percentage_performance": "79.10%",
-        "weapon_base_info": {
-          "effect_description": "When hitting a target with Basic Attacks or Heavy Attacks, increases Resonance Skill DMG Bonus by {0}, stacking up to 3 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s.",
-          "primary_stat_val": 387,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Thunderbolt"
-      },
-      {
-        "commentary_details": "This Battle Pass exclusive displays low performance in spite of its CRIT Rate secondary stat and universal ATK% boost because of its lower Base ATK and unusable Heavy ATK DMG-increasing effect; remember having CRIT as a secondary stat doesn't automatically make a weapon good.",
-        "dupe_rank": "R5",
-        "percentage_performance": "78.00%",
-        "weapon_base_info": {
-          "effect_description": "Dealing Basic Attack or Heavy Attack DMG increases ATK by {0} and grants {0} Heavy Attack DMG Bonus for 7s, stacking up to 4 times. This effect can be triggered 1 time every 1s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.3,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Solar Flame"
-      },
-      {
-        "commentary_details": "For DPS Aalto, calculated assuming the passive can get stacked up â significantly worse otherwise. A good 4-star Pistol option for DPS characters who can play in a team with Negative Statuses; the case for Aalto as he ideally wants to play alongside Ciaccona and Aero Rover, making this weapon a good 4-star alternative for him thanks to its high Base ATK compared to other 4-stars.",
-        "dupe_rank": "R5",
-        "percentage_performance": "77.10%",
-        "weapon_base_info": {
-          "effect_description": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Crafting"
-        },
-        "weapon_name": "Romance in Farewell"
-      },
-      {
-        "commentary_details": "Alternative 4-star choice that provides extra ATK when dodging. Overall only provides ATK and nothing else making this weapon suboptimal compared to the above choices.",
-        "dupe_rank": "R5",
-        "percentage_performance": "76.80%",
-        "weapon_base_info": {
-          "effect_description": "When the Resonator dashes or dodges, increases ATK by {0}, stacking up to <b>3</b> time(s). This effect lasts for <b>8</b>s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Novaburst"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Aalto"
-      ],
-      "element": "Aero",
-      "name": "Aalto",
-      "rarity_stars": 4,
-      "slug": "aalto",
-      "updates": {
-        "last_major_build_patch": "2.6",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "2.1",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Pistols"
-    },
-    "example_teams": [
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "aalto"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "ciaccona"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "rover-aero"
-        },
-        "team_name": "Best Team (DPS)",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "jiyan, iuno"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "aalto"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina",
-            "rover-aero"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Best Team (Hybrid)",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "aalto"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "sanhua"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina",
-            "rover-aero"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "F2P Team (DPS)",
-        "team_notes": ""
-      }
-    ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/aalto_full.webp",
-      "youtube_guide_embed_url": "",
-      "youtube_guide_full_url": ""
-    },
-    "minor_fortes": [
-      {
-        "bonus_value": "+12%",
-        "stat_name": "Aero DMG"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Slightly dependent on his first sequence to make his support rotations smoother;",
-        "Inherent skills that do essentially nothing;",
-        "Needs to shoot exclusively through his gates to deal extra damage, which can be troublesome against moving targets;",
-        "Literally no AoE potential;",
-        "Underwhelming Resonance Liberation at S0 outside of concerto generation;",
-        "Has no current place in the meta as his damage isn't the most competitive and is outshined in his best supporting slot."
-      ],
-      "pros": [
-        "Can be played as both a Main DPS and a buffer;",
-        "Good buffing potential overall;",
-        "Relatively short support rotation time;",
-        "Only Aero damage buffer in the game;",
-        "Spawns clones that taunt enemies improving endgame survivability;",
-        "Cool sunglasses."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
-        "tower_of_adversity": {
-          "tags": [],
-          "tier": "T4"
-        },
-        "whimpering_wastes": {
-          "tags": [],
-          "tier": "T4"
-        }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T4"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
-      }
-    },
-    "recommended_endgame_stats_target": [
-      "HP: 14000+",
-      "DEF: 1000+",
-      "ATK: 1600-2100+",
-      "CRIT Rate: 60-75%+",
-      "CRIT DMG: 215-280%+",
-      "Energy Regen: 145%-160%+The lower estimate is based on Iuno+Shorekeeper, and the higher estimate is based on a team with Jiyan+Shorekeeper. No Energy Regen is required if playing Aalto as a DPS.",
-      "Aero DMG Bonus: 40-70%+"
-    ],
-    "resonance_chain_dupes": [
-      {
-        "description": "The cooldown of Resonance Skill Shift Trick is reduced by 4s.",
-        "name": "Sequence Node 1",
-        "node": "S1"
-      },
-      {
-        "description": "\"Mist Avatar\" inherits 100% more HP from Aalto. When Aalto attacks targets taunted by the \"Mist Avatar(s)\", his ATK is increased by 15%.",
-        "name": "Sequence Node 2",
-        "node": "S2"
-      },
-      {
-        "description": "When Aalto's Basic Attack or Mid-Air Attack passes through the \"Gate of Quandary\", 2 more bullets will be generated, dealing 50% of the DMG of Basic Attack or Mid-Air Attack.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "The damage of Resonance Skill Mist Bullets is increased by 30%; Aalto receives 30% less damage in his Forte Circuit Mistcloak Dash state.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "In the Forte Circuit Mistcloak Dash state, Aalto's Aero DMG Bonus is increased by 25% for 6s.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "Resonance Liberation Flower in the Mist now additionally increases Crit. Rate by 8%. When Aalto's Heavy Attack passes through the \"Gate of Quandary\", the damage dealt is additionally increased by 50%.",
-        "name": "Sequence Node 6",
-        "node": "S6"
-      }
-    ],
-    "review": {
-      "sections": [
+      "commentary": "Offers a 10% unconditional Aero DMG% boost and an additional 30% Aero DMG% after using the intro lasting 15 seconds for a grand total of 40% additional Aero damage for most of your damage window.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_4.webp",
+      "main_echoes": [
         {
-          "heading": "Summary",
-          "paragraphs": [
-            "Aalto is a DPS character who is very unique - also playable as a Hybrid buffer, he creates misty gates that empower his attacks when he shoots through them. Able to jump through them to turn incorporeal to increase his movement speed, he can create mist clones to taunt nearby enemies and effectively endorse the role of a trickster, who can deal damage while distracting enemies to prevent himself from being interrupted as he attacks.",
-            "Able to buff Aero damage dealers via his Outro skill, he was originally perceived to work exclusively as a hybrid character. However, that is not the case — while this role is suitable for him, it is currently subpar in the meta, very much outshined in Jiyan teams by Mortefi, a hybrid who is not only stronger but featured on every banner along with Jiyan, as the heavy attack amplifier was designed with the heavy attack-focused DPS in mind.",
-            "Suffering from this constant comparison makes Aalto seem like a totally outclassed character; however, if you truly harness his damage potential and invest into him like a Main DPS, as it turns out, he is able to fully clear the tower's endgame content if you wish to master his kit.",
-            "The main part of his DPS potential is acquired through his mid-air attacks, the pistol shots that he fires after jumping into the air and pressing the attack button. Typically totaling between 8 and 10 pistol shots, those effective ranged bursts of damage, that receive buffed damage when shooting through gates generated by his Ultimate, give Aalto a niche as a Main DPS carry, while not being near the best in his role. He falls short not only from a damage standpoint, but from an energy regen standpoint, as Aalto has a hefty 150 energy cost on his Ultimate, which can prove very tricky to acquire.",
-            "On top of this, the necessity to shoot through specific areas to deal extra damage, and the need to time jumps in order to make the most of his aerial attacks make him decently difficult to play and learn, as his unusual kit can prove very difficult to get used to.",
-            "In spite of all those flaws, however, it remains enough to clear the endgame content if you wish to master his kit.",
-            "In summary: Aalto is a subpar but viable DPS and Hybrid option, outclassed by stronger characters while still remaining usable if you play him well."
+          "commentary": "Offers an unconditional 12% Aero DMG and Heavy ATK boost when used as the Main Echo, and additionally is a Summon-type echo making it easy to use in any character's rotation, which often makes it the best option for any character using the set.",
+          "id": "330000140",
+          "name": "Nightmare: Feilian Beringal",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0",
+                "0"
+              ],
+              "2": [
+                "109.44%",
+                "14.59%"
+              ],
+              "3": [
+                "127.68%",
+                "17.02%"
+              ],
+              "4": [
+                "145.92%",
+                "19.46%"
+              ],
+              "5": [
+                "164.16%",
+                "21.89%"
+              ]
+            },
+            "template": "Summon a Nightmare: Feilian Beringal to attack enemies, dealing {0} Aero DMG. The remaining Whirlwind Beam will continuously attack surrounding enemies up to 5 times, each dealing {1} Aero DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 12.00% Heavy Attack DMG Bonus.\n\nCD: 20s."
+          },
+          "slug": "nightmare-feilian-beringal",
+          "sonata_groups": [
+            4
           ]
         }
       ],
-      "summary": "Aalto is a DPS character who is very unique - also playable as a Hybrid buffer, he creates misty gates that empower his attacks when he shoots through them. Able to jump through them to turn incorporeal to increase his movement speed, he can create mist clones to taunt nearby enemies and effectively endorse the role of a trickster, who can deal damage while distracting enemies to prevent himself from being interrupted as he attacks."
+      "performance_pct": 1.0,
+      "set_id": 4,
+      "set_name": "Sierra Gale",
+      "set_slug": "sierra-gale",
+      "set_type": "standard",
+      "type": "best"
     },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Hitting a target with Aero Erosion increases Crit. Rate by 10% and grants 30% Aero DMG Bonus, lasting for 10s.",
+        "three_piece": null,
+        "two_piece": "Aero DMG +10%."
+      },
+      "commentary": "Only use this set with Ciaccona on the team. Best set for Aero Main DPS characters who can apply Aero Erosion or have an Aero Erosion applier on the team. Grants 10% Aero DMG Bonus and an extra 30% Aero DMG Bonus as well as 10% CRIT Rate for 10s when attacking targets inflicted with Aero Erosion. Offers an extra 10% CRIT Rate over the other Aero sets such as Gusts of Welkin or Sierra Gale, providing extra overall damage so long as Aero Erosion is present on the enemy.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_17.webp",
+      "main_echoes": [
+        {
+          "commentary": "This Echo provides a free decent amount of Aero DMG when casting Outro Skill in all situations, provides 12% Aero DMG Bonus to Aalto and while its Transform Active Skill is not used in Aalto's rotations, it is the best Main Echo he has, albeit by a very small difference when compared to Reminiscence: Fleurdelys (pick what has the best substats!)",
+          "id": "6000113",
+          "name": "Nightmare: Kelpie",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "270%"
+              ],
+              "3": [
+                "315%"
+              ],
+              "4": [
+                "360%"
+              ],
+              "5": [
+                "405%"
+              ]
+            },
+            "template": "Transform into Nightmare: Kelpie to attack nearby targets, dealing {0} Glacio DMG. The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Aero DMG Bonus. Switching out the Resonator with Outro Skill summons Nightmares: Kelpie to deal 405.00% Aero DMG.\n\nCD: 25s."
+          },
+          "slug": "nightmare-kelpie",
+          "sonata_groups": [
+            15,
+            17
+          ]
+        }
+      ],
+      "performance_pct": 2.0,
+      "set_id": 17,
+      "set_name": "Windward Pilgrimage",
+      "set_slug": "windward-pilgrimage",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
+      },
+      "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "main_echoes": [
+        {
+          "commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
+          "id": "330000030",
+          "name": "Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "194.10%",
+                "34.83%",
+                "25"
+              ],
+              "2": [
+                "223.22%",
+                "40.05%",
+                "25"
+              ],
+              "3": [
+                "252.33%",
+                "45.28%",
+                "25"
+              ],
+              "4": [
+                "281.45%",
+                "50.50%",
+                "25"
+              ],
+              "5": [
+                "310.56%",
+                "55.73%",
+                "25"
+              ]
+            },
+            "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
+          },
+          "slug": "impermanence-heron",
+          "sonata_groups": [
+            8
+          ]
+        }
+      ],
+      "performance_pct": null,
+      "set_id": 8,
+      "set_name": "Moonlit Clouds",
+      "set_slug": "moonlit-clouds",
+      "set_type": "standard",
+      "type": "special"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
+        "ATK%",
+        "ATK%"
+      ],
+      "cost_3": [
+        "Aero DMG",
+        "Aero DMG > Energy Regen"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
+      ]
+    },
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": "≥",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                },
+                {
+                  "condition": null,
+                  "name": "Basic Attack DMG%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Resonance Skill DMG%"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK ≥ Basic Attack DMG% > Resonance Skill DMG%"
+    }
+  },
+  "element": "Aero",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 14000,
+      "note": null,
+      "raw": "14000+",
+      "stat": "HP"
+    },
+    {
+      "max": null,
+      "min": 1000,
+      "note": null,
+      "raw": "1000+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2100,
+      "min": 1600,
+      "note": null,
+      "raw": "1600-2100+",
+      "stat": "ATK"
+    },
+    {
+      "max": 75,
+      "min": 60,
+      "note": null,
+      "raw": "60-75%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 280,
+      "min": 215,
+      "note": null,
+      "raw": "215-280%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": 160,
+      "min": 145,
+      "note": "The lower estimate is based on Iuno+Shorekeeper, and the higher estimate is based on a team with Jiyan+Shorekeeper. No Energy Regen is required if playing Aalto as a DPS.",
+      "raw": "145%-160%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 70,
+      "min": 40,
+      "note": null,
+      "raw": "40-70%+",
+      "stat": "Aero DMG Bonus"
+    }
+  ],
+  "game_id": "1403",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/aalto.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "Aero DMG",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Aalto",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/aalto_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/aalto_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/aalto_icon.webp",
+    "introduction": "Aalto is an enigmatic Information Broker, known for his elusive nature and welcoming smile. Rumor has it he'll provide any information at the right price.",
+    "videos": []
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Slightly dependent on his first sequence to make his support rotations smoother;",
+      "Inherent skills that do essentially nothing;",
+      "Needs to shoot exclusively through his gates to deal extra damage, which can be troublesome against moving targets;",
+      "Literally no AoE potential;",
+      "Underwhelming Resonance Liberation at S0 outside of concerto generation;",
+      "Has no current place in the meta as his damage isn't the most competitive and is outshined in his best supporting slot."
+    ],
+    "pros": [
+      "Can be played as both a Main DPS and a buffer;",
+      "Good buffing potential overall;",
+      "Relatively short support rotation time;",
+      "Only Aero damage buffer in the game;",
+      "Spawns clones that taunt enemies improving endgame survivability;",
+      "Cool sunglasses."
+    ]
+  },
+  "prydwen_id": "cmoxpqeav00apoau0bpi33o0g",
+  "rarity": 4,
+  "ratings": {
+    "roles": [
+      {
+        "role": "hybrid",
+        "tower_of_adversity": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
+          "tags": [],
+          "tier": "T4"
+        },
+        "value": {
+          "marks": null,
+          "rating": 5,
+          "role": "hybrid",
+          "tags": [
+            "Free"
+          ],
+          "tier": "T4"
+        },
+        "whimpering_wastes": {
+          "dupes": "S6",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
+          "tags": [],
+          "tier": "T4"
+        }
+      }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "The cooldown of Resonance Skill Shift Trick is reduced by 4s.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
+    },
+    {
+      "description": "\"Mist Avatar\" inherits 100% more HP from Aalto. When Aalto attacks targets taunted by the \"Mist Avatar(s)\", his ATK is increased by 15%.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "When Aalto's Basic Attack or Mid-Air Attack passes through the \"Gate of Quandary\", 2 more bullets will be generated, dealing 50% of the DMG of Basic Attack or Mid-Air Attack.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "The damage of Resonance Skill Mist Bullets is increased by 30%; Aalto receives 30% less damage in his Forte Circuit Mistcloak Dash state.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "In the Forte Circuit Mistcloak Dash state, Aalto's Aero DMG Bonus is increased by 25% for 6s.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "Resonance Liberation Flower in the Mist now additionally increases Crit. Rate by 8%. When Aalto's Heavy Attack passes through the \"Gate of Quandary\", the damage dealt is additionally increased by 50%.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
+      {
+        "heading": "Summary",
+        "paragraphs": [
+          "Aalto is a DPS character who is very unique - also playable as a Hybrid buffer, he creates misty gates that empower his attacks when he shoots through them. Able to jump through them to turn incorporeal to increase his movement speed, he can create mist clones to taunt nearby enemies and effectively endorse the role of a trickster, who can deal damage while distracting enemies to prevent himself from being interrupted as he attacks.",
+          "Able to buff Aero damage dealers via his Outro skill, he was originally perceived to work exclusively as a hybrid character. However, that is not the case — while this role is suitable for him, it is currently subpar in the meta, very much outshined in Jiyan teams by Mortefi, a hybrid who is not only stronger but featured on every banner along with Jiyan, as the heavy attack amplifier was designed with the heavy attack-focused DPS in mind.",
+          "Suffering from this constant comparison makes Aalto seem like a totally outclassed character; however, if you truly harness his damage potential and invest into him like a Main DPS, as it turns out, he is able to fully clear the tower's endgame content if you wish to master his kit.",
+          "The main part of his DPS potential is acquired through his mid-air attacks, the pistol shots that he fires after jumping into the air and pressing the attack button. Typically totaling between 8 and 10 pistol shots, those effective ranged bursts of damage, that receive buffed damage when shooting through gates generated by his Ultimate, give Aalto a niche as a Main DPS carry, while not being near the best in his role. He falls short not only from a damage standpoint, but from an energy regen standpoint, as Aalto has a hefty 150 energy cost on his Ultimate, which can prove very tricky to acquire.",
+          "On top of this, the necessity to shoot through specific areas to deal extra damage, and the need to time jumps in order to make the most of his aerial attacks make him decently difficult to play and learn, as his unusual kit can prove very difficult to get used to.",
+          "In spite of all those flaws, however, it remains enough to clear the endgame content if you wish to master his kit.",
+          "In summary: Aalto is a subpar but viable DPS and Hybrid option, outclassed by stronger characters while still remaining usable if you play him well."
+        ]
+      }
+    ],
+    "summary": "Aalto is a DPS character who is very unique - also playable as a Hybrid buffer, he creates misty gates that empower his attacks when he shoots through them. Able to jump through them to turn incorporeal to increase his movement speed, he can create mist clones to taunt nearby enemies and effectively endorse the role of a trickster, who can deal damage while distracting enemies to prevent himself from being interrupted as he attacks."
+  },
+  "rotations": {
+    "overview": "Aalto's primary aim is to spend minimal field time while fully generating his Concerto, in order to grant another character a powerful 23% generic Aero Amplification buff with the least chance of failure. Due to his trickster build, he has many quirks and play styles available, but to best suit his endgame role, we have settled on the fastest and most consistent Concerto rotation. Presented below is some information on how to play Aalto and how his rotation works:\n\nHis Resonance Skill: Mist Avatar, generates absurd amounts of Concerto Energy along with decent Resonance Energy and taunts the enemies with a Mist Clone.\n\nThe quickest and most efficient method to generate his Outro is to use his Skill twice alongside his Ultimate and sequence of Basic Attacks. Due to his Skill having a long cooldown of 10 seconds at S0, longer than any rotation he would want to employ itself, it is best to weave in his skill into rotation of your other support characters to refresh its cooldown, thus allowing you to use it again for his main Concerto rotation.\n\nHis Forte Skill: Mistcloak Dash, is an excellent but difficult to use mobility tool in actual combat situations, more so when attempting to generate Concerto quickly under pressure. Given this issue and challenge of generating Forte Gauge charges to begin with, we have opted for no Forte rotation and found it working the best, however feel free to weave in this Forte where you find it to be effective if given a chance!\n\nHis Resonance Skill : Mist Avatar, requires a target to generate most of its Concerto and Resonance Energy and features a slight delay in their gain due to bullets needing to hit the target first. This can lead to delay in Outro and as such should be used as early in rotation as possible.\n\nIn the given rotation, you don't need to worry about firing through or positioning for his Mist Gates as the same is not required to achieve the Concerto threshold for his Outro.",
     "rotations": [
       {
-        "rotation_name": "Rotation:",
+        "description": null,
+        "name": "Rotation:",
         "steps": [
           "Skill: Mist Avatar (Use during another character's rotation to allow for cooldown)",
           "Intro",
@@ -398,7 +500,12 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": []
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Basic Attack",
@@ -406,508 +513,1064 @@
         "Res. Liberation",
         "Forte Circuit",
         "Intro Skill"
-      ]
+      ],
+      "role": "DPS"
     },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackAalto fires up to 5 consecutive shots, dealing Aero DMG. Basic Attack 4 will spread the \"Mist\" forward, which lasts for 1.5s. Heavy AttackAalto enters the aiming state for a more powerful shot. The aimed shot fired after charging finishes deals Aero DMG. Mid-air AttackAalto consumes Stamina to perform consecutive shots at the target in mid-air, dealing Aero DMG. Dodge CounterUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG.",
-        "multipliers": [
-          {
-            "Lv1": "16.00%",
-            "Lv10": "31.81%",
-            "Lv2": "17.32%",
-            "Lv3": "18.63%",
-            "Lv4": "20.47%",
-            "Lv5": "21.78%",
-            "Lv6": "23.29%",
-            "Lv7": "25.39%",
-            "Lv8": "27.48%",
-            "Lv9": "29.58%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "26.67%",
-            "Lv10": "53.02%",
-            "Lv2": "28.86%",
-            "Lv3": "31.04%",
-            "Lv4": "34.11%",
-            "Lv5": "36.29%",
-            "Lv6": "38.81%",
-            "Lv7": "42.31%",
-            "Lv8": "45.80%",
-            "Lv9": "49.30%",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "24%*2",
-            "Lv10": "47.72%*2",
-            "Lv2": "25.97%*2",
-            "Lv3": "27.94%*2",
-            "Lv4": "30.7%*2",
-            "Lv5": "32.66%*2",
-            "Lv6": "34.93%*2",
-            "Lv7": "38.08%*2",
-            "Lv8": "41.22%*2",
-            "Lv9": "44.37%*2",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "25.34%*2",
-            "Lv10": "50.37%*2",
-            "Lv2": "27.42%*2",
-            "Lv3": "29.49%*2",
-            "Lv4": "32.4%*2",
-            "Lv5": "34.48%*2",
-            "Lv6": "36.87%*2",
-            "Lv7": "40.19%*2",
-            "Lv8": "43.51%*2",
-            "Lv9": "46.84%*2",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "90.40%",
-            "Lv10": "179.73%",
-            "Lv2": "97.82%",
-            "Lv3": "105.23%",
-            "Lv4": "115.61%",
-            "Lv5": "123.02%",
-            "Lv6": "131.55%",
-            "Lv7": "143.41%",
-            "Lv8": "155.27%",
-            "Lv9": "167.13%",
-            "Name": "Part 5 Damage"
-          },
-          {
-            "Lv1": "30%",
-            "Lv10": "59.65%",
-            "Lv2": "32.46%",
-            "Lv3": "34.92%",
-            "Lv4": "38.37%",
-            "Lv5": "40.83%",
-            "Lv6": "43.66%",
-            "Lv7": "47.59%",
-            "Lv8": "51.53%",
-            "Lv9": "55.47%",
-            "Name": "Mid-Air Attack"
-          },
-          {
-            "Lv1": "18.00%",
-            "Lv10": "35.79%",
-            "Lv2": "19.48%",
-            "Lv3": "20.96%",
-            "Lv4": "23.02%",
-            "Lv5": "24.50%",
-            "Lv6": "26.20%",
-            "Lv7": "28.56%",
-            "Lv8": "30.92%",
-            "Lv9": "33.28%",
-            "Name": "Aimed Shot Damage"
-          },
-          {
-            "Lv1": "40.50%",
-            "Lv10": "80.52%",
-            "Lv2": "43.83%",
-            "Lv3": "47.15%",
-            "Lv4": "51.80%",
-            "Lv5": "55.12%",
-            "Lv6": "58.94%",
-            "Lv7": "64.25%",
-            "Lv8": "69.56%",
-            "Lv9": "74.88%",
-            "Name": "Fully Charged Aimed Shot Damage"
-          },
-          {
-            "Lv1": "107.70%",
-            "Lv10": "214.12%",
-            "Lv2": "116.54%",
-            "Lv3": "125.37%",
-            "Lv4": "137.73%",
-            "Lv5": "146.56%",
-            "Lv6": "156.72%",
-            "Lv7": "170.85%",
-            "Lv8": "184.98%",
-            "Lv9": "199.11%",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Mid-Air Attack Stamina Consumption"
-          }
-        ],
-        "name": "Half Truths",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Mist AvatarCasts \"Mist\" and 1 \"Mist Avatar(s)\" to taunt the surrounding targets. The avatars inherit a portion of Aalto's HP and generate 6 Mist Bullets around them, dealing Aero DMG.Mist MissilesDeals Aero DMG, considered as Resonance Skill damage.",
-        "multipliers": [
-          {
-            "Lv1": "30.00%",
-            "Lv10": "59.65%",
-            "Lv2": "32.46%",
-            "Lv3": "34.92%",
-            "Lv4": "38.37%",
-            "Lv5": "40.83%",
-            "Lv6": "43.66%",
-            "Lv7": "47.59%",
-            "Lv8": "51.53%",
-            "Lv9": "55.47%",
-            "Name": "Mist Missile Damage"
-          },
-          {
-            "Lv1": "100%",
-            "Lv10": "100%",
-            "Lv2": "100%",
-            "Lv3": "100%",
-            "Lv4": "100%",
-            "Lv5": "100%",
-            "Lv6": "100%",
-            "Lv7": "100%",
-            "Lv8": "100%",
-            "Lv9": "100%",
-            "Name": "Mist Avatar HP"
-          },
-          {
-            "Lv1": "8",
-            "Lv10": "8",
-            "Lv2": "8",
-            "Lv3": "8",
-            "Lv4": "8",
-            "Lv5": "8",
-            "Lv6": "8",
-            "Lv7": "8",
-            "Lv8": "8",
-            "Lv9": "8",
-            "Name": "Mist Avatar Duration"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Shift Trick",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Generate a \"Gate of Quandary\" in front of you dealing Aero DMG. When bullets pass through the \"Gate of Quandary\", ATK is increased. \"Gate of Quandary\" lasts for 10s.",
-        "multipliers": [
-          {
-            "Lv1": "200.00%",
-            "Lv10": "397.62%",
-            "Lv2": "216.40%",
-            "Lv3": "232.80%",
-            "Lv4": "255.76%",
-            "Lv5": "272.16%",
-            "Lv6": "291.02%",
-            "Lv7": "317.26%",
-            "Lv8": "343.50%",
-            "Lv9": "369.74%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10.00%",
-            "Lv10": "10.00%",
-            "Lv2": "10.00%",
-            "Lv3": "10.00%",
-            "Lv4": "10.00%",
-            "Lv5": "10.00%",
-            "Lv6": "10.00%",
-            "Lv7": "10.00%",
-            "Lv8": "10.00%",
-            "Lv9": "10.00%",
-            "Name": "Gate Of Quandary ATK Increase"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "150",
-            "Lv10": "150",
-            "Lv2": "150",
-            "Lv3": "150",
-            "Lv4": "150",
-            "Lv5": "150",
-            "Lv6": "150",
-            "Lv7": "150",
-            "Lv8": "150",
-            "Lv9": "150",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Flower in the Mist",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "When Aalto passes through \"Mist\" or \"Gate of Quandary\", he enters \"Mistcloak Dash\".Mistcloak DashMovement speed increased; During this period, \"Mist Drops\" are continuously consumed, and for each 1 \"Mist Drop\" consumed, 1 Resonance Skill Mist Missile is generated.Mist DropsAalto can hold up to 6 Mist Drops. When Basic Attack or Mid-air Attack passes through \"Mist\" and hits the target, 1 \"Mist Drop\" is recovered.",
-        "multipliers": [
-          {
-            "Lv1": "30.00%",
-            "Lv10": "59.65%",
-            "Lv2": "32.46%",
-            "Lv3": "34.92%",
-            "Lv4": "38.37%",
-            "Lv5": "40.83%",
-            "Lv6": "43.66%",
-            "Lv7": "47.59%",
-            "Lv8": "51.53%",
-            "Lv9": "55.47%",
-            "Name": "Mist Missile Dmg"
-          },
-          {
-            "Lv1": "40.00%",
-            "Lv10": "40.00%",
-            "Lv2": "40.00%",
-            "Lv3": "40.00%",
-            "Lv4": "40.00%",
-            "Lv5": "40.00%",
-            "Lv6": "40.00%",
-            "Lv7": "40.00%",
-            "Lv8": "40.00%",
-            "Lv9": "40.00%",
-            "Name": "Movement Speed Increase"
-          }
-        ],
-        "name": "Misty Cover",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "Aalto's Heavy Attack will always critically hit, triggered once every 30 seconds.",
-        "multipliers": [],
-        "name": "Perfect Performance",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "Aalto will continuously recover Stamina when he is in the Forte Circuit Miscloak Dash state.",
-        "multipliers": [],
-        "name": "Mid-game Break",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Aalto suddenly appears and performs rapid continuous shooting, dealing Aero DMG.",
-        "multipliers": [
-          {
-            "Lv1": "33.34%*3",
-            "Lv10": "66.27%*3",
-            "Lv2": "36.07%*3",
-            "Lv3": "38.8%*3",
-            "Lv4": "42.63%*3",
-            "Lv5": "45.36%*3",
-            "Lv6": "48.51%*3",
-            "Lv7": "52.88%*3",
-            "Lv8": "57.25%*3",
-            "Lv9": "61.63%*3",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Feint Shot",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 23% Aero DMG Deepen for 14 seconds or until the Character is switched.",
-        "multipliers": [],
-        "name": "Dissolving Mist",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "ciaccona"
-        ],
-        "commentary": "As a core component of all mono Aero teams, Ciaccona is the best partner for Main DPS Aalto, providing good on and off-field damage with a quick rotation, and further boosts to Aero DMG. She additionally allows Aalto to run the Windward Pilgrimage Echo set for maximum potential."
-      },
-      {
-        "characters": [
-          "jiyan"
-        ],
-        "commentary": "While Aalto is not optimal for Jiyan teams, he can serve as a viable replacement if any higher-priority teammates are already taken in other teams thanks to his 23% Aero DMG Amplify on Outro."
-      },
-      {
-        "characters": [
-          "iuno"
-        ],
-        "commentary": "While Aalto is not optimal for Main DPS Iuno teams, he can serve as a viable replacement if any higher-priority teammates are already taken in other teams thanks to his 23% Aero DMG Amplify on Outro."
-      },
-      {
-        "characters": [
-          "rover-aero"
-        ],
-        "commentary": "Another core member of the mono Aero teams with Ciaccona, Aero Rover can Amplify Aero DMG team-wide with their Signature weapon and also increase the maximum amount of Aero Erosion stacks enemies can have inflicted to further boost Ciaccona's off-field damage. Rhis makes them one of the best partners for DPS Aalto but also amazing as a general Aero DMG Amplifying Support."
-      },
-      {
-        "characters": [
-          "verina"
-        ],
-        "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
-      },
-      {
-        "characters": [
-          "the-shorekeeper"
-        ],
-        "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+    {
+      "commentary": "",
+      "order": [
+        "Basic Attack",
+        "Forte Circuit",
+        "Res. Liberation",
+        "Res. Skill",
+        "Intro Skill"
+      ],
+      "role": "Hybrid"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nAalto fires up to 5 consecutive shots, dealing Aero DMG. Basic Attack 4 will spread the \"Mist\" forward, which lasts for 1.5s.\n\nHeavy Attack\n\nAalto enters the aiming state for a more powerful shot. The aimed shot fired after charging finishes deals Aero DMG.\n\nMid-air Attack\n\nAalto consumes Stamina to perform consecutive shots at the target in mid-air, dealing Aero DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Aero DMG.",
+      "multipliers": [
         {
-          "material_name": "Wintry Bell",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "16.00%",
+            "10": "31.81%",
+            "2": "17.32%",
+            "3": "18.63%",
+            "4": "20.47%",
+            "5": "21.78%",
+            "6": "23.29%",
+            "7": "25.39%",
+            "8": "27.48%",
+            "9": "29.58%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Roaring Rock Fist",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "26.67%",
+            "10": "53.02%",
+            "2": "28.86%",
+            "3": "31.04%",
+            "4": "34.11%",
+            "5": "36.29%",
+            "6": "38.81%",
+            "7": "42.31%",
+            "8": "45.80%",
+            "9": "49.30%"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "24%*2",
+            "10": "47.72%*2",
+            "2": "25.97%*2",
+            "3": "27.94%*2",
+            "4": "30.7%*2",
+            "5": "32.66%*2",
+            "6": "34.93%*2",
+            "7": "38.08%*2",
+            "8": "41.22%*2",
+            "9": "44.37%*2"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "25.34%*2",
+            "10": "50.37%*2",
+            "2": "27.42%*2",
+            "3": "29.49%*2",
+            "4": "32.4%*2",
+            "5": "34.48%*2",
+            "6": "36.87%*2",
+            "7": "40.19%*2",
+            "8": "43.51%*2",
+            "9": "46.84%*2"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "90.40%",
+            "10": "179.73%",
+            "2": "97.82%",
+            "3": "105.23%",
+            "4": "115.61%",
+            "5": "123.02%",
+            "6": "131.55%",
+            "7": "143.41%",
+            "8": "155.27%",
+            "9": "167.13%"
+          },
+          "name": "Part 5 Damage"
         },
         {
-          "material_name": "FF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "30%",
+            "10": "59.65%",
+            "2": "32.46%",
+            "3": "34.92%",
+            "4": "38.37%",
+            "5": "40.83%",
+            "6": "43.66%",
+            "7": "47.59%",
+            "8": "51.53%",
+            "9": "55.47%"
+          },
+          "name": "Mid-Air Attack"
+        },
+        {
+          "levels": {
+            "1": "18.00%",
+            "10": "35.79%",
+            "2": "19.48%",
+            "3": "20.96%",
+            "4": "23.02%",
+            "5": "24.50%",
+            "6": "26.20%",
+            "7": "28.56%",
+            "8": "30.92%",
+            "9": "33.28%"
+          },
+          "name": "Aimed Shot Damage"
+        },
+        {
+          "levels": {
+            "1": "40.50%",
+            "10": "80.52%",
+            "2": "43.83%",
+            "3": "47.15%",
+            "4": "51.80%",
+            "5": "55.12%",
+            "6": "58.94%",
+            "7": "64.25%",
+            "8": "69.56%",
+            "9": "74.88%"
+          },
+          "name": "Fully Charged Aimed Shot Damage"
+        },
+        {
+          "levels": {
+            "1": "107.70%",
+            "10": "214.12%",
+            "2": "116.54%",
+            "3": "125.37%",
+            "4": "137.73%",
+            "5": "146.56%",
+            "6": "156.72%",
+            "7": "170.85%",
+            "8": "184.98%",
+            "9": "199.11%"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Mid-Air Attack Stamina Consumption"
         }
       ],
-      "skill_upgrades": [
+      "name": "Half Truths",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Mist Avatar\n\nCasts \"Mist\" and 1 \"Mist Avatar(s)\" to taunt the surrounding targets. The avatars inherit a portion of Aalto's HP and generate 6 Mist Bullets around them, dealing Aero DMG.\n\nMist Missiles\n\nDeals Aero DMG, considered as Resonance Skill damage.",
+      "multipliers": [
         {
-          "material_name": "Monument Bell",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "30.00%",
+            "10": "59.65%",
+            "2": "32.46%",
+            "3": "34.92%",
+            "4": "38.37%",
+            "5": "40.83%",
+            "6": "43.66%",
+            "7": "47.59%",
+            "8": "51.53%",
+            "9": "55.47%"
+          },
+          "name": "Mist Missile Damage"
         },
         {
-          "material_name": "LF Howler Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "100%",
+            "10": "100%",
+            "2": "100%",
+            "3": "100%",
+            "4": "100%",
+            "5": "100%",
+            "6": "100%",
+            "7": "100%",
+            "8": "100%",
+            "9": "100%"
+          },
+          "name": "Mist Avatar HP"
         },
         {
-          "material_name": "MF Howler Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "8",
+            "10": "8",
+            "2": "8",
+            "3": "8",
+            "4": "8",
+            "5": "8",
+            "6": "8",
+            "7": "8",
+            "8": "8",
+            "9": "8"
+          },
+          "name": "Mist Avatar Duration"
         },
         {
-          "material_name": "HF Howler Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "FF Howler Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Shift Trick",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Generate a \"Gate of Quandary\" in front of you dealing Aero DMG. When bullets pass through the \"Gate of Quandary\", ATK is increased. \"Gate of Quandary\" lasts for 10s.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "200.00%",
+            "10": "397.62%",
+            "2": "216.40%",
+            "3": "232.80%",
+            "4": "255.76%",
+            "5": "272.16%",
+            "6": "291.02%",
+            "7": "317.26%",
+            "8": "343.50%",
+            "9": "369.74%"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "Impure Phlogiston",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "10.00%",
+            "10": "10.00%",
+            "2": "10.00%",
+            "3": "10.00%",
+            "4": "10.00%",
+            "5": "10.00%",
+            "6": "10.00%",
+            "7": "10.00%",
+            "8": "10.00%",
+            "9": "10.00%"
+          },
+          "name": "Gate Of Quandary ATK Increase"
         },
         {
-          "material_name": "Extracted Phlogiston",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "Refined Phlogiston",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "150",
+            "10": "150",
+            "2": "150",
+            "3": "150",
+            "4": "150",
+            "5": "150",
+            "6": "150",
+            "7": "150",
+            "8": "150",
+            "9": "150"
+          },
+          "name": "Res. Energy Cost"
         },
         {
-          "material_name": "Flawless Phlogiston",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Flower in the Mist",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "When Aalto passes through \"Mist\" or \"Gate of Quandary\", he enters \"Mistcloak Dash\".\n\nMistcloak Dash\n\nMovement speed increased; During this period, \"Mist Drops\" are continuously consumed, and for each 1 \"Mist Drop\" consumed, 1 Resonance Skill Mist Missile is generated.\n\nMist Drops\n\nAalto can hold up to 6 Mist Drops. When Basic Attack or Mid-air Attack passes through \"Mist\" and hits the target, 1 \"Mist Drop\" is recovered.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "30.00%",
+            "10": "59.65%",
+            "2": "32.46%",
+            "3": "34.92%",
+            "4": "38.37%",
+            "5": "40.83%",
+            "6": "43.66%",
+            "7": "47.59%",
+            "8": "51.53%",
+            "9": "55.47%"
+          },
+          "name": "Mist Missile Dmg"
+        },
+        {
+          "levels": {
+            "1": "40.00%",
+            "10": "40.00%",
+            "2": "40.00%",
+            "3": "40.00%",
+            "4": "40.00%",
+            "5": "40.00%",
+            "6": "40.00%",
+            "7": "40.00%",
+            "8": "40.00%",
+            "9": "40.00%"
+          },
+          "name": "Movement Speed Increase"
+        }
+      ],
+      "name": "Misty Cover",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "Aalto's Heavy Attack will always critically hit, triggered once every 30 seconds.",
+      "multipliers": [],
+      "name": "Perfect Performance",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "Aalto will continuously recover Stamina when he is in the Forte Circuit Miscloak Dash state.",
+      "multipliers": [],
+      "name": "Mid-game Break",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Aalto suddenly appears and performs rapid continuous shooting, dealing Aero DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "33.34%*3",
+            "10": "66.27%*3",
+            "2": "36.07%*3",
+            "3": "38.8%*3",
+            "4": "42.63%*3",
+            "5": "45.36%*3",
+            "6": "48.51%*3",
+            "7": "52.88%*3",
+            "8": "57.25%*3",
+            "9": "61.63%*3"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Feint Shot",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 23% Aero DMG Deepen for 14 seconds or until the Character is switched.",
+      "multipliers": [],
+      "name": "Dissolving Mist",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "aalto",
+  "source": {
+    "last_major_build_patch": "2.6",
+    "last_review_patch": "2.1",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/aalto"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Ciaccona",
+          "slug": "ciaccona"
+        }
+      ],
+      "commentary": "As a core component of all mono Aero teams, Ciaccona is the best partner for Main DPS Aalto, providing good on and off-field damage with a quick rotation, and further boosts to Aero DMG. She additionally allows Aalto to run the Windward Pilgrimage Echo set for maximum potential."
+    },
+    {
+      "characters": [
+        {
+          "name": "Jiyan",
+          "slug": "jiyan"
+        }
+      ],
+      "commentary": "While Aalto is not optimal for Jiyan teams, he can serve as a viable replacement if any higher-priority teammates are already taken in other teams thanks to his 23% Aero DMG Amplify on Outro."
+    },
+    {
+      "characters": [
+        {
+          "name": "Iuno",
+          "slug": "iuno"
+        }
+      ],
+      "commentary": "While Aalto is not optimal for Main DPS Iuno teams, he can serve as a viable replacement if any higher-priority teammates are already taken in other teams thanks to his 23% Aero DMG Amplify on Outro."
+    },
+    {
+      "characters": [
+        {
+          "name": "Rover (Aero)",
+          "slug": "rover-aero"
+        }
+      ],
+      "commentary": "Another core member of the mono Aero teams with Ciaccona, Aero Rover can Amplify Aero DMG team-wide with their Signature weapon and also increase the maximum amount of Aero Erosion stacks enemies can have inflicted to further boost Ciaccona's off-field damage. Rhis makes them one of the best partners for DPS Aalto but also amazing as a general Aero DMG Amplifying Support."
+    },
+    {
+      "characters": [
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        }
+      ],
+      "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team (DPS)",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Aalto",
+            "slug": "aalto"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Ciaccona",
+            "slug": "ciaccona"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Aero)",
+            "slug": "rover-aero"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Liang Dawei",
-      "eng": "James Day",
-      "jpn": "Iwasaki Ryota",
-      "kr": "Im Chaebin"
+    {
+      "name": "Best Team (Hybrid)",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Iuno",
+              "slug": "iuno"
+            }
+          ],
+          "character": {
+            "name": "Jiyan",
+            "slug": "jiyan"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Aalto",
+            "slug": "aalto"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            },
+            {
+              "name": "Rover (Aero)",
+              "slug": "rover-aero"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "F2P Team (DPS)",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Aalto",
+            "slug": "aalto"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Sanhua",
+            "slug": "sanhua"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            },
+            {
+              "name": "Rover (Aero)",
+              "slug": "rover-aero"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "11",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Wintry Bell",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Roaring Rock Fist",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Monument Bell",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Impure Phlogiston",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Extracted Phlogiston",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Refined Phlogiston",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Flawless Phlogiston",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Liang Dawei",
+    "en": "James Day",
+    "jp": "Iwasaki Ryota",
+    "kr": "Im Chaebin"
+  },
+  "weapon_type": "Pistols",
+  "weapons": [
+    {
+      "commentary": "The best weapon for most DPS Pistol characters, Carlotta's Signature is fantastic it provides lots of ATK, CRIT DMG and Skill DMG Bonus, which are good stats overall that Aalto can use well (although the Skill DMG isn't ideal, it's still acceptable).",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "48%",
+            "60%",
+            "72%",
+            "84%",
+            "96%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Every time Intro Skill or Resonance Liberation is cast, Resonance Skill DMG Bonus increases by 48% for 5s.",
+        "template": "Increases ATK by {0}. Every time Intro Skill or Resonance Liberation is cast, Resonance Skill DMG Bonus increases by {1} for 5s."
+      },
+      "id": "21030016",
+      "name": "The Last Dance",
+      "performance": [
+        {
+          "pct": 102.6,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "the-last-dance",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 72
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Simple ATK and CRIT Rate stat-stick for Aalto, who does not benefit from this weapon's effects triggered upon applying Aero Erosion.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ],
+          [
+            "10%",
+            "11.5%",
+            "13%",
+            "14.5%",
+            "16%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Inflicting Aero Erosion on the target gives 24% Aero DMG Bonus for 10s. Hitting targets with Aero Erosion reduces their Aero RES by 10% for 20s. Effects of the same name cannot be stacked.",
+        "template": "ATK is increased by {0}. Inflicting Aero Erosion on the target gives {1} Aero DMG Bonus for 10s. Hitting targets with Aero Erosion reduces their Aero RES by {2} for 20s. Effects of the same name cannot be stacked."
+      },
+      "id": "21030026",
+      "name": "Woodland Aria",
+      "performance": [
+        {
+          "pct": 101.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "woodland-aria",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Best weapon for Hybrid Aalto. Static Mist is a fantastic weapon for Pistol buffers since it provides an ATK% buff to the next character who Intros into the field making it give an extra buff to the Moonlit Clouds Echo set; additionally it provides high Base ATK & CRIT Rate for good personal damage and provides Energy Regen to alleviate Energy costs. Fantastic weapon for buffing characters overall.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When Outro Skill is released, increases the switched-in Resonator's ATK by 10%, stacking up to 1 time(s). This effect lasts for 14s.",
+        "template": "Increases Energy Regen by {0}. When Outro Skill is released, increases the switched-in Resonator's ATK by {1}, stacking up to 1 time(s). This effect lasts for 14s."
+      },
+      "id": "21030015",
+      "name": "Static Mist",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "static-mist",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "This weapon is a good 4-star for characters who need extra Energy thanks to its passive which restores some; however while this is the case for Hybrid Aalto, DPS Aalto tends to not need Energy Regen which causes this weapon's effectiveness to dwindle.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21030084",
+      "name": "Relativistic Jet",
+      "performance": [
+        {
+          "pct": 85.5,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "relativistic-jet",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "ATK and Skill DMG stat-stick, pretty simple weapon overall and not too effective for Aalto as a result of its low base stats from being 4-star.",
+      "effect": {
+        "refinement_values": [
+          [
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+          ],
+          [
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ]
+        ],
+        "rendered": "When Intro Skill is released, increases Resonance Skill DMG Bonus by 40% for 15s.",
+        "template": "When Intro Skill is released, increases Resonance Skill DMG Bonus by {0} for {1}s."
+      },
+      "id": "21030044",
+      "name": "Undying Flame",
+      "performance": [
+        {
+          "pct": 80.4,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "undying-flame",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Due to this Battle Pass exclusive's low base ATK and Skill DMG-focused effect, its performance isn't as strong as some other available 4-stars but it remains usable.",
+      "effect": {
+        "refinement_values": [
+          [
+            "7%",
+            "11%",
+            "15%",
+            "19%",
+            "23%"
+          ]
+        ],
+        "rendered": "When hitting a target with Basic Attacks or Heavy Attacks, increases Resonance Skill DMG Bonus by 23%, stacking up to 3 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s.",
+        "template": "When hitting a target with Basic Attacks or Heavy Attacks, increases Resonance Skill DMG Bonus by {0}, stacking up to 3 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s."
+      },
+      "id": "21030074",
+      "name": "Thunderbolt",
+      "performance": [
+        {
+          "pct": 79.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "thunderbolt",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 387,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "This Battle Pass exclusive displays low performance in spite of its CRIT Rate secondary stat and universal ATK% boost because of its lower Base ATK and unusable Heavy ATK DMG-increasing effect; remember having CRIT as a secondary stat doesn't automatically make a weapon good.",
+      "effect": {
+        "refinement_values": [
+          [
+            "2.2%",
+            "3.4%",
+            "4.7%",
+            "5.9%",
+            "7.2%"
+          ]
+        ],
+        "rendered": "Dealing Basic Attack or Heavy Attack DMG increases ATK by 7.2% and grants 7.2% Heavy Attack DMG Bonus for 7s, stacking up to 4 times. This effect can be triggered 1 time every 1s.",
+        "template": "Dealing Basic Attack or Heavy Attack DMG increases ATK by {0} and grants {0} Heavy Attack DMG Bonus for 7s, stacking up to 4 times. This effect can be triggered 1 time every 1s."
+      },
+      "id": "21030104",
+      "name": "Solar Flame",
+      "performance": [
+        {
+          "pct": 78.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "solar-flame",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.3
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "For DPS Aalto, calculated assuming the passive can get stacked up — significantly worse otherwise. A good 4-star Pistol option for DPS characters who can play in a team with Negative Statuses; the case for Aalto as he ideally wants to play alongside Ciaccona and Aero Rover, making this weapon a good 4-star alternative for him thanks to its high Base ATK compared to other 4-stars.",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by 8% for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
+        "template": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times."
+      },
+      "id": "21030094",
+      "name": "Romance in Farewell",
+      "performance": [
+        {
+          "pct": 77.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "romance-in-farewell",
+      "source": "Crafting",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Pistols"
+    },
+    {
+      "commentary": "Alternative 4-star choice that provides extra ATK when dodging. Overall only provides ATK and nothing else making this weapon suboptimal compared to the above choices.",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "When the Resonator dashes or dodges, increases ATK by 8%, stacking up to 3 time(s). This effect lasts for 8s.",
+        "template": "When the Resonator dashes or dodges, increases ATK by {0}, stacking up to 3 time(s). This effect lasts for 8s."
+      },
+      "id": "21030064",
+      "name": "Novaburst",
+      "performance": [
+        {
+          "pct": 76.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "novaburst",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Pistols"
+    }
+  ]
 }

@@ -1,394 +1,529 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 35,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 99,
-      "elemental_dmg_bonus": "1.12%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 831,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional ATK% boost and an additional 5% ATK% for every 1.5 seconds the equipped character has been actively on-field - up to 20% after 6 seconds, totalling 30% additional ATK% after fully ramped. This set is completely incompatible with quickswap playstyles, but for the hypercarry playstyle Lingyang will generally use, this is his best set by a small margin.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Very easy echo to use that should be used at the very beginning of the burst window right after the Intro. Thanks to its instant cast there is no thinking required and you can enjoy your ATK% boost and some nice burst damage.",
-            "echo_name": "Mech Abomination"
-          }
-        ],
-        "percentage_performance": "100.00%",
-        "set_name": "Endless Resonance"
+    "level_90": {
+      "atk": 438,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1210,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10388,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 490.56,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1210,
+      "elemental_dmg_bonus_pct": 12,
+      "healing_bonus_pct": 0,
+      "hp": 10388,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": "Lingering Tunes",
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "While on the field, ATK increases by 5% every 1.5s, stacking up to 4 times. Outro Skill DMG increases by 60%.",
+        "three_piece": null,
+        "two_piece": "ATK increases by 10%."
       },
-      {
-        "commentary": "This set grants permanent Resonance Skill DMG% and even bigger Glacio and Skill DMG increases when casting Skill and Liberation respectively. While the second Skill DMG boost is not upkept consistently by Lingyang, he does benefit from the stat and the Glacio DMG boost is additionally appreciated, making it his second best set and his best set that can be used in quickswap compositions.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "The Sentry Construct is the most effective Main echo choice for Frosty Resolve users thanks to its passive 12% Glacio and Resonance Skill DMG% bonuses which are active at all times. The transformation ability of Sentry Construct is also powerful, swap cancellable, usable in the air and accessible more often than other Echoes, thanks to its ability to recharge cooldown when the user activates their Resonance Liberation.",
-            "echo_name": "Sentry Construct"
-          }
-        ],
-        "percentage_performance": "98.90%",
-        "set_name": "Frosty Resolve"
+      "commentary": "Offers a 10% unconditional ATK% boost and an additional 5% ATK% for every 1.5 seconds the equipped character has been actively on-field - up to 20% after 6 seconds, totalling 30% additional ATK% after fully ramped. This set is completely incompatible with quickswap playstyles, but for the hypercarry playstyle Lingyang will generally use, this is his best set by a small margin.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_9.webp",
+      "main_echoes": [
+        {
+          "commentary": "Very easy echo to use that should be used at the very beginning of the burst window right after the Intro. Thanks to its instant cast there is no thinking required and you can enjoy your ATK% boost and some nice burst damage.",
+          "id": "340000060",
+          "name": "Mech Abomination",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "30.40%",
+                "200%",
+                "100%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "2": [
+                "34.96%",
+                "230%",
+                "115%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "3": [
+                "39.52%",
+                "260",
+                "130%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "4": [
+                "44.08%",
+                "290%",
+                "145%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "5": [
+                "48.64%",
+                "320%",
+                "160%",
+                "12%",
+                "15",
+                "25"
+              ]
+            },
+            "template": "Strike the enemies in front, dealing {0} Electro DMG. Summon Mech Waste to attack enemies. Mech Waste deals {1} Electro DMG on-hit and explode after a while to deal {2} Electro DMG. After casting this Echo Skill, increase current character's ATK by 12.00% for 15s. Damage dealt by Mech Waste is considered Outro Skill DMG.\n\nCD: 20s."
+          },
+          "slug": "mech-abomination",
+          "sonata_groups": [
+            9
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 9,
+      "set_name": "Endless Resonance",
+      "set_slug": "endless-resonance",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Casting Resonance Skill grants 22.5% Glacio DMG Bonus for 15s and casting Resonance Liberation increases Resonance Skill DMG by 18%, lasting for 5s. This effect stacks up to 2 times.",
+        "three_piece": null,
+        "two_piece": "Resonance Skill DMG +12%."
       },
-      {
-        "commentary": "Offers a 10% unconditional Glacio DMG% boost and up to an additional 30% Glacio DMG% after you land 3 Basic or Heavy Attacks for a grand total of 40% additional Glacio damage after fully ramped.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Provides a total of 12% Glacio and Skill DMG boosts when casting all 3 hits for 15s, deals a good amount of damage and freezes enemies for a short duration on the final hit. All great things, but the problem with this Echo is that it takes a while to cast and is best used pre-rotation before Intro by swap cancelling out of the final hit. This takes a lot of time to execute and is the main reason why Freezing Frost does not rank above other Glacio damage-focused sets like Frosty Resolve.",
-            "echo_name": "Lampylumen Myriad"
-          }
-        ],
-        "percentage_performance": "97.80%",
-        "set_name": "Freezing Frost"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Glacio DMG",
-          "Glacio DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
+      "commentary": "This set grants permanent Resonance Skill DMG% and even bigger Glacio and Skill DMG increases when casting Skill and Liberation respectively. While the second Skill DMG boost is not upkept consistently by Lingyang, he does benefit from the stat and the Glacio DMG boost is additionally appreciated, making it his second best set and his best set that can be used in quickswap compositions.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_10.webp",
+      "main_echoes": [
+        {
+          "commentary": "The Sentry Construct is the most effective Main echo choice for Frosty Resolve users thanks to its passive 12% Glacio and Resonance Skill DMG% bonuses which are active at all times. The transformation ability of Sentry Construct is also powerful, swap cancellable, usable in the air and accessible more often than other Echoes, thanks to its ability to recharge cooldown when the user activates their Resonance Liberation.",
+          "id": "330000120",
+          "name": "Sentry Construct",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "270%"
+              ],
+              "3": [
+                "315%"
+              ],
+              "4": [
+                "360%"
+              ],
+              "5": [
+                "405%"
+              ]
+            },
+            "template": "Transform into Sentry Construct and attack enemies in front, dealing {0} Glacio DMG. Each time the Resonator with this Echo casts Resonance Liberation, it charges the Strike Capacitor. Once Strike Capacitor is at max level, the Echo Skill cooldown will be reset.\n\nUse Echo Skill to transform into Sentry Construct and dive into enemies from the air, dealing {0} Glacio DMG and freezing the target.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Glacio DMG Bonus and 12.00% Resonance Skill DMG Bonus.\n\nCD: 25s."
+          },
+          "slug": "sentry-construct",
+          "sonata_groups": [
+            10
+          ]
+        }
+      ],
+      "performance_pct": 98.9,
+      "set_id": 10,
+      "set_name": "Frosty Resolve",
+      "set_slug": "frosty-resolve",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Basic Attack or Heavy Attack, Glacio DMG increases by 10%, stacking up to three times, lasting for 15s.",
+        "three_piece": null,
+        "two_piece": "Glacio DMG increases by 10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Offers a 10% unconditional Glacio DMG% boost and up to an additional 30% Glacio DMG% after you land 3 Basic or Heavy Attacks for a grand total of 40% additional Glacio damage after fully ramped.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_1.webp",
+      "main_echoes": [
+        {
+          "commentary": "Provides a total of 12% Glacio and Skill DMG boosts when casting all 3 hits for 15s, deals a good amount of damage and freezes enemies for a short duration on the final hit. All great things, but the problem with this Echo is that it takes a while to cast and is best used pre-rotation before Intro by swap cancelling out of the final hit. This takes a lot of time to execute and is the main reason why Freezing Frost does not rank above other Glacio damage-focused sets like Frosty Resolve.",
+          "id": "330000040",
+          "name": "Lampylumen Myriad",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "125.10%",
+                "125.10%",
+                "166.80%",
+                "4%",
+                "4%",
+                "15",
+                "25"
+              ],
+              "2": [
+                "143.87%",
+                "143.87%",
+                "191.82%",
+                "4%",
+                "4%",
+                "15",
+                "25"
+              ],
+              "3": [
+                "162.63%",
+                "162.63%",
+                "216.84%",
+                "4%",
+                "4%",
+                "15",
+                "25"
+              ],
+              "4": [
+                "181.40%",
+                "181.40%",
+                "241.86%",
+                "4%",
+                "4%",
+                "15",
+                "25"
+              ],
+              "5": [
+                "200.16%",
+                "200.16%",
+                "266.88%",
+                "4%",
+                "4%",
+                "15",
+                "25"
+              ]
+            },
+            "template": "Transform into Lampylumen Myriad. Perform up to 3 consecutive attacks. Unleash a freezing shock by performing consecutive forward strikes, with the initial two strikes inflicting {0} and {1} Glacio DMG respectively, and the final strike dealing {2} Glacio DMG. Enemies will be frozen on hit. Each shock increases the current character's Glacio DMG by 4.00% and Resonance Skill DMG dealt by 4.00% for 15s, stacking up to 3 times.\n\nCD: 20s."
+          },
+          "slug": "lampylumen-myriad",
+          "sonata_groups": [
+            1
+          ]
+        }
+      ],
+      "performance_pct": 97.8,
+      "set_id": 1,
+      "set_name": "Freezing Frost",
+      "set_slug": "freezing-frost",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Glacio DMG",
+        "Glacio DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Iuno's Signature is Lingyang's best choice by virtue of its really high CRIT Rate boost, its good ATK stats, and its 36% Liberation DMG DEF Ignore and 20% DMG Bonus effects which can fully apply to Lingyang's initial Ultimate cast. In other words, the CRIT and ATK stats are great for Lingyang and it makes his initial Ultimate cast damage go way up, which makes it the best choice.",
-        "dupe_rank": "R1",
-        "percentage_performance": "106.20%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 15s. Obtaining Shield allows Resonance Liberation DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for 3s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Moongazer's Sigil"
-      },
-      {
-        "commentary_details": "Zani's Signature offers high ATK, CRIT DMG and 8% DEF Ignore for 6s when casting Basic Attacks, which is easily upkept throughout most of Lingyang's rotation. Overall a very strong generalist Gauntlets choice.",
-        "dupe_rank": "R1",
-        "percentage_performance": "105.30%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Basic Attack grants the following effects: Dealing damage ignores {1} of the target's DEF and Amplifies Spectro Frazzle DMG dealt by {2} for 6s. Retriggering the effect resets its duration.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Blazing Justice"
-      },
-      {
-        "commentary_details": "High Base ATK, a good CRIT Rate stat, 12% Attribute DMG Bonus unconditionally and 48% Liberation DMG Bonus when casting Ultimate as well. Xiangli Yao's weapon provides lots of good stats, making it a highly competitive weapon choice for Lingyang.",
-        "dupe_rank": "R1",
-        "percentage_performance": "104.20%",
-        "weapon_base_info": {
-          "effect_description": "Gain {0} Attribute DMG Bonus. When using Resonance Liberation, the wielder gains {1} Resonance Liberation DMG Bonus for 8s. This effect can be extended by 5 seconds each time Resonance Skills are cast, up to 3 times.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Gacha"
-        },
-        "weapon_name": "Verity's Handle"
-      },
-      {
-        "commentary_details": "ATK and CRIT Rate stat-stick for Lingyang, who barely benefits from this weapon's Heavy Attack DMG-increasing effect (he does benefit from it on his Glorious Plunge attack, but it's not enough to make it rank above other limited weapon options).",
-        "dupe_rank": "R1",
-        "percentage_performance": "103.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by {1} for 3s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Tragicomedy"
-      },
-      {
-        "commentary_details": "Lingyang's best permanently available Gauntlets choice. Increases Energy Regen which alleviates his requirements and also provides a huge amount of ATK. The Basic and Skill DMG increases are also quite useful on Lingyang, making it a very strong choice overall.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When hitting a target with Resonance Skill, increases Basic Attack DMG Bonus by {1}, lasting for {2}. When hitting a target with Basic Attacks, increases Resonance Skill DMG Bonus by {3}, lasting for {4}s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Abyss Surges"
-      },
-      {
-        "commentary_details": "This Battle Pass exclusive provides a great ATK and Liberation DMG increase when casting Ultimate, on top of a CRIT DMG secondary stat while retaining acceptable Base ATK. Not as favourable as Abyss Surges for Lingyang, but a very good replacement nonetheless.",
-        "dupe_rank": "R5",
-        "percentage_performance": "88.90%",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Liberation increases ATK by {0} and grants {1} Resonance Liberation DMG Bonus for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 40.5,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Aether Strike"
-      },
-      {
-        "commentary_details": "Increases ATK by a good amount but also has a very niche Flat Energy restoration effect when casting Skill which helps alleviate Lingyang's Energy Regen requirements, which makes it a strong 4-star alternative.",
-        "dupe_rank": "R5",
-        "percentage_performance": "86.50%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Celestial Spiral"
-      },
-      {
-        "commentary_details": "Will perform lower than Stonard if Lingyang takes any damage during his rotation. Niche 4-star weapon only worth using if nothing above is available. Gives extra ATK and DEF after using Ultimate which is only upkept consistently if the character does not take damage.",
-        "dupe_rank": "R5",
-        "percentage_performance": "82.80%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Liberation is released, grants 3 stack(s) of Iron Armor. Each stack increases ATK and DEF by {0}, stacking up to 3 time(s). When the Resonator takes damage, reduces the number of stacks by 1.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Hollow Mirage"
-      },
-      {
-        "commentary_details": "This Battle Pass exclusive gives a good amount CRIT Rate despite a rather low Base ATK and increases Liberation DMG when casting Skill. Unfortunately, this doesn't represent much of his damage total and as a result this weapon falls behind in performance when compared to some other 4-stars.",
-        "dupe_rank": "R5",
-        "percentage_performance": "82.30%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, increases the caster's Resonance Liberation DMG Bonus by {0}, lasting for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.2,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Stonard"
-      },
-      {
-        "commentary_details": "The best option that doesn't require any gacha and is permanently accessible. Simple ATK stat-stick for Lingyang who is unable to take advantage of this weapon's additional ATK boosts if Negative Statuses are applied on enemies, since none of his best teams make use of statuses currently.",
-        "dupe_rank": "R5",
-        "percentage_performance": "79.50%",
-        "weapon_base_info": {
-          "effect_description": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Crafting"
-        },
-        "weapon_name": "Legend of Drunken Hero"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Lingyang"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Glacio",
-      "name": "Lingyang",
-      "rarity_stars": 5,
-      "slug": "lingyang",
-      "updates": {
-        "last_major_build_patch": "3.8",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.8",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Gauntlets"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK"
+    }
+  },
+  "element": "Glacio",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15000,
+      "note": null,
+      "raw": "15000+",
+      "stat": "HP"
     },
-    "example_teams": [
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "lingyang"
-        },
-        "slot_2": {
-          "alternatives": [
-            "zhezhi"
-          ],
-          "character_name": "lynae"
-        },
-        "slot_3": {
-          "alternatives": [
-            "the-shorekeeper",
-            "verina"
-          ],
-          "character_name": "mornye"
-        },
-        "team_name": "Best Team",
-        "team_notes": "Mornye is only best with Lynae on the team."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "lingyang"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "sanhua"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "F2P Team",
-        "team_notes": ""
-      }
+    {
+      "max": null,
+      "min": 1150,
+      "note": null,
+      "raw": "1150+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2500,
+      "min": 2100,
+      "note": null,
+      "raw": "2100-2500+",
+      "stat": "ATK"
+    },
+    {
+      "max": 80,
+      "min": 60,
+      "note": null,
+      "raw": "60-80%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 215,
+      "note": null,
+      "raw": "215-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": 125,
+      "min": 120,
+      "note": "Estimated in a Zhezhi+Shorekeeper team.",
+      "raw": "120-125%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 70,
+      "min": 40,
+      "note": null,
+      "raw": "40-70%+",
+      "stat": "Glacio DMG Bonus"
+    }
+  ],
+  "game_id": "1104",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/lingyang.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "Glacio DMG",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Lingyang",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/ling_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lingyang_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/ling_icon.webp",
+    "introduction": "Lingyang is talented and friendly member of the Liondance Troupe in Jinzhou. His passion and courage are evident as he engages with humans, showcasing his impressive physical abilities. With his unique style, he embodies the spirit of Liondancing.",
+    "videos": []
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Damage ceiling is just on the cusp of being at the same level as the other viable F2P DPS characters (e.g Encore), but he barely doesn't get there so he's generally not worth it for anything beyond Matrix high scores;",
+      "Difficult to utilize in Quickswap and even more difficult to justify there;",
+      "Low initial Concerto Energy generation can make Opener rotations inconsistent;",
+      "Tune Break Skills put him on the ground when he wants to be in the air for basically all of his rotation - the same can happen if he gets interrupted mid-air;",
+      "Fear him, for he is Lingyang, destroyer of 50/50s."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lingyang_full.webp",
-      "youtube_guide_embed_url": "",
-      "youtube_guide_full_url": ""
-    },
-    "minor_fortes": [
+    "pros": [
+      "Super easy to pick up and pretty easy to optimize;",
+      "Pretty decent enemy tracking with his optimized rotation, and can hit airborne enemies thanks to his affinity for mid-air combat;",
+      "Low reliance on limited weapons as a permanent banner character, and has access to decent F2P teammates."
+    ]
+  },
+  "prydwen_id": "cmoxpqeek00bvoau0j0zd4i3u",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+12%",
-        "stat_name": "Glacio DMG"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Damage ceiling is just on the cusp of being at the same level as the other viable F2P DPS characters (e.g Encore), but he barely doesn't get there so he's generally not worth it for anything beyond Matrix high scores;",
-        "Difficult to utilize in Quickswap and even more difficult to justify there;",
-        "Low initial Concerto Energy generation can make Opener rotations inconsistent;",
-        "Tune Break Skills put him on the ground when he wants to be in the air for basically all of his rotation - the same can happen if he gets interrupted mid-air;",
-        "Fear him, for he is Lingyang, destroyer of 50/50s."
-      ],
-      "pros": [
-        "Super easy to pick up and pretty easy to optimize;",
-        "Pretty decent enemy tracking with his optimized rotation, and can hit airborne enemies thanks to his affinity for mid-air combat;",
-        "Low reliance on limited weapons as a permanent banner character, and has access to decent F2P teammates."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "dps",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 6,
+          "sequence_display": null,
           "tags": [],
           "tier": "T3"
         },
+        "value": {
+          "marks": null,
+          "rating": 5,
+          "role": "dps",
+          "tags": [
+            "Free"
+          ],
+          "tier": "T4"
+        },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
           "tags": [],
           "tier": "T4"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T4"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "During Resonance Liberation Lion's Vigor, Lingyang's Anti-Interruption is enhanced.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15000+",
-      "DEF: 1150+",
-      "ATK: 2100-2500+",
-      "CRIT Rate: 60-80%+",
-      "CRIT DMG: 215-260%+",
-      "Energy Regen: 120-125%+Estimated in a Zhezhi+Shorekeeper team.",
-      "Glacio DMG Bonus: 40-70%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Intro Skill Lion Awakens additionally recovers 10 Resonance Energy for Lingyang, triggered once every 20s.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "During Resonance Liberation Lion's Vigor, Lingyang's Basic Attack DMG Bonus is increased by 20%, and Resonance Skill DMG Bonus increased by 10%.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "Outro Skill Frosty Marks increases the Glacio DMG Bonus of all team members by 20% for 30s.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "Resonance Liberation Strive: Lion's Vigor additionally deals Glacio DMG equal to 200% of Lingyang's ATK.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "In the Forte Circuit Striding Lion state, during the first 3s after every Resonance Skill Mountain Roamer, the Basic Attack DMG Bonus for Lingyang's next Basic Attack is increased by 100%.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "During Resonance Liberation Lion's Vigor, Lingyang's Anti-Interruption is enhanced.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Lingyang is a 5-star Glacio Gauntlets DPS who focuses on mid-air combat in his 10s-long Forte stance that he needs to make the most of in order to deal damage. His goal will be to quickly rack up Forte and then leap into the air to use a mix of Basic Attacks and Skills in order to deal the most damage possible within his Forte stance duration."
+        ]
       },
       {
-        "description": "Intro Skill Lion Awakens additionally recovers 10 Resonance Energy for Lingyang, triggered once every 20s.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "Building up Lingyang's initial Forte bar to full, which he can easily do with a combination of his Intro and Ultimate, enables him to cast a special Heavy Attack called Glorious Plunge. This sends him into the Striding Lion state for up to 10s, during which he gains access to much stronger Basic Attacks and Skills than unusual (though in his case, it's more like they start dealing decent levels of damage).",
+          "His Ultimate also gives him access to a 50% Glacio DMG Bonus self-buff for 14s, and his Outro simply deals a good chunk of extra damage to enemies. Lastly, once his Forte has been almost completely expended, he can finish his rotation with the lengthy Stormy Kicks Basic Attack, which deals a decent amount of damage and restores a lot of Concerto. Ideally, Lingyang should Swap Cancel this attack on the first rotation if he generates the required Concerto for it. This is difficult to do, but it can really save a lot of time on his future rotations thanks to how much Concerto he carries over into the next rotation this way.",
+          "Finally, let's talk about his rotations. As explained earlier, Lingyang wants to immediately cast his Ultimate to benefit from his 50% Glacio DMG Bonus self-buff. After an Intro, this gives him enough Forte to cast Glorious Plunge. However, you have 2 options for his rotation inside of Striding Lion state. He can either do a mix of Basic Attacks and Skills, as casting a Skill in between his Basic Attacks doesn't interrupt the chain. Repeating this 5 times total is his normal dev-intended rotation, but he can also choose to really lean into his Skill damage.",
+          "One of his passives, called Diligent Practice, balances his otherwise weak Skill damage into being his strongest attack by a decent margin. It essentially adds an extra hit of damage equivalent to 150% of his usual Skill DMG if he has cast a Basic Attack beforehand, which makes his Diligent Practice 2.5x stronger than it otherwise would be. While this is useless to know with his S6 involved or a Basic Attack DMG buffer, as in both of these cases his Basic Attack DMG should be utilized, it's actually possible to trigger the Diligent Practice effect without even casting any Basic Attacks whatsoever.",
+          "Indeed, if any of Lingyang's Skill animations are completed and he starts walking in Striding Lion state, after a Skill has been cast and the Basic Attack button is still being held down, the DIligent Practice effect will trigger over and over even if you keep chaining Skills without any Basic Attacks involved. While this is definitely not dev-intended, it brings his damage up by a slight amount, particularly being useful with Skill DMG buffers like Zhezhi in the mix, or simply alongside general buffers like Lynae. This is his most optimized rotation without a Basic Attack DMG buffer or his S6 involved."
+        ]
       },
       {
-        "description": "During Resonance Liberation Lion's Vigor, Lingyang's Basic Attack DMG Bonus is increased by 20%, and Resonance Skill DMG Bonus increased by 10%.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "Outro Skill Frosty Marks increases the Glacio DMG Bonus of all team members by 20% for 30s.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "Resonance Liberation Strive: Lion's Vigor additionally deals Glacio DMG equal to 200% of Lingyang's ATK.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "In the Forte Circuit Striding Lion state, during the first 3s after every Resonance Skill Mountain Roamer, the Basic Attack DMG Bonus for Lingyang's next Basic Attack is increased by 100%.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Even when considering the new developments to Lingyang's rotation, it's safe to say his base damage numbers do not allow him to compete anywhere near the level of modern damage dealers. While this is expected of a permanent banner DPS, his level, even when optimized, is far below that of any modern or better F2P damage dealer. Electro Rover and Encore are both options that undeniably outclass Lingyang, making him quite niche and in most cases, a completely skippable investment.",
+          "Unless your Lingyang has very high Sequences available to him, he'll never get close to the level of any DPS like even Carlotta. The release of his new best teammates Lynae and Mornye, a slightly better weapon in the form of Iuno's Signature, and a plethora of new Glacio DMG-oriented Echo sets have not really helped his situation. In general, from a meta perspective, he remains a questionable investment unless you're trying to seriously optimize your Matrix score with every damage dealer that you have available.",
+          "In conclusion, Lingyang is not going to be a worthwhile investment for the majority of players in Wuthering Waves. Until he gets significant buffs to his damage ceiling, he will not be able to compete by modern endgame content standards, and while he has access to good F2P teammates like Sanhua and Verina, they're usually better used elsewhere, typically on limited characters or better F2P damage dealers like Encore or even Electro Rover."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Lingyang is a 5-star Glacio Gauntlets DPS who focuses on mid-air combat in his 10s-long Forte stance that he needs to make the most of in order to deal damage. His goal will be to quickly rack up Forte and then leap into the air to use a mix of Basic Attacks and Skills in order to deal the most damage possible within his Forte stance duration."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "Building up Lingyang's initial Forte bar to full, which he can easily do with a combination of his Intro and Ultimate, enables him to cast a special Heavy Attack called Glorious Plunge. This sends him into the Striding Lion state for up to 10s, during which he gains access to much stronger Basic Attacks and Skills than unusual (though in his case, it's more like they start dealing decent levels of damage).",
-            "His Ultimate also gives him access to a 50% Glacio DMG Bonus self-buff for 14s, and his Outro simply deals a good chunk of extra damage to enemies. Lastly, once his Forte has been almost completely expended, he can finish his rotation with the lengthy Stormy Kicks Basic Attack, which deals a decent amount of damage and restores a lot of Concerto. Ideally, Lingyang should Swap Cancel this attack on the first rotation if he generates the required Concerto for it. This is difficult to do, but it can really save a lot of time on his future rotations thanks to how much Concerto he carries over into the next rotation this way.",
-            "Finally, let's talk about his rotations. As explained earlier, Lingyang wants to immediately cast his Ultimate to benefit from his 50% Glacio DMG Bonus self-buff. After an Intro, this gives him enough Forte to cast Glorious Plunge. However, you have 2 options for his rotation inside of Striding Lion state. He can either do a mix of Basic Attacks and Skills, as casting a Skill in between his Basic Attacks doesn't interrupt the chain. Repeating this 5 times total is his normal dev-intended rotation, but he can also choose to really lean into his Skill damage.",
-            "One of his passives, called Diligent Practice, balances his otherwise weak Skill damage into being his strongest attack by a decent margin. It essentially adds an extra hit of damage equivalent to 150% of his usual Skill DMG if he has cast a Basic Attack beforehand, which makes his Diligent Practice 2.5x stronger than it otherwise would be. While this is useless to know with his S6 involved or a Basic Attack DMG buffer, as in both of these cases his Basic Attack DMG should be utilized, it's actually possible to trigger the Diligent Practice effect without even casting any Basic Attacks whatsoever.",
-            "Indeed, if any of Lingyang's Skill animations are completed and he starts walking in Striding Lion state, after a Skill has been cast and the Basic Attack button is still being held down, the DIligent Practice effect will trigger over and over even if you keep chaining Skills without any Basic Attacks involved. While this is definitely not dev-intended, it brings his damage up by a slight amount, particularly being useful with Skill DMG buffers like Zhezhi in the mix, or simply alongside general buffers like Lynae. This is his most optimized rotation without a Basic Attack DMG buffer or his S6 involved."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Even when considering the new developments to Lingyang's rotation, it's safe to say his base damage numbers do not allow him to compete anywhere near the level of modern damage dealers. While this is expected of a permanent banner DPS, his level, even when optimized, is far below that of any modern or better F2P damage dealer. Electro Rover and Encore are both options that undeniably outclass Lingyang, making him quite niche and in most cases, a completely skippable investment.",
-            "Unless your Lingyang has very high Sequences available to him, he'll never get close to the level of any DPS like even Carlotta. The release of his new best teammates Lynae and Mornye, a slightly better weapon in the form of Iuno's Signature, and a plethora of new Glacio DMG-oriented Echo sets have not really helped his situation. In general, from a meta perspective, he remains a questionable investment unless you're trying to seriously optimize your Matrix score with every damage dealer that you have available.",
-            "In conclusion, Lingyang is not going to be a worthwhile investment for the majority of players in Wuthering Waves. Until he gets significant buffs to his damage ceiling, he will not be able to compete by modern endgame content standards, and while he has access to good F2P teammates like Sanhua and Verina, they're usually better used elsewhere, typically on limited characters or better F2P damage dealers like Encore or even Electro Rover."
-          ]
-        }
-      ],
-      "summary": "Lingyang is a 5-star Glacio Gauntlets DPS who focuses on mid-air combat in his 10s-long Forte stance that he needs to make the most of in order to deal damage. His goal will be to quickly rack up Forte and then leap into the air to use a mix of Basic Attacks and Skills in order to deal the most damage possible within his Forte stance duration."
-    },
+    "summary": "Lingyang is a 5-star Glacio Gauntlets DPS who focuses on mid-air combat in his 10s-long Forte stance that he needs to make the most of in order to deal damage. His goal will be to quickly rack up Forte and then leap into the air to use a mix of Basic Attacks and Skills in order to deal the most damage possible within his Forte stance duration."
+  },
+  "rotations": {
+    "overview": "Lingyang's baseline rotation that hones in on his Basic Attack damage is one of the easiest in the game to get the hang of. However, if you choose to lean more into his Skill damage, he has access to a rotation that deals slightly more damage overall, at the cost of being a more unique one that requires a small bit of practice.",
     "rotations": [
       {
-        "rotation_name": "Basic/S6 Rotation",
+        "description": "Lingyang's easiest and generally best Echo Set option is Lingering Tunes, which allows him to summon Mech Abomination at any point in his rotation. However, if you're running Frosty Resolve using the optimized Skill DMG-oriented rotation, casting Sentry Construct as a pre-Intro Swap Cancel can be slightly better based on build quality.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "This is Lingyang's very easy rotation, recommended for most people trying to pick him up, as well as optimizers who run him with Basic DMG buffers or own him at S6 (which significantly buffs his Basic Attack DMG).",
+        "name": "Basic/S6 Rotation",
         "steps": [
           "Intro",
           "Ultimate",
@@ -408,7 +543,8 @@
         ]
       },
       {
-        "rotation_name": "Optimized Skill Rotation",
+        "description": "Within the same time frame as his Basic rotation, Lingyang can chain Skills while triggering Diligent Practice repeatedly (which makes his Skill deal 2.5x more damage than normal) if the Basic Attack button is held down once any Skill animation is complete and he starts walking forward before casting another Skill. This makes Lingyang deal Skill DMG almost entirely, and makes his rotation deal slightly more damage overall without Basic Attack DMG buffers involved, and without his S6 involved. This can be hard to get the hang of, but when mastered, this rotation has much better enemy tracking as Lingyang is more mobile with his Skills than his Basic Attacks, and he can chain up to 9 Skills with 9 Diligent Practices overall.",
+        "name": "Optimized Skill Rotation",
         "steps": [
           "Intro",
           "Ultimate",
@@ -419,7 +555,20 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "At S6, one small optimization you can optionally do is performing the Hold Basic Attack trick to trigger Diligent practice off one Skill at the very beginning of Lingyang's Striding Lion rotation. After that, you can alternate between Basics and Skills as normal, for his first Basic Attack to benefit from the S6 buff.",
+          "Otherwise, Lingyang has a hard time optimizing in Quickswap unless you're letting him get carried in Dual DPS team compositions by swapping in the middle of his Striding Lion state, during any of his Skills or Basic Attack 2's. In a traditional Hypercarry composition, the most he can do is add some filler attacks outside of his Striding Lion state that don't really accomplish many useful things, or simply casting Sentry Construct before his rotation starts if you're running him on Frosty Resolve."
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Forte Circuit",
@@ -427,549 +576,1141 @@
         "Intro Skill",
         "Res. Skill",
         "Basic Attack"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackPerform up to 5 attacks, dealing Glacio damage.Basic Attack: Feral RoarsAfter Resonance Skill Furious Punches is cast, Basic Attack V is replaced with Feral Roars, dealing Glacio damage.Heavy AttackConsume Stamina to attack the target, dealing Glacio damage.Mid-air AttackConsume Stamina to perform a Mid-air Plunging Attack, dealing Glacio damage.Dodge CounterUse a Basic Attack after a successful Dodge to attack the target, dealing Glacio damage.",
-        "multipliers": [
-          {
-            "Lv1": "30.00%",
-            "Lv10": "59.65%",
-            "Lv2": "32.46%",
-            "Lv3": "34.92%",
-            "Lv4": "38.37%",
-            "Lv5": "40.83%",
-            "Lv6": "43.66%",
-            "Lv7": "47.59%",
-            "Lv8": "51.53%",
-            "Lv9": "55.47%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "40.00%",
-            "Lv10": "79.53%",
-            "Lv2": "43.28%",
-            "Lv3": "46.56%",
-            "Lv4": "51.16%",
-            "Lv5": "54.44%",
-            "Lv6": "58.21%",
-            "Lv7": "63.46%",
-            "Lv8": "68.70%",
-            "Lv9": "73.95%",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "36.65%*2",
-            "Lv10": "72.87%*2",
-            "Lv2": "39.66%*2",
-            "Lv3": "42.67%*2",
-            "Lv4": "46.87%*2",
-            "Lv5": "49.88%*2",
-            "Lv6": "53.33%*2",
-            "Lv7": "58.14%*2",
-            "Lv8": "62.95%*2",
-            "Lv9": "67.76%*2",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "10.27%*5+21.99%",
-            "Lv10": "20.41%*5+43.72%",
-            "Lv2": "11.11%*5+23.80%",
-            "Lv3": "11.95%*5+25.60%",
-            "Lv4": "13.13%*5+28.13%",
-            "Lv5": "13.97%*5+29.93%",
-            "Lv6": "14.94%*5+32.00%",
-            "Lv7": "16.28%*5+34.89%",
-            "Lv8": "17.63%*5+37.77%",
-            "Lv9": "18.98%*5+40.66%",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "76.70%",
-            "Lv10": "152.49%",
-            "Lv2": "82.99%",
-            "Lv3": "89.28%",
-            "Lv4": "98.09%",
-            "Lv5": "104.38%",
-            "Lv6": "111.61%",
-            "Lv7": "121.67%",
-            "Lv8": "131.74%",
-            "Lv9": "141.80%",
-            "Name": "Part 5 Damage"
-          },
-          {
-            "Lv1": "40.00%*2",
-            "Lv10": "79.53%*2",
-            "Lv2": "43.28%*2",
-            "Lv3": "46.56%*2",
-            "Lv4": "51.16%*2",
-            "Lv5": "54.44%*2",
-            "Lv6": "58.21%*2",
-            "Lv7": "63.46%*2",
-            "Lv8": "68.70%*2",
-            "Lv9": "73.95%*2",
-            "Name": "Feral Roars Damage"
-          },
-          {
-            "Lv1": "73.30%",
-            "Lv10": "145.73%",
-            "Lv2": "79.32%",
-            "Lv3": "85.33%",
-            "Lv4": "93.74%",
-            "Lv5": "99.75%",
-            "Lv6": "106.66%",
-            "Lv7": "116.28%",
-            "Lv8": "125.90%",
-            "Lv9": "135.51%",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "62.00%",
-            "Lv10": "123.27%",
-            "Lv2": "67.09%",
-            "Lv3": "72.17%",
-            "Lv4": "79.29%",
-            "Lv5": "84.37%",
-            "Lv6": "90.22%",
-            "Lv7": "98.36%",
-            "Lv8": "106.49%",
-            "Lv9": "114.62%",
-            "Name": "Mid-Air Attack Damage"
-          },
-          {
-            "Lv1": "63.40%*2",
-            "Lv10": "126.05%*2",
-            "Lv2": "68.60%*2",
-            "Lv3": "73.80%*2",
-            "Lv4": "81.08%*2",
-            "Lv5": "86.28%*2",
-            "Lv6": "92.26%*2",
-            "Lv7": "100.58%*2",
-            "Lv8": "108.89%*2",
-            "Lv9": "117.21%*2",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack Stamina Consumption"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-Air Attack Stamina Consumption"
-          }
-        ],
-        "name": "Majestic Fists",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Ancient ArtsAttack the target, dealing Glacio damage.Furious PunchesWhen Basic Attacks III, IV, or V or Basic Attack Feral Roars hits the target, Resonance Skill Ancient Arts is replaced with Resonance Skill Swift Punches. If Lingyang uses Basic Attack after casting Basic Attack Feral Roars and Resonance Skill Swift Punches, he will start from Basic Attack III. Lingyang's Resonance Skill will not reset his Basic Attack stage.",
-        "multipliers": [
-          {
-            "Lv1": "66.70%",
-            "Lv10": "132.61%",
-            "Lv2": "72.17%",
-            "Lv3": "77.64%",
-            "Lv4": "85.30%",
-            "Lv5": "90.77%",
-            "Lv6": "97.06%",
-            "Lv7": "105.81%",
-            "Lv8": "114.56%",
-            "Lv9": "123.31%",
-            "Name": "Ancient Arts Damage"
-          },
-          {
-            "Lv1": "38.35%*2",
-            "Lv10": "76.25%*2",
-            "Lv2": "41.50%*2",
-            "Lv3": "44.64%*2",
-            "Lv4": "49.05%*2",
-            "Lv5": "52.19%*2",
-            "Lv6": "55.81%*2",
-            "Lv7": "60.84%*2",
-            "Lv8": "65.87%*2",
-            "Lv9": "70.90%*2",
-            "Name": "Furious Punches Damage"
-          },
-          {
-            "Lv1": "0",
-            "Lv10": "0",
-            "Lv2": "0",
-            "Lv3": "0",
-            "Lv4": "0",
-            "Lv5": "0",
-            "Lv6": "0",
-            "Lv7": "0",
-            "Lv8": "0",
-            "Lv9": "0",
-            "Name": "Cooldown"
-          }
-        ],
-        "name": "Ancient Arts",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Attack the target, dealing Glacio damage, and receive the blessing of Lion's Vigor, which lasts for 14 seconds.Lion's VigorLingyang's Glacio DMG Bonus is increased by 50%;",
-        "multipliers": [
-          {
-            "Lv1": "200.00%",
-            "Lv10": "397.62%",
-            "Lv2": "216.40%",
-            "Lv3": "232.80%",
-            "Lv4": "255.76%",
-            "Lv5": "272.16%",
-            "Lv6": "291.02%",
-            "Lv7": "317.26%",
-            "Lv8": "343.50%",
-            "Lv9": "369.74%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "14",
-            "Lv10": "14",
-            "Lv2": "14",
-            "Lv3": "14",
-            "Lv4": "14",
-            "Lv5": "14",
-            "Lv6": "14",
-            "Lv7": "14",
-            "Lv8": "14",
-            "Lv9": "14",
-            "Name": "Lion's Vigor Duration"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Strive: Lion's Vigor",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Heavy Attack: Glorious PlungeWhen Lion's Spirit is full, use Heavy Attack to perform Glorious Plunge, dealing Glacio damage.Mid-air Attack: Tail StrikeWhen Lion's Spirit is not full, use Basic Attack after Heavy Attack to perform Tail Strike, dealing Glacio damage.Striding LionAfter casting Heavy Attack Glorious Plunge, enter Striding Lion state; After casting Intro Skill Lion Awakens or Resonance Liberation Strive: Lion's Vigor, if Lion's Spirit is full, use Basic Attack to enter Striding Lion state.\nIn the Striding Lion state: Attacks can be launched in mid-air. If you are back on the ground, use Heavy Attack Glorious Plunge to get back in the air.Lion's Spirit is continuously consumed, and the Striding Lion state ends in 5s after Lion's Spirit runs out; If Lingyang is in the Resonance Liberation Lion's Vigor state, the consumption speed of Lion's Spirit is reduced by 50%, extending Striding Lion state by up to 10s.Lingyang's Basic Attack is replaced with Basic Attack Feral Gyrate, which performs up to 2 consecutive attacks, dealing Glacio damage. Lingyang's Resonance Skill is replaced with Mountain Roamer, dealing Glacio damage.\nWhen Lion's Spirit is less than 10, use Basic Attack to perform Stormy Kicks, dealing Glacio damage; after performing Basic Attack Stormy Kicks, the Mid-air Attack Radiant Plunge becomes available. Concerto Energy is restored when Lion's Spirit is consumed.Lion's SpiritLingyang can hold up to 100 Lion's Spirit. When casting Resonance Skill Furious Punches, Lion's Spirit is restored.\nWhen casting Intro Skill Lion Awakens, Lion's Spirit is restored. When casting Resonance Liberation Strive: Lion's Vigor, Lion's Spirit is restored.",
-        "multipliers": [
-          {
-            "Lv1": "86.70%",
-            "Lv10": "172.37%",
-            "Lv2": "93.81%",
-            "Lv3": "100.92%",
-            "Lv4": "110.88%",
-            "Lv5": "117.99%",
-            "Lv6": "126.16%",
-            "Lv7": "137.54%",
-            "Lv8": "148.91%",
-            "Lv9": "160.29%",
-            "Name": "Glorious Plunge Damage"
-          },
-          {
-            "Lv1": "43.80%*2+58.40%",
-            "Lv10": "87.08%*2+116.11%",
-            "Lv2": "47.40%*2+63.19%",
-            "Lv3": "50.99%*2+67.98%",
-            "Lv4": "56.02%*2+74.69%",
-            "Lv5": "59.61%*2+79.48%",
-            "Lv6": "63.74%*2+84.98%",
-            "Lv7": "69.48%*2+92.64%",
-            "Lv8": "75.23%*2+100.31%",
-            "Lv9": "80.98%*2+107.97%",
-            "Name": "Feral Gyrate Part 1 Damage"
-          },
-          {
-            "Lv1": "15.98%*6",
-            "Lv10": "31.77%*6",
-            "Lv2": "17.29%*6",
-            "Lv3": "18.60%*6",
-            "Lv4": "20.44%*6",
-            "Lv5": "21.75%*6",
-            "Lv6": "23.26%*6",
-            "Lv7": "25.35%*6",
-            "Lv8": "27.45%*6",
-            "Lv9": "29.55%*6",
-            "Name": "Feral Gyrate Part 2 Damage"
-          },
-          {
-            "Lv1": "41.69%*2",
-            "Lv10": "82.88%*2",
-            "Lv2": "45.11%*2",
-            "Lv3": "48.53%*2",
-            "Lv4": "53.31%*2",
-            "Lv5": "56.73%*2",
-            "Lv6": "60.66%*2",
-            "Lv7": "66.13%*2",
-            "Lv8": "71.60%*2",
-            "Lv9": "77.07%*2",
-            "Name": "Mountain Roamer Damage"
-          },
-          {
-            "Lv1": "18.13%*8+96.65%",
-            "Lv10": "36.03%*8+192.15%",
-            "Lv2": "19.61%*8+104.58%",
-            "Lv3": "21.10%*8+112.51%",
-            "Lv4": "23.18%*8+123.60%",
-            "Lv5": "24.67%*8+131.53%",
-            "Lv6": "26.37%*8+140.64%",
-            "Lv7": "28.75%*8+153.32%",
-            "Lv8": "31.13%*8+166.00%",
-            "Lv9": "33.51%*8+178.68%",
-            "Name": "Stormy Kicks Damage"
-          },
-          {
-            "Lv1": "88.00%*2",
-            "Lv10": "174.96%*2",
-            "Lv2": "95.22%*2",
-            "Lv3": "102.44%*2",
-            "Lv4": "112.54%*2",
-            "Lv5": "119.76%*2",
-            "Lv6": "128.05%*2",
-            "Lv7": "139.60%*2",
-            "Lv8": "151.14%*2",
-            "Lv9": "162.69%*2",
-            "Name": "Tail Strike Damage"
-          },
-          {
-            "Lv1": "35",
-            "Lv10": "35",
-            "Lv2": "35",
-            "Lv3": "35",
-            "Lv4": "35",
-            "Lv5": "35",
-            "Lv6": "35",
-            "Lv7": "35",
-            "Lv8": "35",
-            "Lv9": "35",
-            "Name": "Lion's Spirit\" Con. Energy Regen"
-          }
-        ],
-        "name": "Unification of Spirits",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "The damage of the Intro Skill Lion Awakens is increased by 50%.",
-        "multipliers": [],
-        "name": "Lion's Pride",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "Under the Striding Lion state, within 3s after each Basic Attack, the next Mountain Roamer will deal an additional Glacio damage, equal to 150% of Mountain Roamer damage, considered as Resonance Skill damage.",
-        "multipliers": [],
-        "name": "Diligent Practice",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Lingyang appears and deals Glacio damage.",
-        "multipliers": [
-          {
-            "Lv1": "50.00%*2",
-            "Lv10": "99.41%*2",
-            "Lv2": "54.10%*2",
-            "Lv3": "58.20%*2",
-            "Lv4": "63.94%*2",
-            "Lv5": "68.04%*2",
-            "Lv6": "72.76%*2",
-            "Lv7": "79.32%*2",
-            "Lv8": "85.88%*2",
-            "Lv9": "92.44%*2",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Lion Awakens",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Lingyang releases a shock wave centered on the skill target, dealing Glacio DMG equal to 587.94% of Lingyang's ATK to targets within the range.",
-        "multipliers": [],
-        "name": "Frosty Marks",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "lynae",
-          "zhezhi"
-        ],
-        "commentary": "Lingyang's best partners. Lynae has the strongest generalist buffs in the game and makes for a particularly strong core with Mornye to deal extra Tune Break damage and provide some the strongest array of buffs Lingyang can have. Zhezhi is also very strong by virtue of sporting good personal damage off-field via Coordinated Attacks and amazing 20% Glacio and 25% Skill DMG buffs on Outro that Lingyang very much appreciates."
-      },
-      {
-        "characters": [
-          "sanhua"
-        ],
-        "commentary": "One of the fastest rotation times in the game with a very good 38% Basic ATK DMG Amplify buff on Outro allows her to buff Lingyang a great amount, and allows him to take the spotlight by doing most of the team's damage. Often used if Zhezhi is taken up by another team or if you don't own her since Sanhua's free."
-      },
-      {
-        "characters": [
-          "verina"
-        ],
-        "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
-      },
-      {
-        "characters": [
-          "the-shorekeeper"
-        ],
-        "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nPerform up to 5 attacks, dealing Glacio damage.\n\nBasic Attack: Feral Roars\n\nAfter Resonance Skill Furious Punches is cast, Basic Attack V is replaced with Feral Roars, dealing Glacio damage.\n\nHeavy Attack\n\nConsume Stamina to attack the target, dealing Glacio damage.\n\nMid-air Attack\n\nConsume Stamina to perform a Mid-air Plunging Attack, dealing Glacio damage.\n\nDodge Counter\n\nUse a Basic Attack after a successful Dodge to attack the target, dealing Glacio damage.",
+      "multipliers": [
         {
-          "material_name": "Coriolus",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "30.00%",
+            "10": "59.65%",
+            "2": "32.46%",
+            "3": "34.92%",
+            "4": "38.37%",
+            "5": "40.83%",
+            "6": "43.66%",
+            "7": "47.59%",
+            "8": "51.53%",
+            "9": "55.47%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Sound-Keeping Tacet Core",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "40.00%",
+            "10": "79.53%",
+            "2": "43.28%",
+            "3": "46.56%",
+            "4": "51.16%",
+            "5": "54.44%",
+            "6": "58.21%",
+            "7": "63.46%",
+            "8": "68.70%",
+            "9": "73.95%"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "36.65%*2",
+            "10": "72.87%*2",
+            "2": "39.66%*2",
+            "3": "42.67%*2",
+            "4": "46.87%*2",
+            "5": "49.88%*2",
+            "6": "53.33%*2",
+            "7": "58.14%*2",
+            "8": "62.95%*2",
+            "9": "67.76%*2"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "10.27%*5+21.99%",
+            "10": "20.41%*5+43.72%",
+            "2": "11.11%*5+23.80%",
+            "3": "11.95%*5+25.60%",
+            "4": "13.13%*5+28.13%",
+            "5": "13.97%*5+29.93%",
+            "6": "14.94%*5+32.00%",
+            "7": "16.28%*5+34.89%",
+            "8": "17.63%*5+37.77%",
+            "9": "18.98%*5+40.66%"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "76.70%",
+            "10": "152.49%",
+            "2": "82.99%",
+            "3": "89.28%",
+            "4": "98.09%",
+            "5": "104.38%",
+            "6": "111.61%",
+            "7": "121.67%",
+            "8": "131.74%",
+            "9": "141.80%"
+          },
+          "name": "Part 5 Damage"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "40.00%*2",
+            "10": "79.53%*2",
+            "2": "43.28%*2",
+            "3": "46.56%*2",
+            "4": "51.16%*2",
+            "5": "54.44%*2",
+            "6": "58.21%*2",
+            "7": "63.46%*2",
+            "8": "68.70%*2",
+            "9": "73.95%*2"
+          },
+          "name": "Feral Roars Damage"
+        },
+        {
+          "levels": {
+            "1": "73.30%",
+            "10": "145.73%",
+            "2": "79.32%",
+            "3": "85.33%",
+            "4": "93.74%",
+            "5": "99.75%",
+            "6": "106.66%",
+            "7": "116.28%",
+            "8": "125.90%",
+            "9": "135.51%"
+          },
+          "name": "Heavy Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "62.00%",
+            "10": "123.27%",
+            "2": "67.09%",
+            "3": "72.17%",
+            "4": "79.29%",
+            "5": "84.37%",
+            "6": "90.22%",
+            "7": "98.36%",
+            "8": "106.49%",
+            "9": "114.62%"
+          },
+          "name": "Mid-Air Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "63.40%*2",
+            "10": "126.05%*2",
+            "2": "68.60%*2",
+            "3": "73.80%*2",
+            "4": "81.08%*2",
+            "5": "86.28%*2",
+            "6": "92.26%*2",
+            "7": "100.58%*2",
+            "8": "108.89%*2",
+            "9": "117.21%*2"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack Stamina Consumption"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-Air Attack Stamina Consumption"
         }
       ],
-      "skill_upgrades": [
+      "name": "Majestic Fists",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Ancient Arts\n\nAttack the target, dealing Glacio damage.\n\nFurious Punches\n\nWhen Basic Attacks III, IV, or V or Basic Attack Feral Roars hits the target, Resonance Skill Ancient Arts is replaced with Resonance Skill Swift Punches. If Lingyang uses Basic Attack after casting Basic Attack Feral Roars and Resonance Skill Swift Punches, he will start from Basic Attack III.\n\nLingyang's Resonance Skill will not reset his Basic Attack stage.",
+      "multipliers": [
         {
-          "material_name": "Unending Destruction",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "66.70%",
+            "10": "132.61%",
+            "2": "72.17%",
+            "3": "77.64%",
+            "4": "85.30%",
+            "5": "90.77%",
+            "6": "97.06%",
+            "7": "105.81%",
+            "8": "114.56%",
+            "9": "123.31%"
+          },
+          "name": "Ancient Arts Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "38.35%*2",
+            "10": "76.25%*2",
+            "2": "41.50%*2",
+            "3": "44.64%*2",
+            "4": "49.05%*2",
+            "5": "52.19%*2",
+            "6": "55.81%*2",
+            "7": "60.84%*2",
+            "8": "65.87%*2",
+            "9": "70.90%*2"
+          },
+          "name": "Furious Punches Damage"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "0",
+            "10": "0",
+            "2": "0",
+            "3": "0",
+            "4": "0",
+            "5": "0",
+            "6": "0",
+            "7": "0",
+            "8": "0",
+            "9": "0"
+          },
+          "name": "Cooldown"
+        }
+      ],
+      "name": "Ancient Arts",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Attack the target, dealing Glacio damage, and receive the blessing of Lion's Vigor, which lasts for 14 seconds.\n\nLion's Vigor\n\nLingyang's Glacio DMG Bonus is increased by 50%;",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "200.00%",
+            "10": "397.62%",
+            "2": "216.40%",
+            "3": "232.80%",
+            "4": "255.76%",
+            "5": "272.16%",
+            "6": "291.02%",
+            "7": "317.26%",
+            "8": "343.50%",
+            "9": "369.74%"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "14",
+            "10": "14",
+            "2": "14",
+            "3": "14",
+            "4": "14",
+            "5": "14",
+            "6": "14",
+            "7": "14",
+            "8": "14",
+            "9": "14"
+          },
+          "name": "Lion's Vigor Duration"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "Cadence Seed",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Res. Energy Cost"
         },
         {
-          "material_name": "Cadence Bud",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Strive: Lion's Vigor",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Heavy Attack: Glorious Plunge\n\nWhen Lion's Spirit is full, use Heavy Attack to perform Glorious Plunge, dealing Glacio damage.\n\nMid-air Attack: Tail Strike\n\nWhen Lion's Spirit is not full, use Basic Attack after Heavy Attack to perform Tail Strike, dealing Glacio damage.\n\nStriding Lion\n\nAfter casting Heavy Attack Glorious Plunge, enter Striding Lion state; After casting Intro Skill Lion Awakens or Resonance Liberation Strive: Lion's Vigor, if Lion's Spirit is full, use Basic Attack to enter Striding Lion state.\nIn the Striding Lion state: Attacks can be launched in mid-air. If you are back on the ground, use Heavy Attack Glorious Plunge to get back in the air.\n\nLion's Spirit is continuously consumed, and the Striding Lion state ends in 5s after Lion's Spirit runs out; If Lingyang is in the Resonance Liberation Lion's Vigor state, the consumption speed of Lion's Spirit is reduced by 50%, extending Striding Lion state by up to 10s.\n\nLingyang's Basic Attack is replaced with Basic Attack Feral Gyrate, which performs up to 2 consecutive attacks, dealing Glacio damage. Lingyang's Resonance Skill is replaced with Mountain Roamer, dealing Glacio damage.\nWhen Lion's Spirit is less than 10, use Basic Attack to perform Stormy Kicks, dealing Glacio damage; after performing Basic Attack Stormy Kicks, the Mid-air Attack Radiant Plunge becomes available. Concerto Energy is restored when Lion's Spirit is consumed.\n\nLion's Spirit\n\nLingyang can hold up to 100 Lion's Spirit. When casting Resonance Skill Furious Punches, Lion's Spirit is restored.\nWhen casting Intro Skill Lion Awakens, Lion's Spirit is restored. When casting Resonance Liberation Strive: Lion's Vigor, Lion's Spirit is restored.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "86.70%",
+            "10": "172.37%",
+            "2": "93.81%",
+            "3": "100.92%",
+            "4": "110.88%",
+            "5": "117.99%",
+            "6": "126.16%",
+            "7": "137.54%",
+            "8": "148.91%",
+            "9": "160.29%"
+          },
+          "name": "Glorious Plunge Damage"
         },
         {
-          "material_name": "Cadence Leaf",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "43.80%*2+58.40%",
+            "10": "87.08%*2+116.11%",
+            "2": "47.40%*2+63.19%",
+            "3": "50.99%*2+67.98%",
+            "4": "56.02%*2+74.69%",
+            "5": "59.61%*2+79.48%",
+            "6": "63.74%*2+84.98%",
+            "7": "69.48%*2+92.64%",
+            "8": "75.23%*2+100.31%",
+            "9": "80.98%*2+107.97%"
+          },
+          "name": "Feral Gyrate Part 1 Damage"
         },
         {
-          "material_name": "Cadence Blossom",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "15.98%*6",
+            "10": "31.77%*6",
+            "2": "17.29%*6",
+            "3": "18.60%*6",
+            "4": "20.44%*6",
+            "5": "21.75%*6",
+            "6": "23.26%*6",
+            "7": "25.35%*6",
+            "8": "27.45%*6",
+            "9": "29.55%*6"
+          },
+          "name": "Feral Gyrate Part 2 Damage"
+        },
+        {
+          "levels": {
+            "1": "41.69%*2",
+            "10": "82.88%*2",
+            "2": "45.11%*2",
+            "3": "48.53%*2",
+            "4": "53.31%*2",
+            "5": "56.73%*2",
+            "6": "60.66%*2",
+            "7": "66.13%*2",
+            "8": "71.60%*2",
+            "9": "77.07%*2"
+          },
+          "name": "Mountain Roamer Damage"
+        },
+        {
+          "levels": {
+            "1": "18.13%*8+96.65%",
+            "10": "36.03%*8+192.15%",
+            "2": "19.61%*8+104.58%",
+            "3": "21.10%*8+112.51%",
+            "4": "23.18%*8+123.60%",
+            "5": "24.67%*8+131.53%",
+            "6": "26.37%*8+140.64%",
+            "7": "28.75%*8+153.32%",
+            "8": "31.13%*8+166.00%",
+            "9": "33.51%*8+178.68%"
+          },
+          "name": "Stormy Kicks Damage"
+        },
+        {
+          "levels": {
+            "1": "88.00%*2",
+            "10": "174.96%*2",
+            "2": "95.22%*2",
+            "3": "102.44%*2",
+            "4": "112.54%*2",
+            "5": "119.76%*2",
+            "6": "128.05%*2",
+            "7": "139.60%*2",
+            "8": "151.14%*2",
+            "9": "162.69%*2"
+          },
+          "name": "Tail Strike Damage"
+        },
+        {
+          "levels": {
+            "1": "35",
+            "10": "35",
+            "2": "35",
+            "3": "35",
+            "4": "35",
+            "5": "35",
+            "6": "35",
+            "7": "35",
+            "8": "35",
+            "9": "35"
+          },
+          "name": "Lion's Spirit\" Con. Energy Regen"
+        }
+      ],
+      "name": "Unification of Spirits",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "The damage of the Intro Skill Lion Awakens is increased by 50%.",
+      "multipliers": [],
+      "name": "Lion's Pride",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "Under the Striding Lion state, within 3s after each Basic Attack, the next Mountain Roamer will deal an additional Glacio damage, equal to 150% of Mountain Roamer damage, considered as Resonance Skill damage.",
+      "multipliers": [],
+      "name": "Diligent Practice",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Lingyang appears and deals Glacio damage.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "50.00%*2",
+            "10": "99.41%*2",
+            "2": "54.10%*2",
+            "3": "58.20%*2",
+            "4": "63.94%*2",
+            "5": "68.04%*2",
+            "6": "72.76%*2",
+            "7": "79.32%*2",
+            "8": "85.88%*2",
+            "9": "92.44%*2"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Lion Awakens",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Lingyang releases a shock wave centered on the skill target, dealing Glacio DMG equal to 587.94% of Lingyang's ATK to targets within the range.",
+      "multipliers": [],
+      "name": "Frosty Marks",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "lingyang",
+  "source": {
+    "last_major_build_patch": "3.8",
+    "last_review_patch": "3.8",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/lingyang"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Lynae",
+          "slug": "lynae"
+        },
+        {
+          "name": "Zhezhi",
+          "slug": "zhezhi"
+        }
+      ],
+      "commentary": "Lingyang's best partners. Lynae has the strongest generalist buffs in the game and makes for a particularly strong core with Mornye to deal extra Tune Break damage and provide some the strongest array of buffs Lingyang can have. Zhezhi is also very strong by virtue of sporting good personal damage off-field via Coordinated Attacks and amazing 20% Glacio and 25% Skill DMG buffs on Outro that Lingyang very much appreciates."
+    },
+    {
+      "characters": [
+        {
+          "name": "Sanhua",
+          "slug": "sanhua"
+        }
+      ],
+      "commentary": "One of the fastest rotation times in the game with a very good 38% Basic ATK DMG Amplify buff on Outro allows her to buff Lingyang a great amount, and allows him to take the spotlight by doing most of the team's damage. Often used if Zhezhi is taken up by another team or if you don't own her since Sanhua's free."
+    },
+    {
+      "characters": [
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        }
+      ],
+      "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "Mornye is only best with Lynae on the team.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lingyang",
+            "slug": "lingyang"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Zhezhi",
+              "slug": "zhezhi"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Koi",
-      "eng": "Aleksander Varadian",
-      "jpn": "Natsuki Hanae",
-      "kr": "Lee Sang-ho"
+    {
+      "name": "F2P Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lingyang",
+            "slug": "lingyang"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Sanhua",
+            "slug": "sanhua"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "17",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Coriolus",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Sound-Keeping Tacet Core",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Unending Destruction",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Seed",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Bud",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Leaf",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Blossom",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Koi",
+    "en": "Aleksander Varadian",
+    "jp": "Natsuki Hanae",
+    "kr": "Lee Sang-ho"
+  },
+  "weapon_type": "Gauntlets",
+  "weapons": [
+    {
+      "commentary": "Iuno's Signature is Lingyang's best choice by virtue of its really high CRIT Rate boost, its good ATK stats, and its 36% Liberation DMG DEF Ignore and 20% DMG Bonus effects which can fully apply to Lingyang's initial Ultimate cast. In other words, the CRIT and ATK stats are great for Lingyang and it makes his initial Ultimate cast damage go way up, which makes it the best choice.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+          ],
+          [
+            "7.2%",
+            "8.4%",
+            "9.6%",
+            "10.8%",
+            "12%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by 20% for 15s. Obtaining Shield allows Resonance Liberation DMG to ignore 7.2% of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for 3s.",
+        "template": "Increases ATK by {0}. Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 15s. Obtaining Shield allows Resonance Liberation DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for 3s."
+      },
+      "id": "21040046",
+      "name": "Moongazer's Sigil",
+      "performance": [
+        {
+          "pct": 106.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "moongazer-s-sigil",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Zani's Signature offers high ATK, CRIT DMG and 8% DEF Ignore for 6s when casting Basic Attacks, which is easily upkept throughout most of Lingyang's rotation. Overall a very strong generalist Gauntlets choice.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ],
+          [
+            "50%",
+            "62.5%",
+            "75%",
+            "87.5%",
+            "100%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Basic Attack grants the following effects: Dealing damage ignores 8% of the target's DEF and Amplifies Spectro Frazzle DMG dealt by 50% for 6s. Retriggering the effect resets its duration.",
+        "template": "Increases ATK by {0}. Casting Basic Attack grants the following effects: Dealing damage ignores {1} of the target's DEF and Amplifies Spectro Frazzle DMG dealt by {2} for 6s. Retriggering the effect resets its duration."
+      },
+      "id": "21040036",
+      "name": "Blazing Justice",
+      "performance": [
+        {
+          "pct": 105.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "blazing-justice",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "High Base ATK, a good CRIT Rate stat, 12% Attribute DMG Bonus unconditionally and 48% Liberation DMG Bonus when casting Ultimate as well. Xiangli Yao's weapon provides lots of good stats, making it a highly competitive weapon choice for Lingyang.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "48%",
+            "60%",
+            "72%",
+            "84%",
+            "94%"
+          ]
+        ],
+        "rendered": "Gain 12% Attribute DMG Bonus. When using Resonance Liberation, the wielder gains 48% Resonance Liberation DMG Bonus for 8s. This effect can be extended by 5 seconds each time Resonance Skills are cast, up to 3 times.",
+        "template": "Gain {0} Attribute DMG Bonus. When using Resonance Liberation, the wielder gains {1} Resonance Liberation DMG Bonus for 8s. This effect can be extended by 5 seconds each time Resonance Skills are cast, up to 3 times."
+      },
+      "id": "21040016",
+      "name": "Verity's Handle",
+      "performance": [
+        {
+          "pct": 104.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "verity-s-handle",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "ATK and CRIT Rate stat-stick for Lingyang, who barely benefits from this weapon's Heavy Attack DMG-increasing effect (he does benefit from it on his Glorious Plunge attack, but it's not enough to make it rank above other limited weapon options).",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "48%",
+            "60%",
+            "72%",
+            "84%",
+            "96%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by 48% for 3s.",
+        "template": "Increases ATK by {0}. Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by {1} for 3s."
+      },
+      "id": "21040026",
+      "name": "Tragicomedy",
+      "performance": [
+        {
+          "pct": 103.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "tragicomedy",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Lingyang's best permanently available Gauntlets choice. Increases Energy Regen which alleviates his requirements and also provides a huge amount of ATK. The Basic and Skill DMG increases are also quite useful on Lingyang, making it a very strong choice overall.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "8",
+            "8",
+            "8",
+            "8",
+            "8"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "8",
+            "8",
+            "8",
+            "8",
+            "8"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When hitting a target with Resonance Skill, increases Basic Attack DMG Bonus by 10%, lasting for 8. When hitting a target with Basic Attacks, increases Resonance Skill DMG Bonus by 10%, lasting for 8s.",
+        "template": "Increases Energy Regen by {0}. When hitting a target with Resonance Skill, increases Basic Attack DMG Bonus by {1}, lasting for {2}. When hitting a target with Basic Attacks, increases Resonance Skill DMG Bonus by {3}, lasting for {4}s."
+      },
+      "id": "21040015",
+      "name": "Abyss Surges",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "abyss-surges",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "This Battle Pass exclusive provides a great ATK and Liberation DMG increase when casting Ultimate, on top of a CRIT DMG secondary stat while retaining acceptable Base ATK. Not as favourable as Abyss Surges for Lingyang, but a very good replacement nonetheless.",
+      "effect": {
+        "refinement_values": [
+          [
+            "7.2%",
+            "11.1%",
+            "15.1%",
+            "19%",
+            "23%"
+          ],
+          [
+            "10.8%",
+            "16.7%",
+            "22.6%",
+            "28.6%",
+            "34.5%"
+          ]
+        ],
+        "rendered": "Casting Resonance Liberation increases ATK by 23% and grants 34.5% Resonance Liberation DMG Bonus for 15s.",
+        "template": "Casting Resonance Liberation increases ATK by {0} and grants {1} Resonance Liberation DMG Bonus for 15s."
+      },
+      "id": "21040104",
+      "name": "Aether Strike",
+      "performance": [
+        {
+          "pct": 88.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "aether-strike",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 40.5
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Increases ATK by a good amount but also has a very niche Flat Energy restoration effect when casting Skill which helps alleviate Lingyang's Energy Regen requirements, which makes it a strong 4-star alternative.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21040084",
+      "name": "Celestial Spiral",
+      "performance": [
+        {
+          "pct": 86.5,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "celestial-spiral",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Will perform lower than Stonard if Lingyang takes any damage during his rotation. Niche 4-star weapon only worth using if nothing above is available. Gives extra ATK and DEF after using Ultimate which is only upkept consistently if the character does not take damage.",
+      "effect": {
+        "refinement_values": [
+          [
+            "3%",
+            "3.5%",
+            "4%",
+            "4.5%",
+            "5%"
+          ]
+        ],
+        "rendered": "When Resonance Liberation is released, grants 3 stack(s) of Iron Armor. Each stack increases ATK and DEF by 5%, stacking up to 3 time(s). When the Resonator takes damage, reduces the number of stacks by 1.",
+        "template": "When Resonance Liberation is released, grants 3 stack(s) of Iron Armor. Each stack increases ATK and DEF by {0}, stacking up to 3 time(s). When the Resonator takes damage, reduces the number of stacks by 1."
+      },
+      "id": "21040064",
+      "name": "Hollow Mirage",
+      "performance": [
+        {
+          "pct": 82.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "hollow-mirage",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "This Battle Pass exclusive gives a good amount CRIT Rate despite a rather low Base ATK and increases Liberation DMG when casting Skill. Unfortunately, this doesn't represent much of his damage total and as a result this weapon falls behind in performance when compared to some other 4-stars.",
+      "effect": {
+        "refinement_values": [
+          [
+            "18%",
+            "27%",
+            "36%",
+            "45%",
+            "54%"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, increases the caster's Resonance Liberation DMG Bonus by 54%, lasting for 15s.",
+        "template": "When Resonance Skill is released, increases the caster's Resonance Liberation DMG Bonus by {0}, lasting for 15s."
+      },
+      "id": "21040074",
+      "name": "Stonard",
+      "performance": [
+        {
+          "pct": 82.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "stonard",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.2
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "The best option that doesn't require any gacha and is permanently accessible. Simple ATK stat-stick for Lingyang who is unable to take advantage of this weapon's additional ATK boosts if Negative Statuses are applied on enemies, since none of his best teams make use of statuses currently.",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by 8% for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
+        "template": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times."
+      },
+      "id": "21040094",
+      "name": "Legend of Drunken Hero",
+      "performance": [
+        {
+          "pct": 79.5,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "legend-of-drunken-hero",
+      "source": "Crafting",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Gauntlets"
+    }
+  ]
 }

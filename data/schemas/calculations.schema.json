@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheInternetUse7/wuwa-character-build-db/main/data/schemas/calculations.schema.json",
+  "title": "Wuthering Waves Character Calculations v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "slug", "scenarios", "damage_distribution"],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "slug": { "type": "string", "minLength": 1 },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "comments",
+          "character",
+          "team_members",
+          "assumptions",
+          "result",
+          "damage_distribution"
+        ],
+        "properties": {
+          "name": { "$ref": "#/$defs/nullableString" },
+          "comments": { "type": "string" },
+          "character": { "$ref": "#/$defs/characterRef" },
+          "team_members": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["slot", "character", "weapon", "echo_set", "main_echo"],
+              "properties": {
+                "slot": { "type": "integer", "minimum": 1 },
+                "character": { "$ref": "#/$defs/characterRef" },
+                "weapon": { "$ref": "#/$defs/nullableString" },
+                "echo_set": { "$ref": "#/$defs/nullableString" },
+                "main_echo": { "$ref": "#/$defs/nullableString" }
+              }
+            }
+          },
+          "assumptions": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "weapon",
+              "weapon_refinement",
+              "echo_main",
+              "echo_main_stats",
+              "substats",
+              "sets"
+            ],
+            "properties": {
+              "weapon": { "$ref": "#/$defs/nullableString" },
+              "weapon_refinement": { "$ref": "#/$defs/nullableInteger" },
+              "echo_main": { "$ref": "#/$defs/nullableString" },
+              "echo_main_stats": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["cost_4", "cost_3", "cost_1"],
+                "properties": {
+                  "cost_4": { "$ref": "#/$defs/nullableString" },
+                  "cost_3": { "$ref": "#/$defs/stringArray" },
+                  "cost_1": { "$ref": "#/$defs/stringArray" }
+                }
+              },
+              "substats": { "$ref": "#/$defs/nullableString" },
+              "sets": { "$ref": "#/$defs/stringArray" }
+            }
+          },
+          "result": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["time_seconds", "damage", "dps"],
+            "properties": {
+              "time_seconds": { "$ref": "#/$defs/nullableNumber" },
+              "damage": { "$ref": "#/$defs/refinementScaling" },
+              "dps": { "$ref": "#/$defs/refinementScaling" }
+            }
+          },
+          "damage_distribution": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/damageRow" }
+          }
+        }
+      }
+    },
+    "damage_distribution": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/damageRow" }
+    }
+  },
+  "$defs": {
+    "nullableString": { "type": ["string", "null"] },
+    "nullableInteger": { "type": ["integer", "null"] },
+    "nullableNumber": { "type": ["number", "null"] },
+    "stringArray": { "type": "array", "items": { "type": "string" } },
+    "characterRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "name"],
+      "properties": {
+        "slug": { "type": "string" },
+        "name": { "type": "string" }
+      }
+    },
+    "refinementScaling": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["S0", "S1", "S2", "S3", "S4", "S5", "S6"],
+      "properties": {
+        "S0": { "$ref": "#/$defs/nullableNumber" },
+        "S1": { "$ref": "#/$defs/nullableNumber" },
+        "S2": { "$ref": "#/$defs/nullableNumber" },
+        "S3": { "$ref": "#/$defs/nullableNumber" },
+        "S4": { "$ref": "#/$defs/nullableNumber" },
+        "S5": { "$ref": "#/$defs/nullableNumber" },
+        "S6": { "$ref": "#/$defs/nullableNumber" }
+      }
+    },
+    "damageRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "damage"],
+      "properties": {
+        "source": { "type": "string" },
+        "damage": { "type": "number" }
+      }
+    }
+  }
+}

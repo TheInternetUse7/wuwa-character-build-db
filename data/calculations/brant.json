@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 505204,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 0,
+      "source": "Skill"
+    },
+    {
+      "damage": 78380,
+      "source": "Liberation"
+    },
+    {
+      "damage": 21533,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 0,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Dragon of Dirge",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Energy Regen",
+            "Energy Regen"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Tidebreaking Courage"
+        ],
+        "substats": "Energy Regen (27.5%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (8.6%), Basic Attack DMG Bonus (17.2%)",
+        "weapon": "Unflickering Valor",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Brant",
+        "slug": "brant"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 605116,
+          "S1": 700924,
+          "S2": 945929,
+          "S3": 1161644,
+          "S4": 1161644,
+          "S5": 1207268,
+          "S6": 1505034
+        },
+        "dps": {
+          "S0": 78893,
+          "S1": 91385,
+          "S2": 123328,
+          "S3": 151452,
+          "S4": 151452,
+          "S5": 157401,
+          "S6": 196223
+        },
+        "time_seconds": 7.67
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "echo_set": "Flaming Clawprint",
+          "main_echo": "Lioness of Glory",
+          "slot": 1,
+          "weapon": "Wildfire Mark"
+        },
+        {
+          "character": {
+            "name": "Jingran",
+            "slug": "jingran"
+          },
+          "echo_set": "Lamp of Nether Road",
+          "main_echo": "Myriad Snare: Rustfire Chassis",
+          "slot": 2,
+          "weapon": "Thousandfold Deliverance"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "brant"
+}

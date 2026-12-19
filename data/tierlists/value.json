@@ -1,0 +1,3376 @@
+{
+  "characters": [
+    {
+      "element": "Aero",
+      "name": "Aalto",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "aalto",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Fusion",
+      "name": "Aemeath",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Rupture",
+              "Burst",
+              "Expert +1"
+            ],
+            "tier": "T0.5"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Rupture",
+              "Burst"
+            ],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Rupture",
+              "Burst",
+              "Partner (Denia)",
+              "Expert +1"
+            ],
+            "tier": "T0.5"
+          }
+        }
+      ],
+      "slug": "aemeath",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Fusion",
+      "name": "Anna",
+      "rarity": 5,
+      "roles": [],
+      "slug": "anna",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Unknown",
+      "name": "April",
+      "rarity": 5,
+      "roles": [],
+      "slug": "april",
+      "weapon_type": "Unknown"
+    },
+    {
+      "element": "Electro",
+      "name": "Augusta",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T1.5"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T1.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T1.5"
+          }
+        }
+      ],
+      "slug": "augusta",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Glacio",
+      "name": "Baizhi",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T4"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "baizhi",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Fusion",
+      "name": "Brant",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Expert +1"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          }
+        },
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T3"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Expert +1"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "brant",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Electro",
+      "name": "Buling",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Flare",
+              "S0 -1"
+            ],
+            "tier": "T1"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Flare",
+              "S0 -1"
+            ],
+            "tier": "T1.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Flare",
+              "S0 -1"
+            ],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "buling",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Unknown",
+      "name": "Cairn",
+      "rarity": 5,
+      "roles": [],
+      "slug": "cairn",
+      "weapon_type": "Unknown"
+    },
+    {
+      "element": "Electro",
+      "name": "Calcharo",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "calcharo",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Havoc",
+      "name": "Camellya",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": [
+              "down"
+            ],
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "camellya",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Havoc",
+      "name": "Cantarella",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Echo",
+              "Coord",
+              "Partner (Phrolova)"
+            ],
+            "tier": "T2"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Echo",
+              "Coord",
+              "Partner (Phrolova)"
+            ],
+            "tier": "T2"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Echo",
+              "Coord",
+              "Partner (Phrolova)"
+            ],
+            "tier": "T2"
+          }
+        }
+      ],
+      "slug": "cantarella",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Glacio",
+      "name": "Carlotta",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T3"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T2"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "carlotta",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Aero",
+      "name": "Cartethyia",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Erosion",
+              "Expert +2"
+            ],
+            "tier": "T2"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Erosion",
+              "Expert +2"
+            ],
+            "tier": "T1.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert",
+              "up"
+            ],
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Erosion",
+              "Partner (Ciaccona)",
+              "Expert +1"
+            ],
+            "tier": "T2"
+          }
+        }
+      ],
+      "slug": "cartethyia",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Fusion",
+      "name": "Changli",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Expert +1"
+            ],
+            "tier": "T4"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Expert +1"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "changli",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Havoc",
+      "name": "Chisa",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Bane",
+              "Expert +1"
+            ],
+            "tier": "T0.5"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Bane",
+              "Expert +1"
+            ],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Bane",
+              "Expert +1"
+            ],
+            "tier": "T0.5"
+          }
+        }
+      ],
+      "slug": "chisa",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Fusion",
+      "name": "Chixia",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "chixia",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Aero",
+      "name": "Ciaccona",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Erosion",
+              "Frazzle",
+              "Expert +1"
+            ],
+            "tier": "T3"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Erosion",
+              "Frazzle"
+            ],
+            "tier": "T1.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Erosion",
+              "Frazzle",
+              "Expert +1"
+            ],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "ciaccona",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Havoc",
+      "name": "Danjin",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T3"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "danjin",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Fusion",
+      "name": "Denia",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Strain",
+              "Burst",
+              "Expert +1"
+            ],
+            "tier": "T1"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Strain",
+              "Burst"
+            ],
+            "tier": "T1"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Strain",
+              "Burst",
+              "Expert +1"
+            ],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "denia",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Fusion",
+      "name": "Encore",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Expert +1"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "encore",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Fusion",
+      "name": "Galbrena",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": [
+              "down"
+            ],
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T2"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T2"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": [
+              "down"
+            ],
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T2"
+          }
+        }
+      ],
+      "slug": "galbrena",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Unknown",
+      "name": "Gordia",
+      "rarity": 5,
+      "roles": [],
+      "slug": "gordia",
+      "weapon_type": "Unknown"
+    },
+    {
+      "element": "Glacio",
+      "name": "Hiyuki",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Chafe"
+            ],
+            "tier": "T0"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Chafe"
+            ],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Chafe"
+            ],
+            "tier": "T0"
+          }
+        }
+      ],
+      "slug": "hiyuki",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Electro",
+      "name": "Hsin",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Flare",
+              "Unison",
+              "Coord"
+            ],
+            "tier": "T0"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Flare",
+              "Unison",
+              "Coord"
+            ],
+            "tier": "T0"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Flare",
+              "Unison",
+              "Coord"
+            ],
+            "tier": "T0"
+          }
+        }
+      ],
+      "slug": "hsin",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Aero",
+      "name": "Iuno",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T3"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T2"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          }
+        },
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T1"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "iuno",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Unknown",
+      "name": "Iya",
+      "rarity": 5,
+      "roles": [],
+      "slug": "iya",
+      "weapon_type": "Unknown"
+    },
+    {
+      "element": "Aero",
+      "name": "Jianxin",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "jianxin",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Fusion",
+      "name": "Jingran",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T0.5"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T0"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "jingran",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Spectro",
+      "name": "Jinhsi",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Unison",
+              "Coord"
+            ],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Unison",
+              "Coord",
+              "Expert +1"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Unison",
+              "Coord"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "jinhsi",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Aero",
+      "name": "Jiyan",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Expert +1"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "jiyan",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Spectro",
+      "name": "Lily",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": [
+              "new"
+            ],
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Echo",
+              "Unison"
+            ],
+            "tier": "T1"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": [
+              "new"
+            ],
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Unison",
+              "Echo"
+            ],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": [
+              "new"
+            ],
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Unison",
+              "Echo"
+            ],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "lily",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Glacio",
+      "name": "Lingyang",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "lingyang",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Spectro",
+      "name": "Lucielle",
+      "rarity": 5,
+      "roles": [],
+      "slug": "lucielle",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Glacio",
+      "name": "Lucilla",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Chafe",
+              "Echo"
+            ],
+            "tier": "T0"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Chafe",
+              "Echo"
+            ],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Chafe",
+              "Echo"
+            ],
+            "tier": "T0"
+          }
+        }
+      ],
+      "slug": "lucilla",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Spectro",
+      "name": "Lucy",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Hack",
+              "Partner (Rebecca)"
+            ],
+            "tier": "T2"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Hack",
+              "Partner (Rebecca)"
+            ],
+            "tier": "T1.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Hack",
+              "Partner (Rebecca)"
+            ],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "lucy",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Electro",
+      "name": "Lumi",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "lumi",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Fusion",
+      "name": "Lupa",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Expert +1"
+            ],
+            "tier": "T2"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Expert +1"
+            ],
+            "tier": "T1.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Expert +1"
+            ],
+            "tier": "T2"
+          }
+        }
+      ],
+      "slug": "lupa",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Spectro",
+      "name": "Luuk Herssen",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Strain"
+            ],
+            "tier": "T1.5"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Strain"
+            ],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": [
+              "down"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Strain",
+              "Partner (Denia)"
+            ],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "luuk-herssen",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Spectro",
+      "name": "Lynae",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Rupture",
+              "Strain"
+            ],
+            "tier": "T0.5"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Rupture",
+              "Strain"
+            ],
+            "tier": "T0"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Rupture",
+              "Strain"
+            ],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "lynae",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Fusion",
+      "name": "Mornye",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Rupture",
+              "Strain"
+            ],
+            "tier": "T0.5"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Rupture",
+              "Strain"
+            ],
+            "tier": "T0"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Rupture",
+              "Strain"
+            ],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "mornye",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Fusion",
+      "name": "Mortefi",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord",
+              "S0 -1"
+            ],
+            "tier": "T1.5"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord",
+              "S0 -1"
+            ],
+            "tier": "T1"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord",
+              "S0 -1"
+            ],
+            "tier": "T2"
+          }
+        }
+      ],
+      "slug": "mortefi",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Spectro",
+      "name": "Phoebe",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Frazzle"
+            ],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Frazzle"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Frazzle",
+              "Partner (Ciaccona)"
+            ],
+            "tier": "T4"
+          }
+        },
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Frazzle",
+              "Partner (Zani)",
+              "Expert +1"
+            ],
+            "tier": "T3"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Frazzle",
+              "Partner (Zani)",
+              "Expert +2"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Frazzle",
+              "Partner (Zani)"
+            ],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "phoebe",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Havoc",
+      "name": "Phrolova",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T0.5"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T1.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T0"
+          }
+        }
+      ],
+      "slug": "phrolova",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Aero",
+      "name": "Qingxiao",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Strain"
+            ],
+            "tier": "T1"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Strain"
+            ],
+            "tier": "T1"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Strain",
+              "Partner (Denia)"
+            ],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "qingxiao",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Aero",
+      "name": "Qiuyuan",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T0.5"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T1"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T0.5"
+          }
+        }
+      ],
+      "slug": "qiuyuan",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Electro",
+      "name": "Rebecca",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Hack"
+            ],
+            "tier": "T1.5"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Hack"
+            ],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Hack"
+            ],
+            "tier": "T2"
+          }
+        }
+      ],
+      "slug": "rebecca",
+      "weapon_type": "Pistols"
+    },
+    {
+      "element": "Havoc",
+      "name": "Roccia",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T3"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "roccia",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Aero",
+      "name": "Rover (Aero)",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Erosion",
+              "Expert +1"
+            ],
+            "tier": "T1.5"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Erosion",
+              "Expert +1"
+            ],
+            "tier": "T1.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Erosion",
+              "Expert +1"
+            ],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "rover-aero",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Electro",
+      "name": "Rover (Electro)",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S2",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Flare"
+            ],
+            "tier": "T3"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S2",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Flare"
+            ],
+            "tier": "T2"
+          },
+          "whimpering_wastes": {
+            "dupes": "S2",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Flare"
+            ],
+            "tier": "T4"
+          }
+        },
+        {
+          "overall": {
+            "dupes": "S2",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Flare",
+              "Partner (Hsin)"
+            ],
+            "tier": "T1"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S2",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Flare",
+              "Partner (Hsin)"
+            ],
+            "tier": "T1"
+          },
+          "whimpering_wastes": {
+            "dupes": "S2",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Flare",
+              "Partner (Hsin)"
+            ],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "rover-electro",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Havoc",
+      "name": "Rover (Havoc)",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "rover-havoc",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Spectro",
+      "name": "Rover (Spectro)",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Frazzle"
+            ],
+            "tier": "T3"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 7,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Frazzle",
+              "Expert +1"
+            ],
+            "tier": "T2"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Frazzle"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "rover-spectro",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Glacio",
+      "name": "Sanhua",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "S0 -1"
+            ],
+            "tier": "T1.5"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "S0 -1"
+            ],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "sanhua",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Aero",
+      "name": "Sigrika",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T0.5"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T1"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Echo"
+            ],
+            "tier": "T0"
+          }
+        }
+      ],
+      "slug": "sigrika",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Unknown",
+      "name": "Simulsys",
+      "rarity": 5,
+      "roles": [],
+      "slug": "simulsys",
+      "weapon_type": "Unknown"
+    },
+    {
+      "element": "Glacio",
+      "name": "Suisui",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Chafe"
+            ],
+            "tier": "T0"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Chafe"
+            ],
+            "tier": "T0"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Chafe"
+            ],
+            "tier": "T0"
+          }
+        }
+      ],
+      "slug": "suisui",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Electro",
+      "name": "Suoming",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": [
+              "down"
+            ],
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T1.5"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T0"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": [
+              "down"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T3"
+          }
+        },
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Unison",
+              "Coord",
+              "Partner (Hsin)"
+            ],
+            "tier": "T1"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Unison",
+              "Coord",
+              "Partner (Hsin)"
+            ],
+            "tier": "T0.5"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Unison",
+              "Coord",
+              "Partner (Hsin)"
+            ],
+            "tier": "T1"
+          }
+        }
+      ],
+      "slug": "suoming",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Havoc",
+      "name": "Taoqi",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "taoqi",
+      "weapon_type": "Broadblade"
+    },
+    {
+      "element": "Spectro",
+      "name": "The Shorekeeper",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T0.5"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T0"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T0.5"
+          }
+        }
+      ],
+      "slug": "the-shorekeeper",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Spectro",
+      "name": "Verina",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T0.5"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T0"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 10,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T0.5"
+          }
+        }
+      ],
+      "slug": "verina",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Electro",
+      "name": "Xiangli Yao",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "xiangli-yao",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Aero",
+      "name": "Yangyang",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "yangyang",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Havoc",
+      "name": "Yangyang Xuanling",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 9,
+            "sequence_display": null,
+            "tags": [
+              "Bane"
+            ],
+            "tier": "T1"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 11,
+            "sequence_display": null,
+            "tags": [
+              "Bane"
+            ],
+            "tier": "T0"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 8,
+            "sequence_display": null,
+            "tags": [
+              "Bane"
+            ],
+            "tier": "T1.5"
+          }
+        }
+      ],
+      "slug": "yangyang-xuanling",
+      "weapon_type": "Sword"
+    },
+    {
+      "element": "Electro",
+      "name": "Yinlin",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Coord"
+            ],
+            "tier": "T4"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Coord"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Coord"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "yinlin",
+      "weapon_type": "Rectifier"
+    },
+    {
+      "element": "Glacio",
+      "name": "Youhu",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T4"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "youhu",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Electro",
+      "name": "Yuanwu",
+      "rarity": 4,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T4"
+          },
+          "role": "support",
+          "tower_of_adversity": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T4"
+          },
+          "whimpering_wastes": {
+            "dupes": "S6",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Free",
+              "Coord"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "yuanwu",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Spectro",
+      "name": "Zani",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Frazzle",
+              "Partner (Phoebe)",
+              "Expert +1"
+            ],
+            "tier": "T3"
+          },
+          "role": "dps",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": true,
+            "expert_column": null,
+            "marks": [
+              "expert"
+            ],
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Frazzle",
+              "Partner (Phoebe)",
+              "Expert +3"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Frazzle",
+              "Partner (Phoebe)"
+            ],
+            "tier": "T3"
+          }
+        }
+      ],
+      "slug": "zani",
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "element": "Glacio",
+      "name": "Zhezhi",
+      "rarity": 5,
+      "roles": [
+        {
+          "overall": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Coord"
+            ],
+            "tier": "T4"
+          },
+          "role": "hybrid",
+          "tower_of_adversity": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 6,
+            "sequence_display": null,
+            "tags": [
+              "Coord"
+            ],
+            "tier": "T3"
+          },
+          "whimpering_wastes": {
+            "dupes": "S0",
+            "expert": false,
+            "expert_column": null,
+            "marks": null,
+            "rating": 5,
+            "sequence_display": null,
+            "tags": [
+              "Coord"
+            ],
+            "tier": "T4"
+          }
+        }
+      ],
+      "slug": "zhezhi",
+      "weapon_type": "Rectifier"
+    }
+  ],
+  "config": {
+    "docs": {
+      "about": "For more general descriptions of how characters are evaluated in endgame contents at a baseline, please refer to the Individual Tier List's information section. The contents below will solely focus on changes between Individual Tier List (performance-based) to the Value Tier List (value-based).\n\nWe base this Tier List on a metric that seems hard to define at first. What is \"value\"?\n\nWell, we consider our definition of value to be as such, varying between DPS and Hybrids but boiling down to the same core:\n\nValue = Performance/Cost\n\n(Details on the metrics used to grade characters in the \"Grading System\" section below this one.)\n\nThe goal of this definition, and this Tier List as a whole, is to qualify what is the best \"bang for your buck\" when choosing to acquire a certain character, either by what's best in one specific gamemode by looking at one of the two Tier Lists, or combining both Tier List rankings in order to determine what's most worth for a reader's account overall. The idea is to maximize performance at the minimal costs required to clear endgame contents smoothly and comfortably. It's aimed both at new players looking to clear endgame contents as quickly as possible, and experienced players looking to get characters that can work quickly out of the box, and efficiently.Combining this Tier List's assessments with our strict performance-based rankings in our other Tier Lists is strongly encouraged for the most accurate assessment of meta possible.\n\nIf you disagree with this definition of value according to the factors we expressed above and in the section that follows, then please feel free to solely focus on objective metrics that we use in our other, strictly performance-based Tier Lists instead of referring to this one.\n\nUpcoming Tier List Additions\n\nUse the tier list to compare character performance across endgame modes, then check the current and upcoming WuWa banners to see which characters are available now or coming next.",
+      "changelog": "12/Nov/2026\n\nAs usual, keep in mind the Overall Value Ranking is done systematically based on the rankings per gamemode. We only explain the per-gamemode rankings and changes below.\n\nLily's release brought forth literally zero relevant ToA changes, and honestly the same goes for WhiWa. However, the past 3 cycles in a row were Spectro resistant, so we couldn't get any testing done for a lot of the cast. This messed up with our ability to balance that side of the Tier List a lot, but with the latest data we gathered, we should hopefully be able to provide a more accurate depiction of the WhiWa meta. Without further ado, let's get into the few ToA changes we do have:\n\nToA Changes:\n\nLily : Added as a T0.5 Support . We'll go in-depth since the explanation here will also mostly justify WhiWa too. Lily is the absolute best character since Chisa on her release at providing nothing of value if you own a pre-existing character, and in the case of Lily, this is Shorekeeper. In the case of Chisa, Aero Rover was permanently free, this time Shorekeeper has been intentionally locked behind a pretty consequent paywall since 2.6. A lot of newer players who couldn't pick up Shorekeeper were forced to skip out on the character as a result (very understandably so).\n\nLily is essentially your solution for Hsin Unison and Sigrika specifically. Those teams are very meta right now, so Lily's good. But if you own Shorekeeper, even if those teams are on your roster, chances are you can super safely skip Lily. She's such a marginal upgrade/sidegrade that you're better off waiting if you like future characters she works with, and pulling her on a rerun. Otherwise, new players/Shorekeeper skippers/Lily enjoyers can have good use cases for the character, so she's still a top tier Support at the end of the day. Just one that's not as high-value as the other Limited characters sharing her role.\n\nRover (Electro) : Added as T2 DPS. Electro Rover is a surprisingly good budget DPS option if you learn their unique Plunge Spam rotation. Their S6 will increase their damage ceiling a substantial amount, probably enough to land them in T1.5. Until then, you can experiment with this unique playstyle of theirs and maybe get results this current cycle while Electro Flare is still being buffed massively.\n\nWhiWa Changes:\n\nLily : Added as a T1 Support . We already explained almost everything in ToA, but in WhiWa Lily lacks the ability to provide CRIT for Unison which lowers the team's consistency to clear waves. Plus, she is less flexible than Shorekeeper, and provides about the same value to Sigrika as she does. Being outclassed in her niche directly from a value standpoint by a pre-existing character brings her a tier below her premium generalist Support peer.\n\nRover (Electro) : Added as T4 DPS. While Electro Rover is F2P-friendly (as a Hybrid but especially as a DPS), they currently lack the damage numbers required to take full advantage of that. They're awaiting on their S6 to go higher in the rankings.\n\nAemeath : Expert +1 Tag added. Reflects how high Aemeath Fusion Burst can score when played at its fullest potential in Quickswap (still one of the very best teams when fully optimized).\n\nGalbrena : T1.5 → T2 . Galbrena lacks something in WhiWa no matter what flavour of her team you wish to play. Want to play Echo Galbrena to play into the Echo token as best as you can? That's probably the best choice. However, your team damage numbers are low to begin with, so you won't score too well without a lot of expensive upgrades. Want Mono Fusion for higher base damage? No good token for you. An unfortunate situation for Galbrena, landing her in T2 overall.\n\nCartethyia : T3 → T2 . On the other hand, with just Ciaccona and her Signature, Cartethyia gets clearing results. The same can be said for Galbrena, but that's at the same level of investment. Overall, they're at the same tier currently.\n\nLuuk Herssen , Suoming (DPS): T2 → T3 . This is where our re-testing of Spectro characters really shows its effects. Luuk does not get good scores no matter if you give him Denia or not. Suoming as a DPS crucially lacks range and doesn't really score well in spite of being F2P friendly. Overall, these characters' lack of an ability to score properly makes them land pretty deep in the off-meta bracket.\n\nCamellya : T3 → T4 . Dropping way down at the bottom of that same bracket is Camellya. She has a good F2P team with Sanhua, but the team crucially lacks the damage numbers required to compete. The team is simply unable to provide good scores at a baseline, landing it in T4.\n\nZani : Expert +1 Tag removed. When Zani is played optimally in Quickswap with Spectro Rover, she will scatter all enemies around the field. Her range can only go so far; the more you optimise, the worse the situation becomes. Zani overall scores low even when played at her best, resulting in a removal of her Expert tag.\n\nPhoebe : Expert +1 Tag removed. This rating was related to Zani, we justified the removal of the tag above.\n\nRover (Spectro) : Expert +2 Tag removed. This rating was related to Zani, we justified the removal of the tag above.\n\n21/Oct/2026\n\nBy popular demand, we added an \"Overall\" Tab to the Value Ranking. It combines both endgame modes to rate the value of characters. This will be made the new default tab that people view when they click on the Tier List page. For more in-depth value assessments, you remain free to view the individual ratings as normal, and you can check how the Overall Value Tier List is created below, or in the \"Grading System\" drop-down info menu this Changelog. TLDR: It's through a specific set of rules based on the individual endgame ratings.\n\nOverall Value System\n\nThe Overall Value Ranking is created systematically based on the other two individual Value ratings of the character.\n\nFor most characters, it works as you'd expect: an average of their two ratings. Suppose a character is T0 in ToA and T1 in WhiWa, that results in an Overall Value rating of T0.5. However, what if they have only one tier separating them? Suppose that same character were in T0.5 in WhiWa, the average rating would be T0.25. How do we split this down the middle when the tier doesn't exist?\n\nFor this Tier List, we decided to bias this kind of situation in favour of WhiWa. What this means is that since the character's lower rating is in WhiWa, that will be privileged. Overall, the hypothetical character from earlier will be placed in T0.5. This is because every character in this game is good in ToA, but this isn't necessarily true for WhiWa, as a character's mechanics can severely impact their performance in the mode. If our hypothetical character were in T0 in WhiWa and T0.5 in ToA however, they'd be placed T0 overall. If they were in T1 in ToA and T0 in WhiWa, they'd be placed T0.5 overall, as normal.\n\nFor tags such as Expert and S0, characters' positions are re-averaged based on their Expert or S0 grading. Say a character is T3 Expert +2 and T3 in WhiWa with no Expert tag. That gives us an Expert rating of T1.5 and T3, so they'd rank in T2 overall. The WhiWa bias from earlier still applies here.\n\nFor the Partner tag, it is only given if the partner teammate is shared across both gamemodes (ToA and WhiWa). Otherwise, it is not given to them overall.\n\nApply this logic to every character's individual assessment to get their Overall Value ranking. If you disagree with this criteria, or want more information, feel free to either refer to our performance-based Tier Lists and/or the individual value assessments.\n\nWithout further ado, we spent a lot of time re-calculating, re-testing, and implementing the new character Suoming for this patch. The changes are as such:\n\nToA Changes:\n\nSuoming : Added as T0.5 Hybrid with Partner (Hsin) Tag and T0 DPS. Suoming is the very best ToA DPS in terms of F2P-friendliness up until this point. The Sanhua Verina team breezes through endgame content so well for how cheap it is, it's genuinely impressive. It performs at the same level, if not a bit higher than, all late 2.x teams. Undeniably T0 value as a DPS, her Hybrid role can be considered as more of an upgrade path if you want to pull Hsin alongside her. High-performing, and top meta, but a bit more costly.\n\nHsin : T0.5 → T0 and Watchlist removed. Hsin is also amazing in F2P teams, she always has been, but her damage ceiling got significantly raised through the arrival of Suoming. Overall, Hsin now has the ideal combination of both F2P-friendliness and high damage ceiling when fully invested, just be mindful of her Signature weapon reliance.\n\nSanhua : T1.5 → T0.5 . Sanhua now has 2 high-value DPS characters to support in both Suoming and Luuk. Overall, she is one of the best investments you can make if you own either character. She's kind of in a similar position to Rebecca where Heavy and Basic Attackers are both in high-value spots right now, so they have a lot of value themselves (hence why they're on the same tier).\n\nChisa : T0 → T0.5 and Expert +1 Tag added. Suisui is overall just a better investment than Chisa for most use cases. Suisui is not Signature-reliant at all while Chisa does appreciate it, Suisui is more effective in the latest Negative Status teams while Chisa is more effective in the oldest ones. But the oldest teams are less meta right now, unless you optimize Chisa through Quickswap as she's way more optimizable than Suisui. This explains the tier differences between the two.\n\nDenia : T0.5 → T1 . Denia is very reliant on full premium teams to perform. Her Fusion Burst team strictly requires Aemeath and some kind of limited Support, while Tune Strain Denia requires some kind of Tune Strain DPS and Mornye to function because a major part of her kit (her Tune Break Boost buff) requires Mornye's Off-Tune Buildup Rate buff on the team. While her damage ceilings in her best teams are high, in terms of value she's not as high as the rest of the 3.x Hybrid cast.\n\nLupa : T1 → T1.5 . While Lupa is very flexible in terms of teams, her highest-performing ones are definitely quite expensive to access, plus she ideally wants her Signature to deal the most damage and give the most buffs that she can. Overall still a pretty good value pull, just not a high value one.\n\nBrant (Hybrid): T2 → T3 and Expert +1 Tag added. Brant is a flexible high-damaging Hybrid for Mono Fusion teams, but he lacks the strong buffing capabilities modern Hybrids have and is reliant on having Lupa alongside a Fusion DPS to perform, so overall unless you're taking advantage of his Quickswap windows to be a solid and flexible Mono Fusion secondary damage dealer, he has very little place in the meta.\n\nCantarella : T3 → T2 . Contrary to Brant, Cantarella just needs Phrolova to perform - a full premium team, and her Signature, are both skippable things. In Phrolova teams specifically, Cantarella is still not the best in slot and remains part of the off-meta pool of characters, but is among the best off-meta ones for the value she brings to Phrolova teams if owned and invested into.\n\nWhiWa Changes:\n\nSuoming : Added as T1 Hybrid with Partner (Hsin) Tag and T2 DPS. Suoming is a very F2P-friendly DPS and can perform well alongside Hsin, however she has 2 problems: the overwhelming majority of her damage has a hard time connecting across a full wave due to a lack of range, so she can lose damage from that (which completely ruins her DPS results), and Hsin already performs well in the Flare team which is more F2P-friendly. Overall, Suoming is good in terms of WhiWa value, but skippable for sure if you don't want her that much.\n\nHsin : T1 → T0 and Watchlist removed. On the contrary, Hsin's F2P Flare team, when optimized properly in terms of team rotation, might as well be the best WhiWa team currently available in terms of pull value. It only costs Hsin and her Signature to get up and running since Electro Rover and Buling are both considered free of cost, and neither need any particular limited weapon or anything special. Just a really high-performing team at a really low cost without requiring Quickswap to perform makes Hsin one of the highest value WhiWa pulls you can get. Hsin Unison is also an easy upgrade path if you want to raise the scoring ceiling of the team up to the highest current echelon.\n\nSanhua : T3 → T1.5 and Partner (Suoming) Tag added. Sanhua is only really worth investing into in Whimpering Wastes if you plan to use Suoming as a DPS alongside her. Otherwise, Luuk and Camellya are far from stellar in terms of WhiWa performance, so count Sanhua out without DPS Suoming involved (she can perform with her though).\n\nSuisui : T0.5 → T0 . Suisui is our first and only T0 Support in WhiWa Value right now, because Suisui does not need her Signature weapon to perform and is excellent with several top WhiWa performers, including Hiyuki, Hsin and Aemeath. Chisa can be up to her level, only with some Quickswap optimization though.\n\nLupa : T1.5 → T2 . Lupa relies on full premium teams to perform in this mode, her only real strong team being alongside Aemeath and Denia, second best alongside Jingran and Mortefi where she's outclassed by Iuno. Quite off-meta overall for now, but this could change with future Fusion DPS releases.\n\nRebecca : T1.5 → T2 . Yangyang: Xuanling and Lucy are Rebecca's only real teams where she's desirable, and considering their performance levels it's safe to consider her off-meta relatively to the other Hybrids in higher tiers right now.\n\nYangyang Xuanling : T2 → T1.5 . Compared to other DPS characters below her though, Yangyang: Xuanling does deliver better performance at cheaper costs, while being about the same in full premium teams. Due to her good capabilities alongside Rebecca and Suisui though for example, she can be considered a low-end good pick for this mode.\n\nBuling : T1.5 → T1 . Buling's the best F2P option for Hsin Flare, one of the top value teams right now. This makes her a very high-value investment herself, and she also has teams like Phrolova+Cantarella for alternative use cases. Very good choice for this mode thanks to those characters!\n\n30/Sep/2026\n\nThis time around, we have a much lower number of changes than the last Tier List. However, some important changes still came with Hsin's release, including the addition of the Unison tag for characters capable of interacting with the mechanic (currently, this is only Hsin and Jinhsi), in anticipation of new characters interacting with this and forming a new archetype.\n\nAdditionally, Meta Lines were renamed to Highest Value (T0 & T0.5), Good Value (T1 & T1.5), and Low Value (T2-T4). This change was made because we thought it gave a better depiction of the current state of the WuWa meta and the way our tiers are organized. Otherwise, no more stalling; let's detail what changed.\n\nToA Changes\n\nHsin : Added as T0.5 DPS and placed on Watchlist (Up). Currently, Hsin is a very F2P-friendly DPS despite her reliance on having her Signature weapon. None of her teammates rely on having one except maybe Chisa, but even then, outside of Quickswap, that's not Hsin's best team. Hsin's only issues are Signature weapon reliance and a low damage ceiling compared to the rest of her peers. If either of those things were to change, by chance, if more Unison characters were to be released and make a full-fledged premium team with a high damage ceiling, then Hsin would be rated higher on this Tier List. In other words: she is likely to go up in the future.\n\nRover (Electro) : T4 → T1 , Partner (Hsin) Tag Added, now graded at S2. Electro Rover is simply a really good free character in Hsin Flare teams. Rover is currently an underutilized character unless you own Cartethyia or Zani, so overall it's a nice breath of fresh air to see Rover back in good shape. Their only drawback is not belonging anywhere but Hsin teams, so if you don't own the character, don't build them.\n\nBuling : T2 → T1.5 . Buling is a staple of F2P Hsin Flare teams, one of the higher value teams in the game right now.\n\nWhiWa Changes\n\nFor the next 3 characters below, there isn't much to say that we didn't already explain in the ToA part of this Changelog, so we won't make you read more than necessary.\n\nHsin : Added as T1 DPS and placed on Watchlist (Up).\n\nRover (Electro) : T4 → T1 , Partner (Hsin) Tag Added, now graded at S2.\n\nBuling : T2 → T1.5 and S0 -1 Tag Added. The S0 -1 Tag was added back to her since previously, she wasn't T3 even at S0.\n\nSuisui : Partner (Hiyuki) Tag Removed. Suisui now has Hsin as a good team to play with other than Hiyuki, and also she was always a great replacement to Chisa in Aemeath Fusion Burst teams, so overall the Partner tag was unjustified. It's now removed.",
+      "criteria": "Characters are graded independently of the performance-based Tier Lists based on the grading system below:\n\nValue = Performance / Cost\n\nThe highest value team (or teams for Hybrids/Supports) is (or are) used for the character's assessment (easy visualization of highest value teams according to our criteria per character will be provided shortly in a following update, please bear with us for the time being).\n\nWhere:\n\nFor DPS characters:\n\nPerformance = Score[base]*ConsistencyPenalty(%)\n\nCost = 1 + [WeaponPenalty(%)+CharacterPenalty(%)]\n\nScorebase is granted to characters based on a point system relative to the current highest damage ceiling in the game, measured by strict performance. Characters are granted a baseline score based on the current highest-performing team in the game, and graded relatively, based on how they perform comparatively to that team. Hence, the baseline for score will evolve with the ever-growing meta.\n\nBy gamemode, this varies: characters in ToA are evaluated based on loop DPS over 150 seconds, and characters in WhiWa are evaluated based on the score of the highest-performing team with the best Exquisite Token (purple token) equipped, on their best half (Concerto or Resonance Energy half), always in a neutral environment where elemental resistance (that strays away from defaults) and temporary endgame buffs/boss-specific buffs are not a factor.\n\nConsistencyPenalty is a percentage-based penalty applied (or not) based on the ability of a character to handle all enemies/encounter types they may face with the same capabilities (or not). Resistant enemies are excluded. Some characters can have no ConsistencyPenalty applied to them (it is hence equal to 1).\n\nWeaponPenalty and CharacterPenalty are percentage-based penalties applied based on the amount of limited 5-star weapons present in the team for WeaponPenalty, and the amount of limited 5-star characters present in the team (graded character itself excluded) for CharacterPenalty.\n\nWeaponPenalty and CharacterPenalty are balanced relative to each other, with CharacterPenalty being more more impactful than WeaponPenalty due to higher average cost per character due to the presence of a 50/50 system (whereas weapons do not have a 50/50 mechanic tied to them).Lastly, 2 biases exist that impact the final rating:\n\nFree character bias (marked by the Free tag): Free characters should naturally be valued higher than limited characters if they perform well, since they can be acquired without expending limited pull currency. We consider all permanent banner 5-stars and S6 4-stars to be free to acquire over time and they hence fall under this category. Another special exception is granted to Rebecca, a Collab character who only ever existed as free to claim by a log-in event and has not reran since. If their standard for performance is quite close to certain limited characters that would normally belong in tiers above them, we may either lower the limited characters or increase the rating of the free character to account for this.\n\nTeammate relevancy bias: If a limited Hybrid or Support is used in the assessment of a given DPS character's value, and that Hybrid or Support character is better used in a higher-value team, then the DPS character who uses that Hybrid or Support better used in another team will necessarily rank lower than the more performant DPS character, separated by at least a tier.\n\nFor Hybrids and Supports:\n\nWe use the same core formula, except it's impossible to create a metric backed by performance numbers on characters of such classes, due to the nature of their buffing being defined by the performance of the DPS characters they're tied to. As a result, more subjective metrics are necessarily used in their value assessment, without number backing, as follows:\n\nPerformance: Relative metric to DPS characters supported in an effective manner, and performance of these characters (no universal formula or point system used).\n\nCost: Same idea as DPS, but without a point system to divide by.\n\nWe use an additional major variable: Relevancy (within teams).\n\nRelevancy: Whether the character is best used within the highest value teams for the characters supported, and is favoured over other Hybrids/Supports or not.\n\nThis is highly similar to teammate relevancy bias for DPS, except way more essential and impactful to the baseline rating.\n\nOverall Value System\n\nThe Overall Value Ranking is created systematically based on the other two individual Value ratings of the character.\n\nFor most characters, it works as you'd expect: an average of their two ratings. Suppose a character is T0 in ToA and T1 in WhiWa, that results in an Overall Value rating of T0.5. However, what if they have only one tier separating them? Suppose that same character were in T0.5 in WhiWa, the average rating would be T0.25. How do we split this down the middle when the tier doesn't exist?\n\nFor this Tier List, we decided to bias this kind of situation in favour of WhiWa. What this means is that since the character's lower rating is in WhiWa, that will be privileged. Overall, the hypothetical character from earlier will be placed in T0.5. This is because every character in this game is good in ToA, but this isn't necessarily true for WhiWa, as a character's mechanics can severely impact their performance in the mode. If our hypothetical character were in T0 in WhiWa and T0.5 in ToA however, they'd be placed T0 overall. If they were in T1 in ToA and T0 in WhiWa, they'd be placed T0.5 overall, as normal.\n\nFor tags such as Expert and S0, characters' positions are re-averaged based on their Expert or S0 grading. Say a character is T3 Expert +2 and T3 in WhiWa with no Expert tag. That gives us an Expert rating of T1.5 and T3, so they'd rank in T2 overall. The WhiWa bias from earlier still applies here.\n\nFor the Partner tag, it is only given if the partner teammate is shared across both gamemodes (ToA and WhiWa). Otherwise, it is not given to them overall.\n\nApply this logic to every character's individual assessment to get their Overall Value ranking. If you disagree with this criteria, or want more information, feel free to either refer to our performance-based Tier Lists and/or the individual value assessments.",
+      "disclaimer": "We will never share calculation results for full team performance publicly. While we do run those calculations in the background, and testing in practical conditions is easily reproducible and constitutes sharable points of data, neither are fully accurate, and neither can be fully accurate by design.\n\nOur staff sharing team calculation numbers publicly has a track record of causing issues and points of contention that work against the healthy informational and discussion-based environment we aim to create - as a result, our team refrains from publicly sharing team calculation numbers, which is why personal damage calculations are all that's available on the website.\n\nIf you disagree with this way of going about things, then please feel free to refer to the performance-based Tier Lists, or simply your own personal testing results, instead - your personal experience may not be the universal truth (and neither are our calculations and testing), but those results will always be the most accurate for your own account and playstyle.\n\nThank you for your understanding!",
+      "ratings_info": "Meta Lines\n\nMeta Lines categorize each section of the tier list into a power bracket. Here are the three brackets:\n\nHighest Value - Characters in this bracket are the most worthwhile pickups for any account. It's difficult to argue against using these characters on your team, as for DPS, they either display some of the strongest performance at higher cost while still retaining a good budget baseline, or have some of the strongest budget baselines out there. For Hybrids and Supports, their team flexibility paired with their performance in those teams is unparalleled, making them some of the most useful characters to own.\n\nStrong Value - While not the most optimal pickups, characters in this bracket are definitely still worth watching out for, to complete the teams of higher-graded characters and make them stronger, or simply to give your account additional options with higher investments. While these characters are not the best-performing at a budget level or lack flexibility, given the right contexts and investments they can outshine some of the higher-graded characters in some situations, or at least provide very strong performance of their own. These characters are definitely worth looking into as much as the characters in the bracket above them.\n\nLow Value - Characters in this bracket need to be carefully considered before being picked up and invested. They only serve either extremely niche use cases, or their performance pales in comparison to the characters above, even if they have good budget choices available to them in some cases. Overall, while these characters can still perform up to the standards of endgame given the sufficient amount of investment and ideal conditions, they may either lack in firepower or budget options and hence may not be worth their cost compared to characters above them, though this depends on the teams you want to further invest into.",
+      "tags_info": "Special tags\n\nTags represent the most defining features of a character's kit.\n\nRupture - Archetype tag given to characters who have special interactions with the Tune Rupture mechanic.\n\nStrain - Archetype tag given to characters who have special interactions with the Tune Strain mechanic.\n\nHack - Archetype tag given to characters who have special interactions with the Hack mechanic, a variant of Tune Rupture.\n\nEcho - Archetype tag given to characters who have special interactions with the Echo Skill mechanic: they may primarily deal Echo Skill type damage, be able to cast more than 1 unique Echo Skill per rotation, or increase Echo Skill damage.\n\nUnison: Archetype tag given to characters who possess the ability to trigger Unison in their kit and/or interact with Unison Response characters.\n\nFrazzle: Character's kit relies upon or is able to apply Spectro Frazzle to enemies.\n\nErosion: Character's kit relies upon or is able to apply Aero Erosion to enemies.\n\nBane: Character's kit relies upon or is able to apply Havoc Bane to enemies.\n\nBurst: Character's kit relies upon or is able to apply Fusion Burst to enemies.\n\nChafe: Character's kit relies upon or is able to apply Glacio Chafe to enemies.\n\nFlare: Character's kit relies upon or is able to apply Electro Flare to enemies.\n\nCoord - Character can perform or benefit from Coordinated Attacks consistently, thanks to a major portion of their kit revolving around Coordinated Attacks or being able to execute Coordinated Attacks, providing damage and/or utility even when off-field.\n\nPartner - Character is graded based on their best team as normal, but is especially reliant on being partnered with one specific character in order to function at the highest level. Characters marked with this tag will perform at least one tier lower than their listed position on the tier list without those characters alongside them (usually even more).\n\nExpert - Character can be considered one or more placement(s) higher than their default tier list ranking, but has an optimal playstyle not considered within our calculations and Tier List Criteria that needs to be mastered to qualify for that higher rating. This tag has nothing to do with the difficulty of a character's baseline playstyle. Characters only obtain this tag if the expert playstyle creates a significant discrepancy in power compared to their baseline playstyle, more so than characters without the tag.\n\nS0 - Exclusive to 4-star characters. Characters with this tag have their performance noticeably lowered if they are at S0 (no duplicates) instead of S6 (max duplicates, which they are graded with on the Tier List). This tag provides precisions on how much being at S0 hurts them — for example, a character with the S0 -1 Tag will perform 1 tier lower at S0 compared to their rating on the actual Tier List.\n\nFree: Character is permanently accessible and considered \"free of cost\" at S0 (permanent 5-stars) and S6 (permanent 4-stars). As a result, the free character bias may apply in their rating (refer to the Grading System for more information)."
+    },
+    "last_updated": "2026-11-13",
+    "name": "WuWa Value Tier List",
+    "patch_version": "3.6 Patch",
+    "slug": "wuwa-value-tier-list",
+    "tiers": [
+      {
+        "color": "#EF5350",
+        "label": "T0 Tier",
+        "min_rating": 11,
+        "name": "T0"
+      },
+      {
+        "color": "#ec6563",
+        "label": "T0.5 Tier",
+        "min_rating": 10,
+        "name": "T0.5"
+      },
+      {
+        "color": "#ffa967",
+        "label": "T1 Tier",
+        "min_rating": 9,
+        "name": "T1"
+      },
+      {
+        "color": "#ffbe7c",
+        "label": "T1.5 Tier",
+        "min_rating": 8,
+        "name": "T1.5"
+      },
+      {
+        "color": "#FED4A0",
+        "label": "T2 Tier",
+        "min_rating": 7,
+        "name": "T2"
+      },
+      {
+        "color": "#BFFF7F",
+        "label": "T3 Tier",
+        "min_rating": 6,
+        "name": "T3"
+      },
+      {
+        "color": "#9DF89D",
+        "label": "T4 Tier",
+        "min_rating": 5,
+        "name": "T4"
+      }
+    ]
+  },
+  "kind": "value",
+  "schema_version": 2
+}

@@ -1,0 +1,109 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 0,
+      "source": "Basic"
+    },
+    {
+      "damage": 522432,
+      "source": "Heavy"
+    },
+    {
+      "damage": 0,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 12127,
+      "source": "Intro"
+    },
+    {
+      "damage": 138136,
+      "source": "Outro"
+    },
+    {
+      "damage": 746576,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Corrosaurus",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Fusion DMG",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Flamewing's Shadow",
+          "Molten Rift"
+        ],
+        "substats": "Energy Regen (18.3%) ATK (25.8%), CRIT Rate (40.4%), CRIT DMG (80.7%), Heavy Attack DMG Bonus (8.6%)",
+        "weapon": "Lux & Umbra",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Galbrena",
+        "slug": "galbrena"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 1419271,
+          "S1": 1530131,
+          "S2": 1911710,
+          "S3": 2298254,
+          "S4": 2467452,
+          "S5": 2510217,
+          "S6": 3559509
+        },
+        "dps": {
+          "S0": 116333,
+          "S1": 125420,
+          "S2": 156697,
+          "S3": 188381,
+          "S4": 202250,
+          "S5": 205755,
+          "S6": 291763
+        },
+        "time_seconds": 12.2
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "echo_set": "Flaming Clawprint",
+          "main_echo": "Lioness of Glory",
+          "slot": 1,
+          "weapon": "Wildfire Mark"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "galbrena"
+}

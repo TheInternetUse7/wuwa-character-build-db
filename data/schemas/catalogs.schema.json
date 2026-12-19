@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheInternetUse7/wuwa-character-build-db/main/data/schemas/catalogs.schema.json",
+  "title": "Wuthering Waves Catalogs v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "kind", "count", "items"],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "kind": { "type": "string", "enum": ["weapons", "echo-sets", "echoes"] },
+    "count": { "type": "integer", "minimum": 0 },
+    "items": { "type": "array" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "kind": { "const": "weapons" } }, "required": ["kind"] },
+      "then": { "properties": { "items": { "items": { "$ref": "#/$defs/weapon" } } } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "echo-sets" } }, "required": ["kind"] },
+      "then": { "properties": { "items": { "items": { "$ref": "#/$defs/echoSet" } } } }
+    },
+    {
+      "if": { "properties": { "kind": { "const": "echoes" } }, "required": ["kind"] },
+      "then": { "properties": { "items": { "items": { "$ref": "#/$defs/echo" } } } }
+    }
+  ],
+  "$defs": {
+    "nullableString": { "type": ["string", "null"] },
+    "nullableInteger": { "type": ["integer", "null"] },
+    "nullableNumber": { "type": ["number", "null"] },
+    "stringArray": { "type": "array", "items": { "type": "string" } },
+    "bonuses": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["two_piece", "three_piece", "five_piece"],
+      "properties": {
+        "two_piece": { "$ref": "#/$defs/nullableString" },
+        "three_piece": { "$ref": "#/$defs/nullableString" },
+        "five_piece": { "$ref": "#/$defs/nullableString" }
+      }
+    },
+    "weapon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "slug",
+        "name",
+        "rarity",
+        "type",
+        "source",
+        "stats",
+        "effect"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/nullableString" },
+        "slug": { "$ref": "#/$defs/nullableString" },
+        "name": { "type": "string" },
+        "rarity": { "$ref": "#/$defs/nullableInteger" },
+        "type": { "$ref": "#/$defs/nullableString" },
+        "source": { "$ref": "#/$defs/nullableString" },
+        "stats": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["base_atk", "secondary_stat", "secondary_stat_value"],
+          "properties": {
+            "base_atk": { "$ref": "#/$defs/nullableNumber" },
+            "secondary_stat": { "$ref": "#/$defs/nullableString" },
+            "secondary_stat_value": { "$ref": "#/$defs/nullableNumber" }
+          }
+        },
+        "effect": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["template", "refinement_values"],
+          "properties": {
+            "template": { "type": "string" },
+            "refinement_values": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/stringArray" }
+            }
+          }
+        }
+      }
+    },
+    "echoSet": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "slug", "name", "type", "bonuses", "icon_url", "aliases"],
+      "properties": {
+        "id": { "$ref": "#/$defs/nullableInteger" },
+        "slug": { "$ref": "#/$defs/nullableString" },
+        "name": { "type": "string" },
+        "type": { "$ref": "#/$defs/nullableString" },
+        "bonuses": { "$ref": "#/$defs/bonuses" },
+        "icon_url": { "$ref": "#/$defs/nullableString" },
+        "aliases": { "$ref": "#/$defs/nullableString" }
+      }
+    },
+    "echo": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "slug", "name", "rarity", "sonata_groups", "skill"],
+      "properties": {
+        "id": { "$ref": "#/$defs/nullableString" },
+        "slug": { "$ref": "#/$defs/nullableString" },
+        "name": { "type": "string" },
+        "rarity": { "$ref": "#/$defs/nullableInteger" },
+        "sonata_groups": { "type": "array", "items": { "type": "integer" } },
+        "skill": {
+          "anyOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["template", "scaling"],
+              "properties": {
+                "template": { "type": "string" },
+                "scaling": {
+                  "type": "object",
+                  "additionalProperties": { "$ref": "#/$defs/stringArray" }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

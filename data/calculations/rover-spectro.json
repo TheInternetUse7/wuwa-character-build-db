@@ -1,0 +1,91 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 7811,
+      "source": "Basic"
+    },
+    {
+      "damage": 15731,
+      "source": "Heavy"
+    },
+    {
+      "damage": 54268,
+      "source": "Skill"
+    },
+    {
+      "damage": 60596,
+      "source": "Liberation"
+    },
+    {
+      "damage": 9326,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 9346,
+      "source": "Echo"
+    },
+    {
+      "damage": 13786,
+      "source": "Debuff"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Spectro DMG",
+            "Spectro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "ATK (45%), CRIT Rate (42%), CRIT DMG (84%)",
+        "weapon": "Emerald of Genesis",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Rover (Spectro)",
+        "slug": "rover-spectro"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 120893,
+          "S1": 131334,
+          "S2": 144726,
+          "S3": 144726,
+          "S4": 144726,
+          "S5": 153778,
+          "S6": 169930
+        },
+        "dps": {
+          "S0": 21732,
+          "S1": 23608,
+          "S2": 26016,
+          "S3": 26016,
+          "S4": 26016,
+          "S5": 27643,
+          "S6": 30546
+        },
+        "time_seconds": 5.56
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "rover-spectro"
+}

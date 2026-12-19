@@ -1,451 +1,492 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 34,
-      "crit_dmg": "166%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 100,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 850,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Electro DMG% boost and up to an additional 30% Electro DMG% after you land a combination of 2 Heavy Attacks or Resonance Skills for a grand total of 40% additional Electro damage after fully ramped.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Offers an unconditional 12% Electro DMG and 12% Liberation DMG boost when placed in the main Main Echo slot, making it a solid choice for Electro focused resonators who emphasize Liberation damage and are looking to use the 5P Void Thunder set bonus.",
-            "echo_name": "Nightmare: Thundering Mephis"
+    "level_90": {
+      "atk": 425,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1222,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10625,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 476,
+      "crit_dmg_pct": 166,
+      "crit_rate_pct": 5,
+      "def": 1222,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 10625,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Heavy Attack or Resonance Skill, Electro DMG increases by 15%, stacking up to 2 times, each stack lasting for 15s.",
+        "three_piece": null,
+        "two_piece": "Electro DMG increases by 10%."
+      },
+      "commentary": "Offers a 10% unconditional Electro DMG% boost and up to an additional 30% Electro DMG% after you land a combination of 2 Heavy Attacks or Resonance Skills for a grand total of 40% additional Electro damage after fully ramped.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_3.webp",
+      "main_echoes": [
+        {
+          "commentary": "Offers an unconditional 12% Electro DMG and 12% Liberation DMG boost when placed in the main Main Echo slot, making it a solid choice for Electro focused resonators who emphasize Liberation damage and are looking to use the 5P Void Thunder set bonus.",
+          "id": "330000160",
+          "name": "Nightmare: Thundering Mephis",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "270%"
+              ],
+              "3": [
+                "315%"
+              ],
+              "4": [
+                "360%"
+              ],
+              "5": [
+                "405%"
+              ]
+            },
+            "template": "Transform into Nightmare: Thundering Mephis and attack enemies in front, dealing {0} Electro DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Electro DMG Bonus and 12.00% Resonance Liberation DMG Bonus\n\nCD: 25s."
           },
-          {
-            "echo_commentary": "Offers an unconditional 12% Electro DMG and 12% Resonance Skill DMG boost when placed in the Main Echo slot, making it a solid choice for Electro focused resonators who emphasize Resonance Skill damage and are looking to use either the 5P Empyrean Anthem Echo or 5P Void Thunder set bonus.",
-            "echo_name": "Nightmare: Tempest Mephis"
-          }
-        ],
-        "percentage_performance": "100.00%",
-        "set_name": "Void Thunder"
+          "slug": "nightmare-thundering-mephis",
+          "sonata_groups": [
+            3
+          ]
+        },
+        {
+          "commentary": "Offers an unconditional 12% Electro DMG and 12% Resonance Skill DMG boost when placed in the Main Echo slot, making it a solid choice for Electro focused resonators who emphasize Resonance Skill damage and are looking to use either the 5P Empyrean Anthem Echo or 5P Void Thunder set bonus.",
+          "id": "330000170",
+          "name": "Nightmare: Tempest Mephis",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "270%"
+              ],
+              "3": [
+                "315%"
+              ],
+              "4": [
+                "360%"
+              ],
+              "5": [
+                "405%"
+              ]
+            },
+            "template": "Transform into Nightmare: Tempest Mephis and attack surrounding enemies, dealing {0} Electro DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Electro DMG Bonus and 12.00% Resonance Skill DMG Bonus.\n\nCD: 25s."
+          },
+          "slug": "nightmare-tempest-mephis",
+          "sonata_groups": [
+            3,
+            13
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 3,
+      "set_name": "Void Thunder",
+      "set_slug": "void-thunder",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": "Lingering Tunes",
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "While on the field, ATK increases by 5% every 1.5s, stacking up to 4 times. Outro Skill DMG increases by 60%.",
+        "three_piece": null,
+        "two_piece": "ATK increases by 10%."
       },
-      {
-        "commentary": "Offers a 10% unconditional ATK% boost and an additional 5% ATK% for every 1.5 seconds the equipped character has been in combat - up to 20% after 6 seconds, totalling 30% additional ATK% after fully ramped. This set almost almost loses out to most characters signature elemental sets, but is generically usable across all damage characters regardless of their element.\nThe calculations for this set assume you're not swaping during the combo. If you will swap, the set performance drops (to 89.26%).",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Very easy echo to use that should be used at the very beginning of the burst window right after the Intro. Thanks to its instant cast there is no thinking required and you can enjoy your ATK% boost and some nice burst damage.",
-            "echo_name": "Mech Abomination"
-          }
-        ],
-        "percentage_performance": "92.12%",
-        "set_name": "Endless Resonance"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Electro DMG",
-          "ATK% ≥ Electro DMG"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
-      },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Offers a 10% unconditional ATK% boost and an additional 5% ATK% for every 1.5 seconds the equipped character has been in combat - up to 20% after 6 seconds, totalling 30% additional ATK% after fully ramped. This set almost almost loses out to most characters signature elemental sets, but is generically usable across all damage characters regardless of their element. The calculations for this set assume you're not swaping during the combo. If you will swap, the set performance drops (to 89.26%).",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_9.webp",
+      "main_echoes": [
+        {
+          "commentary": "Very easy echo to use that should be used at the very beginning of the burst window right after the Intro. Thanks to its instant cast there is no thinking required and you can enjoy your ATK% boost and some nice burst damage.",
+          "id": "340000060",
+          "name": "Mech Abomination",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "30.40%",
+                "200%",
+                "100%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "2": [
+                "34.96%",
+                "230%",
+                "115%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "3": [
+                "39.52%",
+                "260",
+                "130%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "4": [
+                "44.08%",
+                "290%",
+                "145%",
+                "12%",
+                "15",
+                "25"
+              ],
+              "5": [
+                "48.64%",
+                "320%",
+                "160%",
+                "12%",
+                "15",
+                "25"
+              ]
+            },
+            "template": "Strike the enemies in front, dealing {0} Electro DMG. Summon Mech Waste to attack enemies. Mech Waste deals {1} Electro DMG on-hit and explode after a while to deal {2} Electro DMG. After casting this Echo Skill, increase current character's ATK by 12.00% for 15s. Damage dealt by Mech Waste is considered Outro Skill DMG.\n\nCD: 20s."
+          },
+          "slug": "mech-abomination",
+          "sonata_groups": [
+            9
+          ]
+        }
+      ],
+      "performance_pct": 92.12,
+      "set_id": 9,
+      "set_name": "Endless Resonance",
+      "set_slug": "endless-resonance",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "Without Signature, an Electro DMG 3-cost is always preferred.",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "Liberation DMG%",
-        "ATK"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Electro DMG",
+        "ATK% ≥ Electro DMG"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Iuno's Signature is Xiangli Yao's new best weapon, providing him with massive CRIT Rate and good ATK, and better stats than his own Signature like Liberation DMG DEF Ignore and Liberation DMG Bonus on the passive.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.0%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 15s. Obtaining Shield allows Resonance Liberation DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for 3s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Moongazer's Sigil"
-      },
-      {
-        "commentary_details": "Xiangli Yao's Signature is his second best choice, granting him with solid ATK, CRIT Rate and DMG Bonus, making for an excellent stat-stick for him.",
-        "dupe_rank": "R1",
-        "percentage_performance": "97.0%",
-        "weapon_base_info": {
-          "effect_description": "Gain {0} Attribute DMG Bonus. When using Resonance Liberation, the wielder gains {1} Resonance Liberation DMG Bonus for 8s. This effect can be extended by 5 seconds each time Resonance Skills are cast, up to 3 times.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Gacha"
-        },
-        "weapon_name": "Verity's Handle"
-      },
-      {
-        "commentary_details": "Zani's Signature weapon is generally good for Gauntlets damage dealers thanks to its consistent ATK and CRIT DMG stats as well as its easily applied DEF Ignore effect.",
-        "dupe_rank": "R1",
-        "percentage_performance": "89.2%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Basic Attack grants the following effects: Dealing damage ignores {1} of the target's DEF and Amplifies Spectro Frazzle DMG dealt by {2} for 6s. Retriggering the effect resets its duration.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Blazing Justice"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT Rate stat-stick for Xiangli Yao, who does not benefit from this weapon's Heavy Attack-oriented effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "88.7%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by {1} for 3s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Tragicomedy"
-      },
-      {
-        "commentary_details": "Strongest permanently available option and simple ATK and CRIT Rate stat-stick for Xiangli Yao, who does not benefit from this weapon's Basic DMG-oriented effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "88.3%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Dealing damage to targets under Tune Strain: Interfered grants {1} Basic Attack DMG Bonus for 3s, stacking up to 4 times. This effect can be triggered once every 0.5s. Retriggering the effect resets its duration.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Pulsation Bracer"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT DMG stat-stick for Xiangli Yao, gives some extra but very negligible damage to his Echo Skill but does not benefit from any of its effects otherwise.",
-        "dupe_rank": "R1",
-        "percentage_performance": "86.7%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Intro Skill or Echo Skill grants {1} Echo Skill DMG Amplification for 15s. When dealing Echo Skill DMG, Aero DMG ignores {2} of the target's DEF for 6s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Solsworn Ciphers"
-      },
-      {
-        "commentary_details": "Another strong permanent option for Xiangli Yao that does not grant him any CRIT but instead favours ATK and Energy Regen. Inferior choice overall but still viable.",
-        "dupe_rank": "R1",
-        "percentage_performance": "80.9%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When hitting a target with Resonance Skill, increases Basic Attack DMG Bonus by {1}, lasting for {2}. When hitting a target with Basic Attacks, increases Resonance Skill DMG Bonus by {3}, lasting for {4}s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Abyss Surges"
-      },
-      {
-        "commentary_details": "Best 4-star weapon and Battle Pass exclusive intended to function on Iuno that can still benefit Xiangli Yao by virtue of its ATK, CRIT DMG and Liberation DMG stats which increase Xiangli Yao's damage well enough to compete with low-ranked 5-star choices.",
-        "dupe_rank": "R5",
-        "percentage_performance": "78.7%",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Liberation increases ATK by {0} and grants {1} Resonance Liberation DMG Bonus for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 40.5,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Aether Strike"
-      },
-      {
-        "commentary_details": "Another Battle Pass exclusive which gives CRIT Rate, a low Base ATK but some Liberation DMG Bonus increases to compensate, making for a viable 4-star overall.",
-        "dupe_rank": "R5",
-        "percentage_performance": "78.1%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, increases the caster's Resonance Liberation DMG Bonus by {0}, lasting for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.2,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Stonard"
-      },
-      {
-        "commentary_details": "Grants some extra Energy and ATK buffs with a decent Base ATK, does not compare to any 5-star choices and generally not the best, but a fine choice until stronger options are accessed.",
-        "dupe_rank": "R5",
-        "percentage_performance": "72.0%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Celestial Spiral"
-      },
-      {
-        "commentary_details": "Gives some extra ATK and DEF until Xiangli Yao gets hit after casting his Ultimate. Even under the best case scenario, this weapon isn't the best but can serve until stronger weapons are available.",
-        "dupe_rank": "R5",
-        "percentage_performance": "70.1%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Liberation is released, grants 3 stack(s) of Iron Armor. Each stack increases ATK and DEF by {0}, stacking up to 3 time(s). When the Resonator takes damage, reduces the number of stacks by 1.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Hollow Mirage"
-      },
-      {
-        "commentary_details": "Best no-gacha option for Xiangli Yao, does not give anything except some ATK. It is strongly encouraged to replace this weapon by one of the 5-star choices when possible.",
-        "dupe_rank": "R5",
-        "percentage_performance": "66.0%",
-        "weapon_base_info": {
-          "effect_description": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Crafting"
-        },
-        "weapon_name": "Legend of Drunken Hero"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Xiangli Yao"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Liberation DMG%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Electro",
-      "name": "Xiangli Yao",
-      "rarity_stars": 5,
-      "slug": "xiangli-yao",
-      "updates": {
-        "last_major_build_patch": "3.7",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.7",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Gauntlets"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > Liberation DMG% > ATK"
+    }
+  },
+  "element": "Electro",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15000,
+      "note": null,
+      "raw": "15000+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1100,
+      "note": null,
+      "raw": "1100+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2300,
+      "min": 1800,
+      "note": null,
+      "raw": "1800-2300+",
+      "stat": "ATK"
+    },
+    {
+      "max": 80,
+      "min": 60,
+      "note": null,
+      "raw": "60%-80%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 280,
+      "min": 215,
+      "note": null,
+      "raw": "215-280%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": null,
+      "min": 120,
+      "note": "Estimated in a Lynae+Shorekeeper team.",
+      "raw": "120%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 70,
+      "min": 40,
+      "note": null,
+      "raw": "40-70%+",
+      "stat": "Electro DMG Bonus"
+    }
+  ],
+  "game_id": "1305",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/xiangli-yao.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "CRIT DMG",
+      "unit": "pct",
+      "value": 16
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Xiangli Yao",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_xiang.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/xiangli-yao_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_xiang.webp",
+    "introduction": "Huaxu Academy's Principal Investigator, Xiangli Yao, displays exceptional expertise in various research fields despite his young age. He is a gentle yet rational soul, embracing unique insights and commitment to the research of Automata Mechanics.",
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "xiangli-yao"
-        },
-        "slot_2": {
-          "alternatives": [
-            "yinlin"
-          ],
-          "character_name": "lynae"
-        },
-        "slot_3": {
-          "alternatives": [
-            "the-shorekeeper",
-            "verina"
-          ],
-          "character_name": "mornye"
-        },
-        "team_name": "Best Team",
-        "team_notes": "Mornye is only best with Lynae on the team."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "xiangli-yao"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "changli"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Expert Team",
-        "team_notes": "VERY difficult to play. Not recommended to casual players."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "xiangli-yao"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "jianxin"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Budget Team",
-        "team_notes": "Might face Energy problems and need more Energy Regen to be built on Xiangli Yao."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "xiangli-yao"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "yangyang"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Budget Expert Team",
-        "team_notes": "Not recommended to casual players, benefits strongly from Swap Cancels."
+        "embed_url": "https://www.youtube.com/embed/0f9yBd3ld8A",
+        "url": "https://www.youtube.com/watch?v=0f9yBd3ld8A"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Much like the majority of the older character cast, is completely powercrept at this point. Even his own Signature isn't best in slot for him anymore;",
+      "Very abnormally long rotation without Quickswap, 14s Outro buffs are very prone to expiring;",
+      "When he does have to dodge, his rotations get slowed down significantly most of the time;",
+      "Not free anymore. Good times..."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/xiangli-yao_full.webp",
-      "youtube_guide_embed_url": "https://www.youtube.com/embed/0f9yBd3ld8A",
-      "youtube_guide_full_url": "https://www.youtube.com/watch?v=0f9yBd3ld8A"
-    },
-    "minor_fortes": [
+    "pros": [
+      "Fully Quickswap-friendly, huge amount of Swap Cancel windows and hence has room for a lot of rotation optimizations;",
+      "Can slow enemies down almost completely, making his rotation easy to perform and hard to interrupt;",
+      "Used to be free."
+    ]
+  },
+  "prydwen_id": "cmoxpqeh300cpoau06e8oujy5",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+16%",
-        "stat_name": "CRIT DMG"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Much like the majority of the older character cast, is completely powercrept at this point. Even his own Signature isn't best in slot for him anymore;",
-        "Very abnormally long rotation without Quickswap, 14s Outro buffs are very prone to expiring;",
-        "When he does have to dodge, his rotations get slowed down significantly most of the time;",
-        "Not free anymore. Good times..."
-      ],
-      "pros": [
-        "Fully Quickswap-friendly, huge amount of Swap Cancel windows and hence has room for a lot of rotation optimizations;",
-        "Can slow enemies down almost completely, making his rotation easy to perform and hard to interrupt;",
-        "Used to be free."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "dps",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 6,
+          "sequence_display": null,
           "tags": [],
           "tier": "T3"
         },
+        "value": {
+          "marks": null,
+          "rating": 5,
+          "role": "dps",
+          "tags": [],
+          "tier": "T4"
+        },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
           "tags": [],
           "tier": "T4"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T4"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Resonance Skill Law of Reigns additionally launches 6 Convolution Matrices at enemies, each dealing Resonance Liberation DMG equal to 8% of the skill's DMG Multiplier.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15000+",
-      "DEF: 1100+",
-      "ATK: 1800-2300+",
-      "CRIT Rate: 60%-80%+",
-      "CRIT DMG: 215-280%+",
-      "Energy Regen: 120%+Estimated in a Lynae+Shorekeeper team.",
-      "Electro DMG Bonus: 40-70%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Casting Resonance Skill or Resonance Liberation Cogitation Model increases Crit. DMG by 30% for 8s.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "Casting Resonance Liberation Cogitation Model increases the DMG of the following Resonance Skill moves by 63% for 24s: Decipher, Deduction, Divergence, and Law of Reigns. This effect can be triggered up to 5 times.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "Casting Resonance Liberation Cogitation Model grants a 25% DMG Bonus to all team members' Resonance Liberation for 30s.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "The DMG Multiplier of Outro Skill Chain Rule is increased by 222%. The DMG Multiplier of Resonance Liberation Cogitation Model is increased by 100%.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "The Hypercubes obtained from Resonance Liberation Cogitation Model are enhanced, increasing the DMG Multiplier of Resonance Skill Law of Reigns by 76%.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Resonance Skill Law of Reigns additionally launches 6 Convolution Matrices at enemies, each dealing Resonance Liberation DMG equal to 8% of the skill's DMG Multiplier.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Xiangli Yao is a 5-star Electro Gauntlets DPS who wants to fire off his Ultimate as quickly as possible to enter a higher-damage stance called Intuition, during which he can deal a larger amount of Resonance Liberation DMG."
+        ]
       },
       {
-        "description": "Casting Resonance Skill or Resonance Liberation Cogitation Model increases Crit. DMG by 30% for 8s.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "The highlight of Xiangli Yao's kit is his Ultimate. As explained earlier, it makes him enter the Intuition stance, which lasts a whopping 24s (needless to say it's not going to expire on him), and he gains access to new attacks as well as a new Forte gauge during this stance. He wants to enter it as quickly as possible to start dealing the majority of his damage.",
+          "Once his and his teammates' buffs are ready, he enters Intuition and can start filling up his new Forte gauge, Performance Capacity, which stacks up to 5 times. He gains 5 stacks when performing a full Basic Attack chain, or when performing a full Skill chain (which leads him into a Forte Mid-air Attack ending in a plunge). Up to 3 times per Ultimate, when his Forte gauge is full, he can cast a special Forte Skill called Law of Reigns. His rotation goal, as you could've guessed, is to cast those 3 Forte Skills as quickly as possible before switching out. In practice, that should be performed through 2 Skill-Plunge chains and 1 full Basic chain.",
+          "Xiangli Yao also has access to another Forte gauge, called Capacity. When fully filled up through his Basic Attacks or Skills outside of his Ultimate form, he can cast a Forte Skill called Decipher which can then follow into the same Mid-air Attack as in his Ultimate form. However, this Forte gauge will not be used in practice since executing this Skill takes too much time and is overall not worth building up to.",
+          "Other than this, his passives are simple self-damage and interruption resistance increases, and his Outro launches 3 extra lightning strikes to enemies hit by other characters' Basic Attacks."
+        ]
       },
       {
-        "description": "Casting Resonance Liberation Cogitation Model increases the DMG of the following Resonance Skill moves by 63% for 24s: Decipher, Deduction, Divergence, and Law of Reigns. This effect can be triggered up to 5 times.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "Casting Resonance Liberation Cogitation Model grants a 25% DMG Bonus to all team members' Resonance Liberation for 30s.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "The DMG Multiplier of Outro Skill Chain Rule is increased by 222%. The DMG Multiplier of Resonance Liberation Cogitation Model is increased by 100%.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "The Hypercubes obtained from Resonance Liberation Cogitation Model are enhanced, increasing the DMG Multiplier of Resonance Skill Law of Reigns by 76%.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Is Xiangli Yao a good pull? Let's get the obvious out of the way: No. Xiangli Yao got huge team upgrades since release in the form of Lynae and Mornye being basically as ideal of supports as he could ask for, but they're not enough. Why? A lack of raw damage numbers. Case in point with arbitrary numbers: giving a 200% boost to a character that deals 300000 damage is not as good as giving a 100% boost to a character that deals 500000 damage (you get 900000 vs 1 million).",
+          "However, Xiangli Yao was given for free way back in 1.2. Let's assume you're a long-time player and you already own him on your account, whether from that or from pulling for him on a rerun in the past. Can he be okay to invest into? Sure.",
+          "Xiangli Yao's one of those damage dealers where you really need to set your expectations low in terms of how they can perform, however he can be okay enough to clear some of the easier endgames with. He can get passing scores with enough investment and a proper rotation. As a matter of fact, if you spend enough time optimizing his Quickswap rotations, or you own Yinlin, he can get clearing performances without necessarily taking up Lynae and Mornye, who are much better used on characters with higher base damage than him. It will be difficult in content like Endstate Matrix for example, but it is possible to get results in theory.",
+          "In conclusion, if you need a weaker team than usual to clear some of the early floors of Tower of Adversity or set another score in Endstate Matrix for example, and you already own him, Xiangli Yao could just be serviceable enough to get the job done if you choose to invest in him. Do we recommend him to any new players? That's a definite no from a meta standpoint, but older players who already own him can still use him and get some okay-ish results out of doing so."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Xiangli Yao is a 5-star Electro Gauntlets DPS who wants to fire off his Ultimate as quickly as possible to enter a higher-damage stance called Intuition, during which he can deal a larger amount of Resonance Liberation DMG."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "The highlight of Xiangli Yao's kit is his Ultimate. As explained earlier, it makes him enter the Intuition stance, which lasts a whopping 24s (needless to say it's not going to expire on him), and he gains access to new attacks as well as a new Forte gauge during this stance. He wants to enter it as quickly as possible to start dealing the majority of his damage.",
-            "Once his and his teammates' buffs are ready, he enters Intuition and can start filling up his new Forte gauge, Performance Capacity, which stacks up to 5 times. He gains 5 stacks when performing a full Basic Attack chain, or when performing a full Skill chain (which leads him into a Forte Mid-air Attack ending in a plunge). Up to 3 times per Ultimate, when his Forte gauge is full, he can cast a special Forte Skill called Law of Reigns. His rotation goal, as you could've guessed, is to cast those 3 Forte Skills as quickly as possible before switching out. In practice, that should be performed through 2 Skill-Plunge chains and 1 full Basic chain.",
-            "Xiangli Yao also has access to another Forte gauge, called Capacity. When fully filled up through his Basic Attacks or Skills outside of his Ultimate form, he can cast a Forte Skill called Decipher which can then follow into the same Mid-air Attack as in his Ultimate form. However, this Forte gauge will not be used in practice since executing this Skill takes too much time and is overall not worth building up to.",
-            "Other than this, his passives are simple self-damage and interruption resistance increases, and his Outro launches 3 extra lightning strikes to enemies hit by other characters' Basic Attacks."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Is Xiangli Yao a good pull? Let's get the obvious out of the way: No. Xiangli Yao got huge team upgrades since release in the form of Lynae and Mornye being basically as ideal of supports as he could ask for, but they're not enough. Why? A lack of raw damage numbers. Case in point with arbitrary numbers: giving a 200% boost to a character that deals 300000 damage is not as good as giving a 100% boost to a character that deals 500000 damage (you get 900000 vs 1 million).",
-            "However, Xiangli Yao was given for free way back in 1.2. Let's assume you're a long-time player and you already own him on your account, whether from that or from pulling for him on a rerun in the past. Can he be okay to invest into? Sure.",
-            "Xiangli Yao's one of those damage dealers where you really need to set your expectations low in terms of how they can perform, however he can be okay enough to clear some of the easier endgames with. He can get passing scores with enough investment and a proper rotation. As a matter of fact, if you spend enough time optimizing his Quickswap rotations, or you own Yinlin, he can get clearing performances without necessarily taking up Lynae and Mornye, who are much better used on characters with higher base damage than him. It will be difficult in content like Endstate Matrix for example, but it is possible to get results in theory.",
-            "In conclusion, if you need a weaker team than usual to clear some of the early floors of Tower of Adversity or set another score in Endstate Matrix for example, and you already own him, Xiangli Yao could just be serviceable enough to get the job done if you choose to invest in him. Do we recommend him to any new players? That's a definite no from a meta standpoint, but older players who already own him can still use him and get some okay-ish results out of doing so."
-          ]
-        }
-      ],
-      "summary": "Xiangli Yao is a 5-star Electro Gauntlets DPS who wants to fire off his Ultimate as quickly as possible to enter a higher-damage stance called Intuition, during which he can deal a larger amount of Resonance Liberation DMG."
-    },
+    "summary": "Xiangli Yao is a 5-star Electro Gauntlets DPS who wants to fire off his Ultimate as quickly as possible to enter a higher-damage stance called Intuition, during which he can deal a larger amount of Resonance Liberation DMG."
+  },
+  "rotations": {
+    "overview": "Xiangli Yao's rotation goal is to set his own and his teammates' buffs up before using his Ultimate to access his main damage window, and then cast his 3 Law of Reigns skills as quickly as possible before ending his rotation.",
     "rotations": [
       {
-        "rotation_name": "Standard Rotation",
+        "description": "Swap Cancel Nightmare: Thundering Mephis at the very end of his rotation (No Quickswap) or before his rotation starts (in Quickswap).\n\nVoid Thunder's 5-piece bonus effect only will only be maxed out if both a Heavy Attack and a Skill are cast, so it's important to ensure both stacks (15s duration each, separately handled) are up for Xiangli Yao's rotation.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "The interruption on the last Law of Reigns allows for the first 4 hits of it to connect (most of the damage), but the last hit does not occur. Still, this saves a second over letting the full hits connect, and since Xiangli Yao's rotation is so long to begin with, it ends up more optimal to perform his rotation this way.",
+        "name": "Standard Rotation",
         "steps": [
           "Intro",
           "Heavy Attack (Instantly interrupt via Skill)",
@@ -466,7 +507,20 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "Timing a Tune Break Skill with the full Forte generation of one of his Mid-air Attacks can save close to a second while sacrificing minimal damage. It is highly recommended outside of Quickswap to significantly speed up your rotations, to execute this when possible (try maximizing Tune Break Skill damage as your first priority though, considering that Xiangli Yao's own damage is far from the highest in the game).",
+          "Xiangli Yao is a character with a lot of Quickswap freedom. The overwhelming majority of his attacks after his Ultimate are quickswappable, including his Skill (Forte and non-Forte variants), his Mid-air Attack, and his second Basic Attack. Overall, he has a lot of room to execute his rotations within your other characters' rotations, which makes him a particularly good character to try to Quickswap with. His Quickswap rotations are very free-flow, so experiment as you wish with them!"
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "Intro, Skill and Basic can be skipped when levelling to save on resources at a near-nonexistent damage loss.",
       "order": [
         "Res. Liberation",
@@ -474,635 +528,1407 @@
         "Intro Skill",
         "Res. Skill",
         "Basic Attack"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackPerform up to 5 consecutive attacks, dealing Electro DMG.Heavy AttackPerform a charged attack at the cost of STA, dealing Electro DMG.Mid-air AttackPerform a Plunging Attack from mid-air at the cost of STA, dealing Electro DMG.Dodge CounterUse Basic Attack after a successful Dodge to attack the target, dealing Electro DMG.",
-        "multipliers": [
-          {
-            "Lv1": "16.65%*2",
-            "Lv10": "33.11%*2",
-            "Lv2": "18.02%*2",
-            "Lv3": "19.39%*2",
-            "Lv4": "21.30%*2",
-            "Lv5": "22.66%*2",
-            "Lv6": "24.23%*2",
-            "Lv7": "26.42%*2",
-            "Lv8": "28.60%*2",
-            "Lv9": "30.79%*2",
-            "Name": "Stage 1 DMG"
-          },
-          {
-            "Lv1": "50.10%",
-            "Lv10": "99.61%",
-            "Lv2": "54.21%",
-            "Lv3": "58.32%",
-            "Lv4": "64.07%",
-            "Lv5": "68.18%",
-            "Lv6": "72.91%",
-            "Lv7": "79.48%",
-            "Lv8": "86.05%",
-            "Lv9": "92.62%",
-            "Name": "Stage 2 DMG"
-          },
-          {
-            "Lv1": "20.00%*3",
-            "Lv10": "39.76%*3",
-            "Lv2": "21.64%*3",
-            "Lv3": "23.28%*3",
-            "Lv4": "25.58%*3",
-            "Lv5": "27.22%*3",
-            "Lv6": "29.10%*3",
-            "Lv7": "31.73%*3",
-            "Lv8": "34.35%*3",
-            "Lv9": "36.98%*3",
-            "Name": "Stage 3 DMG"
-          },
-          {
-            "Lv1": "26.68%*2 + 13.34%",
-            "Lv10": "53.05%*2 + 26.53%",
-            "Lv2": "28.87%*2 + 14.44%",
-            "Lv3": "31.06%*2 + 15.53%",
-            "Lv4": "34.12%*2 + 17.06%",
-            "Lv5": "36.31%*2 + 18.16%",
-            "Lv6": "38.83%*2 + 19.42%",
-            "Lv7": "42.33%*2 + 21.17%",
-            "Lv8": "45.83%*2 + 22.92%",
-            "Lv9": "49.33%*2 + 24.67%",
-            "Name": "Stage 4 DMG"
-          },
-          {
-            "Lv1": "100.00%",
-            "Lv10": "198.81%",
-            "Lv2": "108.20%",
-            "Lv3": "116.40%",
-            "Lv4": "127.88%",
-            "Lv5": "136.08%",
-            "Lv6": "145.51%",
-            "Lv7": "158.63%",
-            "Lv8": "171.75%",
-            "Lv9": "184.87%",
-            "Name": "Stage 5 DMG"
-          },
-          {
-            "Lv1": "41.65%*2",
-            "Lv10": "82.81%*2",
-            "Lv2": "45.07%*2",
-            "Lv3": "48.49%*2",
-            "Lv4": "53.27%*2",
-            "Lv5": "56.68%*2",
-            "Lv6": "60.61%*2",
-            "Lv7": "66.07%*2",
-            "Lv8": "71.54%*2",
-            "Lv9": "77.00%*2",
-            "Name": "HA DMG"
-          },
-          {
-            "Lv1": "62.00%",
-            "Lv10": "123.27%",
-            "Lv2": "67.09%",
-            "Lv3": "72.17%",
-            "Lv4": "79.29%",
-            "Lv5": "84.37%",
-            "Lv6": "90.22%",
-            "Lv7": "98.36%",
-            "Lv8": "106.49%",
-            "Lv9": "114.62%",
-            "Name": "Mid-air Attack DMG"
-          },
-          {
-            "Lv1": "120.00%",
-            "Lv10": "238.58%",
-            "Lv2": "129.84%",
-            "Lv3": "139.68%",
-            "Lv4": "153.46%",
-            "Lv5": "163.30%",
-            "Lv6": "174.62%",
-            "Lv7": "190.36%",
-            "Lv8": "206.10%",
-            "Lv9": "221.85%",
-            "Name": "Dodge Counter DMG"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "HA STA Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-air Attack STA Cost"
-          }
-        ],
-        "name": "Probe",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Attack the target, dealing Electro DMG.",
-        "multipliers": [
-          {
-            "Lv1": "100.00%",
-            "Lv10": "198.81%",
-            "Lv2": "108.20%",
-            "Lv3": "116.40%",
-            "Lv4": "127.88%",
-            "Lv5": "136.08%",
-            "Lv6": "145.51%",
-            "Lv7": "158.63%",
-            "Lv8": "171.75%",
-            "Lv9": "184.87%",
-            "Name": "Skill DMG"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "7",
-            "Lv10": "7",
-            "Lv2": "7",
-            "Lv3": "7",
-            "Lv4": "7",
-            "Lv5": "7",
-            "Lv6": "7",
-            "Lv7": "7",
-            "Lv8": "7",
-            "Lv9": "7",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Deduction",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Attack the target, dealing Electro DMG. Enter Intuition.\nWhen in Intuition:Obtain 3 Hypercube(s). Each time Resonance Skill Law of Reigns is cast, consume 1 Hypercube(s). Intuition ends once all Hypercubes are consumed.Basic Attack and Heavy Attack are replaced with Basic Attack Pivot - Impale, which performs up to 3 consecutive attacks, dealing Electro DMG.Resonance Skill Deduction is replaced with Resonance Skill Divergence, which deals Electro DMG.Dodge Counter is replaced with Dodge Counter Unfathomed, considered as Resonance Liberation DMG.",
-        "multipliers": [
-          {
-            "Lv1": "737.42%",
-            "Lv10": "1466.06%",
-            "Lv2": "797.89%",
-            "Lv3": "858.35%",
-            "Lv4": "943.01%",
-            "Lv5": "1003.48%",
-            "Lv6": "1073.02%",
-            "Lv7": "1169.76%",
-            "Lv8": "1266.51%",
-            "Lv9": "1363.26%",
-            "Name": "Cogitation Model DMG"
-          },
-          {
-            "Lv1": "60.19%",
-            "Lv10": "119.67%",
-            "Lv2": "65.13%",
-            "Lv3": "70.06%",
-            "Lv4": "76.97%",
-            "Lv5": "81.91%",
-            "Lv6": "87.59%",
-            "Lv7": "95.48%",
-            "Lv8": "103.38%",
-            "Lv9": "111.28%",
-            "Name": "Pivot - Impale Stage 1 DMG"
-          },
-          {
-            "Lv1": "30.65%*4",
-            "Lv10": "60.92%*4",
-            "Lv2": "33.16%*4",
-            "Lv3": "35.67%*4",
-            "Lv4": "39.19%*4",
-            "Lv5": "41.70%*4",
-            "Lv6": "44.59%*4",
-            "Lv7": "48.61%*4",
-            "Lv8": "52.63%*4",
-            "Lv9": "56.65%*4",
-            "Name": "Pivot - Impale Stage 2 DMG"
-          },
-          {
-            "Lv1": "67.03%*2",
-            "Lv10": "133.25%*2",
-            "Lv2": "72.52%*2",
-            "Lv3": "78.02%*2",
-            "Lv4": "85.71%*2",
-            "Lv5": "91.21%*2",
-            "Lv6": "97.53%*2",
-            "Lv7": "106.32%*2",
-            "Lv8": "115.12%*2",
-            "Lv9": "123.91%*2",
-            "Name": "Pivot - Impale Stage 3 DMG"
-          },
-          {
-            "Lv1": "24.94%*3 + 87.29%*2",
-            "Lv10": "49.59%*3 + 173.55%*2",
-            "Lv2": "26.99%*3 + 94.45%*2",
-            "Lv3": "29.04%*3 + 101.61%*2",
-            "Lv4": "31.90%*3 + 111.63%*2",
-            "Lv5": "33.94%*3 + 118.79%*2",
-            "Lv6": "36.30%*3 + 127.02%*2",
-            "Lv7": "39.57%*3 + 138.47%*2",
-            "Lv8": "42.84%*3 + 149.93%*2",
-            "Lv9": "46.11%*3 + 161.38%*2",
-            "Name": "Divergence DMG"
-          },
-          {
-            "Lv1": "19.53%*2 + 156.22%",
-            "Lv10": "38.83%*2 + 310.58%",
-            "Lv2": "21.13%*2 + 169.03%",
-            "Lv3": "22.73%*2 + 181.84%",
-            "Lv4": "24.98%*2 + 199.77%",
-            "Lv5": "26.58%*2 + 212.58%",
-            "Lv6": "28.42%*2 + 227.31%",
-            "Lv7": "30.98%*2 + 247.81%",
-            "Lv8": "33.54%*2 + 268.30%",
-            "Lv9": "36.10%*2 + 288.80%",
-            "Name": "Unfathomed DMG"
-          },
-          {
-            "Lv1": "24",
-            "Lv10": "24",
-            "Lv2": "24",
-            "Lv3": "24",
-            "Lv4": "24",
-            "Lv5": "24",
-            "Lv6": "24",
-            "Lv7": "24",
-            "Lv8": "24",
-            "Lv9": "24",
-            "Name": "Intuition Duration"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Cogitation Model Cooldown"
-          },
-          {
-            "Lv1": "7",
-            "Lv10": "7",
-            "Lv2": "7",
-            "Lv3": "7",
-            "Lv4": "7",
-            "Lv5": "7",
-            "Lv6": "7",
-            "Lv7": "7",
-            "Lv8": "7",
-            "Lv9": "7",
-            "Name": "Divergence Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Resonance Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Cogitation Model Concerto Regen"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Divergence Concerto Regen"
-          }
-        ],
-        "name": "Cogitation Model",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Resonance Skill - DecipherWhen Capacity reaches 100, Resonance Skill Deduction is replaced with Resonance Skill Decipher.Consume 100 Capacity to cast Resonance Skill Decipher, dealing Electro DMG, considered as Resonance Liberation DMG.Resonance Skill - Law of ReignsWhen in Intuition triggered by Resonance Liberation and Performance Capacity reaches 5, Resonance Skill Divergence is replaced with Resonance Skill Law of Reigns.Consume 5 Performance Capacity to cast Resonance Skill Law of Reigns, dealing Electro DMG, considered as Resonance Liberation DMG.Mid-air Attack - RevampShortly after casting Resonance Skill Decipher or Resonance Skill Divergence, use Basic Attack to perform Mid-air Attack Revamp at the cost of STA, dealing Electro DMG, considered as Resonance Liberation DMG.CapacityXiangli Yao can hold up to 100 Capacity.Every Normal Attack Probe on hit grants Capacity.Every Resonance Skill Deduction on hit grants Capacity.Performance CapacityXiangli Yao can hold up to 5 Performance Capacity.When in Intuition triggered by Resonance Liberation:Obtain 1 Performance Capacity when Stage 1 of Basic Attack Pivot - Impale hits a target.Obtain 2 Performance Capacity when Stage 2 or 3 of Basic Attack Pivot - Impale hits a target.Obtain 2 Performance Capacity for every Resonance Skill Divergence on hit.Obtain 3 Performance Capacity for every Mid-air Attack Revamp on hit.Obtain 2 Performance Capacity for every Dodge Counter Unfathomed on hit.",
-        "multipliers": [
-          {
-            "Lv1": "200.10%",
-            "Lv10": "397.82%",
-            "Lv2": "216.51%",
-            "Lv3": "232.92%",
-            "Lv4": "255.89%",
-            "Lv5": "272.30%",
-            "Lv6": "291.17%",
-            "Lv7": "317.42%",
-            "Lv8": "343.68%",
-            "Lv9": "369.93%",
-            "Name": "Decipher DMG"
-          },
-          {
-            "Lv1": "48.15%*4 + 128.40%",
-            "Lv10": "95.73%*4 + 255.28%",
-            "Lv2": "52.10%*4 + 138.93%",
-            "Lv3": "56.05%*4 + 149.46%",
-            "Lv4": "61.58%*4 + 164.20%",
-            "Lv5": "65.53%*4 + 174.73%",
-            "Lv6": "70.07%*4 + 186.84%",
-            "Lv7": "76.39%*4 + 203.69%",
-            "Lv8": "82.70%*4 + 220.53%",
-            "Lv9": "89.02%*4 + 237.38%",
-            "Name": "Law of Reigns DMG"
-          },
-          {
-            "Lv1": "11.00%*4 + 33.00%*2",
-            "Lv10": "21.87%*4 + 65.61%*2",
-            "Lv2": "11.91%*4 + 35.71%*2",
-            "Lv3": "12.81%*4 + 38.42%*2",
-            "Lv4": "14.07%*4 + 42.21%*2",
-            "Lv5": "14.97%*4 + 44.91%*2",
-            "Lv6": "16.01%*4 + 48.02%*2",
-            "Lv7": "17.45%*4 + 52.35%*2",
-            "Lv8": "18.90%*4 + 56.68%*2",
-            "Lv9": "20.34%*4 + 61.01%*2",
-            "Name": "Revamp DMG"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Revamp STA Cost"
-          },
-          {
-            "Lv1": "7",
-            "Lv10": "7",
-            "Lv2": "7",
-            "Lv3": "7",
-            "Lv4": "7",
-            "Lv5": "7",
-            "Lv6": "7",
-            "Lv7": "7",
-            "Lv8": "7",
-            "Lv9": "7",
-            "Name": "Decipher Concerto Regen"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Law of Reigns Concerto Regen"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Revamp Concerto Regen"
-          }
-        ],
-        "name": "Forever Seeking",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "Gain 5% Electro DMG Bonus after casting Resonance Skill for 8s, stackable for up to 4 times.",
-        "multipliers": [],
-        "name": "Knowing",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "When in Intuition triggered by Resonance Liberation, Xiangli Yao's resistance to interruption is enhanced.",
-        "multipliers": [],
-        "name": "Focus",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Attack the target, dealing Electro DMG.",
-        "multipliers": [
-          {
-            "Lv1": "50.00%*2",
-            "Lv10": "99.41%*2",
-            "Lv2": "54.10%*2",
-            "Lv3": "58.20%*2",
-            "Lv4": "63.94%*2",
-            "Lv5": "68.04%*2",
-            "Lv6": "72.76%*2",
-            "Lv7": "79.32%*2",
-            "Lv8": "85.88%*2",
-            "Lv9": "92.44%*2",
-            "Name": "Skill DMG"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Principle",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Xiangli Yao will call down a laser beam upon the first target the incoming Resonator's Basic Attack hits, dealing Electro DMG equal to 237.63% of Xiangli Yao's ATK to an area. This effect lasts for 8s and can be triggered once every 2s, up to 3 times.",
-        "multipliers": [],
-        "name": "Chain Rule",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "lynae",
-          "yinlin"
-        ],
-        "commentary": "Easily Xiangli Yao's best partners. Lynae is the best choice by a landslide since she provides an almost equivalent buff to Yinlin's Outro with a much more impressive general buffing profile in the rest of her kit; Yilnlin is another easy to use partner, as she provides great off-field DMG via Coordinated Attacks, and amazing 20% Electro and 25% Liberation DMG Amplify Outro buffs. The pairings here are quite natural and effective."
-      },
-      {
-        "characters": [
-          "changli"
-        ],
-        "commentary": "Let's be clear: we don't recommend Changli+Xiangli Yao to casual players. The pair is extremely quickswap heavy and reliant on that mechanic to deal any semblance of good damage. It will underperform drastically if you don't quickswap a ton of attacks from both characters, especially compared to Yinlin. However, if you really want to push this game's limits, this duo is one of the highest damaging in the entire game. Good luck."
-      },
-      {
-        "characters": [
-          "jianxin"
-        ],
-        "commentary": "Good option for Xiangli Yao if you don't own the above options, as she amplifies Liberation DMG by 38% on Outro, which is a significant boost to his damage. However, Jianxin is awkward to use due to her extended field time and Energy problems. Only use her if you don't own above choices or aren't willing to quickswap."
-      },
-      {
-        "characters": [
-          "yangyang"
-        ],
-        "commentary": "Xiangli Yao's best option that isn't a limited 5 star if you are willing to quickswap. Xiangli Yao has several windows Yangyang can use to get a lot of attacks in and effectively allow you to play two characters at once, making for a great damaging pair. No Energy problems to worry about as well, thanks to Yangyang's Outro."
-      },
-      {
-        "characters": [
-          "mornye",
-          "the-shorekeeper",
-          "verina"
-        ],
-        "commentary": "These 3 are the best generalist Supports in the game. Mornye has a special synergy with Lynae since Lynae can apply Tune Rupture/Strain for Mornye to respond to them and provide her full array of buffs, making her the best choice generally if Lynae is in use. Shorekeeper is however a close second thanks to her massive CRIT buffs and other generalist buffs, then Verina is the most accessible and still very strong option if neither are available."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nPerform up to 5 consecutive attacks, dealing Electro DMG.\n\nHeavy Attack\n\nPerform a charged attack at the cost of STA, dealing Electro DMG.\n\nMid-air Attack\n\nPerform a Plunging Attack from mid-air at the cost of STA, dealing Electro DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Electro DMG.",
+      "multipliers": [
         {
-          "material_name": "Violet Coral",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "16.65%*2",
+            "10": "33.11%*2",
+            "2": "18.02%*2",
+            "3": "19.39%*2",
+            "4": "21.30%*2",
+            "5": "22.66%*2",
+            "6": "24.23%*2",
+            "7": "26.42%*2",
+            "8": "28.60%*2",
+            "9": "30.79%*2"
+          },
+          "name": "Stage 1 DMG"
         },
         {
-          "material_name": "Hidden Thunder Tacet Core",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "50.10%",
+            "10": "99.61%",
+            "2": "54.21%",
+            "3": "58.32%",
+            "4": "64.07%",
+            "5": "68.18%",
+            "6": "72.91%",
+            "7": "79.48%",
+            "8": "86.05%",
+            "9": "92.62%"
+          },
+          "name": "Stage 2 DMG"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "20.00%*3",
+            "10": "39.76%*3",
+            "2": "21.64%*3",
+            "3": "23.28%*3",
+            "4": "25.58%*3",
+            "5": "27.22%*3",
+            "6": "29.10%*3",
+            "7": "31.73%*3",
+            "8": "34.35%*3",
+            "9": "36.98%*3"
+          },
+          "name": "Stage 3 DMG"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "26.68%*2 + 13.34%",
+            "10": "53.05%*2 + 26.53%",
+            "2": "28.87%*2 + 14.44%",
+            "3": "31.06%*2 + 15.53%",
+            "4": "34.12%*2 + 17.06%",
+            "5": "36.31%*2 + 18.16%",
+            "6": "38.83%*2 + 19.42%",
+            "7": "42.33%*2 + 21.17%",
+            "8": "45.83%*2 + 22.92%",
+            "9": "49.33%*2 + 24.67%"
+          },
+          "name": "Stage 4 DMG"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "100.00%",
+            "10": "198.81%",
+            "2": "108.20%",
+            "3": "116.40%",
+            "4": "127.88%",
+            "5": "136.08%",
+            "6": "145.51%",
+            "7": "158.63%",
+            "8": "171.75%",
+            "9": "184.87%"
+          },
+          "name": "Stage 5 DMG"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "41.65%*2",
+            "10": "82.81%*2",
+            "2": "45.07%*2",
+            "3": "48.49%*2",
+            "4": "53.27%*2",
+            "5": "56.68%*2",
+            "6": "60.61%*2",
+            "7": "66.07%*2",
+            "8": "71.54%*2",
+            "9": "77.00%*2"
+          },
+          "name": "HA DMG"
+        },
+        {
+          "levels": {
+            "1": "62.00%",
+            "10": "123.27%",
+            "2": "67.09%",
+            "3": "72.17%",
+            "4": "79.29%",
+            "5": "84.37%",
+            "6": "90.22%",
+            "7": "98.36%",
+            "8": "106.49%",
+            "9": "114.62%"
+          },
+          "name": "Mid-air Attack DMG"
+        },
+        {
+          "levels": {
+            "1": "120.00%",
+            "10": "238.58%",
+            "2": "129.84%",
+            "3": "139.68%",
+            "4": "153.46%",
+            "5": "163.30%",
+            "6": "174.62%",
+            "7": "190.36%",
+            "8": "206.10%",
+            "9": "221.85%"
+          },
+          "name": "Dodge Counter DMG"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "HA STA Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-air Attack STA Cost"
         }
       ],
-      "skill_upgrades": [
+      "name": "Probe",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Attack the target, dealing Electro DMG.",
+      "multipliers": [
         {
-          "material_name": "Unending Destruction",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "100.00%",
+            "10": "198.81%",
+            "2": "108.20%",
+            "3": "116.40%",
+            "4": "127.88%",
+            "5": "136.08%",
+            "6": "145.51%",
+            "7": "158.63%",
+            "8": "171.75%",
+            "9": "184.87%"
+          },
+          "name": "Skill DMG"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "7",
+            "10": "7",
+            "2": "7",
+            "3": "7",
+            "4": "7",
+            "5": "7",
+            "6": "7",
+            "7": "7",
+            "8": "7",
+            "9": "7"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Deduction",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Attack the target, dealing Electro DMG. Enter Intuition.\nWhen in Intuition:\n\nObtain 3 Hypercube(s). Each time Resonance Skill Law of Reigns is cast, consume 1 Hypercube(s). Intuition ends once all Hypercubes are consumed.\n\nBasic Attack and Heavy Attack are replaced with Basic Attack Pivot - Impale, which performs up to 3 consecutive attacks, dealing Electro DMG.\n\nResonance Skill Deduction is replaced with Resonance Skill Divergence, which deals Electro DMG.\n\nDodge Counter is replaced with Dodge Counter Unfathomed, considered as Resonance Liberation DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "737.42%",
+            "10": "1466.06%",
+            "2": "797.89%",
+            "3": "858.35%",
+            "4": "943.01%",
+            "5": "1003.48%",
+            "6": "1073.02%",
+            "7": "1169.76%",
+            "8": "1266.51%",
+            "9": "1363.26%"
+          },
+          "name": "Cogitation Model DMG"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "60.19%",
+            "10": "119.67%",
+            "2": "65.13%",
+            "3": "70.06%",
+            "4": "76.97%",
+            "5": "81.91%",
+            "6": "87.59%",
+            "7": "95.48%",
+            "8": "103.38%",
+            "9": "111.28%"
+          },
+          "name": "Pivot - Impale Stage 1 DMG"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "30.65%*4",
+            "10": "60.92%*4",
+            "2": "33.16%*4",
+            "3": "35.67%*4",
+            "4": "39.19%*4",
+            "5": "41.70%*4",
+            "6": "44.59%*4",
+            "7": "48.61%*4",
+            "8": "52.63%*4",
+            "9": "56.65%*4"
+          },
+          "name": "Pivot - Impale Stage 2 DMG"
         },
         {
-          "material_name": "Cadence Seed",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "67.03%*2",
+            "10": "133.25%*2",
+            "2": "72.52%*2",
+            "3": "78.02%*2",
+            "4": "85.71%*2",
+            "5": "91.21%*2",
+            "6": "97.53%*2",
+            "7": "106.32%*2",
+            "8": "115.12%*2",
+            "9": "123.91%*2"
+          },
+          "name": "Pivot - Impale Stage 3 DMG"
         },
         {
-          "material_name": "Cadence Bud",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "24.94%*3 + 87.29%*2",
+            "10": "49.59%*3 + 173.55%*2",
+            "2": "26.99%*3 + 94.45%*2",
+            "3": "29.04%*3 + 101.61%*2",
+            "4": "31.90%*3 + 111.63%*2",
+            "5": "33.94%*3 + 118.79%*2",
+            "6": "36.30%*3 + 127.02%*2",
+            "7": "39.57%*3 + 138.47%*2",
+            "8": "42.84%*3 + 149.93%*2",
+            "9": "46.11%*3 + 161.38%*2"
+          },
+          "name": "Divergence DMG"
         },
         {
-          "material_name": "Cadence Leaf",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "19.53%*2 + 156.22%",
+            "10": "38.83%*2 + 310.58%",
+            "2": "21.13%*2 + 169.03%",
+            "3": "22.73%*2 + 181.84%",
+            "4": "24.98%*2 + 199.77%",
+            "5": "26.58%*2 + 212.58%",
+            "6": "28.42%*2 + 227.31%",
+            "7": "30.98%*2 + 247.81%",
+            "8": "33.54%*2 + 268.30%",
+            "9": "36.10%*2 + 288.80%"
+          },
+          "name": "Unfathomed DMG"
         },
         {
-          "material_name": "Cadence Blossom",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "24",
+            "10": "24",
+            "2": "24",
+            "3": "24",
+            "4": "24",
+            "5": "24",
+            "6": "24",
+            "7": "24",
+            "8": "24",
+            "9": "24"
+          },
+          "name": "Intuition Duration"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Cogitation Model Cooldown"
+        },
+        {
+          "levels": {
+            "1": "7",
+            "10": "7",
+            "2": "7",
+            "3": "7",
+            "4": "7",
+            "5": "7",
+            "6": "7",
+            "7": "7",
+            "8": "7",
+            "9": "7"
+          },
+          "name": "Divergence Cooldown"
+        },
+        {
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Resonance Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Cogitation Model Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Divergence Concerto Regen"
+        }
+      ],
+      "name": "Cogitation Model",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Resonance Skill - Decipher\n\nWhen Capacity reaches 100, Resonance Skill Deduction is replaced with Resonance Skill Decipher.\n\nConsume 100 Capacity to cast Resonance Skill Decipher, dealing Electro DMG, considered as Resonance Liberation DMG.\n\nResonance Skill - Law of Reigns\n\nWhen in Intuition triggered by Resonance Liberation and Performance Capacity reaches 5, Resonance Skill Divergence is replaced with Resonance Skill Law of Reigns.\n\nConsume 5 Performance Capacity to cast Resonance Skill Law of Reigns, dealing Electro DMG, considered as Resonance Liberation DMG.\n\nMid-air Attack - Revamp\n\nShortly after casting Resonance Skill Decipher or Resonance Skill Divergence, use Basic Attack to perform Mid-air Attack Revamp at the cost of STA, dealing Electro DMG, considered as Resonance Liberation DMG.\n\nCapacity\n\nXiangli Yao can hold up to 100 Capacity.\n\nEvery Normal Attack Probe on hit grants Capacity.\n\nEvery Resonance Skill Deduction on hit grants Capacity.\n\nPerformance Capacity\n\nXiangli Yao can hold up to 5 Performance Capacity.\n\nWhen in Intuition triggered by Resonance Liberation:\n\nObtain 1 Performance Capacity when Stage 1 of Basic Attack Pivot - Impale hits a target.\n\nObtain 2 Performance Capacity when Stage 2 or 3 of Basic Attack Pivot - Impale hits a target.\n\nObtain 2 Performance Capacity for every Resonance Skill Divergence on hit.\n\nObtain 3 Performance Capacity for every Mid-air Attack Revamp on hit.\n\nObtain 2 Performance Capacity for every Dodge Counter Unfathomed on hit.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "200.10%",
+            "10": "397.82%",
+            "2": "216.51%",
+            "3": "232.92%",
+            "4": "255.89%",
+            "5": "272.30%",
+            "6": "291.17%",
+            "7": "317.42%",
+            "8": "343.68%",
+            "9": "369.93%"
+          },
+          "name": "Decipher DMG"
+        },
+        {
+          "levels": {
+            "1": "48.15%*4 + 128.40%",
+            "10": "95.73%*4 + 255.28%",
+            "2": "52.10%*4 + 138.93%",
+            "3": "56.05%*4 + 149.46%",
+            "4": "61.58%*4 + 164.20%",
+            "5": "65.53%*4 + 174.73%",
+            "6": "70.07%*4 + 186.84%",
+            "7": "76.39%*4 + 203.69%",
+            "8": "82.70%*4 + 220.53%",
+            "9": "89.02%*4 + 237.38%"
+          },
+          "name": "Law of Reigns DMG"
+        },
+        {
+          "levels": {
+            "1": "11.00%*4 + 33.00%*2",
+            "10": "21.87%*4 + 65.61%*2",
+            "2": "11.91%*4 + 35.71%*2",
+            "3": "12.81%*4 + 38.42%*2",
+            "4": "14.07%*4 + 42.21%*2",
+            "5": "14.97%*4 + 44.91%*2",
+            "6": "16.01%*4 + 48.02%*2",
+            "7": "17.45%*4 + 52.35%*2",
+            "8": "18.90%*4 + 56.68%*2",
+            "9": "20.34%*4 + 61.01%*2"
+          },
+          "name": "Revamp DMG"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Revamp STA Cost"
+        },
+        {
+          "levels": {
+            "1": "7",
+            "10": "7",
+            "2": "7",
+            "3": "7",
+            "4": "7",
+            "5": "7",
+            "6": "7",
+            "7": "7",
+            "8": "7",
+            "9": "7"
+          },
+          "name": "Decipher Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Law of Reigns Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Revamp Concerto Regen"
+        }
+      ],
+      "name": "Forever Seeking",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "Gain 5% Electro DMG Bonus after casting Resonance Skill for 8s, stackable for up to 4 times.",
+      "multipliers": [],
+      "name": "Knowing",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "When in Intuition triggered by Resonance Liberation, Xiangli Yao's resistance to interruption is enhanced.",
+      "multipliers": [],
+      "name": "Focus",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Attack the target, dealing Electro DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "50.00%*2",
+            "10": "99.41%*2",
+            "2": "54.10%*2",
+            "3": "58.20%*2",
+            "4": "63.94%*2",
+            "5": "68.04%*2",
+            "6": "72.76%*2",
+            "7": "79.32%*2",
+            "8": "85.88%*2",
+            "9": "92.44%*2"
+          },
+          "name": "Skill DMG"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Principle",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Xiangli Yao will call down a laser beam upon the first target the incoming Resonator's Basic Attack hits, dealing Electro DMG equal to 237.63% of Xiangli Yao's ATK to an area. This effect lasts for 8s and can be triggered once every 2s, up to 3 times.",
+      "multipliers": [],
+      "name": "Chain Rule",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "xiangli-yao",
+  "source": {
+    "last_major_build_patch": "3.7",
+    "last_review_patch": "3.7",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/xiangli-yao"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Lynae",
+          "slug": "lynae"
+        },
+        {
+          "name": "Yinlin",
+          "slug": "yinlin"
+        }
+      ],
+      "commentary": "Easily Xiangli Yao's best partners. Lynae is the best choice by a landslide since she provides an almost equivalent buff to Yinlin's Outro with a much more impressive general buffing profile in the rest of her kit; Yilnlin is another easy to use partner, as she provides great off-field DMG via Coordinated Attacks, and amazing 20% Electro and 25% Liberation DMG Amplify Outro buffs. The pairings here are quite natural and effective."
+    },
+    {
+      "characters": [
+        {
+          "name": "Changli",
+          "slug": "changli"
+        }
+      ],
+      "commentary": "Let's be clear: we don't recommend Changli+Xiangli Yao to casual players. The pair is extremely quickswap heavy and reliant on that mechanic to deal any semblance of good damage. It will underperform drastically if you don't quickswap a ton of attacks from both characters, especially compared to Yinlin. However, if you really want to push this game's limits, this duo is one of the highest damaging in the entire game. Good luck."
+    },
+    {
+      "characters": [
+        {
+          "name": "Jianxin",
+          "slug": "jianxin"
+        }
+      ],
+      "commentary": "Good option for Xiangli Yao if you don't own the above options, as she amplifies Liberation DMG by 38% on Outro, which is a significant boost to his damage. However, Jianxin is awkward to use due to her extended field time and Energy problems. Only use her if you don't own above choices or aren't willing to quickswap."
+    },
+    {
+      "characters": [
+        {
+          "name": "Yangyang",
+          "slug": "yangyang"
+        }
+      ],
+      "commentary": "Xiangli Yao's best option that isn't a limited 5 star if you are willing to quickswap. Xiangli Yao has several windows Yangyang can use to get a lot of attacks in and effectively allow you to play two characters at once, making for a great damaging pair. No Energy problems to worry about as well, thanks to Yangyang's Outro."
+    },
+    {
+      "characters": [
+        {
+          "name": "Mornye",
+          "slug": "mornye"
+        },
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        },
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "These 3 are the best generalist Supports in the game. Mornye has a special synergy with Lynae since Lynae can apply Tune Rupture/Strain for Mornye to respond to them and provide her full array of buffs, making her the best choice generally if Lynae is in use. Shorekeeper is however a close second thanks to her massive CRIT buffs and other generalist buffs, then Verina is the most accessible and still very strong option if neither are available."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "Mornye is only best with Lynae on the team.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Xiangli Yao",
+            "slug": "xiangli-yao"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Yinlin",
+              "slug": "yinlin"
+            }
+          ],
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "The Shorekeeper",
+              "slug": "the-shorekeeper"
+            },
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Ban Ma",
-      "eng": "Shaun Mendum",
-      "jpn": "Kobayashi Chiaki",
-      "kr": "Jung Eui Jin"
+    {
+      "name": "Expert Team",
+      "notes": "VERY difficult to play. Not recommended to casual players.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Xiangli Yao",
+            "slug": "xiangli-yao"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Changli",
+            "slug": "changli"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Budget Team",
+      "notes": "Might face Energy problems and need more Energy Regen to be built on Xiangli Yao.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Xiangli Yao",
+            "slug": "xiangli-yao"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jianxin",
+            "slug": "jianxin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Budget Expert Team",
+      "notes": "Not recommended to casual players, benefits strongly from Swap Cancels.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Xiangli Yao",
+            "slug": "xiangli-yao"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Yangyang",
+            "slug": "yangyang"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "21",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Violet Coral",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Hidden Thunder Tacet Core",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Unending Destruction",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Seed",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Bud",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Leaf",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Cadence Blossom",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Ban Ma",
+    "en": "Shaun Mendum",
+    "jp": "Kobayashi Chiaki",
+    "kr": "Jung Eui Jin"
+  },
+  "weapon_type": "Gauntlets",
+  "weapons": [
+    {
+      "commentary": "Iuno's Signature is Xiangli Yao's new best weapon, providing him with massive CRIT Rate and good ATK, and better stats than his own Signature like Liberation DMG DEF Ignore and Liberation DMG Bonus on the passive.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+          ],
+          [
+            "7.2%",
+            "8.4%",
+            "9.6%",
+            "10.8%",
+            "12%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by 20% for 15s. Obtaining Shield allows Resonance Liberation DMG to ignore 7.2% of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for 3s.",
+        "template": "Increases ATK by {0}. Casting Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 15s. Obtaining Shield allows Resonance Liberation DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s. Upon casting Intro Skill, this effect reaches max stacks immediately, lasting for 3s."
+      },
+      "id": "21040046",
+      "name": "Moongazer's Sigil",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "moongazer-s-sigil",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Xiangli Yao's Signature is his second best choice, granting him with solid ATK, CRIT Rate and DMG Bonus, making for an excellent stat-stick for him.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "48%",
+            "60%",
+            "72%",
+            "84%",
+            "94%"
+          ]
+        ],
+        "rendered": "Gain 12% Attribute DMG Bonus. When using Resonance Liberation, the wielder gains 48% Resonance Liberation DMG Bonus for 8s. This effect can be extended by 5 seconds each time Resonance Skills are cast, up to 3 times.",
+        "template": "Gain {0} Attribute DMG Bonus. When using Resonance Liberation, the wielder gains {1} Resonance Liberation DMG Bonus for 8s. This effect can be extended by 5 seconds each time Resonance Skills are cast, up to 3 times."
+      },
+      "id": "21040016",
+      "name": "Verity's Handle",
+      "performance": [
+        {
+          "pct": 97.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "verity-s-handle",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Zani's Signature weapon is generally good for Gauntlets damage dealers thanks to its consistent ATK and CRIT DMG stats as well as its easily applied DEF Ignore effect.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ],
+          [
+            "50%",
+            "62.5%",
+            "75%",
+            "87.5%",
+            "100%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Basic Attack grants the following effects: Dealing damage ignores 8% of the target's DEF and Amplifies Spectro Frazzle DMG dealt by 50% for 6s. Retriggering the effect resets its duration.",
+        "template": "Increases ATK by {0}. Casting Basic Attack grants the following effects: Dealing damage ignores {1} of the target's DEF and Amplifies Spectro Frazzle DMG dealt by {2} for 6s. Retriggering the effect resets its duration."
+      },
+      "id": "21040036",
+      "name": "Blazing Justice",
+      "performance": [
+        {
+          "pct": 89.2,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "blazing-justice",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Simple ATK and CRIT Rate stat-stick for Xiangli Yao, who does not benefit from this weapon's Heavy Attack-oriented effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "48%",
+            "60%",
+            "72%",
+            "84%",
+            "96%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by 48% for 3s.",
+        "template": "Increases ATK by {0}. Every time Basic Attack or Intro Skill is cast, Heavy Attack DMG Bonus increases by {1} for 3s."
+      },
+      "id": "21040026",
+      "name": "Tragicomedy",
+      "performance": [
+        {
+          "pct": 88.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "tragicomedy",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Strongest permanently available option and simple ATK and CRIT Rate stat-stick for Xiangli Yao, who does not benefit from this weapon's Basic DMG-oriented effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "6%",
+            "6.7%",
+            "7.5%",
+            "8.2%",
+            "9%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Dealing damage to targets under Tune Strain: Interfered grants 6% Basic Attack DMG Bonus for 3s, stacking up to 4 times. This effect can be triggered once every 0.5s. Retriggering the effect resets its duration.",
+        "template": "Increases ATK by {0}. Dealing damage to targets under Tune Strain: Interfered grants {1} Basic Attack DMG Bonus for 3s, stacking up to 4 times. This effect can be triggered once every 0.5s. Retriggering the effect resets its duration."
+      },
+      "id": "21040045",
+      "name": "Pulsation Bracer",
+      "performance": [
+        {
+          "pct": 88.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "pulsation-bracer",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Simple ATK and CRIT DMG stat-stick for Xiangli Yao, gives some extra but very negligible damage to his Echo Skill but does not benefit from any of its effects otherwise.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "32%",
+            "40%",
+            "48%",
+            "56%",
+            "64%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Intro Skill or Echo Skill grants 32% Echo Skill DMG Amplification for 15s. When dealing Echo Skill DMG, Aero DMG ignores 10% of the target's DEF for 6s.",
+        "template": "Increases ATK by {0}. Casting Intro Skill or Echo Skill grants {1} Echo Skill DMG Amplification for 15s. When dealing Echo Skill DMG, Aero DMG ignores {2} of the target's DEF for 6s."
+      },
+      "id": "21040066",
+      "name": "Solsworn Ciphers",
+      "performance": [
+        {
+          "pct": 86.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "solsworn-ciphers",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Another strong permanent option for Xiangli Yao that does not grant him any CRIT but instead favours ATK and Energy Regen. Inferior choice overall but still viable.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "8",
+            "8",
+            "8",
+            "8",
+            "8"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "8",
+            "8",
+            "8",
+            "8",
+            "8"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When hitting a target with Resonance Skill, increases Basic Attack DMG Bonus by 10%, lasting for 8. When hitting a target with Basic Attacks, increases Resonance Skill DMG Bonus by 10%, lasting for 8s.",
+        "template": "Increases Energy Regen by {0}. When hitting a target with Resonance Skill, increases Basic Attack DMG Bonus by {1}, lasting for {2}. When hitting a target with Basic Attacks, increases Resonance Skill DMG Bonus by {3}, lasting for {4}s."
+      },
+      "id": "21040015",
+      "name": "Abyss Surges",
+      "performance": [
+        {
+          "pct": 80.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "abyss-surges",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Best 4-star weapon and Battle Pass exclusive intended to function on Iuno that can still benefit Xiangli Yao by virtue of its ATK, CRIT DMG and Liberation DMG stats which increase Xiangli Yao's damage well enough to compete with low-ranked 5-star choices.",
+      "effect": {
+        "refinement_values": [
+          [
+            "7.2%",
+            "11.1%",
+            "15.1%",
+            "19%",
+            "23%"
+          ],
+          [
+            "10.8%",
+            "16.7%",
+            "22.6%",
+            "28.6%",
+            "34.5%"
+          ]
+        ],
+        "rendered": "Casting Resonance Liberation increases ATK by 23% and grants 34.5% Resonance Liberation DMG Bonus for 15s.",
+        "template": "Casting Resonance Liberation increases ATK by {0} and grants {1} Resonance Liberation DMG Bonus for 15s."
+      },
+      "id": "21040104",
+      "name": "Aether Strike",
+      "performance": [
+        {
+          "pct": 78.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "aether-strike",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 40.5
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Another Battle Pass exclusive which gives CRIT Rate, a low Base ATK but some Liberation DMG Bonus increases to compensate, making for a viable 4-star overall.",
+      "effect": {
+        "refinement_values": [
+          [
+            "18%",
+            "27%",
+            "36%",
+            "45%",
+            "54%"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, increases the caster's Resonance Liberation DMG Bonus by 54%, lasting for 15s.",
+        "template": "When Resonance Skill is released, increases the caster's Resonance Liberation DMG Bonus by {0}, lasting for 15s."
+      },
+      "id": "21040074",
+      "name": "Stonard",
+      "performance": [
+        {
+          "pct": 78.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "stonard",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.2
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Grants some extra Energy and ATK buffs with a decent Base ATK, does not compare to any 5-star choices and generally not the best, but a fine choice until stronger options are accessed.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21040084",
+      "name": "Celestial Spiral",
+      "performance": [
+        {
+          "pct": 72.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "celestial-spiral",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Gives some extra ATK and DEF until Xiangli Yao gets hit after casting his Ultimate. Even under the best case scenario, this weapon isn't the best but can serve until stronger weapons are available.",
+      "effect": {
+        "refinement_values": [
+          [
+            "3%",
+            "3.5%",
+            "4%",
+            "4.5%",
+            "5%"
+          ]
+        ],
+        "rendered": "When Resonance Liberation is released, grants 3 stack(s) of Iron Armor. Each stack increases ATK and DEF by 5%, stacking up to 3 time(s). When the Resonator takes damage, reduces the number of stacks by 1.",
+        "template": "When Resonance Liberation is released, grants 3 stack(s) of Iron Armor. Each stack increases ATK and DEF by {0}, stacking up to 3 time(s). When the Resonator takes damage, reduces the number of stacks by 1."
+      },
+      "id": "21040064",
+      "name": "Hollow Mirage",
+      "performance": [
+        {
+          "pct": 70.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "hollow-mirage",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Gauntlets"
+    },
+    {
+      "commentary": "Best no-gacha option for Xiangli Yao, does not give anything except some ATK. It is strongly encouraged to replace this weapon by one of the 5-star choices when possible.",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by 8% for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
+        "template": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times."
+      },
+      "id": "21040094",
+      "name": "Legend of Drunken Hero",
+      "performance": [
+        {
+          "pct": 66.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "legend-of-drunken-hero",
+      "source": "Crafting",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Gauntlets"
+    }
+  ]
 }

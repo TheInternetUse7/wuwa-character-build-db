@@ -1,415 +1,1823 @@
 {
-  "data": {
-    "characters": [
-      {
-        "element": "Aero",
-        "name": "Aalto",
-        "rarity_stars": 4,
-        "slug": "aalto"
-      },
-      {
-        "element": "Fusion",
-        "name": "Aemeath",
-        "rarity_stars": 5,
-        "slug": "aemeath"
-      },
-      {
-        "element": "Fusion",
-        "name": "Anna",
-        "rarity_stars": 5,
-        "slug": "anna"
-      },
-      {
-        "element": "Unknown",
-        "name": "April",
-        "rarity_stars": 5,
-        "slug": "april"
-      },
-      {
-        "element": "Electro",
-        "name": "Augusta",
-        "rarity_stars": 5,
-        "slug": "augusta"
-      },
-      {
-        "element": "Glacio",
-        "name": "Baizhi",
-        "rarity_stars": 4,
-        "slug": "baizhi"
-      },
-      {
-        "element": "Fusion",
-        "name": "Brant",
-        "rarity_stars": 5,
-        "slug": "brant"
-      },
-      {
-        "element": "Electro",
-        "name": "Buling",
-        "rarity_stars": 4,
-        "slug": "buling"
-      },
-      {
-        "element": "Unknown",
-        "name": "Cairn",
-        "rarity_stars": 5,
-        "slug": "cairn"
-      },
-      {
-        "element": "Electro",
-        "name": "Calcharo",
-        "rarity_stars": 5,
-        "slug": "calcharo"
-      },
-      {
-        "element": "Havoc",
-        "name": "Camellya",
-        "rarity_stars": 5,
-        "slug": "camellya"
-      },
-      {
-        "element": "Havoc",
-        "name": "Cantarella",
-        "rarity_stars": 5,
-        "slug": "cantarella"
-      },
-      {
-        "element": "Glacio",
-        "name": "Carlotta",
-        "rarity_stars": 5,
-        "slug": "carlotta"
-      },
-      {
-        "element": "Aero",
-        "name": "Cartethyia",
-        "rarity_stars": 5,
-        "slug": "cartethyia"
-      },
-      {
-        "element": "Fusion",
-        "name": "Changli",
-        "rarity_stars": 5,
-        "slug": "changli"
-      },
-      {
-        "element": "Havoc",
-        "name": "Chisa",
-        "rarity_stars": 5,
-        "slug": "chisa"
-      },
-      {
-        "element": "Fusion",
-        "name": "Chixia",
-        "rarity_stars": 4,
-        "slug": "chixia"
-      },
-      {
-        "element": "Aero",
-        "name": "Ciaccona",
-        "rarity_stars": 5,
-        "slug": "ciaccona"
-      },
-      {
-        "element": "Havoc",
-        "name": "Danjin",
-        "rarity_stars": 4,
-        "slug": "danjin"
-      },
-      {
-        "element": "Fusion",
-        "name": "Denia",
-        "rarity_stars": 5,
-        "slug": "denia"
-      },
-      {
-        "element": "Fusion",
-        "name": "Encore",
-        "rarity_stars": 5,
-        "slug": "encore"
-      },
-      {
-        "element": "Fusion",
-        "name": "Galbrena",
-        "rarity_stars": 5,
-        "slug": "galbrena"
-      },
-      {
-        "element": "Unknown",
-        "name": "Gordia",
-        "rarity_stars": 5,
-        "slug": "gordia"
-      },
-      {
-        "element": "Glacio",
-        "name": "Hiyuki",
-        "rarity_stars": 5,
-        "slug": "hiyuki"
-      },
-      {
-        "element": "Electro",
-        "name": "Hsin",
-        "rarity_stars": 5,
-        "slug": "hsin"
-      },
-      {
-        "element": "Aero",
-        "name": "Iuno",
-        "rarity_stars": 5,
-        "slug": "iuno"
-      },
-      {
-        "element": "Unknown",
-        "name": "Iya",
-        "rarity_stars": 5,
-        "slug": "iya"
-      },
-      {
-        "element": "Aero",
-        "name": "Jianxin",
-        "rarity_stars": 5,
-        "slug": "jianxin"
-      },
-      {
-        "element": "Fusion",
-        "name": "Jingran",
-        "rarity_stars": 5,
-        "slug": "jingran"
-      },
-      {
-        "element": "Spectro",
-        "name": "Jinhsi",
-        "rarity_stars": 5,
-        "slug": "jinhsi"
-      },
-      {
-        "element": "Aero",
-        "name": "Jiyan",
-        "rarity_stars": 5,
-        "slug": "jiyan"
-      },
-      {
-        "element": "Spectro",
-        "name": "Lily",
-        "rarity_stars": 5,
-        "slug": "lily"
-      },
-      {
-        "element": "Glacio",
-        "name": "Lingyang",
-        "rarity_stars": 5,
-        "slug": "lingyang"
-      },
-      {
-        "element": "Spectro",
-        "name": "Lucielle",
-        "rarity_stars": 5,
-        "slug": "lucielle"
-      },
-      {
-        "element": "Glacio",
-        "name": "Lucilla",
-        "rarity_stars": 5,
-        "slug": "lucilla"
-      },
-      {
-        "element": "Spectro",
-        "name": "Lucy",
-        "rarity_stars": 5,
-        "slug": "lucy"
-      },
-      {
-        "element": "Electro",
-        "name": "Lumi",
-        "rarity_stars": 4,
-        "slug": "lumi"
-      },
-      {
-        "element": "Fusion",
-        "name": "Lupa",
-        "rarity_stars": 5,
-        "slug": "lupa"
-      },
-      {
-        "element": "Spectro",
-        "name": "Luuk Herssen",
-        "rarity_stars": 5,
-        "slug": "luuk-herssen"
-      },
-      {
-        "element": "Spectro",
-        "name": "Lynae",
-        "rarity_stars": 5,
-        "slug": "lynae"
-      },
-      {
-        "element": "Fusion",
-        "name": "Mornye",
-        "rarity_stars": 5,
-        "slug": "mornye"
-      },
-      {
-        "element": "Fusion",
-        "name": "Mortefi",
-        "rarity_stars": 4,
-        "slug": "mortefi"
-      },
-      {
-        "element": "Spectro",
-        "name": "Phoebe",
-        "rarity_stars": 5,
-        "slug": "phoebe"
-      },
-      {
-        "element": "Havoc",
-        "name": "Phrolova",
-        "rarity_stars": 5,
-        "slug": "phrolova"
-      },
-      {
-        "element": "Aero",
-        "name": "Qingxiao",
-        "rarity_stars": 5,
-        "slug": "qingxiao"
-      },
-      {
-        "element": "Aero",
-        "name": "Qiuyuan",
-        "rarity_stars": 5,
-        "slug": "qiuyuan"
-      },
-      {
-        "element": "Electro",
-        "name": "Rebecca",
-        "rarity_stars": 5,
-        "slug": "rebecca"
-      },
-      {
-        "element": "Havoc",
-        "name": "Roccia",
-        "rarity_stars": 5,
-        "slug": "roccia"
-      },
-      {
-        "element": "Aero",
-        "name": "Rover (Aero)",
-        "rarity_stars": 5,
-        "slug": "rover-aero"
-      },
-      {
-        "element": "Electro",
-        "name": "Rover (Electro)",
-        "rarity_stars": 5,
-        "slug": "rover-electro"
-      },
-      {
-        "element": "Havoc",
-        "name": "Rover (Havoc)",
-        "rarity_stars": 5,
-        "slug": "rover-havoc"
-      },
-      {
-        "element": "Spectro",
-        "name": "Rover (Spectro)",
-        "rarity_stars": 5,
-        "slug": "rover-spectro"
-      },
-      {
-        "element": "Glacio",
-        "name": "Sanhua",
-        "rarity_stars": 4,
-        "slug": "sanhua"
-      },
-      {
-        "element": "Aero",
-        "name": "Sigrika",
-        "rarity_stars": 5,
-        "slug": "sigrika"
-      },
-      {
-        "element": "Unknown",
-        "name": "Simulsys",
-        "rarity_stars": 5,
-        "slug": "simulsys"
-      },
-      {
-        "element": "Glacio",
-        "name": "Suisui",
-        "rarity_stars": 5,
-        "slug": "suisui"
-      },
-      {
-        "element": "Electro",
-        "name": "Suoming",
-        "rarity_stars": 5,
-        "slug": "suoming"
-      },
-      {
-        "element": "Havoc",
-        "name": "Taoqi",
-        "rarity_stars": 4,
-        "slug": "taoqi"
-      },
-      {
-        "element": "Spectro",
-        "name": "The Shorekeeper",
-        "rarity_stars": 5,
-        "slug": "the-shorekeeper"
-      },
-      {
-        "element": "Spectro",
-        "name": "Verina",
-        "rarity_stars": 5,
-        "slug": "verina"
-      },
-      {
-        "element": "Electro",
-        "name": "Xiangli Yao",
-        "rarity_stars": 5,
-        "slug": "xiangli-yao"
-      },
-      {
-        "element": "Aero",
-        "name": "Yangyang",
-        "rarity_stars": 4,
-        "slug": "yangyang"
-      },
-      {
-        "element": "Havoc",
-        "name": "Yangyang Xuanling",
-        "rarity_stars": 5,
-        "slug": "yangyang-xuanling"
-      },
-      {
-        "element": "Electro",
-        "name": "Yinlin",
-        "rarity_stars": 5,
-        "slug": "yinlin"
-      },
-      {
-        "element": "Glacio",
-        "name": "Youhu",
-        "rarity_stars": 4,
-        "slug": "youhu"
-      },
-      {
-        "element": "Electro",
-        "name": "Yuanwu",
-        "rarity_stars": 4,
-        "slug": "yuanwu"
-      },
-      {
-        "element": "Spectro",
-        "name": "Zani",
-        "rarity_stars": 5,
-        "slug": "zani"
-      },
-      {
-        "element": "Glacio",
-        "name": "Zhezhi",
-        "rarity_stars": 5,
-        "slug": "zhezhi"
-      }
-    ]
-  },
-  "status": "success"
+  "characters": [
+    {
+      "build_available": true,
+      "build_path": "builds/aalto.json",
+      "calculations_path": "calculations/aalto.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/aalto_card.webp",
+      "element": "Aero",
+      "game_id": "1403",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/aalto_icon.webp",
+      "is_new": false,
+      "name": "Aalto",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeav00apoau0bpi33o0g",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "aalto",
+      "unit_id": "11",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/aemeath.json",
+      "calculations_path": "calculations/aemeath.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/math_card.webp",
+      "element": "Fusion",
+      "game_id": "1210",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/math_icon.webp",
+      "is_new": false,
+      "name": "Aemeath",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeij00d7oau01fxhmcfg",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T0.5",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T0.5"
+        }
+      ],
+      "release_version": null,
+      "slug": "aemeath",
+      "unit_id": "49",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": false,
+      "build_path": null,
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/anna_card.webp",
+      "element": "Fusion",
+      "game_id": null,
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/anna_icon.webp",
+      "is_new": false,
+      "name": "Anna",
+      "profile_updated_at": null,
+      "prydwen_id": "cmwp2s4yq009v07o5x97ytt7a",
+      "rarity": 5,
+      "ratings_summary": [],
+      "release_version": "4.x",
+      "slug": "anna",
+      "unit_id": "62",
+      "upcoming": true,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": false,
+      "build_path": null,
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/april_card.webp",
+      "element": "Unknown",
+      "game_id": null,
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/april_icon.webp",
+      "is_new": false,
+      "name": "April",
+      "profile_updated_at": null,
+      "prydwen_id": "cmwp2smaw009y07o5ehwpr7cg",
+      "rarity": 5,
+      "ratings_summary": [],
+      "release_version": "4.x",
+      "slug": "april",
+      "unit_id": "63",
+      "upcoming": true,
+      "weapon_type": "Unknown"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/augusta.json",
+      "calculations_path": "calculations/augusta.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/aug_card.webp",
+      "element": "Electro",
+      "game_id": "1306",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/aug_icon.webp",
+      "is_new": false,
+      "name": "Augusta",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeb300aroau0ggs5lum0",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T1.5",
+          "whimpering_wastes_tier": "T1.5"
+        }
+      ],
+      "release_version": null,
+      "slug": "augusta",
+      "unit_id": "37",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/baizhi.json",
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/baizhi_card.webp",
+      "element": "Glacio",
+      "game_id": "1103",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/baizhi_icon.webp",
+      "is_new": false,
+      "name": "Baizhi",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqebb00atoau0i89jili1",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T3",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "baizhi",
+      "unit_id": "10",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/brant.json",
+      "calculations_path": "calculations/brant.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_brant.webp",
+      "element": "Fusion",
+      "game_id": "1206",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_brant.webp",
+      "is_new": false,
+      "name": "Brant",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqebn00axoau0zxlit6il",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T2",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        },
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T1.5",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T3"
+        }
+      ],
+      "release_version": null,
+      "slug": "brant",
+      "unit_id": "28",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/buling.json",
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/buling_card.webp",
+      "element": "Electro",
+      "game_id": "1307",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/buling_icon.webp",
+      "is_new": false,
+      "name": "Buling",
+      "profile_updated_at": "2026-12-17",
+      "prydwen_id": "cmoxpqebh00avoau06kcn0tdw",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T1",
+          "whimpering_wastes_tier": "T1.5"
+        }
+      ],
+      "release_version": null,
+      "slug": "buling",
+      "unit_id": "43",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": false,
+      "build_path": null,
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/cairn_card.webp",
+      "element": "Unknown",
+      "game_id": null,
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/cairn_icon.webp",
+      "is_new": false,
+      "name": "Cairn",
+      "profile_updated_at": null,
+      "prydwen_id": "cmwp2up6j00a707o5a270alq6",
+      "rarity": 5,
+      "ratings_summary": [],
+      "release_version": "4.x",
+      "slug": "cairn",
+      "unit_id": "66",
+      "upcoming": true,
+      "weapon_type": "Unknown"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/calcharo.json",
+      "calculations_path": "calculations/calcharo.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/kakarot_card.webp",
+      "element": "Electro",
+      "game_id": "1301",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/kakarot_icon.webp",
+      "is_new": false,
+      "name": "Calcharo",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqebt00azoau0rl1qiisd",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "calcharo",
+      "unit_id": "15",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/camellya.json",
+      "calculations_path": "calculations/camellya.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_cam.webp",
+      "element": "Havoc",
+      "game_id": "1603",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_cam.webp",
+      "is_new": false,
+      "name": "Camellya",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqebz00b1oau038n9bmch",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T3",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "camellya",
+      "unit_id": "25",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/cantarella.json",
+      "calculations_path": "calculations/cantarella.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_canta.webp",
+      "element": "Havoc",
+      "game_id": "1607",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_canta.webp",
+      "is_new": false,
+      "name": "Cantarella",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqech00b7oau0poey8olx",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T2",
+          "value_tier": "T2",
+          "whimpering_wastes_tier": "T1"
+        }
+      ],
+      "release_version": null,
+      "slug": "cantarella",
+      "unit_id": "32",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/carlotta.json",
+      "calculations_path": "calculations/carlotta.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_carlotta.webp",
+      "element": "Glacio",
+      "game_id": "1107",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_carlotta.webp",
+      "is_new": false,
+      "name": "Carlotta",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqec600b3oau0lv0h5gv5",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T1.5",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "carlotta",
+      "unit_id": "31",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/cartethyia.json",
+      "calculations_path": "calculations/cartethyia.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/cart_card.webp",
+      "element": "Aero",
+      "game_id": "1409",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/cart_icon.webp",
+      "is_new": false,
+      "name": "Cartethyia",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqecb00b5oau04tnxd39u",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T2",
+          "whimpering_wastes_tier": "T2"
+        }
+      ],
+      "release_version": null,
+      "slug": "cartethyia",
+      "unit_id": "35",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/changli.json",
+      "calculations_path": "calculations/changli.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_changli.webp",
+      "element": "Fusion",
+      "game_id": "1205",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/changli_icon.webp",
+      "is_new": false,
+      "name": "Changli",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqecq00b9oau09eeuksh9",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T2",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T3"
+        }
+      ],
+      "release_version": null,
+      "slug": "changli",
+      "unit_id": "20",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/chisa.json",
+      "calculations_path": "calculations/chisa.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/chisa_card.webp",
+      "element": "Havoc",
+      "game_id": "1508",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/chisa_icon.webp",
+      "is_new": false,
+      "name": "Chisa",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqecw00bboau0927bw5vz",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": null,
+      "slug": "chisa",
+      "unit_id": "41",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/chixia.json",
+      "calculations_path": "calculations/chixia.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/chixia_card.webp",
+      "element": "Fusion",
+      "game_id": "1202",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/chixia_icon.webp",
+      "is_new": false,
+      "name": "Chixia",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqed200bdoau03o3pyheu",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "chixia",
+      "unit_id": "9",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/ciaccona.json",
+      "calculations_path": "calculations/ciaccona.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/cia_card.webp",
+      "element": "Aero",
+      "game_id": "1407",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/cia_icon.webp",
+      "is_new": false,
+      "name": "Ciaccona",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqed900bfoau02r7qbx2c",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T1.5"
+        }
+      ],
+      "release_version": null,
+      "slug": "ciaccona",
+      "unit_id": "34",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/danjin.json",
+      "calculations_path": "calculations/danjin.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/danjin_card.webp",
+      "element": "Havoc",
+      "game_id": "1602",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/danjin_icon.webp",
+      "is_new": false,
+      "name": "Danjin",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqede00bhoau0f2fe8b3v",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T3",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T3"
+        }
+      ],
+      "release_version": null,
+      "slug": "danjin",
+      "unit_id": "6",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/denia.json",
+      "calculations_path": "calculations/denia.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/denia_card.webp",
+      "element": "Fusion",
+      "game_id": "51",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/denia_sm.webp",
+      "is_new": false,
+      "name": "Denia",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqejc00dhoau0j9ybvn7i",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T1",
+          "whimpering_wastes_tier": "T0.5"
+        }
+      ],
+      "release_version": "3.3",
+      "slug": "denia",
+      "unit_id": "51",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/encore.json",
+      "calculations_path": "calculations/encore.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/encore_card.webp",
+      "element": "Fusion",
+      "game_id": "1203",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/encore_icon.webp",
+      "is_new": false,
+      "name": "Encore",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqedl00bjoau0uosel3fo",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T3",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "encore",
+      "unit_id": "13",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/galbrena.json",
+      "calculations_path": "calculations/galbrena.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/gal_card.webp",
+      "element": "Fusion",
+      "game_id": "1208",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/gal_icon.webp",
+      "is_new": false,
+      "name": "Galbrena",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqedr00bloau0ingfycz1",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T2",
+          "whimpering_wastes_tier": "T1.5"
+        }
+      ],
+      "release_version": null,
+      "slug": "galbrena",
+      "unit_id": "39",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": false,
+      "build_path": null,
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/gordia_card.webp",
+      "element": "Unknown",
+      "game_id": null,
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/gordia_icon.webp",
+      "is_new": false,
+      "name": "Gordia",
+      "profile_updated_at": null,
+      "prydwen_id": "cmwp2tbdx00h707qpnnbky6ay",
+      "rarity": 5,
+      "ratings_summary": [],
+      "release_version": "4.x",
+      "slug": "gordia",
+      "unit_id": "64",
+      "upcoming": true,
+      "weapon_type": "Unknown"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/hiyuki.json",
+      "calculations_path": "calculations/hiyuki.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/hiyuki_card.webp",
+      "element": "Glacio",
+      "game_id": "1108",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/hiyuki_sm.webp",
+      "is_new": false,
+      "name": "Hiyuki",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqej600dfoau0xerwriar",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T0",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": null,
+      "slug": "hiyuki",
+      "unit_id": "50",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/hsin.json",
+      "calculations_path": "calculations/hsin.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/hsin_card.webp",
+      "element": "Electro",
+      "game_id": "54",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/hsin_icon.webp",
+      "is_new": false,
+      "name": "Hsin",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmqfhk81w001607o63yearb91",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T0",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": "3.7",
+      "slug": "hsin",
+      "unit_id": "54",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/iuno.json",
+      "calculations_path": "calculations/iuno.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/iuno_card.webp",
+      "element": "Aero",
+      "game_id": "1410",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/ioun_icon.webp",
+      "is_new": false,
+      "name": "Iuno",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqedw00bnoau0zgbts61l",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T4"
+        },
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T1",
+          "whimpering_wastes_tier": "T1"
+        }
+      ],
+      "release_version": null,
+      "slug": "iuno",
+      "unit_id": "38",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": false,
+      "build_path": null,
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/iya_card.webp",
+      "element": "Unknown",
+      "game_id": null,
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/iya_icon.webp",
+      "is_new": false,
+      "name": "Iya",
+      "profile_updated_at": null,
+      "prydwen_id": "cmwp2vb8m00ad07o5gmd9h4lx",
+      "rarity": 5,
+      "ratings_summary": [],
+      "release_version": "4.x",
+      "slug": "iya",
+      "unit_id": "67",
+      "upcoming": true,
+      "weapon_type": "Unknown"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/jianxin.json",
+      "calculations_path": "calculations/jianxin.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/jiaxin_card.webp",
+      "element": "Aero",
+      "game_id": "1405",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/jiaxin_icon.webp",
+      "is_new": false,
+      "name": "Jianxin",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqee200bpoau0917c7suj",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "jianxin",
+      "unit_id": "18",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/jingran.json",
+      "calculations_path": "calculations/jingran.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/jingran_card.webp",
+      "element": "Fusion",
+      "game_id": "59",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/jingran_icon.webp",
+      "is_new": false,
+      "name": "Jingran",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmqfhz92u000w07snfnm454ks",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T1"
+        }
+      ],
+      "release_version": "3.6",
+      "slug": "jingran",
+      "unit_id": "59",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/jinhsi.json",
+      "calculations_path": "calculations/jinhsi.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/jihni_card.webp",
+      "element": "Spectro",
+      "game_id": "1304",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/jihni_icon.webp",
+      "is_new": false,
+      "name": "Jinhsi",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqee800broau0kztkhhxp",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T1.5",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T1"
+        }
+      ],
+      "release_version": null,
+      "slug": "jinhsi",
+      "unit_id": "19",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/jiyan.json",
+      "calculations_path": "calculations/jiyan.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/jiyan_card.webp",
+      "element": "Aero",
+      "game_id": "1404",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/jiyan_icon.webp",
+      "is_new": false,
+      "name": "Jiyan",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeee00btoau0p5bpp9eo",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T2",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "jiyan",
+      "unit_id": "14",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/lily.json",
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lily_card.webp",
+      "element": "Spectro",
+      "game_id": "61",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lily_icon.webp",
+      "is_new": true,
+      "name": "Lily",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmuzcgzur02oi07lda69yiaxr",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T1",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": "3.8",
+      "slug": "lily",
+      "unit_id": "61",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/lingyang.json",
+      "calculations_path": "calculations/lingyang.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/ling_card.webp",
+      "element": "Glacio",
+      "game_id": "1104",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/ling_icon.webp",
+      "is_new": false,
+      "name": "Lingyang",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeek00bvoau0j0zd4i3u",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T3",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "lingyang",
+      "unit_id": "17",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": false,
+      "build_path": null,
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lucielle_card.webp",
+      "element": "Spectro",
+      "game_id": null,
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lucielle_icon.webp",
+      "is_new": false,
+      "name": "Lucielle",
+      "profile_updated_at": null,
+      "prydwen_id": "cmwp2u8t900a107o564zs39di",
+      "rarity": 5,
+      "ratings_summary": [],
+      "release_version": "4.x",
+      "slug": "lucielle",
+      "unit_id": "65",
+      "upcoming": true,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/lucilla.json",
+      "calculations_path": "calculations/lucilla.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/47_card.webp",
+      "element": "Glacio",
+      "game_id": "1109",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/47_icon.webp",
+      "is_new": false,
+      "name": "Lucilla",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeip00d9oau0gmij17ly",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T0",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": "3.4",
+      "slug": "lucilla",
+      "unit_id": "47",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/lucy.json",
+      "calculations_path": "calculations/lucy.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lucy_card.webp",
+      "element": "Spectro",
+      "game_id": "1511",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lucy_icon.webp",
+      "is_new": false,
+      "name": "Lucy",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cuid_8343ee63160c6a34fbd62607b8c2ce95",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T2",
+          "whimpering_wastes_tier": "T3"
+        }
+      ],
+      "release_version": "3.4",
+      "slug": "lucy",
+      "unit_id": "52",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/lumi.json",
+      "calculations_path": "calculations/lumi.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_lumi.webp",
+      "element": "Electro",
+      "game_id": "1504",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_lumi.webp",
+      "is_new": false,
+      "name": "Lumi",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeep00bxoau0lxf89qyy",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "lumi",
+      "unit_id": "26",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/lupa.json",
+      "calculations_path": "calculations/lupa.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/lupa_card.webp",
+      "element": "Fusion",
+      "game_id": "1207",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/lupa_icon.webp",
+      "is_new": false,
+      "name": "Lupa",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeev00bzoau06qb8pt4k",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T2",
+          "whimpering_wastes_tier": "T1"
+        }
+      ],
+      "release_version": null,
+      "slug": "lupa",
+      "unit_id": "36",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/luuk-herssen.json",
+      "calculations_path": "calculations/luuk-herssen.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/45_card.webp",
+      "element": "Spectro",
+      "game_id": "1510",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/45_icon.webp",
+      "is_new": false,
+      "name": "Luuk Herssen",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeiu00dboau06u3hr9rz",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T0.5",
+          "value_tier": "T1.5",
+          "whimpering_wastes_tier": "T2"
+        }
+      ],
+      "release_version": null,
+      "slug": "luuk-herssen",
+      "unit_id": "45",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/lynae.json",
+      "calculations_path": "calculations/lynae.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/48_card.webp",
+      "element": "Spectro",
+      "game_id": "1509",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/48_icon.webp",
+      "is_new": false,
+      "name": "Lynae",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqei700d3oau0szxc4v5t",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T0.5",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T0.5"
+        }
+      ],
+      "release_version": null,
+      "slug": "lynae",
+      "unit_id": "48",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/mornye.json",
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/46_card.webp",
+      "element": "Fusion",
+      "game_id": "1209",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/46_icon.webp",
+      "is_new": false,
+      "name": "Mornye",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeid00d5oau0utoz3fwp",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T1"
+        }
+      ],
+      "release_version": null,
+      "slug": "mornye",
+      "unit_id": "46",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/mortefi.json",
+      "calculations_path": "calculations/mortefi.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/mortefi_card.webp",
+      "element": "Fusion",
+      "game_id": "1204",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/mortefi_icon.webp",
+      "is_new": false,
+      "name": "Mortefi",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqef100c1oau0z15xb2d2",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T1.5",
+          "whimpering_wastes_tier": "T2"
+        }
+      ],
+      "release_version": null,
+      "slug": "mortefi",
+      "unit_id": "7",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/phoebe.json",
+      "calculations_path": "calculations/phoebe.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_phoebe.webp",
+      "element": "Spectro",
+      "game_id": "1506",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_phoebe.webp",
+      "is_new": false,
+      "name": "Phoebe",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqef700c3oau0c463d00n",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T2",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        },
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T2",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T3"
+        }
+      ],
+      "release_version": null,
+      "slug": "phoebe",
+      "unit_id": "27",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/phrolova.json",
+      "calculations_path": "calculations/phrolova.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/phr_card.webp",
+      "element": "Havoc",
+      "game_id": "1608",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/phr_icon.webp",
+      "is_new": false,
+      "name": "Phrolova",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqefh00c5oau09effyl51",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": null,
+      "slug": "phrolova",
+      "unit_id": "42",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/qingxiao.json",
+      "calculations_path": "calculations/qingxiao.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/qingxiao_card.webp",
+      "element": "Aero",
+      "game_id": "55",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/qingxiao_icon.webp",
+      "is_new": false,
+      "name": "Qingxiao",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmqfhui92000u07obe31c8q66",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T1",
+          "whimpering_wastes_tier": "T0.5"
+        }
+      ],
+      "release_version": "3.6",
+      "slug": "qingxiao",
+      "unit_id": "55",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/qiuyuan.json",
+      "calculations_path": "calculations/qiuyuan.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/qiu_card.webp",
+      "element": "Aero",
+      "game_id": "1411",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/qiu_icon.webp",
+      "is_new": false,
+      "name": "Qiuyuan",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqefn00c7oau06keclpsp",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T0.5",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": null,
+      "slug": "qiuyuan",
+      "unit_id": "40",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/rebecca.json",
+      "calculations_path": "calculations/rebecca.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/rebecca_card.webp",
+      "element": "Electro",
+      "game_id": "1308",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/rebecca_icon.webp",
+      "is_new": false,
+      "name": "Rebecca",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cuid_5f97194ba4117148c7c10088e83832ec",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T0.5",
+          "value_tier": "T1.5",
+          "whimpering_wastes_tier": "T1.5"
+        }
+      ],
+      "release_version": "3.4",
+      "slug": "rebecca",
+      "unit_id": "53",
+      "upcoming": false,
+      "weapon_type": "Pistols"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/roccia.json",
+      "calculations_path": "calculations/roccia.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_roccia.webp",
+      "element": "Havoc",
+      "game_id": "1606",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_roccia.webp",
+      "is_new": false,
+      "name": "Roccia",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqefs00c9oau0s9yoa9w1",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T3",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T2"
+        }
+      ],
+      "release_version": "3.4",
+      "slug": "roccia",
+      "unit_id": "29",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/rover-aero.json",
+      "calculations_path": "calculations/rover-aero.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/rover_card.webp",
+      "element": "Aero",
+      "game_id": "1408",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/rover_icon.webp",
+      "is_new": false,
+      "name": "Rover (Aero)",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqefy00cboau066m3dc0b",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T1.5",
+          "value_tier": "T1.5",
+          "whimpering_wastes_tier": "T2"
+        }
+      ],
+      "release_version": null,
+      "slug": "rover-aero",
+      "unit_id": "33",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/rover-electro.json",
+      "calculations_path": "calculations/rover-electro.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/rover_card.webp",
+      "element": "Electro",
+      "game_id": "60",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/rover_icon.webp",
+      "is_new": false,
+      "name": "Rover (Electro)",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmqvxblym002607l8u4xa7i3s",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T2",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T4"
+        },
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T1",
+          "whimpering_wastes_tier": "T1"
+        }
+      ],
+      "release_version": "3.5",
+      "slug": "rover-electro",
+      "unit_id": "60",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/rover-havoc.json",
+      "calculations_path": "calculations/rover-havoc.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/rover_card.webp",
+      "element": "Havoc",
+      "game_id": "1502",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/rover_icon.webp",
+      "is_new": false,
+      "name": "Rover (Havoc)",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqega00cfoau0r8n0vday",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "rover-havoc",
+      "unit_id": "2",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/rover-spectro.json",
+      "calculations_path": "calculations/rover-spectro.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/rover_card.webp",
+      "element": "Spectro",
+      "game_id": "1501",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/rover_icon.webp",
+      "is_new": false,
+      "name": "Rover (Spectro)",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeg400cdoau0mkkr7bq0",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T2",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "rover-spectro",
+      "unit_id": "1",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/sanhua.json",
+      "calculations_path": "calculations/sanhua.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/senhua_card.webp",
+      "element": "Glacio",
+      "game_id": "1102",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/senhua_icon.webp",
+      "is_new": false,
+      "name": "Sanhua",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqegg00choau04a328z76",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T1",
+          "value_tier": "T1.5",
+          "whimpering_wastes_tier": "T3"
+        }
+      ],
+      "release_version": null,
+      "slug": "sanhua",
+      "unit_id": "8",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/sigrika.json",
+      "calculations_path": "calculations/sigrika.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/44_card.webp",
+      "element": "Aero",
+      "game_id": "1412",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/44_icon.webp",
+      "is_new": false,
+      "name": "Sigrika",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqej000ddoau07rim1r0o",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T0.5",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": null,
+      "slug": "sigrika",
+      "unit_id": "44",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": false,
+      "build_path": null,
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/simulsys_card.webp",
+      "element": "Unknown",
+      "game_id": null,
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/simulsys_icon.webp",
+      "is_new": false,
+      "name": "Simulsys",
+      "profile_updated_at": null,
+      "prydwen_id": "cmwp2vsm700aj07o5kda6fewp",
+      "rarity": 5,
+      "ratings_summary": [],
+      "release_version": "4.x",
+      "slug": "simulsys",
+      "unit_id": "68",
+      "upcoming": true,
+      "weapon_type": "Unknown"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/suisui.json",
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/suisui_card.webp",
+      "element": "Glacio",
+      "game_id": "57",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/suisui_icon.webp",
+      "is_new": false,
+      "name": "Suisui",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmqfhxo0r001907phun72yyur",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T0",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": "3.5",
+      "slug": "suisui",
+      "unit_id": "57",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/suoming.json",
+      "calculations_path": "calculations/suoming.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/suoming_card.webp",
+      "element": "Electro",
+      "game_id": "58",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/suoming_icon.webp",
+      "is_new": false,
+      "name": "Suoming",
+      "profile_updated_at": "2026-12-04",
+      "prydwen_id": "cmqfhykun001h07pn5c7uo5br",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T0.5",
+          "value_tier": "T1.5",
+          "whimpering_wastes_tier": "T3"
+        },
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T1",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": "3.7",
+      "slug": "suoming",
+      "unit_id": "58",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/taoqi.json",
+      "calculations_path": "calculations/taoqi.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/taoqi_card.webp",
+      "element": "Havoc",
+      "game_id": "1601",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/taoqi_icon.webp",
+      "is_new": false,
+      "name": "Taoqi",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqegl00cjoau0efv7qfpg",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "taoqi",
+      "unit_id": "3",
+      "upcoming": false,
+      "weapon_type": "Broadblade"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/the-shorekeeper.json",
+      "calculations_path": "calculations/the-shorekeeper.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_keeper.webp",
+      "element": "Spectro",
+      "game_id": "1505",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_keeper.webp",
+      "is_new": false,
+      "name": "The Shorekeeper",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqegr00cloau0ir9sc9q4",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T0"
+        }
+      ],
+      "release_version": null,
+      "slug": "the-shorekeeper",
+      "unit_id": "24",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/verina.json",
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/verina_card.webp",
+      "element": "Spectro",
+      "game_id": "1503",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/verina_icon.webp",
+      "is_new": false,
+      "name": "Verina",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqegx00cnoau0ly7gjt8e",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T0.5",
+          "value_tier": "T0.5",
+          "whimpering_wastes_tier": "T0.5"
+        }
+      ],
+      "release_version": null,
+      "slug": "verina",
+      "unit_id": "12",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/xiangli-yao.json",
+      "calculations_path": "calculations/xiangli-yao.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_xiang.webp",
+      "element": "Electro",
+      "game_id": "1305",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_xiang.webp",
+      "is_new": false,
+      "name": "Xiangli Yao",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeh300cpoau06e8oujy5",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T3",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "xiangli-yao",
+      "unit_id": "21",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/yangyang.json",
+      "calculations_path": "calculations/yangyang.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/yang_card.webp",
+      "element": "Aero",
+      "game_id": "1402",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/yang_icon.png",
+      "is_new": false,
+      "name": "Yangyang",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqeh800croau05ohedldu",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "yangyang",
+      "unit_id": "4",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/yangyang-xuanling.json",
+      "calculations_path": "calculations/yangyang-xuanling.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/yangyang-xuanling_card.webp",
+      "element": "Havoc",
+      "game_id": "56",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/yangyang-xuanling_icon.webp",
+      "is_new": false,
+      "name": "Yangyang Xuanling",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmqfhvrbi000o08pqbg1kqhzo",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T0",
+          "value_tier": "T1",
+          "whimpering_wastes_tier": "T1.5"
+        }
+      ],
+      "release_version": "3.5",
+      "slug": "yangyang-xuanling",
+      "unit_id": "56",
+      "upcoming": false,
+      "weapon_type": "Sword"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/yinlin.json",
+      "calculations_path": "calculations/yinlin.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/yinglin_card.webp",
+      "element": "Electro",
+      "game_id": "1302",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/yinglin_icon.webp",
+      "is_new": false,
+      "name": "Yinlin",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqehe00ctoau0t08mrn8s",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T3",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "yinlin",
+      "unit_id": "16",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/youhu.json",
+      "calculations_path": null,
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_youhu.webp",
+      "element": "Glacio",
+      "game_id": "1106",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_youhu.webp",
+      "is_new": false,
+      "name": "Youhu",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqehj00cvoau0fafglsnh",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "youhu",
+      "unit_id": "23",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/yuanwu.json",
+      "calculations_path": "calculations/yuanwu.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/yuanwu_card.webp",
+      "element": "Electro",
+      "game_id": "1303",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/yuanwu_icon.webp",
+      "is_new": false,
+      "name": "Yuanwu",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqehp00cxoau02olkptml",
+      "rarity": 4,
+      "ratings_summary": [
+        {
+          "role": "support",
+          "tower_of_adversity_tier": "T4",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "yuanwu",
+      "unit_id": "5",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/zani.json",
+      "calculations_path": "calculations/zani.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_zani.webp",
+      "element": "Spectro",
+      "game_id": "1507",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_zani.webp",
+      "is_new": false,
+      "name": "Zani",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqei000d1oau0dhivc0xs",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "dps",
+          "tower_of_adversity_tier": "T2",
+          "value_tier": "T3",
+          "whimpering_wastes_tier": "T3"
+        }
+      ],
+      "release_version": null,
+      "slug": "zani",
+      "unit_id": "30",
+      "upcoming": false,
+      "weapon_type": "Gauntlets"
+    },
+    {
+      "build_available": true,
+      "build_path": "builds/zhezhi.json",
+      "calculations_path": "calculations/zhezhi.json",
+      "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/card_zhe.webp",
+      "element": "Glacio",
+      "game_id": "1105",
+      "icon_url": "https://cdn.prydwen.gg/images/ww/characters/icon_zhe.webp",
+      "is_new": false,
+      "name": "Zhezhi",
+      "profile_updated_at": "2026-11-12",
+      "prydwen_id": "cmoxpqehu00czoau0wtt5vxco",
+      "rarity": 5,
+      "ratings_summary": [
+        {
+          "role": "hybrid",
+          "tower_of_adversity_tier": "T3",
+          "value_tier": "T4",
+          "whimpering_wastes_tier": "T4"
+        }
+      ],
+      "release_version": null,
+      "slug": "zhezhi",
+      "unit_id": "22",
+      "upcoming": false,
+      "weapon_type": "Rectifier"
+    }
+  ],
+  "count": 68,
+  "schema_version": 2
 }

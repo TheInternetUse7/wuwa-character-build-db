@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 0,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 147302,
+      "source": "Skill"
+    },
+    {
+      "damage": 99972,
+      "source": "Liberation"
+    },
+    {
+      "damage": 8613,
+      "source": "Intro"
+    },
+    {
+      "damage": 29494,
+      "source": "Outro"
+    },
+    {
+      "damage": 22538,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Inferno Rider",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Fusion DMG",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Molten Rift"
+        ],
+        "substats": "ATK (45%), CRIT Rate (42%), CRIT DMG (84%)",
+        "weapon": "Static Mist",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Chixia",
+        "slug": "chixia"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 257500,
+          "S1": 270391,
+          "S2": 270391,
+          "S3": 277449,
+          "S4": 277449,
+          "S5": 307919,
+          "S6": 307919
+        },
+        "dps": {
+          "S0": 29162,
+          "S1": 30622,
+          "S2": 30622,
+          "S3": 31421,
+          "S4": 31421,
+          "S5": 34872,
+          "S6": 34872
+        },
+        "time_seconds": 8.83
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "chixia"
+}

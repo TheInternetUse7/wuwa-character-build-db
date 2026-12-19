@@ -1,0 +1,1786 @@
+{
+  "count": 50,
+  "items": [
+    {
+      "id": "6000059",
+      "name": "Jué",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "2": [
+            "34.96%",
+            "13.98%",
+            "46%",
+            "11.5%"
+          ],
+          "3": [
+            "39.52%",
+            "15.81%",
+            "52%",
+            "13%"
+          ],
+          "4": [
+            "44.08%",
+            "17.63%",
+            "58%",
+            "14.5%"
+          ],
+          "5": [
+            "48.64%",
+            "19.46%",
+            "64%",
+            "16%"
+          ]
+        },
+        "template": "Summon Jué to the aid. Jué soars through the air, dealing {0} Spectro DMG, and summons thunderbolts that strike nearby enemies up to 5 times, each hit dealing {1} Spectro DMG. Jué then spirals downward, attacking surrounding enemies twice, each hit dealing {0} Spectro DMG. Casting this Echo Skill grants the Resonator a Blessing of Time effect that lasts 15s, during when:\n\n- The Resonator gains 16% Resonance Skill DMG Bonus.\n\n- When the Resonator's Resonance Skill hits the target, inflict {3} Spectro DMG 1 time per second for 15s, considered as the Resonator's Resonance Skill DMG.\n\nCD: 20s."
+      },
+      "slug": "ju",
+      "sonata_groups": [
+        5
+      ]
+    },
+    {
+      "id": "6000060",
+      "name": "Fallacy of No Return",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "2": [
+            "11.4%",
+            "1.14%",
+            "14.25%"
+          ],
+          "3": [
+            "12.88%",
+            "1.29%",
+            "16.11%"
+          ],
+          "4": [
+            "14.37%",
+            "1.44%",
+            "17.97%"
+          ],
+          "5": [
+            "15.86%",
+            "1.58%",
+            "19.82%"
+          ]
+        },
+        "template": "Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to {0} of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for 20s.\n\nHold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to {1} of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to {2} of max HP.\n\nCD: 20s."
+      },
+      "slug": "fallacy-of-no-return",
+      "sonata_groups": [
+        7
+      ]
+    },
+    {
+      "id": "6000104",
+      "name": "Capitaneus",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "79.20%",
+            "39.60%"
+          ],
+          "3": [
+            "92.40%",
+            "46.20%"
+          ],
+          "4": [
+            "105.60%",
+            "52.80%"
+          ],
+          "5": [
+            "118.80%",
+            "59.40%"
+          ]
+        },
+        "template": "Summon a Capitaneus to jump up and smash enemies, dealing {0} Spectro DMG. This attack generates 4 extra Merciless Judgements, each dealing {1} Spectro DMG. The Resonator with this Echo equipped in their main slot gains 12.00% Spectro DMG Bonus and 12.00% Heavy Attack DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "capitaneus",
+      "sonata_groups": [
+        11,
+        15,
+        17,
+        16
+      ]
+    },
+    {
+      "id": "6000105",
+      "name": "Nightmare: Lampylumen Myriad",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "182.40%"
+          ],
+          "3": [
+            "212.80%"
+          ],
+          "4": [
+            "243.20%"
+          ],
+          "5": [
+            "273.60%"
+          ]
+        },
+        "template": "Summon a Nightmare: Lampylumen Myriad and attack nearby enemies, dealing {0} Glacio DMG. The Resonator with this Echo equipped in their main slot gains 12.00% Glacio DMG Bonus and has their Coordinated Attack DMG increased by 30.00%.\n\nCD: 20s."
+      },
+      "slug": "nightmare-lampylumen-myriad",
+      "sonata_groups": [
+        10,
+        13
+      ]
+    },
+    {
+      "id": "6000106",
+      "name": "Reminiscence: Fleurdelys",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "18.24%",
+            "91.20%"
+          ],
+          "3": [
+            "21.28%",
+            "106.40%"
+          ],
+          "4": [
+            "24.32%",
+            "121.60%"
+          ],
+          "5": [
+            "27.36%",
+            "136.80%"
+          ]
+        },
+        "template": "Summon the Windcleaver to attack the target, dealing {0} Aero DMG 8 times and {1} Aero DMG once. The Resonator with this Echo equipped in their main slot gains 10.00% Aero DMG Bonus. If this Resonator is Rover: Aero or Cartethyia, grant another 10.00% Aero DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "reminiscence-fleurdelys",
+      "sonata_groups": [
+        15,
+        17
+      ]
+    },
+    {
+      "id": "6000113",
+      "name": "Nightmare: Kelpie",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "270%"
+          ],
+          "3": [
+            "315%"
+          ],
+          "4": [
+            "360%"
+          ],
+          "5": [
+            "405%"
+          ]
+        },
+        "template": "Transform into Nightmare: Kelpie to attack nearby targets, dealing {0} Glacio DMG. The Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Aero DMG Bonus. Switching out the Resonator with Outro Skill summons Nightmares: Kelpie to deal 405.00% Aero DMG.\n\nCD: 25s."
+      },
+      "slug": "nightmare-kelpie",
+      "sonata_groups": [
+        15,
+        17
+      ]
+    },
+    {
+      "id": "6000114",
+      "name": "Lioness of Glory",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "54.72%",
+            "127.68%"
+          ],
+          "3": [
+            "63.84%",
+            "148.96%"
+          ],
+          "4": [
+            "72.96%",
+            "170.24%"
+          ],
+          "5": [
+            "82.08%",
+            "191.52%"
+          ]
+        },
+        "template": "Summon the Halberd of Glory to crush an area, dealing {0} Fusion DMG to nearby targets, and then blast off after a short delay, dealing {1} Fusion DMG. The Resonator with this Echo equipped in the main slot gains 12.00% Fusion DMG Bonus and 12.00% Resonance Liberation DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "lioness-of-glory",
+      "sonata_groups": [
+        16
+      ]
+    },
+    {
+      "id": "6000115",
+      "name": "Nightmare: Hecate",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "101.59%"
+          ],
+          "3": [
+            "118.52%"
+          ],
+          "4": [
+            "135.46%"
+          ],
+          "5": [
+            "152.39%"
+          ]
+        },
+        "template": "Transform into Nightmare: Hecate. Leap up and smash down, dealing 3 stages of damage, each dealing Havoc DMG equal to {0} of her ATK. The Resonator with the Echo equipped in the main slot gains 12.00% Havoc DMG Bonus and 20.00% Echo Skill DMG Bonus.\n\nCD: 25s."
+      },
+      "slug": "nightmare-hecate",
+      "sonata_groups": [
+        18
+      ]
+    },
+    {
+      "id": "6000116",
+      "name": "Reminiscence: Fenrico",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "182.40%"
+          ],
+          "3": [
+            "212.80%"
+          ],
+          "4": [
+            "243.20%"
+          ],
+          "5": [
+            "273.60%"
+          ]
+        },
+        "template": "Summon the Talons of Decree to attack nearby enemies, dealing {0} Aero DMG. The Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 12.00% Heavy Attack DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "reminiscence-fenrico",
+      "sonata_groups": [
+        18,
+        20
+      ]
+    },
+    {
+      "id": "6000120",
+      "name": "Corrosaurus",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "182.40%"
+          ],
+          "3": [
+            "212.80%"
+          ],
+          "4": [
+            "243.20%"
+          ],
+          "5": [
+            "273.60%"
+          ]
+        },
+        "template": "Summon a Corrosaurus to attack enemies, dealing {0} Fusion DMG. The Resonator with this Echo equipped in the main slot gains 12.00% Fusion DMG Bonus and 20.00% Echo Skill DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "corrosaurus",
+      "sonata_groups": [
+        16,
+        21
+      ]
+    },
+    {
+      "id": "6000121",
+      "name": "The False Sovereign",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "36.90%",
+            "270.00%"
+          ],
+          "3": [
+            "43.05%",
+            "315.00%"
+          ],
+          "4": [
+            "49.20%",
+            "360.00%"
+          ],
+          "5": [
+            "55.35%",
+            "405.00%"
+          ]
+        },
+        "template": "Transform into the False Sovereign and dash forward in a spinning strike, dealing {0} Electro DMG 4 times. The Resonator with this Echo equipped in the main slot gains 12.00% Electro DMG Bonus and 12.00% Heavy Attack DMG Bonus. Upon casting Intro Skill, the False Sovereign is also summoned to deal {1} Electro DMG. Start with 2 charges. Gain 1 charge every 8s, up to 2 charges.\n\nCD: 8s."
+      },
+      "slug": "the-false-sovereign",
+      "sonata_groups": [
+        19
+      ]
+    },
+    {
+      "id": "6000160",
+      "name": "Lady of the Sea",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "9.12%",
+            "109.44%"
+          ],
+          "3": [
+            "10.64%",
+            "127.68%"
+          ],
+          "4": [
+            "12.16%",
+            "145.92%"
+          ],
+          "5": [
+            "13.68%",
+            "164.16%"
+          ]
+        },
+        "template": "Summon a Tidestorm to deal {0} Aero DMG ten times and {1} Aero DMG one time to enemies. The Resonator with this Echo equipped in the main slot gains 12.00% Aero DMG Bonus and 12.00% Resonance Liberation DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "lady-of-the-sea",
+      "sonata_groups": [
+        19
+      ]
+    },
+    {
+      "id": "6000167",
+      "name": "Reminiscence: Threnodian - Leviathan",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "87.36%"
+          ],
+          "3": [
+            "101.92%"
+          ],
+          "4": [
+            "116.48%"
+          ],
+          "5": [
+            "131.04%"
+          ]
+        },
+        "template": "Summon a Collapsing Horizon, dealing two instances of {0} Havoc DMG to the nearby enemies and obtaining the Core of Collapse for 15s. While it lasts, Core of Collapse deals 24.57% Havoc DMG when the active Resonator in the team deals damage. This effect can be triggered once every 0.5s, up to 8. Enemies with Havoc Bane take 100% more DMG from this effect. The Resonator with this Echo equipped in the main slot gains 12% Havoc DMG Bonus and 12% Resonance Liberation DMG Bonus.\n\nCD: 25s."
+      },
+      "slug": "reminiscence-threnodian-leviathan",
+      "sonata_groups": [
+        21,
+        22
+      ]
+    },
+    {
+      "id": "6000179",
+      "name": "Twin Nova: Nebulous Cannon",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "53.67%"
+          ],
+          "3": [
+            "62.62%"
+          ],
+          "4": [
+            "71.56%"
+          ],
+          "5": [
+            "80.51%"
+          ]
+        },
+        "template": "Transform into a Twin Nova: Nebulous Cannon to slash enemies twice, with each attack dealing {0} Spectro DMG.\n\nThe Resonator with this Echo equipped in the main slot gains 12.00% Spectro DMG Bonus and 12.00% Basic Attack DMG Bonus.\n\nCD: 8s.\n\nIf Twin Nova: Collapsar Blade is equipped in another slot on the Resonator: Casting Echo Skill unleashes both Nebulous Cannon and Collapsar Blade skills in quick succession, but the DMG Bonus from the Echo in the main slot remains unchanged. DMG dealt by Twin Nova: Collapsar Blade becomes Spectro DMG. Casting Basic Attacks grants 1 stack of Dyad Origins. Casting Resonance Skill grants 3 stacks of Dyad Origins. Dyad Origins can stack up to 6 times and lasts for 8s. Each stack increases Echo Skill DMG by 10%, and all stacks are cleared after this Echo Skill ends. This skill is capped at 2 uses. Initially, this skill can be used 2 times, with 1 use added every 8s."
+      },
+      "slug": "twin-nova-nebulous-cannon",
+      "sonata_groups": [
+        25,
+        27
+      ]
+    },
+    {
+      "id": "6000184",
+      "name": "Spacetrek Explorer",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "0"
+          ],
+          "3": [
+            "0"
+          ],
+          "4": [
+            "0"
+          ],
+          "5": [
+            "0"
+          ]
+        },
+        "template": "Summon a Spacetrek Explorer to grant nearby active Resonators in the team a Shield equal to 10% of the summoner's Max HP for 4s.\n\nCD: 20s."
+      },
+      "slug": "spacetrek-explorer",
+      "sonata_groups": [
+        23,
+        27,
+        28
+      ]
+    },
+    {
+      "id": "6000189",
+      "name": "Hyvatia",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "18.24%"
+          ],
+          "3": [
+            "21.28%"
+          ],
+          "4": [
+            "24.32%"
+          ],
+          "5": [
+            "27.36%"
+          ]
+        },
+        "template": "Summon Hyvatia in mid-air to fire lasers at enemies, dealing {0} Spectro DMG 10 times.\n\nCasting Outro Skill within 15s after summoning Hyvatia grants 10.00% All-Attribute DMG Bonus to the Intro Skill of the incoming Resonator for 15s.\n\nCD: 20s."
+      },
+      "slug": "hyvatia",
+      "sonata_groups": [
+        24,
+        25
+      ]
+    },
+    {
+      "id": "6000190",
+      "name": "Reactor Husk",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "234%"
+          ],
+          "3": [
+            "273%"
+          ],
+          "4": [
+            "312%"
+          ],
+          "5": [
+            "351%"
+          ]
+        },
+        "template": "Transform into Reactor Husk, jumping into the air and unleashing a heavy slash that deals {0} Fusion DMG to enemies.\n\nThe Resonator with this Echo equipped in their main slot gain 10.00% Energy Regen.\n\nCD: 20s."
+      },
+      "slug": "reactor-husk",
+      "sonata_groups": [
+        23,
+        27
+      ]
+    },
+    {
+      "id": "6000191",
+      "name": "Sigillum",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "45.60%",
+            "136.80%"
+          ],
+          "3": [
+            "53.20%",
+            "159.60%"
+          ],
+          "4": [
+            "60.80%",
+            "182.40%"
+          ],
+          "5": [
+            "68.40%",
+            "205.20%"
+          ]
+        },
+        "template": "Summon Sigillum to unleash two attacks, dealing {0} and {1} Fusion DMG respectively.\n\nWhen equipped in the main slot by Aemeath, it grants 25.00% Resonance Liberation DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "sigillum",
+      "sonata_groups": [
+        26
+      ]
+    },
+    {
+      "id": "6000192",
+      "name": "Nameless Explorer",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "182.40%"
+          ],
+          "3": [
+            "212.80%"
+          ],
+          "4": [
+            "243.20%"
+          ],
+          "5": [
+            "273.60%"
+          ]
+        },
+        "template": "Summon Nameless Explorer to attack enemies along its path, dealing {0} Aero DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 20.00% Echo Skill DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "nameless-explorer",
+      "sonata_groups": [
+        28,
+        29
+      ]
+    },
+    {
+      "id": "6000195",
+      "name": "Glommoth",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "182.40%"
+          ],
+          "3": [
+            "212.80%"
+          ],
+          "4": [
+            "243.20%"
+          ],
+          "5": [
+            "273.60%"
+          ]
+        },
+        "template": "Summon a Glommoth to stomp enemies, dealing {0} Glacio DMG.\n\nCasting Outro Skill within 15s after summoning Glommoth grants 12.00% Glacio DMG Bonus to the incoming Resonator for 15s.\n\nCD: 20s."
+      },
+      "slug": "glommoth",
+      "sonata_groups": [
+        26,
+        30
+      ]
+    },
+    {
+      "id": "6000198",
+      "name": "Voidwing Moth",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "270.00%",
+            "32.89%"
+          ],
+          "3": [
+            "315.00%",
+            "38.37%"
+          ],
+          "4": [
+            "360.00%",
+            "43.85%"
+          ],
+          "5": [
+            "405.00%",
+            "49.33%"
+          ]
+        },
+        "template": "Press Echo Skill to transform into Voidwing Moth, dealing {0} Spectro DMG to nearby enemies.\n\nHold Echo Skill to continuously attack, dealing up to 12 instances of {1} Spectro DMG.\n\nWithin 15s after using this Echo skill, casting Outro Skill increases the incoming Resonator's ATK by 12.00% for 15s.\n\nCD: 25s"
+      },
+      "slug": "voidwing-moth",
+      "sonata_groups": [
+        29
+      ]
+    },
+    {
+      "id": "6000199",
+      "name": "Reminiscence: Threnodian - Voidborne Construct",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "14.59%",
+            "109.44%"
+          ],
+          "3": [
+            "17.02%",
+            "127.68%"
+          ],
+          "4": [
+            "19.45%",
+            "145.92%"
+          ],
+          "5": [
+            "21.88%",
+            "164.16%"
+          ]
+        },
+        "template": "Summon Aleph-1's Creation to deal {0} Glacio DMG 5 times and {1} Glacio DMG 1 time to enemies.\n\nThe Resonator with this Echo equipped in the main slot gains 12.00% Glacio DMG Bonus and 12.00% Resonance Liberation DMG Bonus.\n\nCD: 20s"
+      },
+      "slug": "reminiscence-threnodian-voidborne-construct",
+      "sonata_groups": [
+        30
+      ]
+    },
+    {
+      "id": "6000200",
+      "name": "Reminiscence: Denia",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "182.40%"
+          ],
+          "3": [
+            "212.80%"
+          ],
+          "4": [
+            "243.20%"
+          ],
+          "5": [
+            "273.60%"
+          ]
+        },
+        "template": "Summon \"Trickster\" to deal {0} Fusion DMG to enemies. Within the next 15s, casting Outro Skill grants the incoming Resonator 12.00% Fusion DMG Bonus for 15s.\n\nCD: 20s"
+      },
+      "slug": "reminiscence-denia",
+      "sonata_groups": [
+        27
+      ]
+    },
+    {
+      "id": "6000201",
+      "name": "Reminiscence - Nightmare: Adam Smasher",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "6.84%",
+            "182.40%",
+            "11.40%"
+          ],
+          "3": [
+            "7.98%",
+            "212.80%",
+            "13.30%"
+          ],
+          "4": [
+            "9.12%",
+            "243.20%",
+            "15.20%"
+          ],
+          "5": [
+            "10.26%",
+            "273.60%",
+            "17.10%"
+          ]
+        },
+        "template": "Cast Echo Skill to deal 16 instances of Physical DMG equal to {0} of ATK to enemies within range.\n\nWhen Lucy or Rebecca has this Echo equipped in the main slot, their Crit. Rate is increased by 15% and they unlock special Echo Skills.\n\nIf equipped by Lucy:\n\n- Press the Echo Skill button to deal Spectro DMG equal to {1} of ATK to nearby enemies.\n\n- Hold the Echo Skill button to deal Spectro DMG equal to {1} of ATK to nearby enemies and enter a special moving state, increasing Lucy's movement speed while slowing nearby enemies.\n\nIf equipped by Rebecca:\n\n- Cast Echo Skill to fire missiles, dealing 16 instances of Electro DMG equal to {2} of ATK to enemies.\n\nCD: 20s"
+      },
+      "slug": "reminiscence-nightmare-adam-smasher",
+      "sonata_groups": [
+        31
+      ]
+    },
+    {
+      "id": "6000216",
+      "name": "Forbidden Bastion",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "158.40%"
+          ],
+          "3": [
+            "184.80%"
+          ],
+          "4": [
+            "211.20%"
+          ],
+          "5": [
+            "237.60%"
+          ]
+        },
+        "template": "Use Echo Skill to summon Forbidden Bastion to bash over enemies, dealing {0} Glacio DMG.\n\nResonators with this Echo equipped in the main slot gain 10% Healing Bonus.\n\nCD: 20s"
+      },
+      "slug": "forbidden-bastion",
+      "sonata_groups": [
+        32,
+        33,
+        34
+      ]
+    },
+    {
+      "id": "6000217",
+      "name": "Myriad Snare: Rustfire Chassis",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "6.80%",
+            "0.24%"
+          ],
+          "3": [
+            "7.93%",
+            "0.29%"
+          ],
+          "4": [
+            "9.07%",
+            "0.33%"
+          ],
+          "5": [
+            "10.20%",
+            "0.37%"
+          ]
+        },
+        "template": "Summon Myriad Snare: Rustfire Chassis, dealing Fusion DMG equal to {0} of the Max HP on initial impact. During its duration, it repeatedly crushes enemies along its path up to 19 times, dealing Fusion DMG equal to {1} of the Max HP each time.\n\nResonators with this Echo equipped in the main slot gain 12.00% Fusion DMG Bonus and 12.00% Heavy Attack DMG Bonus.\n\nCD: 20s"
+      },
+      "slug": "myriad-snare-rustfire-chassis",
+      "sonata_groups": [
+        33,
+        34
+      ]
+    },
+    {
+      "id": "6000218",
+      "name": "Thousand-Puppet Pavilion",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "72.96%",
+            "27.36%"
+          ],
+          "3": [
+            "85.12%",
+            "31.92%"
+          ],
+          "4": [
+            "97.28%",
+            "36.48%"
+          ],
+          "5": [
+            "109.44%",
+            "41.04%"
+          ]
+        },
+        "template": "Use Echo Skill to attack nearby enemies, dealing {0} Havoc DMG and summoning 4 Blades of Thousand Memories that last 15s.\n\nWhile Blades of Thousand Memories last, when the Resonator inflicts Havoc Bane, consume 1 Blade of Thousand Memories to deal {1} Havoc DMG once to the target. This effect can be triggered once every 1s\n\nResonators with this Echo equipped in the main slot gain 12.00% Havoc DMG and 12.00% Heavy Attack DMG.\n\nCD: 20s"
+      },
+      "slug": "thousand-puppet-pavilion",
+      "sonata_groups": [
+        32,
+        37
+      ]
+    },
+    {
+      "id": "6000221",
+      "name": "Calamity Effigy",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "270%"
+          ],
+          "3": [
+            "315%"
+          ],
+          "4": [
+            "360%"
+          ],
+          "5": [
+            "405%"
+          ]
+        },
+        "template": "Transform into Calamity Effigy to deal {0} Aero DMG.\n\nThe Resonator with this Echo equipped in the main slot gains 10.00% Aero DMG Bonus, and additionally gains 10.00% Aero DMG Bonus for 15s when inflicting Tune Strain - Shifting on the target.\n\nCD: 25s"
+      },
+      "slug": "calamity-effigy",
+      "sonata_groups": [
+        33,
+        34
+      ]
+    },
+    {
+      "id": "6000223",
+      "name": "Formrender",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "182.40%"
+          ],
+          "3": [
+            "212.80%"
+          ],
+          "4": [
+            "243.20%"
+          ],
+          "5": [
+            "273.60%"
+          ]
+        },
+        "template": "Use Echo Skill to summon a Formrender, dealing {0} Fusion DMG.\n\nThe Resonator with this Echo equipped in the main slot gains 10.00% Energy Regen.\n\nCD: 20s"
+      },
+      "slug": "formrender",
+      "sonata_groups": [
+        36,
+        37
+      ]
+    },
+    {
+      "id": "6000224",
+      "name": "Soulfrayer",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "60.79%"
+          ],
+          "3": [
+            "70.92%"
+          ],
+          "4": [
+            "81.05%"
+          ],
+          "5": [
+            "91.18%"
+          ]
+        },
+        "template": "Use Echo Skill to summon a Soulfrayer, dealing {0} Electro DMG 3 times.\n\nCasting Outro Skill within 15s after summoning Soulfrayer grants 12.00% Electro DMG Bonus to the incoming Resonator for 15s.\n\nCD: 20s"
+      },
+      "slug": "soulfrayer",
+      "sonata_groups": [
+        35,
+        36
+      ]
+    },
+    {
+      "id": "6000225",
+      "name": "Reminiscence: Suhsin the Inevitable",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "18.24%",
+            "109.44%",
+            "5.47%",
+            "155.04%"
+          ],
+          "3": [
+            "21.28%",
+            "127.68%",
+            "6.38%",
+            "180.88%"
+          ],
+          "4": [
+            "24.32%",
+            "145.92%",
+            "7.29%",
+            "206.72%"
+          ],
+          "5": [
+            "27.36%",
+            "164.16%",
+            "8.20%",
+            "232.56%"
+          ]
+        },
+        "template": "Cast Echo Skill to deal 4 instances of {0} Electro DMG and 1 instance of {1} Electro DMG.\n\nWhen equipped by Hsin, the Echo Skill instead deals 5 instances of {2} Electro DMG and 1 instance of {3} Electro DMG to targets within a larger range.\n\nThe Resonator with this Echo equipped in their main slot gains 10.00% Electro DMG Bonus. Inflicting Electro Flare, gaining Unison, or triggering Unison Response grants the Resonator an extra 10.00% Electro DMG Bonus for 30s.\n\nCD: 20s"
+      },
+      "slug": "reminiscence-suhsin-the-inevitable",
+      "sonata_groups": [
+        35,
+        36
+      ]
+    },
+    {
+      "id": "320000010",
+      "name": "Stonewall Bracer",
+      "rarity": 1,
+      "skill": {
+        "scaling": {
+          "1": [
+            "70.40%",
+            "105.60%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "2": [
+            "80.96%",
+            "121.44%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "3": [
+            "91.52%",
+            "137.28%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "4": [
+            "102.08%",
+            "153.12%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "5": [
+            "112.64%",
+            "168.96%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ]
+        },
+        "template": "Transform into Stonewall Bracer and charge forward, dealing {0} Physical DMG on-hit, then smash to deal {1} Physical DMG, and gain a shield of 10.00% of current character's Max HP. Use the Echo skill again to exit the transformation state.\n\nCD: 15s."
+      },
+      "slug": "stonewall-bracer",
+      "sonata_groups": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "330000020",
+      "name": "Inferno Rider",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "151.50%",
+            "176.75%",
+            "176.75%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "2": [
+            "174.23%",
+            "203.26%",
+            "203.26%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "3": [
+            "196.95%",
+            "229.78%",
+            "229.78%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "4": [
+            "219.68%",
+            "256.29%",
+            "256.29%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "5": [
+            "242.40%",
+            "282.80%",
+            "282.80%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ]
+        },
+        "template": "Transform into Inferno Rider to launch up to 3 consecutive slashes in a row, each slash dealing {0}, {1}, and {2} Fusion DMG respectively. After the final hit, increase the current character's Fusion DMG by 12.00% and Basic Attack DMG by 12.00% for 15s. Long press the Echo Skill to transform into Inferno Rider and enter the Riding Mode. When exiting the Riding Mode, deal {2} Fusion DMG to enemies in front.\n\nCD: 20s"
+      },
+      "slug": "inferno-rider",
+      "sonata_groups": [
+        2
+      ]
+    },
+    {
+      "id": "330000030",
+      "name": "Impermanence Heron",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "194.10%",
+            "34.83%",
+            "25"
+          ],
+          "2": [
+            "223.22%",
+            "40.05%",
+            "25"
+          ],
+          "3": [
+            "252.33%",
+            "45.28%",
+            "25"
+          ],
+          "4": [
+            "281.45%",
+            "50.50%",
+            "25"
+          ],
+          "5": [
+            "310.56%",
+            "55.73%",
+            "25"
+          ]
+        },
+        "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
+      },
+      "slug": "impermanence-heron",
+      "sonata_groups": [
+        8
+      ]
+    },
+    {
+      "id": "330000040",
+      "name": "Lampylumen Myriad",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "125.10%",
+            "125.10%",
+            "166.80%",
+            "4%",
+            "4%",
+            "15",
+            "25"
+          ],
+          "2": [
+            "143.87%",
+            "143.87%",
+            "191.82%",
+            "4%",
+            "4%",
+            "15",
+            "25"
+          ],
+          "3": [
+            "162.63%",
+            "162.63%",
+            "216.84%",
+            "4%",
+            "4%",
+            "15",
+            "25"
+          ],
+          "4": [
+            "181.40%",
+            "181.40%",
+            "241.86%",
+            "4%",
+            "4%",
+            "15",
+            "25"
+          ],
+          "5": [
+            "200.16%",
+            "200.16%",
+            "266.88%",
+            "4%",
+            "4%",
+            "15",
+            "25"
+          ]
+        },
+        "template": "Transform into Lampylumen Myriad. Perform up to 3 consecutive attacks. Unleash a freezing shock by performing consecutive forward strikes, with the initial two strikes inflicting {0} and {1} Glacio DMG respectively, and the final strike dealing {2} Glacio DMG. Enemies will be frozen on hit. Each shock increases the current character's Glacio DMG by 4.00% and Resonance Skill DMG dealt by 4.00% for 15s, stacking up to 3 times.\n\nCD: 20s."
+      },
+      "slug": "lampylumen-myriad",
+      "sonata_groups": [
+        1
+      ]
+    },
+    {
+      "id": "330000050",
+      "name": "Feilian Beringal",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "144.90%",
+            "177.10%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "2": [
+            "166.64%",
+            "203.67%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "3": [
+            "188.37%",
+            "230.23%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "4": [
+            "210.11%",
+            "256.80%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "5": [
+            "231.84%",
+            "283.36%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ]
+        },
+        "template": "Transform into Feilian Beringal to perform a powerful kick. If the kick lands on an enemy, immediately perform a follow-up strike. The kick deals {0} Aero DMG, and the follow-up strike deals {1} Aero DMG. After the follow-up strike hits, the current character's Aero DMG increases by 12.00%, and the Heavy Attack DMG increases by 12.00% for 15s.\n\nCD: 20s."
+      },
+      "slug": "feilian-beringal",
+      "sonata_groups": [
+        4
+      ]
+    },
+    {
+      "id": "330000110",
+      "name": "Lorelei",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "270%"
+          ],
+          "3": [
+            "315%"
+          ],
+          "4": [
+            "360%"
+          ],
+          "5": [
+            "405%"
+          ]
+        },
+        "template": "Transform into Lorelei and attack surrounding enemies, dealing {0} Havoc DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Havoc DMG Bonus and 12.00% Basic Attack DMG Bonus.\n\nCD: 25s."
+      },
+      "slug": "lorelei",
+      "sonata_groups": [
+        12
+      ]
+    },
+    {
+      "id": "330000120",
+      "name": "Sentry Construct",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "270%"
+          ],
+          "3": [
+            "315%"
+          ],
+          "4": [
+            "360%"
+          ],
+          "5": [
+            "405%"
+          ]
+        },
+        "template": "Transform into Sentry Construct and attack enemies in front, dealing {0} Glacio DMG. Each time the Resonator with this Echo casts Resonance Liberation, it charges the Strike Capacitor. Once Strike Capacitor is at max level, the Echo Skill cooldown will be reset.\n\nUse Echo Skill to transform into Sentry Construct and dive into enemies from the air, dealing {0} Glacio DMG and freezing the target.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Glacio DMG Bonus and 12.00% Resonance Skill DMG Bonus.\n\nCD: 25s."
+      },
+      "slug": "sentry-construct",
+      "sonata_groups": [
+        10
+      ]
+    },
+    {
+      "id": "330000130",
+      "name": "Dragon of Dirge",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "24.54%"
+          ],
+          "3": [
+            "28.63%"
+          ],
+          "4": [
+            "32.72%"
+          ],
+          "5": [
+            "36.81%"
+          ]
+        },
+        "template": "Transform into Dragon of Dirge and summon a Grief Rift lasting for 5s. Periodically deal {0} Fusion DMG to enemies within the area of effect.\n\nThe Resonator with this Echo equipped in the main slot gains 12.00% Fusion DMG Bonus and 12.00% Basic Attack DMG Bonus.\n\nCD: 25s."
+      },
+      "slug": "dragon-of-dirge",
+      "sonata_groups": [
+        14
+      ]
+    },
+    {
+      "id": "330000140",
+      "name": "Nightmare: Feilian Beringal",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0",
+            "0"
+          ],
+          "2": [
+            "109.44%",
+            "14.59%"
+          ],
+          "3": [
+            "127.68%",
+            "17.02%"
+          ],
+          "4": [
+            "145.92%",
+            "19.46%"
+          ],
+          "5": [
+            "164.16%",
+            "21.89%"
+          ]
+        },
+        "template": "Summon a Nightmare: Feilian Beringal to attack enemies, dealing {0} Aero DMG. The remaining Whirlwind Beam will continuously attack surrounding enemies up to 5 times, each dealing {1} Aero DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Aero DMG Bonus and 12.00% Heavy Attack DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "nightmare-feilian-beringal",
+      "sonata_groups": [
+        4
+      ]
+    },
+    {
+      "id": "330000150",
+      "name": "Nightmare: Impermanence Heron",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "27%"
+          ],
+          "3": [
+            "31.50%"
+          ],
+          "4": [
+            "36%"
+          ],
+          "5": [
+            "40.50%"
+          ]
+        },
+        "template": "Transform into Nightmare: Impermanence Heron and deliver up to 10 consecutive strikes to surrounding enemies, each dealing {0} Havoc DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Havoc DMG Bonus and 12.00% Heavy Attack DMG Bonus.\n\nCD: 25s."
+      },
+      "slug": "nightmare-impermanence-heron",
+      "sonata_groups": [
+        12
+      ]
+    },
+    {
+      "id": "330000160",
+      "name": "Nightmare: Thundering Mephis",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "270%"
+          ],
+          "3": [
+            "315%"
+          ],
+          "4": [
+            "360%"
+          ],
+          "5": [
+            "405%"
+          ]
+        },
+        "template": "Transform into Nightmare: Thundering Mephis and attack enemies in front, dealing {0} Electro DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Electro DMG Bonus and 12.00% Resonance Liberation DMG Bonus\n\nCD: 25s."
+      },
+      "slug": "nightmare-thundering-mephis",
+      "sonata_groups": [
+        3
+      ]
+    },
+    {
+      "id": "330000170",
+      "name": "Nightmare: Tempest Mephis",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "270%"
+          ],
+          "3": [
+            "315%"
+          ],
+          "4": [
+            "360%"
+          ],
+          "5": [
+            "405%"
+          ]
+        },
+        "template": "Transform into Nightmare: Tempest Mephis and attack surrounding enemies, dealing {0} Electro DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Electro DMG Bonus and 12.00% Resonance Skill DMG Bonus.\n\nCD: 25s."
+      },
+      "slug": "nightmare-tempest-mephis",
+      "sonata_groups": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "330000180",
+      "name": "Nightmare: Crownless",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "176.40%"
+          ],
+          "3": [
+            "205.80%"
+          ],
+          "4": [
+            "235.20%"
+          ],
+          "5": [
+            "264.6%"
+          ]
+        },
+        "template": "Transform into Nightmare: Crownless and attack enemies in front, dealing {0} Havoc DMG. The Resonator with this Echo equipped in their main slot gains 12.00% Havoc DMG Bonus and 12.00% Basic Attack DMG Bonus.\n\nThis skill has 3 initial charges, replenished once every 12s, max 3 charges. When Nightmare: Crownless hits a target, DMG dealt by this skill is increased by 20.00%. This effect lasts for 2s and does not stack.\n\nCD: 12s."
+      },
+      "slug": "nightmare-crownless",
+      "sonata_groups": [
+        6
+      ]
+    },
+    {
+      "id": "330000190",
+      "name": "Nightmare: Inferno Rider",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0",
+            "0"
+          ],
+          "2": [
+            "270%",
+            "189%"
+          ],
+          "3": [
+            "315%",
+            "220.50%"
+          ],
+          "4": [
+            "360%",
+            "252%"
+          ],
+          "5": [
+            "405%",
+            "283.50%"
+          ]
+        },
+        "template": "Transform into Nightmare: Inferno Rider and jump to attack enemies in front, dealing {0} Fusion DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Fusion DMG Bonus and 12.00% Resonance Skill DMG Bonus.\n\nHold Echol Skill to transform into Nightmare: Inferno Rider and enter Riding Mode. When exiting Riding Mode, deal {1} Fusion DMG to enemies in front.\n\nCD: 25s."
+      },
+      "slug": "nightmare-inferno-rider",
+      "sonata_groups": [
+        2
+      ]
+    },
+    {
+      "id": "330000200",
+      "name": "Nightmare: Mourning Aix",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "182.40%"
+          ],
+          "3": [
+            "212.80%"
+          ],
+          "4": [
+            "243.20%"
+          ],
+          "5": [
+            "273.60%"
+          ]
+        },
+        "template": "Summon a Nightmare: Mourning Aix to attack surrounding enemies, dealing {0} Spectro DMG. DMG dealt to enemies inflicted by Spectro Frazzle is increased by 100.00%.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Spectro DMG Bonus.\n\nCD: 20s."
+      },
+      "slug": "nightmare-mourning-aix",
+      "sonata_groups": [
+        11
+      ]
+    },
+    {
+      "id": "340000020",
+      "name": "Bell-Borne Geochelone",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "109.20%",
+            "15",
+            "50%",
+            "10%",
+            "3",
+            "25"
+          ],
+          "2": [
+            "104.88%",
+            "15",
+            "50%",
+            "10%",
+            "3",
+            "25"
+          ],
+          "3": [
+            "118.56%",
+            "15",
+            "50%",
+            "10%",
+            "3",
+            "25"
+          ],
+          "4": [
+            "132.24%",
+            "15",
+            "50%",
+            "10%",
+            "3",
+            "25"
+          ],
+          "5": [
+            "145.92%",
+            "15",
+            "50%",
+            "10%",
+            "3",
+            "25"
+          ]
+        },
+        "template": "Activate the protection of Bell-Borne Geochelone. Deal Glacio DMG based on {0} of the current character's DEF to nearby enemies, and obtain a Bell-Borne Shield that lasts for 15s The Bell-Borne Shield provides 50.00% DMG Reduction and 10.00% DMG Boost for the current team members, and disappears after the current character is hit for 3 times.\n\nCD: 20s"
+      },
+      "slug": "bell-borne-geochelone",
+      "sonata_groups": [
+        8,
+        7
+      ]
+    },
+    {
+      "id": "340000060",
+      "name": "Mech Abomination",
+      "rarity": 2,
+      "skill": {
+        "scaling": {
+          "1": [
+            "30.40%",
+            "200%",
+            "100%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "2": [
+            "34.96%",
+            "230%",
+            "115%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "3": [
+            "39.52%",
+            "260",
+            "130%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "4": [
+            "44.08%",
+            "290%",
+            "145%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "5": [
+            "48.64%",
+            "320%",
+            "160%",
+            "12%",
+            "15",
+            "25"
+          ]
+        },
+        "template": "Strike the enemies in front, dealing {0} Electro DMG. Summon Mech Waste to attack enemies. Mech Waste deals {1} Electro DMG on-hit and explode after a while to deal {2} Electro DMG. After casting this Echo Skill, increase current character's ATK by 12.00% for 15s. Damage dealt by Mech Waste is considered Outro Skill DMG.\n\nCD: 20s."
+      },
+      "slug": "mech-abomination",
+      "sonata_groups": [
+        9
+      ]
+    },
+    {
+      "id": "340000070",
+      "name": "Dreamless",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "33.80%",
+            "169.00%",
+            "41.90%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "2": [
+            "38.87%",
+            "194.35%",
+            "48.19%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "3": [
+            "43.94%",
+            "219.70%",
+            "54.47%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "4": [
+            "49.01%",
+            "245.05%",
+            "60.76%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ],
+          "5": [
+            "54.08%",
+            "270.40%",
+            "67.04%",
+            "12%",
+            "12%",
+            "15",
+            "25"
+          ]
+        },
+        "template": "Transform into Dreamless and perform 6 consecutive attacks. The first 5 attacks deal {0} Havoc DMG each, and the last attack deal {1} Havoc DMG. The DMG of this Echo Skill is increased by 50% during the first 5s after Rover-Havoc casts Resonance Liberation.\n\nCD: 20s."
+      },
+      "slug": "dreamless",
+      "sonata_groups": [
+        6
+      ]
+    },
+    {
+      "id": "340000100",
+      "name": "Hecate",
+      "rarity": 3,
+      "skill": {
+        "scaling": {
+          "1": [
+            "0"
+          ],
+          "2": [
+            "30.40%"
+          ],
+          "3": [
+            "35.46%"
+          ],
+          "4": [
+            "40.53%"
+          ],
+          "5": [
+            "45.59%"
+          ]
+        },
+        "template": "Summon 3 twirling Crescent Servants around you. Crescent Servants attack enemies with their spinning blades, dealing {0} Havoc DMG. Triggering a Counterattack with the Echo attacks extends the Crescent Servants' duration.\n\nThe Resonator with this Echo equipped in the main slot has their Coordinated Attack DMG increased by 40.00%.\n\nCD: 20s."
+      },
+      "slug": "hecate",
+      "sonata_groups": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        13
+      ]
+    }
+  ],
+  "kind": "echoes",
+  "schema_version": 2
+}

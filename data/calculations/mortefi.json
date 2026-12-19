@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 33881,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 58116,
+      "source": "Skill"
+    },
+    {
+      "damage": 171334,
+      "source": "Liberation"
+    },
+    {
+      "damage": 10194,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 6192,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Stonewall Bracer",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Fusion DMG",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "Energy Regen (9.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Liberation DMG Bonus (17.2%)",
+        "weapon": "Static Mist",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Mortefi",
+        "slug": "mortefi"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 171261,
+          "S1": 180193,
+          "S2": 180193,
+          "S3": 186717,
+          "S4": 242917,
+          "S5": 257578,
+          "S6": 279717
+        },
+        "dps": {
+          "S0": 29027,
+          "S1": 30541,
+          "S2": 30541,
+          "S3": 31647,
+          "S4": 41172,
+          "S5": 43657,
+          "S6": 47410
+        },
+        "time_seconds": 5.9
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Jingran",
+            "slug": "jingran"
+          },
+          "echo_set": "Lamp of Nether Road",
+          "main_echo": "Myriad Snare: Rustfire Chassis",
+          "slot": 1,
+          "weapon": "Thousandfold Deliverance"
+        },
+        {
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "echo_set": "Flaming Clawprint",
+          "main_echo": "Lioness of Glory",
+          "slot": 2,
+          "weapon": "Wildfire Mark"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "mortefi"
+}

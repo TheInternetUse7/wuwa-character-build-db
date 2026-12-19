@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 12073,
+      "source": "Basic"
+    },
+    {
+      "damage": 170745,
+      "source": "Heavy"
+    },
+    {
+      "damage": 3652,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 9350,
+      "source": "Intro"
+    },
+    {
+      "damage": 26557,
+      "source": "Outro"
+    },
+    {
+      "damage": 22408,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Havoc DMG",
+            "Havoc DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Midnight Veil"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Heavy Attack DMG Bonus (8.6%)",
+        "weapon": "Tragicomedy",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Roccia",
+        "slug": "roccia"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 244695,
+          "S1": 232621,
+          "S2": 273440,
+          "S3": 322680,
+          "S4": 399672,
+          "S5": 420799,
+          "S6": 511835
+        },
+        "dps": {
+          "S0": 47605,
+          "S1": 49493,
+          "S2": 58178,
+          "S3": 68655,
+          "S4": 85055,
+          "S5": 89531,
+          "S6": 108901
+        },
+        "time_seconds": 6.65
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "echo_set": "Dream of the Lost",
+          "main_echo": "Nightmare: Hecate",
+          "slot": 1,
+          "weapon": "Lethean Elegy"
+        },
+        {
+          "character": {
+            "name": "Cantarella",
+            "slug": "cantarella"
+          },
+          "echo_set": "Midnight Veil",
+          "main_echo": "Lorelei",
+          "slot": 2,
+          "weapon": "Whispers of Sirens"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "roccia"
+}

@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 12596,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 1024516,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 31408,
+      "source": "Intro"
+    },
+    {
+      "damage": 92203,
+      "source": "Outro"
+    },
+    {
+      "damage": 47018,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Sentry Construct",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Glacio DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Frosty Resolve"
+        ],
+        "substats": "Energy Regen (18.3%) ATK (25.8%), CRIT Rate (40.4%), CRIT DMG (80.7%), Resonance Skill DMG Bonus (8.6%)",
+        "weapon": "The Last Dance",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Carlotta",
+        "slug": "carlotta"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 1207741,
+          "S1": 1333272,
+          "S2": 1610676,
+          "S3": 2028638,
+          "S4": 2150416,
+          "S5": 2222663,
+          "S6": 2821421
+        },
+        "dps": {
+          "S0": 90807,
+          "S1": 100246,
+          "S2": 121103,
+          "S3": 152529,
+          "S4": 161685,
+          "S5": 167117,
+          "S6": 212136
+        },
+        "time_seconds": 13.3
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lynae",
+            "slug": "lynae"
+          },
+          "echo_set": "Pact of Neonlight Leap",
+          "main_echo": "Hyvatia",
+          "slot": 1,
+          "weapon": "Spectrum Blaster"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "carlotta"
+}

@@ -1,397 +1,506 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 32,
-      "crit_dmg": "150%",
-      "crit_rate": "13%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 105,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 880,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
-            "echo_name": "Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "100.00%",
-        "set_name": "Moonlit Clouds"
+    "level_90": {
+      "atk": 400,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1283,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 11000,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 448,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 13,
+      "def": 1283,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 11000,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
       },
-      {
-        "commentary": "Offers an unconditional 10% Energy Regen% and 80% Coordinated DMG boost. Also grants a passive supportive effect upon a Coordinated Attack CRIT, giving 20% ATK to the on-field active character. Offers a nice blend of personal damage and buffing.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Offers 12% Electro DMG and 12% Resonance Skill DMG boost when placed in the Main Echo slot, awkward to use due to the long Transform animation.",
-            "echo_name": "Nightmare: Tempest Mephis"
-          }
-        ],
-        "percentage_performance": "100.00%",
-        "set_name": "Empyrean Anthem"
+      "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "main_echoes": [
+        {
+          "commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
+          "id": "330000030",
+          "name": "Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "194.10%",
+                "34.83%",
+                "25"
+              ],
+              "2": [
+                "223.22%",
+                "40.05%",
+                "25"
+              ],
+              "3": [
+                "252.33%",
+                "45.28%",
+                "25"
+              ],
+              "4": [
+                "281.45%",
+                "50.50%",
+                "25"
+              ],
+              "5": [
+                "310.56%",
+                "55.73%",
+                "25"
+              ]
+            },
+            "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
+          },
+          "slug": "impermanence-heron",
+          "sonata_groups": [
+            8
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 8,
+      "set_name": "Moonlit Clouds",
+      "set_slug": "moonlit-clouds",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Increase the Resonator's Coordinated Attack DMG by 80%. Upon a critical hit of Coordinated Attack, increase the active Resonator's ATK by 20% for 4s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen +10%."
       },
-      {
-        "commentary": "This set sacrifices Yinlin's personal damage in order to provide higher buffing to a single character. It provides an extra 10% Energy Regen to the wielder unconditionally and gives 22.5% ATK to the incoming character for 15s after casting Outro skill.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "The best and only real option 5P Moonlit Clouds has, as it grants an extra 12% DMG Bonus on top of the ATK boost to the next character that Moonlit Clouds would usually give. Additionally restores a lot of Energy to the caster when it deals damage.",
-            "echo_name": "Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "",
-        "set_name": "Moonlit Clouds"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Electro DMG",
-          "Electro DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
+      "commentary": "Offers an unconditional 10% Energy Regen% and 80% Coordinated DMG boost. Also grants a passive supportive effect upon a Coordinated Attack CRIT, giving 20% ATK to the on-field active character. Offers a nice blend of personal damage and buffing.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_13.webp",
+      "main_echoes": [
+        {
+          "commentary": "Offers 12% Electro DMG and 12% Resonance Skill DMG boost when placed in the Main Echo slot, awkward to use due to the long Transform animation.",
+          "id": "330000170",
+          "name": "Nightmare: Tempest Mephis",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "270%"
+              ],
+              "3": [
+                "315%"
+              ],
+              "4": [
+                "360%"
+              ],
+              "5": [
+                "405%"
+              ]
+            },
+            "template": "Transform into Nightmare: Tempest Mephis and attack surrounding enemies, dealing {0} Electro DMG.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Electro DMG Bonus and 12.00% Resonance Skill DMG Bonus.\n\nCD: 25s."
+          },
+          "slug": "nightmare-tempest-mephis",
+          "sonata_groups": [
+            3,
+            13
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 13,
+      "set_name": "Empyrean Anthem",
+      "set_slug": "empyrean-anthem",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "This set sacrifices Yinlin's personal damage in order to provide higher buffing to a single character. It provides an extra 10% Energy Regen to the wielder unconditionally and gives 22.5% ATK to the incoming character for 15s after casting Outro skill.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "main_echoes": [
+        {
+          "commentary": "The best and only real option 5P Moonlit Clouds has, as it grants an extra 12% DMG Bonus on top of the ATK boost to the next character that Moonlit Clouds would usually give. Additionally restores a lot of Energy to the caster when it deals damage.",
+          "id": "330000030",
+          "name": "Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "194.10%",
+                "34.83%",
+                "25"
+              ],
+              "2": [
+                "223.22%",
+                "40.05%",
+                "25"
+              ],
+              "3": [
+                "252.33%",
+                "45.28%",
+                "25"
+              ],
+              "4": [
+                "281.45%",
+                "50.50%",
+                "25"
+              ],
+              "5": [
+                "310.56%",
+                "55.73%",
+                "25"
+              ]
+            },
+            "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
+          },
+          "slug": "impermanence-heron",
+          "sonata_groups": [
+            8
+          ]
+        }
+      ],
+      "performance_pct": null,
+      "set_id": 8,
+      "set_name": "Moonlit Clouds",
+      "set_slug": "moonlit-clouds",
+      "set_type": "standard",
+      "type": "special"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK  Resonance Skill DMG%"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Electro DMG",
+        "Electro DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Yinlin's signature Rectifier is easily one of the best generalist options in the game and her best in slot. It gives massive ATK, CRIT Rate and DMG Bonus buffs, with an ATK% buff that's only further increased in quickswap which makes it stand even higher above the options below.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases the DMG Bonus by {0}. When dealing Resonance Skill DMG, increases ATK by {1}, stacking up to 2. This effect lasts for 5s. When the equipped Resonator is not on the field, increases their ATK by an additional {2}.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Limited"
-        },
-        "weapon_name": "Stringmaster"
-      },
-      {
-        "commentary_details": "Cantarella's Signature weapon provides super high CRIT DMG and solid ATK and Basic DMG Bonus stats. While Yinlin does tend to overcap on CRIT Rate when running her Signature weapon, it isn't an issue on this weapon which makes it one of the best alternatives Yinlin has available.",
-        "dupe_rank": "R1",
-        "percentage_performance": "96.90%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Echo Skill within 10s after casting Intro Skill or Basic Attacks grants 1 stacks of Gentle Dream. Echoes with the same name can only trigger this effect once, stacking up to 2 times, lasting for 10s. When reaching 2 stacks, casting Echo Skill no longer resets the duration of this effect. This effect activates up to once per 10s. Switching to another Resonator ends this effect early.<br />With 1 stacks: Grants {1} Basic Attack DMG Bonus.<br />With 2 stacks: Ignores {0} of the target's Havoc RES.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 72,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Whispers of Sirens"
-      },
-      {
-        "commentary_details": "Slightly worse version of Whispers of Sirens, giving the same base stats and benefits but less Basic DMG Bonus. ",
-        "dupe_rank": "R1",
-        "percentage_performance": "96.60%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Using Resonance Skill gives the equipped Resonator {0} Basic Attack DMG Bonus for 6s, stacking up to 3 times. When casting Outro Skill with 3 stacks, consume all stacks to give {1} DMG Bonus to the off-field Basic Attacks performed by the equipped Resonator, lasting for 27s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 72,
-          "source": "Gacha"
-        },
-        "weapon_name": "Rime-Draped Sprouts"
-      },
-      {
-        "commentary_details": "This weapon has a lower CRIT Rate secondary stat but gets higher Base ATK as a trade-off. On top of its 8% DEF Ignore effect, it also provides Yinlin enough CRIT Rate to CRIT consistently without overcapping, making it a great choice for her.",
-        "dupe_rank": "R1",
-        "percentage_performance": "95.10%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. Within 12s after dealing Echo Skill DMG, gain {1} Resonance Skill DMG Bonus and {1} Echo Skill DMG Amplification, and ignore {2} of the target's DEF when dealing damage.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Lethean Elegy"
-      },
-      {
-        "commentary_details": "Best permanently available option for Yinlin, lacks CRIT stat boosts but gives a lot of ATK and Energy Regen in exchange.",
-        "dupe_rank": "R1",
-        "percentage_performance": "89.70%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When hitting a target with Basic Attacks, increases Basic Attack DMG Bonus by {1}, stacking up to {2} time(s). This effect lasts for {3}s and can be triggered 1 time(s) every 0.5s.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 54,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Cosmic Ripples"
-      },
-      {
-        "commentary_details": "ATK and CRIT Rate stat-stick for Yinlin, who does not benefit from this weapon's Spectro Frazzle-oriented effects. Also runs into CRIT Rate overcap issues.",
-        "dupe_rank": "R1",
-        "percentage_performance": "89.50%",
-        "weapon_base_info": {
-          "effect_description": "Increase ATK by {0}. Dealing DMG to targets with Spectro Frazzle grants the wielder {1} Basic Attack DMG Bonus and {1} Heavy Attack DMG Bonus, stacking up to 3 times for 6s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by {2} for 30s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "Crit. Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Luminous Hymn"
-      },
-      {
-        "commentary_details": "Best 4-star weapon option, this Battle Pass Exclusive gets an easy-to-activate ATK buff when casting Ultimate and also gives a nice CRIT secondary stat but has lower Base ATK as a 4-star making it worse than any 5-star option.",
-        "dupe_rank": "R5",
-        "percentage_performance": "87.90%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Liberation is released, increases the caster's ATK by {0}, lasting for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.2,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Augment"
-      },
-      {
-        "commentary_details": "Second Battle Pass Exclusive choice which gives an easy to activate ATK and Basic DMG Bonus buff but gives lower ATK than Augment which makes it a worse option overall if Augment is available.",
-        "dupe_rank": "R5",
-        "percentage_performance": "84.30%",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Skill increases ATK by {0} and grants {0} Basic Attack DMG Bonus for 10s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 40.5,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Radiant Dawn"
-      },
-      {
-        "commentary_details": "Easy-to-activate ATK buffs make this weapon the best F2P 4-star choice for Yinlin, but it does not provide any CRIT stats and has a low Base ATK which makes it easily replaced by the above options.",
-        "dupe_rank": "R5",
-        "percentage_performance": "77.80%",
-        "weapon_base_info": {
-          "effect_description": "When Intro Skill is released, increases the caster's ATK by {0} and HP by {1}, lasting for {2}s.",
-          "primary_stat_val": 387,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": ""
-        },
-        "weapon_name": "Jinzhou Keeper"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Yinlin"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                },
+                {
+                  "condition": null,
+                  "name": "Resonance Skill DMG%"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Electro",
-      "name": "Yinlin",
-      "rarity_stars": 5,
-      "slug": "yinlin",
-      "updates": {
-        "last_major_build_patch": "3.7",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.7",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Rectifier"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK = Resonance Skill DMG%"
+    }
+  },
+  "element": "Electro",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15500,
+      "note": null,
+      "raw": "15500+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1250,
+      "note": null,
+      "raw": "1250+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2400,
+      "min": 2000,
+      "note": null,
+      "raw": "2000-2400+",
+      "stat": "ATK"
+    },
+    {
+      "max": 65,
+      "min": 45,
+      "note": "(Before Passive)",
+      "raw": "45%-65%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 280,
+      "min": 255,
+      "note": null,
+      "raw": "255-280%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": null,
+      "min": 128,
+      "note": "Estimated in a Xiangli Yao+Shorekeeper team.",
+      "raw": "128%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 70,
+      "min": 30,
+      "note": null,
+      "raw": "30-70%+",
+      "stat": "Electro DMG Bonus"
+    }
+  ],
+  "game_id": "1302",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/yinlin.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "CRIT Rate",
+      "unit": "pct",
+      "value": 8
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Yinlin",
+  "notes": {
+    "build": null,
+    "calculations": "Rotation time after Sequences: Post S2: 2.83s.",
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/yinglin_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/yinlin_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/yinglin_icon.webp",
+    "introduction": "Yinlin is a skilled Patroller and powerful Natural Resonator. After being suspended from her duties at the Public Security Bureau, she must now pursue hidden evils in secrecy.",
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "iuno"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "yinlin"
-        },
-        "slot_3": {
-          "alternatives": [
-            "rover-aero"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Main DPS Iuno",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "jinhsi"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "yinlin"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Jinhsi Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "augusta, xiangli-yao, calcharo"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "yinlin"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Electro Teams",
-        "team_notes": ""
+        "embed_url": "https://www.youtube.com/embed/TUrvbAewrMs",
+        "url": "https://www.youtube.com/watch?v=TUrvbAewrMs"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Stringmaster is a better pull than the character itself.",
+      "No, seriously, we mean this, she's completely outshined by Lynae in every team she could exist in, or other Quickswap characters like Changli, or other Coordinated Attackers like Hsin or Zhezhi, modern Electro teams don't want her, even Jianxin isn't too terrible of a replacement for her in Liberation damage teams.",
+      "Highly prone to interruption in non-Quickswap rotations."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/yinlin_full.webp",
-      "youtube_guide_embed_url": "https://www.youtube.com/embed/TUrvbAewrMs",
-      "youtube_guide_full_url": "https://www.youtube.com/watch?v=TUrvbAewrMs"
-    },
-    "minor_fortes": [
+    "pros": [
+      "Highly Quickswap-friendly;",
+      "Stringmaster is a great weapon."
+    ]
+  },
+  "prydwen_id": "cmoxpqehe00ctoau0t08mrn8s",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+8%",
-        "stat_name": "CRIT Rate"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Stringmaster is a better pull than the character itself.",
-        "No, seriously, we mean this, she's completely outshined by Lynae in every team she could exist in, or other Quickswap characters like Changli, or other Coordinated Attackers like Hsin or Zhezhi, modern Electro teams don't want her, even Jianxin isn't too terrible of a replacement for her in Liberation damage teams.",
-        "Highly prone to interruption in non-Quickswap rotations."
-      ],
-      "pros": [
-        "Highly Quickswap-friendly;",
-        "Stringmaster is a great weapon."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "hybrid",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 6,
+          "sequence_display": null,
           "tags": [
             "Coord"
           ],
           "tier": "T3"
         },
+        "value": {
+          "marks": null,
+          "rating": 5,
+          "role": "hybrid",
+          "tags": [
+            "Coord"
+          ],
+          "tier": "T4"
+        },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": false,
+          "expert_column": null,
+          "marks": null,
+          "rating": 5,
+          "sequence_display": null,
           "tags": [
             "Coord"
           ],
           "tier": "T4"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T4"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Resonance Skill Magnetic Roar and Lightning Execution deal 70% more damage.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15500+",
-      "DEF: 1250+",
-      "ATK: 2000-2400+",
-      "CRIT Rate: 45%-65%+ (Before Passive)",
-      "CRIT DMG: 255-280%+",
-      "Energy Regen: 128%+Estimated in a Xiangli Yao+Shorekeeper team.",
-      "Electro DMG Bonus: 30-70%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Resonance Skill Electromagnetic Blast recovers an additional 5 \"Judgement Point(s)\" and 5 Resonance Energy on hit.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "Forte Circuit Judgment Strike's DMG multiplier is increased by 55%.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "When Forte Circuit Judgment Strike hits a target, the ATK of all team members is increased by 20% for 12s.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "Resonance Liberation Thundering Wrath deals 100% extra damage to targets with Forte Circuit's Sinner's Mark or Punishment Mark.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "In the first 30s after casting Resonance Liberation Thundering Wrath, when Yinlin's Basic Attack hits a target, Furious Thunder will be triggered, dealing Electro DMG equal to 419.59% of Yinlin's ATK. Every Basic Attack hit can trigger Furious Thunder 1 time, up to 4 times. This is considered Resonance Skill DMG.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Resonance Skill Magnetic Roar and Lightning Execution deal 70% more damage.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Yinlin is a 5-star Electro Rectifier Hybrid character capable of Coordinated Attacks, Electro and Liberation DMG buffing, decently fast rotations, and relatively good personal damage, who also is quite good in Quickswap teams. Yet, she is characterized by her crucial lack of notoriety in the meta. What does she actually do, and why is she so notoriously replaceable? Let's explore that more in-depth."
+        ]
       },
       {
-        "description": "Resonance Skill Electromagnetic Blast recovers an additional 5 \"Judgement Point(s)\" and 5 Resonance Energy on hit.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "The focal point of Yinlin's kit is her Forte Circuit. Her Forte gauge stacks up to 100 points, and it's regenerated through her Basic Attacks and Skill. Once it's full, she can cast a Forte Heavy Attack which enables her to trigger Coordinated Attacks. How she does this is through marking enemies. She does so through 3 different stages.",
+          "The first of these is Sinner's Mark. It's applied on enemies hit by her Intro, Ultimate and Basic Attacks. It can then be upgraded through her Skill, which allows Yinlin to trigger up to 4 Electromagnetic Blasts on enemies hit by her on-field Basic Attacks. Finally, it can be converted into Punishment Mark by her Forte Heavy Attack. As we explained earlier, this enables her to trigger a Coordinated Attack on enemies hit once per second, for a duration of 18s.",
+          "One thing worth noting about her Electromagnetic Blasts is that they will individually count towards her Forte and Concerto generation in AoE situations, per enemy hit by them. In other words, in AoE scenarios, Yinlin can charge up her Forte and Concerto gauges much quicker than normal, which can allow her to speed up her rotations drastically.",
+          "The key idea when it comes to Yinlin's rotation is to apply her Sinner's Mark and upgrade it through her Skill very quickly, to start generating some Forte and Concerto through a mix of her Skills and Basic or Heavy Attacks. Yinlin has 2 Skills that can be chained consecutively and each generate a great amount of Forte and Concerto, her Ultimate is a nice burst of damage and Concerto as well, and finally her Forte Heavy can finish the rotation as the last big burst of Concerto that she gets.",
+          "When it comes to buffs, Yinlin is very simple: the only buff that she can provide is a 20% Electro and 25% Liberation DMG Amplification for 14s, expiring on swap, through her Outro. Her passives do give her a free 15% CRIT Rate and up to 20% ATK for her on-field rotation, but that doesn't really change much beyond slightly raising her personal damage potential."
+        ]
       },
       {
-        "description": "Forte Circuit Judgment Strike's DMG multiplier is increased by 55%.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "When Forte Circuit Judgment Strike hits a target, the ATK of all team members is increased by 20% for 12s.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "Resonance Liberation Thundering Wrath deals 100% extra damage to targets with Forte Circuit's Sinner's Mark or Punishment Mark.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "In the first 30s after casting Resonance Liberation Thundering Wrath, when Yinlin's Basic Attack hits a target, Furious Thunder will be triggered, dealing Electro DMG equal to 419.59% of Yinlin's ATK. Every Basic Attack hit can trigger Furious Thunder 1 time, up to 4 times. This is considered Resonance Skill DMG.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "As we're sure you could guess from the above explanation, Yinlin's only buff being her Outro Skill really doesn't make her anything special in the Wuthering Waves meta. Every limited Hybrid buffer that followed her had some sort of special buff to give on top of this, like Zhezhi's Energy generation or Roccia's team-wide flat ATK buff. Yinlin only has 2 things to contribute to the team, her Outro and personal damage. That's it.",
+          "While Yinlin has a great uptime on her Coordinated Attacks and they deal a lot of personal damage, her rotation is fast, and she gained access to the Empyrean Anthem Echo set which raised her ceiling a bit since her release, she really has nothing too useful to provide to the team due to a crucial lack of unique buffing capabilities. Zhezhi immediately powercrept her in the Jinhsi team very shortly after Jinhsi's own release, and Xiangli Yao and Calcharo were never good to begin with. In other words: Ever since her release, Yinlin did nothing special, and was nothing special.",
+          "While she has Quickswap potential, and she has personal damage, Changli is simply an upgraded Yinlin in this role, and Lynae has completely powercrept Yinlin in any team she could ever exist in, Quickswap or not. She has way, way more buffs, a modern and cohesive kit, and her similar personal damage and rotation time make Lynae so much more useful than Yinlin in all Liberation DMG teams, including Electro ones, it's not even comparable. As a final nail in the coffin, practically no Electro damage dealers have been released since Xiangli Yao, and when they did, F2P options wound up better than Yinlin. Take Augusta with Mortefi, or Hsin with Electro Rover, or Suoming with Sanhua as examples. Electro/Liberation is a combination of damage types Yinlin needs to be present on a character for her to be justified on any team, and no damage dealer has released with those damage types since Xiangli Yao, where Lynae powercrept Yinlin, and where Changli has always been better in Quickswap.",
+          "In conclusion, Yinlin is one of the worst limited characters in Wuthering Waves. From a meta standpoint, we advise skipping this character. Unless you really, really are fond of Yinlin, generally speaking, the investment is not worth it. She retains some okay-ish usability in a select few teams if you already own her though, so she isn't completely unusable if she is present on your account. Still, her weapon Stringmaster is a great generalist Rectifier DPS choice and is much, much higher priority than Yinlin herself considering her current meta situation (even still, we currently recommend pulling Signature Rectifiers for the DPS you choose to pull rather than Stringmaster)."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Yinlin is a 5-star Electro Rectifier Hybrid character capable of Coordinated Attacks, Electro and Liberation DMG buffing, decently fast rotations, and relatively good personal damage, who also is quite good in Quickswap teams. Yet, she is characterized by her crucial lack of notoriety in the meta. What does she actually do, and why is she so notoriously replaceable? Let's explore that more in-depth."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "The focal point of Yinlin's kit is her Forte Circuit. Her Forte gauge stacks up to 100 points, and it's regenerated through her Basic Attacks and Skill. Once it's full, she can cast a Forte Heavy Attack which enables her to trigger Coordinated Attacks. How she does this is through marking enemies. She does so through 3 different stages.",
-            "The first of these is Sinner's Mark. It's applied on enemies hit by her Intro, Ultimate and Basic Attacks. It can then be upgraded through her Skill, which allows Yinlin to trigger up to 4 Electromagnetic Blasts on enemies hit by her on-field Basic Attacks. Finally, it can be converted into Punishment Mark by her Forte Heavy Attack. As we explained earlier, this enables her to trigger a Coordinated Attack on enemies hit once per second, for a duration of 18s.",
-            "One thing worth noting about her Electromagnetic Blasts is that they will individually count towards her Forte and Concerto generation in AoE situations, per enemy hit by them. In other words, in AoE scenarios, Yinlin can charge up her Forte and Concerto gauges much quicker than normal, which can allow her to speed up her rotations drastically.",
-            "The key idea when it comes to Yinlin's rotation is to apply her Sinner's Mark and upgrade it through her Skill very quickly, to start generating some Forte and Concerto through a mix of her Skills and Basic or Heavy Attacks. Yinlin has 2 Skills that can be chained consecutively and each generate a great amount of Forte and Concerto, her Ultimate is a nice burst of damage and Concerto as well, and finally her Forte Heavy can finish the rotation as the last big burst of Concerto that she gets.",
-            "When it comes to buffs, Yinlin is very simple: the only buff that she can provide is a 20% Electro and 25% Liberation DMG Amplification for 14s, expiring on swap, through her Outro. Her passives do give her a free 15% CRIT Rate and up to 20% ATK for her on-field rotation, but that doesn't really change much beyond slightly raising her personal damage potential."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "As we're sure you could guess from the above explanation, Yinlin's only buff being her Outro Skill really doesn't make her anything special in the Wuthering Waves meta. Every limited Hybrid buffer that followed her had some sort of special buff to give on top of this, like Zhezhi's Energy generation or Roccia's team-wide flat ATK buff. Yinlin only has 2 things to contribute to the team, her Outro and personal damage. That's it.",
-            "While Yinlin has a great uptime on her Coordinated Attacks and they deal a lot of personal damage, her rotation is fast, and she gained access to the Empyrean Anthem Echo set which raised her ceiling a bit since her release, she really has nothing too useful to provide to the team due to a crucial lack of unique buffing capabilities. Zhezhi immediately powercrept her in the Jinhsi team very shortly after Jinhsi's own release, and Xiangli Yao and Calcharo were never good to begin with. In other words: Ever since her release, Yinlin did nothing special, and was nothing special.",
-            "While she has Quickswap potential, and she has personal damage, Changli is simply an upgraded Yinlin in this role, and Lynae has completely powercrept Yinlin in any team she could ever exist in, Quickswap or not. She has way, way more buffs, a modern and cohesive kit, and her similar personal damage and rotation time make Lynae so much more useful than Yinlin in all Liberation DMG teams, including Electro ones, it's not even comparable. As a final nail in the coffin, practically no Electro damage dealers have been released since Xiangli Yao, and when they did, F2P options wound up better than Yinlin. Take Augusta with Mortefi, or Hsin with Electro Rover, or Suoming with Sanhua as examples. Electro/Liberation is a combination of damage types Yinlin needs to be present on a character for her to be justified on any team, and no damage dealer has released with those damage types since Xiangli Yao, where Lynae powercrept Yinlin, and where Changli has always been better in Quickswap.",
-            "In conclusion, Yinlin is one of the worst limited characters in Wuthering Waves. From a meta standpoint, we advise skipping this character. Unless you really, really are fond of Yinlin, generally speaking, the investment is not worth it. She retains some okay-ish usability in a select few teams if you already own her though, so she isn't completely unusable if she is present on your account. Still, her weapon Stringmaster is a great generalist Rectifier DPS choice and is much, much higher priority than Yinlin herself considering her current meta situation (even still, we currently recommend pulling Signature Rectifiers for the DPS you choose to pull rather than Stringmaster)."
-          ]
-        }
-      ],
-      "summary": "Yinlin is a 5-star Electro Rectifier Hybrid character capable of Coordinated Attacks, Electro and Liberation DMG buffing, decently fast rotations, and relatively good personal damage, who also is quite good in Quickswap teams. Yet, she is characterized by her crucial lack of notoriety in the meta. What does she actually do, and why is she so notoriously replaceable? Let's explore that more in-depth."
-    },
+    "summary": "Yinlin is a 5-star Electro Rectifier Hybrid character capable of Coordinated Attacks, Electro and Liberation DMG buffing, decently fast rotations, and relatively good personal damage, who also is quite good in Quickswap teams. Yet, she is characterized by her crucial lack of notoriety in the meta. What does she actually do, and why is she so notoriously replaceable? Let's explore that more in-depth."
+  },
+  "rotations": {
+    "overview": "Yinlin's rotation goal is to get her Forte Heavy Attack and cast it as quickly as possible by restoring her Forte gauge as quickly as possible.",
     "rotations": [
       {
-        "rotation_name": "Standard Rotation",
+        "description": "Transform into Nightmare: Tempest Mephis (Empyrean Anthem) or Impermanence Heron (Moonlit Clouds) after casting her Forte Heavy Attack (outside of Quickswap). If possible, in Quickswap, it's strongly recommended to cast them before Yinlin's Intro in order to Swap Cancel Chameleon Cipher to finish her rotation.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "This rotation is the best way to quickly generate Forte while having a nice way to Swap Cancel your Echo cast. Recommended for most use cases outside of Quickswap.\n\nTip: In AoE situations, Yinlin can Swap Cancel her Forte Heavy into Outro thanks to extra Concerto/Forte generation from doing more Electromagnetic Blasts. If you cast her Echo Skill before her rotation starts, this can represent a noticeable time save!",
+        "name": "Standard Rotation",
         "steps": [
           "Intro",
           "Basic 4",
@@ -406,7 +515,8 @@
         ]
       },
       {
-        "rotation_name": "Optimized Opener",
+        "description": "The Opener rotation below is one of the ways Yinlin can optimize her rotation in Quickswap. This is only practical in single-target since you don't need this in AoE thanks to multiple Electromagnetic Blasts. With that being said, the focus of this rotation is to fully Swap Cancel her Forte Heavy so that all of its Concerto generation happens after Outro and transposes into the next rotation, enabling for faster Loops afterwards (since Yinlin gets the extra Concerto required to Swap Cancel her Forte Heavy on every rotation that follows). You can do this like so:\n\nThen you can either do fully Quickswap loops from here, or go back into the Standard Rotation and go faster on every Loop (just make sure to cast Yinlin's Echo before her Intro in the latter case).",
+        "name": "Optimized Opener",
         "steps": [
           "Switch-in from any other character in combat",
           "Basic 2",
@@ -424,7 +534,20 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "While we already mentioned most Quickswap tips in the above sections, Yinlin has good Swap Cancel windows in the form of her Basic 4 after Intro, her Lightning Execution Skill, and her Heavy Attacks. These can provide a good amount of Forte quickly while off-field. However, keep in mind her Magnetic Roar Skill cannot be Swap Cancelled, since you really want to combo it into Lightning Execution which requires Yinlin to stay on-field (it generates a lot more Concerto and Forte than any of her Basic Attacks, so you'd be slowing your rotation down to a halt by skipping out on it).",
+          "You can use the above Swap Cancel windows to significantly speed up Yinlin's rotation by executing parts of it during other characters' rotations!"
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Forte Circuit",
@@ -432,533 +555,1136 @@
         "Res. Skill",
         "Basic Attack",
         "Intro Skill"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackYinlin controls the puppet \"Zapstring\" to perform up to 4 attacks, dealing Electro DMG.Heavy AttackConsumes Stamina to control puppet \"Zapstring\" to attack, dealing Electro DMG.Mid-air AttackConsumes Stamina to control the puppet \"Zapstring\" to perform a Plunging Attack, dealing Electro DMG.Dodge CounterUse Basic Attack after a successful Dodge to attack the target, dealing Electro DMG.",
-        "multipliers": [
-          {
-            "Lv1": "14.49%",
-            "Lv10": "28.81%",
-            "Lv2": "15.68%",
-            "Lv3": "16.87%",
-            "Lv4": "18.53%",
-            "Lv5": "19.72%",
-            "Lv6": "21.09%",
-            "Lv7": "22.99%",
-            "Lv8": "24.89%",
-            "Lv9": "26.79%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "17.01%*2",
-            "Lv10": "33.82%*2",
-            "Lv2": "18.41%*2",
-            "Lv3": "19.8%*2",
-            "Lv4": "21.76%*2",
-            "Lv5": "23.15%*2",
-            "Lv6": "24.76%*2",
-            "Lv7": "26.99%*2",
-            "Lv8": "29.22%*2",
-            "Lv9": "31.45%*2",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "7.04%*7",
-            "Lv10": "13.99%*7",
-            "Lv2": "7.62%*7",
-            "Lv3": "8.19%*7",
-            "Lv4": "9%*7",
-            "Lv5": "9.58%*7",
-            "Lv6": "10.24%*7",
-            "Lv7": "11.16%*7",
-            "Lv8": "12.09%*7",
-            "Lv9": "13.01%*7",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "37.80%",
-            "Lv10": "75.16%",
-            "Lv2": "40.90%",
-            "Lv3": "44%",
-            "Lv4": "48.34%",
-            "Lv5": "51.44%",
-            "Lv6": "55.01%",
-            "Lv7": "59.97%",
-            "Lv8": "64.93%",
-            "Lv9": "69.89%",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "15%*2",
-            "Lv10": "29.83%*2",
-            "Lv2": "16.23%*2",
-            "Lv3": "17.46%*2",
-            "Lv4": "19.19%*2",
-            "Lv5": "20.42%*2",
-            "Lv6": "21.83%*2",
-            "Lv7": "23.8%*2",
-            "Lv8": "25.77%*2",
-            "Lv9": "27.74%*2",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "62.00%",
-            "Lv10": "123.27%",
-            "Lv2": "67.09%",
-            "Lv3": "72.17%",
-            "Lv4": "79.29%",
-            "Lv5": "84.37%",
-            "Lv6": "90.22%",
-            "Lv7": "98.36%",
-            "Lv8": "106.49%",
-            "Lv9": "114.62%",
-            "Name": "Mid-Air Attack Damage"
-          },
-          {
-            "Lv1": "12.18%*7",
-            "Lv10": "24.22%*7",
-            "Lv2": "13.18%*7",
-            "Lv3": "14.18%*7",
-            "Lv4": "15.58%*7",
-            "Lv5": "16.58%*7",
-            "Lv6": "17.72%*7",
-            "Lv7": "19.32%*7",
-            "Lv8": "20.92%*7",
-            "Lv9": "22.52%*7",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack Stamina Consumption"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-Air Attack Stamina Consumption"
-          }
-        ],
-        "name": "Zapstring's Dance",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Magnetic RoarThe puppet \"Zapstring\" deals Electro DMG to the target, and puts Yinlin into the Execution Mode.Execution ModeBasic Attack and Dodge Counter will trigger 1 Electromagnetic Blast when hitting a target.  Each stage of Basic Attack or Dodge Counter can only trigger 1 Electromagnetic Blast, up to 4 times.Electromagnetic BlastAttack all targets marked with Resonance Circuit Sinner's Mark, dealing Electro DMG.Lightning ExecutionUse Resonance Skill after casting Resonance Skill Magnetic Roar to cast Lightning Execution to attack the target, dealing Electro DMG. If Resonance Skill Lightning Execution is not activated in a while or this Character is switched, this Skill will be put on Cooldown.",
-        "multipliers": [
-          {
-            "Lv1": "30%*3",
-            "Lv10": "59.65%*3",
-            "Lv2": "32.46%*3",
-            "Lv3": "34.92%*3",
-            "Lv4": "38.37%*3",
-            "Lv5": "40.83%*3",
-            "Lv6": "43.66%*3",
-            "Lv7": "47.59%*3",
-            "Lv8": "51.53%*3",
-            "Lv9": "55.47%*3",
-            "Name": "Magnetic Roar Damage"
-          },
-          {
-            "Lv1": "45%*4",
-            "Lv10": "89.47%*4",
-            "Lv2": "48.69%*4",
-            "Lv3": "52.38%*4",
-            "Lv4": "57.55%*4",
-            "Lv5": "61.24%*4",
-            "Lv6": "65.48%*4",
-            "Lv7": "71.39%*4",
-            "Lv8": "77.29%*4",
-            "Lv9": "83.2%*4",
-            "Name": "Lightning Execution Damage"
-          },
-          {
-            "Lv1": "10%",
-            "Lv10": "19.89%",
-            "Lv2": "10.82%",
-            "Lv3": "11.64%",
-            "Lv4": "12.79%",
-            "Lv5": "13.61%",
-            "Lv6": "14.56%",
-            "Lv7": "15.87%",
-            "Lv8": "17.18%",
-            "Lv9": "18.49%",
-            "Name": "Electromagnetic Blast Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Execution Mode Duration"
-          },
-          {
-            "Lv1": "12",
-            "Lv10": "12",
-            "Lv2": "12",
-            "Lv3": "12",
-            "Lv4": "12",
-            "Lv5": "12",
-            "Lv6": "12",
-            "Lv7": "12",
-            "Lv8": "12",
-            "Lv9": "12",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Magnetic Roar Con. Energy Regen"
-          },
-          {
-            "Lv1": "15",
-            "Lv10": "15",
-            "Lv2": "15",
-            "Lv3": "15",
-            "Lv4": "15",
-            "Lv5": "15",
-            "Lv6": "15",
-            "Lv7": "15",
-            "Lv8": "15",
-            "Lv9": "15",
-            "Name": "Lightning Execution Con. Energy Regen"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Electromagnetic Blast Con. Energy Regen"
-          }
-        ],
-        "name": "Magnetic Roar",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Command \"Zapstring\" to call for thunder to fall upon a large range, dealing Electro DMG.",
-        "multipliers": [
-          {
-            "Lv1": "58.63%*7",
-            "Lv10": "116.56%*7",
-            "Lv2": "63.44%*7",
-            "Lv3": "68.25%*7",
-            "Lv4": "74.98%*7",
-            "Lv5": "79.79%*7",
-            "Lv6": "85.32%*7",
-            "Lv7": "93.01%*7",
-            "Lv8": "100.7%*7",
-            "Lv9": "108.39%*7",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "16",
-            "Lv10": "16",
-            "Lv2": "16",
-            "Lv3": "16",
-            "Lv4": "16",
-            "Lv5": "16",
-            "Lv6": "16",
-            "Lv7": "16",
-            "Lv8": "16",
-            "Lv9": "16",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Thundering Wrath",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Chameleon CipherWhen Yinlin's \"Judgment Points\" is full, her Heavy Attack is replaced with Chameleon Cipher, which consumes all \"Judgment Points\" to attack the target, dealing Electro DMG. When it hits a target marked with Sinner's Mark, the Sinner's Mark is replaced with Punishment Mark, lasting for 18 seconds.Sinner's MarkNormal Attack Zapstring's Dance, Resonance Liberation Thundering Wrath, and Intro Skill Roaring Strorm will apply Sinner's Mark on hit.\nSinner's Mark is removed when Yinlin exits.\"Punishment Mark\"When a target marked with Punishment Mark is damaged, Judgement Strike will fall, dealing Electro DMG to all targets marked with Punishment Mark. This can be triggered up to once per second.Judgment PointsYinlin can hold up to 100 Judgement Points.When Normal Attack Zapstring's Dance hits a target, restores \"Judgment Points\".Upon casting Resonance Skill Magnetic Roar, restores \"Judgment Points\".When Resonance Skill Electromagnetic Blast hits a target, restores \"Judgment Points\".",
-        "multipliers": [
-          {
-            "Lv1": "90%*2",
-            "Lv10": "178.93%*2",
-            "Lv2": "97.38%*2",
-            "Lv3": "104.76%*2",
-            "Lv4": "115.1%*2",
-            "Lv5": "122.48%*2",
-            "Lv6": "130.96%*2",
-            "Lv7": "142.77%*2",
-            "Lv8": "154.58%*2",
-            "Lv9": "166.39%*2",
-            "Name": "Chameleon Cipher Damage"
-          },
-          {
-            "Lv1": "39.56%",
-            "Lv10": "78.64%",
-            "Lv2": "42.80%",
-            "Lv3": "46.05%",
-            "Lv4": "50.59%",
-            "Lv5": "53.83%",
-            "Lv6": "57.56%",
-            "Lv7": "62.75%",
-            "Lv8": "67.94%",
-            "Lv9": "73.13%",
-            "Name": "Judgment Strike Damage"
-          }
-        ],
-        "name": "Chameleon Cipher",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "After using Resonance Skill Magnetic Roar, Yinlin's Crit. Rate is increased by 15% for 5s.",
-        "multipliers": [],
-        "name": "Pain Immersion",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "The damage of Resonance Skill Lightning Execution is increased by 10% when hitting targets marked with \"Sinner's Mark\", and Yinlin's ATK is increased by 10% for 4s when this is triggered.",
-        "multipliers": [],
-        "name": "Deadly Focus",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Command puppet \"Zapstring\" to attack, dealing Electro DMG in a large range.",
-        "multipliers": [
-          {
-            "Lv1": "7.2%*10",
-            "Lv10": "14.32%*10",
-            "Lv2": "7.8%*10",
-            "Lv3": "8.39%*10",
-            "Lv4": "9.21%*10",
-            "Lv5": "9.8%*10",
-            "Lv6": "10.48%*10",
-            "Lv7": "11.43%*10",
-            "Lv8": "12.37%*10",
-            "Lv9": "13.32%*10",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Raging Storm",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 20% Electro DMG Deepen, and 25% Resonance Liberation DMG Deepen for 14 seconds or until the Character is switched.",
-        "multipliers": [],
-        "name": "Strategist",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "iuno"
-        ],
-        "commentary": "Yinlin's best synergy nowadays is with Main DPS Iuno, as Iuno has one of the highest Liberation DMG potentials in the game and Yinlin is only outclassed by a Ciaccona with her Signature weapon equipped. Yinlin provides good on and off-field damage as well as 25% Liberation DMG Amplify to Iuno which makes her a close second best choice to Ciaccona."
-      },
-      {
-        "characters": [
-          "jinhsi"
-        ],
-        "commentary": "Yinlin's Coordinated Attacks, personal damage, small buffs she provides to Jinhsi's Ultimate via Outro and general buffs with Echoes, and her swap cancel windows at a less casual level, make Jinhsi and Yinlin a competitive pair to Zhezhi (while being a bit worse), and one of the best teams in the game."
-      },
-      {
-        "characters": [
-          "xiangli-yao"
-        ],
-        "commentary": "Due to Yinlin's good personal off-field damage, but most importantly her extremely important 20% Electro and 25% Liberation DMG Amplify on Outro, she can buff Xiangli Yao by ludicrous amounts and make him a top DPS."
-      },
-      {
-        "characters": [
-          "augusta"
-        ],
-        "commentary": "Yinlin should only be considered in Augusta teams as a worse option than Mortefi. This is because while she has slightly higher personal damage, it doesn't compensate for her smaller amount of Outro and extra ATK% buffs (which Mortefi easily accesses via the Static Mist pistol and his S6). Additionally, her higher rotation time ultimately makes her only worth slotting on Augusta's team if your Mortefi is already taken by another character or if you like Yinlin (as technically it's Yinlin's new best team, just not the other way around)."
-      },
-      {
-        "characters": [
-          "calcharo"
-        ],
-        "commentary": "Similarly to Xiangli Yao, Yinlin's good personal off-field damage and her extremely important 20% Electro and 25% Liberation DMG Amplify on Outro buffs Calcharo a major amount, while also being able to trade those buffs off for consistency by abusing each other's many Swap Cancel windows, making the pair natural."
-      },
-      {
-        "characters": [
-          "youhu"
-        ],
-        "commentary": "Yinlin is actually the character Youhu buffs the most, due to Yinlin having the highest personal damage of any Coordinated Attack DPS in the game and her ability to amplify Coordinated Attack DMG by 100% on Outro. As a result, the pairing is natural, while it doesn't compare to 5 star supports."
-      },
-      {
-        "characters": [
-          "verina"
-        ],
-        "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
-      },
-      {
-        "characters": [
-          "the-shorekeeper"
-        ],
-        "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nYinlin controls the puppet \"Zapstring\" to perform up to 4 attacks, dealing Electro DMG.\n\nHeavy Attack\n\nConsumes Stamina to control puppet \"Zapstring\" to attack, dealing Electro DMG.\n\nMid-air Attack\n\nConsumes Stamina to control the puppet \"Zapstring\" to perform a Plunging Attack, dealing Electro DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Electro DMG.",
+      "multipliers": [
         {
-          "material_name": "Coriolus",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "14.49%",
+            "10": "28.81%",
+            "2": "15.68%",
+            "3": "16.87%",
+            "4": "18.53%",
+            "5": "19.72%",
+            "6": "21.09%",
+            "7": "22.99%",
+            "8": "24.89%",
+            "9": "26.79%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Group Abomination Tacet Core",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "17.01%*2",
+            "10": "33.82%*2",
+            "2": "18.41%*2",
+            "3": "19.8%*2",
+            "4": "21.76%*2",
+            "5": "23.15%*2",
+            "6": "24.76%*2",
+            "7": "26.99%*2",
+            "8": "29.22%*2",
+            "9": "31.45%*2"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "7.04%*7",
+            "10": "13.99%*7",
+            "2": "7.62%*7",
+            "3": "8.19%*7",
+            "4": "9%*7",
+            "5": "9.58%*7",
+            "6": "10.24%*7",
+            "7": "11.16%*7",
+            "8": "12.09%*7",
+            "9": "13.01%*7"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "37.80%",
+            "10": "75.16%",
+            "2": "40.90%",
+            "3": "44%",
+            "4": "48.34%",
+            "5": "51.44%",
+            "6": "55.01%",
+            "7": "59.97%",
+            "8": "64.93%",
+            "9": "69.89%"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "15%*2",
+            "10": "29.83%*2",
+            "2": "16.23%*2",
+            "3": "17.46%*2",
+            "4": "19.19%*2",
+            "5": "20.42%*2",
+            "6": "21.83%*2",
+            "7": "23.8%*2",
+            "8": "25.77%*2",
+            "9": "27.74%*2"
+          },
+          "name": "Heavy Attack Damage"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "62.00%",
+            "10": "123.27%",
+            "2": "67.09%",
+            "3": "72.17%",
+            "4": "79.29%",
+            "5": "84.37%",
+            "6": "90.22%",
+            "7": "98.36%",
+            "8": "106.49%",
+            "9": "114.62%"
+          },
+          "name": "Mid-Air Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "12.18%*7",
+            "10": "24.22%*7",
+            "2": "13.18%*7",
+            "3": "14.18%*7",
+            "4": "15.58%*7",
+            "5": "16.58%*7",
+            "6": "17.72%*7",
+            "7": "19.32%*7",
+            "8": "20.92%*7",
+            "9": "22.52%*7"
+          },
+          "name": "Dodge Counter Damage"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack Stamina Consumption"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-Air Attack Stamina Consumption"
         }
       ],
-      "skill_upgrades": [
+      "name": "Zapstring's Dance",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Magnetic Roar\n\nThe puppet \"Zapstring\" deals Electro DMG to the target, and puts Yinlin into the Execution Mode.\n\nExecution Mode\n\nBasic Attack and Dodge Counter will trigger 1 Electromagnetic Blast when hitting a target. Each stage of Basic Attack or Dodge Counter can only trigger 1 Electromagnetic Blast, up to 4 times.\n\nElectromagnetic Blast\n\nAttack all targets marked with Resonance Circuit Sinner's Mark, dealing Electro DMG.\n\nLightning Execution\n\nUse Resonance Skill after casting Resonance Skill Magnetic Roar to cast Lightning Execution to attack the target, dealing Electro DMG. If Resonance Skill Lightning Execution is not activated in a while or this Character is switched, this Skill will be put on Cooldown.",
+      "multipliers": [
         {
-          "material_name": "Unwarranted Feather",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "30%*3",
+            "10": "59.65%*3",
+            "2": "32.46%*3",
+            "3": "34.92%*3",
+            "4": "38.37%*3",
+            "5": "40.83%*3",
+            "6": "43.66%*3",
+            "7": "47.59%*3",
+            "8": "51.53%*3",
+            "9": "55.47%*3"
+          },
+          "name": "Magnetic Roar Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "45%*4",
+            "10": "89.47%*4",
+            "2": "48.69%*4",
+            "3": "52.38%*4",
+            "4": "57.55%*4",
+            "5": "61.24%*4",
+            "6": "65.48%*4",
+            "7": "71.39%*4",
+            "8": "77.29%*4",
+            "9": "83.2%*4"
+          },
+          "name": "Lightning Execution Damage"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "10%",
+            "10": "19.89%",
+            "2": "10.82%",
+            "3": "11.64%",
+            "4": "12.79%",
+            "5": "13.61%",
+            "6": "14.56%",
+            "7": "15.87%",
+            "8": "17.18%",
+            "9": "18.49%"
+          },
+          "name": "Electromagnetic Blast Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Execution Mode Duration"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "12",
+            "10": "12",
+            "2": "12",
+            "3": "12",
+            "4": "12",
+            "5": "12",
+            "6": "12",
+            "7": "12",
+            "8": "12",
+            "9": "12"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "Lento Helix",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Magnetic Roar Con. Energy Regen"
         },
         {
-          "material_name": "Adagio Helix",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "15",
+            "10": "15",
+            "2": "15",
+            "3": "15",
+            "4": "15",
+            "5": "15",
+            "6": "15",
+            "7": "15",
+            "8": "15",
+            "9": "15"
+          },
+          "name": "Lightning Execution Con. Energy Regen"
         },
         {
-          "material_name": "Andante Helix",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Electromagnetic Blast Con. Energy Regen"
+        }
+      ],
+      "name": "Magnetic Roar",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Command \"Zapstring\" to call for thunder to fall upon a large range, dealing Electro DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "58.63%*7",
+            "10": "116.56%*7",
+            "2": "63.44%*7",
+            "3": "68.25%*7",
+            "4": "74.98%*7",
+            "5": "79.79%*7",
+            "6": "85.32%*7",
+            "7": "93.01%*7",
+            "8": "100.7%*7",
+            "9": "108.39%*7"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "Presto Helix",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "16",
+            "10": "16",
+            "2": "16",
+            "3": "16",
+            "4": "16",
+            "5": "16",
+            "6": "16",
+            "7": "16",
+            "8": "16",
+            "9": "16"
+          },
+          "name": "Cooldown"
+        },
+        {
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Res. Energy Cost"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Thundering Wrath",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Chameleon Cipher\n\nWhen Yinlin's \"Judgment Points\" is full, her Heavy Attack is replaced with Chameleon Cipher, which consumes all \"Judgment Points\" to attack the target, dealing Electro DMG. When it hits a target marked with Sinner's Mark, the Sinner's Mark is replaced with Punishment Mark, lasting for 18 seconds.\n\nSinner's Mark\n\nNormal Attack Zapstring's Dance, Resonance Liberation Thundering Wrath, and Intro Skill Roaring Strorm will apply Sinner's Mark on hit.\nSinner's Mark is removed when Yinlin exits.\n\n\"Punishment Mark\"\n\nWhen a target marked with Punishment Mark is damaged, Judgement Strike will fall, dealing Electro DMG to all targets marked with Punishment Mark. This can be triggered up to once per second.\n\nJudgment Points\n\nYinlin can hold up to 100 Judgement Points.\n\nWhen Normal Attack Zapstring's Dance hits a target, restores \"Judgment Points\".\n\nUpon casting Resonance Skill Magnetic Roar, restores \"Judgment Points\".\n\nWhen Resonance Skill Electromagnetic Blast hits a target, restores \"Judgment Points\".",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "90%*2",
+            "10": "178.93%*2",
+            "2": "97.38%*2",
+            "3": "104.76%*2",
+            "4": "115.1%*2",
+            "5": "122.48%*2",
+            "6": "130.96%*2",
+            "7": "142.77%*2",
+            "8": "154.58%*2",
+            "9": "166.39%*2"
+          },
+          "name": "Chameleon Cipher Damage"
+        },
+        {
+          "levels": {
+            "1": "39.56%",
+            "10": "78.64%",
+            "2": "42.80%",
+            "3": "46.05%",
+            "4": "50.59%",
+            "5": "53.83%",
+            "6": "57.56%",
+            "7": "62.75%",
+            "8": "67.94%",
+            "9": "73.13%"
+          },
+          "name": "Judgment Strike Damage"
+        }
+      ],
+      "name": "Chameleon Cipher",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "After using Resonance Skill Magnetic Roar, Yinlin's Crit. Rate is increased by 15% for 5s.",
+      "multipliers": [],
+      "name": "Pain Immersion",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "The damage of Resonance Skill Lightning Execution is increased by 10% when hitting targets marked with \"Sinner's Mark\", and Yinlin's ATK is increased by 10% for 4s when this is triggered.",
+      "multipliers": [],
+      "name": "Deadly Focus",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Command puppet \"Zapstring\" to attack, dealing Electro DMG in a large range.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "7.2%*10",
+            "10": "14.32%*10",
+            "2": "7.8%*10",
+            "3": "8.39%*10",
+            "4": "9.21%*10",
+            "5": "9.8%*10",
+            "6": "10.48%*10",
+            "7": "11.43%*10",
+            "8": "12.37%*10",
+            "9": "13.32%*10"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Raging Storm",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "The next character (or other characters on a nearby team that activates an Outro Skill) gains 20% Electro DMG Deepen, and 25% Resonance Liberation DMG Deepen for 14 seconds or until the Character is switched.",
+      "multipliers": [],
+      "name": "Strategist",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "yinlin",
+  "source": {
+    "last_major_build_patch": "3.7",
+    "last_review_patch": "3.7",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/yinlin"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Iuno",
+          "slug": "iuno"
+        }
+      ],
+      "commentary": "Yinlin's best synergy nowadays is with Main DPS Iuno, as Iuno has one of the highest Liberation DMG potentials in the game and Yinlin is only outclassed by a Ciaccona with her Signature weapon equipped. Yinlin provides good on and off-field damage as well as 25% Liberation DMG Amplify to Iuno which makes her a close second best choice to Ciaccona."
+    },
+    {
+      "characters": [
+        {
+          "name": "Jinhsi",
+          "slug": "jinhsi"
+        }
+      ],
+      "commentary": "Yinlin's Coordinated Attacks, personal damage, small buffs she provides to Jinhsi's Ultimate via Outro and general buffs with Echoes, and her swap cancel windows at a less casual level, make Jinhsi and Yinlin a competitive pair to Zhezhi (while being a bit worse), and one of the best teams in the game."
+    },
+    {
+      "characters": [
+        {
+          "name": "Xiangli Yao",
+          "slug": "xiangli-yao"
+        }
+      ],
+      "commentary": "Due to Yinlin's good personal off-field damage, but most importantly her extremely important 20% Electro and 25% Liberation DMG Amplify on Outro, she can buff Xiangli Yao by ludicrous amounts and make him a top DPS."
+    },
+    {
+      "characters": [
+        {
+          "name": "Augusta",
+          "slug": "augusta"
+        }
+      ],
+      "commentary": "Yinlin should only be considered in Augusta teams as a worse option than Mortefi. This is because while she has slightly higher personal damage, it doesn't compensate for her smaller amount of Outro and extra ATK% buffs (which Mortefi easily accesses via the Static Mist pistol and his S6). Additionally, her higher rotation time ultimately makes her only worth slotting on Augusta's team if your Mortefi is already taken by another character or if you like Yinlin (as technically it's Yinlin's new best team, just not the other way around)."
+    },
+    {
+      "characters": [
+        {
+          "name": "Calcharo",
+          "slug": "calcharo"
+        }
+      ],
+      "commentary": "Similarly to Xiangli Yao, Yinlin's good personal off-field damage and her extremely important 20% Electro and 25% Liberation DMG Amplify on Outro buffs Calcharo a major amount, while also being able to trade those buffs off for consistency by abusing each other's many Swap Cancel windows, making the pair natural."
+    },
+    {
+      "characters": [
+        {
+          "name": "Youhu",
+          "slug": "youhu"
+        }
+      ],
+      "commentary": "Yinlin is actually the character Youhu buffs the most, due to Yinlin having the highest personal damage of any Coordinated Attack DPS in the game and her ability to amplify Coordinated Attack DMG by 100% on Outro. As a result, the pairing is natural, while it doesn't compare to 5 star supports."
+    },
+    {
+      "characters": [
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "One of the usual Healing Support options that can slot into any team. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        }
+      ],
+      "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. One of the best but also easy to use characters in the game."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Main DPS Iuno",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Yinlin",
+            "slug": "yinlin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Rover (Aero)",
+              "slug": "rover-aero"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Mickey",
-      "eng": "Naomi McDonald",
-      "jpn": "Koshimizu Ami",
-      "kr": "Kang Sae Bom"
+    {
+      "name": "Jinhsi Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Jinhsi",
+            "slug": "jinhsi"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Yinlin",
+            "slug": "yinlin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Electro Teams",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Xiangli Yao",
+              "slug": "xiangli-yao"
+            },
+            {
+              "name": "Calcharo",
+              "slug": "calcharo"
+            }
+          ],
+          "character": {
+            "name": "Augusta",
+            "slug": "augusta"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Yinlin",
+            "slug": "yinlin"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "16",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Coriolus",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Group Abomination Tacet Core",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Unwarranted Feather",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Lento Helix",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Adagio Helix",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Andante Helix",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Presto Helix",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Mickey",
+    "en": "Naomi McDonald",
+    "jp": "Koshimizu Ami",
+    "kr": "Kang Sae Bom"
+  },
+  "weapon_type": "Rectifier",
+  "weapons": [
+    {
+      "commentary": "Yinlin's signature Rectifier is easily one of the best generalist options in the game and her best in slot. It gives massive ATK, CRIT Rate and DMG Bonus buffs, with an ATK% buff that's only further increased in quickswap which makes it stand even higher above the options below.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ]
+        ],
+        "rendered": "Increases the DMG Bonus by 12%. When dealing Resonance Skill DMG, increases ATK by 12%, stacking up to 2. This effect lasts for 5s. When the equipped Resonator is not on the field, increases their ATK by an additional 12%.",
+        "template": "Increases the DMG Bonus by {0}. When dealing Resonance Skill DMG, increases ATK by {1}, stacking up to 2. This effect lasts for 5s. When the equipped Resonator is not on the field, increases their ATK by an additional {2}."
+      },
+      "id": "21050016",
+      "name": "Stringmaster",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "stringmaster",
+      "source": "Limited",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Cantarella's Signature weapon provides super high CRIT DMG and solid ATK and Basic DMG Bonus stats. While Yinlin does tend to overcap on CRIT Rate when running her Signature weapon, it isn't an issue on this weapon which makes it one of the best alternatives Yinlin has available.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "40%",
+            "50%",
+            "60%",
+            "70%",
+            "80%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Echo Skill within 10s after casting Intro Skill or Basic Attacks grants 1 stacks of Gentle Dream. Echoes with the same name can only trigger this effect once, stacking up to 2 times, lasting for 10s. When reaching 2 stacks, casting Echo Skill no longer resets the duration of this effect. This effect activates up to once per 10s. Switching to another Resonator ends this effect early. With 1 stacks: Grants 40% Basic Attack DMG Bonus. With 2 stacks: Ignores 12% of the target's Havoc RES.",
+        "template": "Increases ATK by {0}. Casting Echo Skill within 10s after casting Intro Skill or Basic Attacks grants 1 stacks of Gentle Dream. Echoes with the same name can only trigger this effect once, stacking up to 2 times, lasting for 10s. When reaching 2 stacks, casting Echo Skill no longer resets the duration of this effect. This effect activates up to once per 10s. Switching to another Resonator ends this effect early. With 1 stacks: Grants {1} Basic Attack DMG Bonus. With 2 stacks: Ignores {0} of the target's Havoc RES."
+      },
+      "id": "21050056",
+      "name": "Whispers of Sirens",
+      "performance": [
+        {
+          "pct": 96.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "whispers-of-sirens",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 72
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Slightly worse version of Whispers of Sirens, giving the same base stats and benefits but less Basic DMG Bonus.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "52%",
+            "65%",
+            "78%",
+            "91%",
+            "104%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Using Resonance Skill gives the equipped Resonator 12% Basic Attack DMG Bonus for 6s, stacking up to 3 times. When casting Outro Skill with 3 stacks, consume all stacks to give 52% DMG Bonus to the off-field Basic Attacks performed by the equipped Resonator, lasting for 27s.",
+        "template": "Increases ATK by {0}. Using Resonance Skill gives the equipped Resonator {0} Basic Attack DMG Bonus for 6s, stacking up to 3 times. When casting Outro Skill with 3 stacks, consume all stacks to give {1} DMG Bonus to the off-field Basic Attacks performed by the equipped Resonator, lasting for 27s."
+      },
+      "id": "21050026",
+      "name": "Rime-Draped Sprouts",
+      "performance": [
+        {
+          "pct": 96.6,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "rime-draped-sprouts",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 72
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "This weapon has a lower CRIT Rate secondary stat but gets higher Base ATK as a trade-off. On top of its 8% DEF Ignore effect, it also provides Yinlin enough CRIT Rate to CRIT consistently without overcapping, making it a great choice for her.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "32%",
+            "40%",
+            "48%",
+            "56%",
+            "64%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. Within 12s after dealing Echo Skill DMG, gain 32% Resonance Skill DMG Bonus and 32% Echo Skill DMG Amplification, and ignore 8% of the target's DEF when dealing damage.",
+        "template": "ATK is increased by {0}. Within 12s after dealing Echo Skill DMG, gain {1} Resonance Skill DMG Bonus and {1} Echo Skill DMG Amplification, and ignore {2} of the target's DEF when dealing damage."
+      },
+      "id": "21050066",
+      "name": "Lethean Elegy",
+      "performance": [
+        {
+          "pct": 95.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "lethean-elegy",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Best permanently available option for Yinlin, lacks CRIT stat boosts but gives a lot of ATK and Energy Regen in exchange.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "3.2%",
+            "4%",
+            "4.8%",
+            "5.6%",
+            "6.4%"
+          ],
+          [
+            "5",
+            "5",
+            "5",
+            "5",
+            "5"
+          ],
+          [
+            "8",
+            "8",
+            "8",
+            "8",
+            "8"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When hitting a target with Basic Attacks, increases Basic Attack DMG Bonus by 3.2%, stacking up to 5 time(s). This effect lasts for 8s and can be triggered 1 time(s) every 0.5s.",
+        "template": "Increases Energy Regen by {0}. When hitting a target with Basic Attacks, increases Basic Attack DMG Bonus by {1}, stacking up to {2} time(s). This effect lasts for {3}s and can be triggered 1 time(s) every 0.5s."
+      },
+      "id": "21050015",
+      "name": "Cosmic Ripples",
+      "performance": [
+        {
+          "pct": 89.7,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "cosmic-ripples",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 54
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "ATK and CRIT Rate stat-stick for Yinlin, who does not benefit from this weapon's Spectro Frazzle-oriented effects. Also runs into CRIT Rate overcap issues.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "14%",
+            "17.5%",
+            "21%",
+            "24.5%",
+            "28%"
+          ],
+          [
+            "30%",
+            "37.5%",
+            "45%",
+            "52.5%",
+            "60%"
+          ]
+        ],
+        "rendered": "Increase ATK by 12%. Dealing DMG to targets with Spectro Frazzle grants the wielder 14% Basic Attack DMG Bonus and 14% Heavy Attack DMG Bonus, stacking up to 3 times for 6s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by 30% for 30s. Effects of the same name cannot be stacked.",
+        "template": "Increase ATK by {0}. Dealing DMG to targets with Spectro Frazzle grants the wielder {1} Basic Attack DMG Bonus and {1} Heavy Attack DMG Bonus, stacking up to 3 times for 6s. Casting Outro Skill Amplifies the Spectro Frazzle DMG on targets around the active Resonator by {2} for 30s. Effects of the same name cannot be stacked."
+      },
+      "id": "21050046",
+      "name": "Luminous Hymn",
+      "performance": [
+        {
+          "pct": 89.5,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "luminous-hymn",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "Crit. Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Best 4-star weapon option, this Battle Pass Exclusive gets an easy-to-activate ATK buff when casting Ultimate and also gives a nice CRIT secondary stat but has lower Base ATK as a 4-star making it worse than any 5-star option.",
+      "effect": {
+        "refinement_values": [
+          [
+            "15%",
+            "23.25%",
+            "31.5%",
+            "39.75%",
+            "48%"
+          ]
+        ],
+        "rendered": "When Resonance Liberation is released, increases the caster's ATK by 48%, lasting for 15s.",
+        "template": "When Resonance Liberation is released, increases the caster's ATK by {0}, lasting for 15s."
+      },
+      "id": "21050074",
+      "name": "Augment",
+      "performance": [
+        {
+          "pct": 87.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "augment",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.2
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Second Battle Pass Exclusive choice which gives an easy to activate ATK and Basic DMG Bonus buff but gives lower ATK than Augment which makes it a worse option overall if Augment is available.",
+      "effect": {
+        "refinement_values": [
+          [
+            "9%",
+            "13.9%",
+            "18.9%",
+            "23.8%",
+            "28.8%"
+          ]
+        ],
+        "rendered": "Casting Resonance Skill increases ATK by 28.8% and grants 28.8% Basic Attack DMG Bonus for 10s.",
+        "template": "Casting Resonance Skill increases ATK by {0} and grants {0} Basic Attack DMG Bonus for 10s."
+      },
+      "id": "21050104",
+      "name": "Radiant Dawn",
+      "performance": [
+        {
+          "pct": 84.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "radiant-dawn",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 40.5
+      },
+      "type": "Rectifier"
+    },
+    {
+      "commentary": "Easy-to-activate ATK buffs make this weapon the best F2P 4-star choice for Yinlin, but it does not provide any CRIT stats and has a low Base ATK which makes it easily replaced by the above options.",
+      "effect": {
+        "refinement_values": [
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ],
+          [
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ]
+        ],
+        "rendered": "When Intro Skill is released, increases the caster's ATK by 16% and HP by 20%, lasting for 15s.",
+        "template": "When Intro Skill is released, increases the caster's ATK by {0} and HP by {1}, lasting for {2}s."
+      },
+      "id": "21050044",
+      "name": "Jinzhou Keeper",
+      "performance": [
+        {
+          "pct": 77.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "jinzhou-keeper",
+      "source": null,
+      "stats": {
+        "base_atk": 387,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Rectifier"
+    }
+  ]
 }

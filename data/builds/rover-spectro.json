@@ -1,398 +1,529 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 30,
-      "crit_dmg": "150%",
-      "crit_rate": "5%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 112,
-      "elemental_dmg_bonus": "1.12%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 912,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
-            "echo_name": "Impermanence Heron"
-          }
-        ],
-        "percentage_performance": "1",
-        "set_name": "Moonlit Clouds"
+    "level_90": {
+      "atk": 375,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1369,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 11400,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 420,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1369,
+      "elemental_dmg_bonus_pct": 12,
+      "healing_bonus_pct": 0,
+      "hp": 11400,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon using Outro Skill, ATK of the next Resonator increases by 22.5% for 15s.",
+        "three_piece": null,
+        "two_piece": "Energy Regen increases by 10%."
       },
-      {
-        "commentary": "Offers a 10% unconditional Healing% boost and an most importantly a 15% ATK% boost for the entire team, lasting 30 seconds whenever you heal yourself or any of your allies. This bonus can be triggered by character abilities and weapon effects, is easy to keep active 100% of the time and is a big help for all party members.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Simple summon Echo that can be cast any time (ideally right before the wielder's Outro), granting 10% ATK to the team for 20s (sufficient for 2 other teammates' rotation times if cast right before Outro) as well as 10% Energy Regen to the wielder to help with Energy requirements.\n",
-            "echo_name": "Fallacy of No Return"
-          }
-        ],
-        "percentage_performance": "2",
-        "set_name": "Rejuvenating Glow"
+      "commentary": "Offers a 10% unconditional Energy Regen% boost taking some pressure off your gear when aiming at ER breakpoints. Also upon using Outro, grants the next character switching in a 22.5% ATK boost, amplifying any of your main damage dealers burst windows.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_8.webp",
+      "main_echoes": [
+        {
+          "commentary": "Supportive Echo that can be run at the cost of a sizeable chunk of damage for the character who equips, trading personal gain for team benefits. Should always be used and immediately switch cancelled right before performing an Outro, leading to another DPS. When done so will grant the next character switching in 12% increased DMG% which when combined with the 5P Moonlit set which also grants 22.5% ATK% under the same conditions makes for a sizeable boost. While the echo does lower the damage of whoever wears it, it grants a massive chunk of energy on use usually saving 1 or sometimes even 2 Energy Regen sub stats that may otherwise be needed by the wearer allowing for some damage to be recovered.",
+          "id": "330000030",
+          "name": "Impermanence Heron",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "194.10%",
+                "34.83%",
+                "25"
+              ],
+              "2": [
+                "223.22%",
+                "40.05%",
+                "25"
+              ],
+              "3": [
+                "252.33%",
+                "45.28%",
+                "25"
+              ],
+              "4": [
+                "281.45%",
+                "50.50%",
+                "25"
+              ],
+              "5": [
+                "310.56%",
+                "55.73%",
+                "25"
+              ]
+            },
+            "template": "Transform into Impermanence Heron to fly up and smack down, dealing {0} Havoc DMG. Long press to stay as Impermanence Heron Heron and continuously spit flames, each attack dealing {1} Havoc DMG. Once the initial attack lands on any enemy, the current character regains 10 Resonance Energy. If the current character uses their Outro Skill within the next 15s, the next character's damage dealt will be boosted by 12% for 15s.\n\nCD: 20s."
+          },
+          "slug": "impermanence-heron",
+          "sonata_groups": [
+            8
+          ]
+        }
+      ],
+      "performance_pct": 1.0,
+      "set_id": 8,
+      "set_name": "Moonlit Clouds",
+      "set_slug": "moonlit-clouds",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Upon healing allies, increase ATK of the entire team by 15%, lasting 30s.",
+        "three_piece": null,
+        "two_piece": "Healing increases by 10%."
       },
-      {
-        "commentary": "Offers a 10% unconditional Spectro DMG% boost, a 20% CRIT RATE buff for 15 seconds after inflicting Spectro Frazzle and further 15% Spectro DMG% boost for 15 seconds after attacking an enemy that has 10 Spectro Frazzle stacks. For characters that have the capability to inflict Spectro Frazzle in their kit the 20% CRIT RATE is all but permanant, while the 15% Spectro DMG boost should maintain decent uptime in Spectro Frazzle focused teams.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "Offers an unconditional 12% Spectro DMG boost when active in a resonators Main Echo Slot and gains a 100% DMG bonus to attack against enemies inflicted by Spectro Frazzle. This echo is the go to choice for most resonators capable of inflicting Spectro Frazzle, who are focusing on damage and are looking to use the 5P Eternal Radiance set bonus.",
-            "echo_name": "Nightmare: Mourning Aix"
-          }
-        ],
-        "percentage_performance": "",
-        "set_name": "Eternal Radiance"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Spectro DMG",
-          "Spectro DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
+      "commentary": "Offers a 10% unconditional Healing% boost and an most importantly a 15% ATK% boost for the entire team, lasting 30 seconds whenever you heal yourself or any of your allies. This bonus can be triggered by character abilities and weapon effects, is easy to keep active 100% of the time and is a big help for all party members.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_7.webp",
+      "main_echoes": [
+        {
+          "commentary": "Simple summon Echo that can be cast any time (ideally right before the wielder's Outro), granting 10% ATK to the team for 20s (sufficient for 2 other teammates' rotation times if cast right before Outro) as well as 10% Energy Regen to the wielder to help with Energy requirements.",
+          "id": "6000060",
+          "name": "Fallacy of No Return",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0",
+                "0",
+                "0",
+                "0"
+              ],
+              "2": [
+                "11.4%",
+                "1.14%",
+                "14.25%"
+              ],
+              "3": [
+                "12.88%",
+                "1.29%",
+                "16.11%"
+              ],
+              "4": [
+                "14.37%",
+                "1.44%",
+                "17.97%"
+              ],
+              "5": [
+                "15.86%",
+                "1.58%",
+                "19.82%"
+              ]
+            },
+            "template": "Activate the Echo Skill to summon a fraction of the Fallacy of No Return's power and deal a blast to the surrounding area, inflicting Spectro DMG equal to {0} of max HP, after which the Resonator gains 10% bonus Energy Regen and all team members 10% bonus ATK for 20s.\n\nHold Echo Skill to unleash a series of flurry assaults at the cost of STA, each dealing Spectro DMG equal to {1} of max HP; Release to end the assail in a powerful blow, dealing Spectro DMG equal to {2} of max HP.\n\nCD: 20s."
+          },
+          "slug": "fallacy-of-no-return",
+          "sonata_groups": [
+            7
+          ]
+        }
+      ],
+      "performance_pct": 2.0,
+      "set_id": 7,
+      "set_name": "Rejuvenating Glow",
+      "set_slug": "rejuvenating-glow",
+      "set_type": "standard",
+      "type": "best"
+    },
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Inflicting enemies with Spectro Frazzle increases Crit. Rate by 20% for 15s. Attacking enemies with 10 stacks of Spectro Frazzle grants 15% Spectro DMG Bonus for 15s.",
+        "three_piece": null,
+        "two_piece": "Spectro DMG +10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Offers a 10% unconditional Spectro DMG% boost, a 20% CRIT RATE buff for 15 seconds after inflicting Spectro Frazzle and further 15% Spectro DMG% boost for 15 seconds after attacking an enemy that has 10 Spectro Frazzle stacks. For characters that have the capability to inflict Spectro Frazzle in their kit the 20% CRIT RATE is all but permanant, while the 15% Spectro DMG boost should maintain decent uptime in Spectro Frazzle focused teams.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_11.webp",
+      "main_echoes": [
+        {
+          "commentary": "Offers an unconditional 12% Spectro DMG boost when active in a resonators Main Echo Slot and gains a 100% DMG bonus to attack against enemies inflicted by Spectro Frazzle. This echo is the go to choice for most resonators capable of inflicting Spectro Frazzle, who are focusing on damage and are looking to use the 5P Eternal Radiance set bonus.",
+          "id": "330000200",
+          "name": "Nightmare: Mourning Aix",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "182.40%"
+              ],
+              "3": [
+                "212.80%"
+              ],
+              "4": [
+                "243.20%"
+              ],
+              "5": [
+                "273.60%"
+              ]
+            },
+            "template": "Summon a Nightmare: Mourning Aix to attack surrounding enemies, dealing {0} Spectro DMG. DMG dealt to enemies inflicted by Spectro Frazzle is increased by 100.00%.\n\nThe Resonator with this Echo equipped in their main slot gains 12.00% Spectro DMG Bonus.\n\nCD: 20s."
+          },
+          "slug": "nightmare-mourning-aix",
+          "sonata_groups": [
+            11
+          ]
+        }
+      ],
+      "performance_pct": null,
+      "set_id": 11,
+      "set_name": "Eternal Radiance",
+      "set_slug": "eternal-radiance",
+      "set_type": "standard",
+      "type": "special"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK",
-        "Skill DMG%",
-        "Liberation DMG%"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Spectro DMG",
+        "Spectro DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "Changli's signature weapon that's not only fantastic for her but also usable on all damage-focused Sword users who have a large portion of their damage originating from Resonance Skill damage. Offers a huge main stat of CRIT DMG% granting excellent scaling, 12% permanent ATK% and up to 56% increased Resonance Skill DMG% which should be at or close to full power during the bulk of your rotation when opening with one or two resonance skills.",
-        "dupe_rank": "R1",
-        "percentage_performance": "107.85%",
-        "weapon_base_info": {
-          "effect_description": "ATK increased by {0}. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives {1} additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Gacha"
-        },
-        "weapon_name": "Blazing Brilliance"
-      },
-      {
-        "commentary_details": "Outstanding Sword choice, offering significantly higher base damage due to its 5â rarity, as well as a stackable ATK% buff almost every character can effortlessly get 1 stack of (but with 2 also being easily achievable by most when played correctly). Additionally has a good amount of Energy Regen, which on most characters will allow one sub-stat of Energy Regen to be allocated elsewhere to increase damage even further. Best Sword choice across the board with only S5 4â Swords having a chance to compete with it.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When Resonance Skill is released, increases ATK by {1}, stacking up to 2 time(s). This effect lasts for 10s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Emerald of Genesis"
-      },
-      {
-        "commentary_details": "Powerful sword for Resonators spending minimal time on the field - the shorter the better. Best for Hybrid characters executing their rotation fast and infrequently, but less powerful on Main DPS characters that aim to spend extended time on field.",
-        "dupe_rank": "R5",
-        "percentage_performance": "86.05%",
-        "weapon_base_info": {
-          "effect_description": "Equipped Resonator gains 6 stack(s) of Oath upon entering the battlefield. Each stack increases ATK by {0}, up to 6 stacks. This effect can be triggered 1 time(s) every 12s. Oath reduces by 1 stack(s) every 2s. Equipped Resonator gains an additional <b>6</b> stack(s) of Oath upon defeating an enemy.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Lunar Cutter"
-      },
-      {
-        "commentary_details": "Often inferior to Commando of Conviction for DPS, this sword is still a great F2P 4* option for characters who need the energy boost. Realistically however, only consider this option over Commando of Conviction if you have energy problems on your character. ",
-        "dupe_rank": "R5",
-        "percentage_performance": "85.72%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Endless Collapse"
-      },
-      {
-        "commentary_details": "Exceptional all-around generic Sword gaining its bonus close to unconditionally as most Resonators almost always aim to make use of their Intro skill and very few characters spend more than 15 seconds on field during their duration.",
-        "dupe_rank": "R5",
-        "percentage_performance": "85.47%",
-        "weapon_base_info": {
-          "effect_description": "When Intro Skill is released, increases ATK by {0}, lasting for {1}.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Commando of Conviction"
-      },
-      {
-        "commentary_details": "Sword option for Heavy and Basic ATK users with an easy to trigger passive - with the only downside being its 10 second time limit. For characters that use their Skill multiple times per rotation, this downside is a non-issue but for Main DPS characters who take up a lot of field time and don't use their skill often this sword can lose value. ",
-        "dupe_rank": "R5",
-        "percentage_performance": "82.99%",
-        "weapon_base_info": {
-          "effect_description": "When Resonance Skill is released, increases Basic Attack DMG and Heavy Attack DMG by {0}, stacking up to 1 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s.",
-          "primary_stat_val": 387,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Lumingloss"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Rover (Spectro)"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Skill DMG%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Liberation DMG%"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Spectro",
-      "name": "Rover (Spectro)",
-      "rarity_stars": 5,
-      "slug": "rover-spectro",
-      "updates": {
-        "last_major_build_patch": "3.7",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.7",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Sword"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK > Skill DMG% > Liberation DMG%"
+    }
+  },
+  "element": "Spectro",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 15500,
+      "note": null,
+      "raw": "15500+",
+      "stat": "HP"
     },
-    "example_teams": [
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "zani"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "phoebe"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "rover-spectro"
-        },
-        "team_name": "Best Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phoebe"
-        },
-        "slot_2": {
-          "alternatives": [
-            "phrolova",
-            "ciaccona"
-          ],
-          "character_name": "iuno"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "rover-spectro"
-        },
-        "team_name": "Premium Phoebe Teams",
-        "team_notes": "Ciaccona is the best and only partner for Absolution Phoebe in Whimpering Wastes, and in that mode in specific she is best used with Shorekeeper!"
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phoebe"
-        },
-        "slot_2": {
-          "alternatives": [
-            "sanhua"
-          ],
-          "character_name": "mortefi"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "rover-spectro"
-        },
-        "team_name": "F2P Phoebe Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phoebe"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "changli"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "rover-spectro"
-        },
-        "team_name": "Quickswap Phoebe Team",
-        "team_notes": "Only use this team if you have a lot of quickswap experience, else consider other teams."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "phoebe"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "rover-spectro"
-        },
-        "slot_3": {
-          "alternatives": [
-            "verina"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Phoebe Triple Spectro Team",
-        "team_notes": "Make sure Spectro Rover is wielding the Moonlit Clouds set here."
-      }
+    {
+      "max": null,
+      "min": 1350,
+      "note": null,
+      "raw": "1350+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2200,
+      "min": 1800,
+      "note": null,
+      "raw": "1800-2200+",
+      "stat": "ATK"
+    },
+    {
+      "max": 75,
+      "min": 60,
+      "note": "(Before S1)",
+      "raw": "60-75%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 210,
+      "note": null,
+      "raw": "210-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": 123,
+      "min": 120,
+      "note": "Lower end estimated using Phoebe+Lynae, Higher end estimated using Zani+Phoebe.",
+      "raw": "120%-123%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 80,
+      "min": 40,
+      "note": "Spectro Rover gains 20% Spectro Damage Bonus on S2",
+      "raw": "40-80%+",
+      "stat": "Spectro DMG Bonus"
+    }
+  ],
+  "game_id": "1501",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/rover-spectro.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "Spectro DMG",
+      "unit": "pct",
+      "value": 12
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Rover (Spectro)",
+  "notes": {
+    "build": null,
+    "calculations": null,
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/rover_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/rover-spectro_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/rover_icon.webp",
+    "introduction": "Awakened with an unknown past, Rover embarks on a journey to uncover the truths. As secrets are unveiled, Rover establishes deeper connections with the world.",
+    "videos": []
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Has effectively no Outro Skill (at least not one that does anything useful);",
+      "Only best use case is in Quickswap with Zani and Phoebe, their rotation is super awkward and they're overall not worth using if you don't Quickswap;",
+      "Spectro Frazzle has received no improvements since Zani's release way back on the 1st anniversary and it's their only justified use case."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/rover-spectro_full.webp",
-      "youtube_guide_embed_url": "",
-      "youtube_guide_full_url": ""
-    },
-    "minor_fortes": [
+    "pros": [
+      "Fully Quickswap-friendly;",
+      "Can shred enemy Spectro RES, a very rare form of damage increase;",
+      "Has no Signature weapon they could rely on, so they're balanced around permanent banner options;",
+      "They and their Sequences are free!"
+    ]
+  },
+  "prydwen_id": "cmoxpqeg400cdoau0mkkr7bq0",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+12%",
-        "stat_name": "Spectro DMG"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Has effectively no Outro Skill (at least not one that does anything useful);",
-        "Only best use case is in Quickswap with Zani and Phoebe, their rotation is super awkward and they're overall not worth using if you don't Quickswap;",
-        "Spectro Frazzle has received no improvements since Zani's release way back on the 1st anniversary and it's their only justified use case."
-      ],
-      "pros": [
-        "Fully Quickswap-friendly;",
-        "Can shred enemy Spectro RES, a very rare form of damage increase;",
-        "Has no Signature weapon they could rely on, so they're balanced around permanent banner options;",
-        "They and their Sequences are free!"
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "support",
         "tower_of_adversity": {
+          "dupes": "S6",
+          "expert": true,
+          "expert_column": null,
+          "marks": [
+            "expert"
+          ],
+          "rating": 7,
+          "sequence_display": null,
           "tags": [
             "Frazzle",
             "Expert +2"
           ],
           "tier": "T2"
         },
+        "value": {
+          "marks": null,
+          "rating": 6,
+          "role": "support",
+          "tags": [
+            "Free",
+            "Frazzle"
+          ],
+          "tier": "T3"
+        },
         "whimpering_wastes": {
+          "dupes": "S6",
+          "expert": true,
+          "expert_column": null,
+          "marks": [
+            "expert",
+            "down"
+          ],
+          "rating": 5,
+          "sequence_display": null,
           "tags": [
             "Frazzle",
             "Expert +1"
           ],
           "tier": "T4"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T2"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T4"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Rover's Crit. Rate is increased by 15% for 7s when casting Resonance Skill Resonating Slashes or Resonance Skill Resonating Spin.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 15500+",
-      "DEF: 1350+",
-      "ATK: 1800-2200+",
-      "CRIT Rate: 60-75%+ (Before S1)",
-      "CRIT DMG: 210-260%+",
-      "Energy Regen: 120%-123%+Lower end estimated using Phoebe+Lynae, Higher end estimated using Zani+Phoebe.",
-      "Spectro DMG Bonus: 40-80%+Spectro Rover gains 20% Spectro Damage Bonus on S2"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Rover's Spectro DMG Bonus is increased by 20%.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "Rover's Energy Regen is increased by 20%.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "When casting Resonance Liberation Echoing Resonance, Rover continuously restores HP for all team members: HP equal to 20% of Rover's ATK will be restored every second for 5s.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "Rover's Resonance Liberation DMG Bonus is increased by 40%.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "Resonance Skill Resonating Slashes and Resonance Skill Resonating Spin reduces the target's Spectro DMG RES by 10% on hit for 20s.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Rover's Crit. Rate is increased by 15% for 7s when casting Resonance Skill Resonating Slashes or Resonance Skill Resonating Spin.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Spectro Rover is a 5-star Spectro Sword character who is the only free-to-play Spectro Frazzle applier. Their kit focuses on applying Spectro Frazzle for their allies to take advantage of, and they act mostly as a sort of 3rd slot Support, but they're particular as they have almost no inherent kit buffs and effectively no Outro Skill."
+        ]
       },
       {
-        "description": "Rover's Spectro DMG Bonus is increased by 20%.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "Spectro Rover is an especially dated 1.0 character that has a more unique design philosophy, the same way a lot of characters from the game's release do. A lot of characters had no identity on release, and Spectro Rover was one of those. However, in 2.0, they gained the following abilities that define their meta use case:",
+          "Their Ultimate applies 6 stacks of Spectro Frazzle to enemies hit;",
+          "Their Forte Skill applies 2 stacks of Spectro Frazzle and Shimmer to enemies hit, which prevents Spectro Frazzle counts from decreasing for 9s (they still deal their normal damage, but the stacks don't deplete upon dealing that damage as they normally would).",
+          "In total, to complete their rotation, they'll at least need to cast that Ultimate and 2 Forte Skills, which is a minimum of 10 Spectro Frazzle stacks applied per rotation. They may, however, do more than this in Quickswap.",
+          "Indeed, Spectro Rover has no inherent kit buffs that expire on Swap. Most characters in Spectro Rover's intended role have an Outro Skill that provides an amount of DMG Amplification to the next character, and it expires on swap. This is not their case, as their Outro just generates a field around themselves that slow enemies down to a crawl. Practically speaking, aside from adding some rotation consistency against more aggressive enemies, this is quite useless.",
+          "Most of their actual buffs are found in their Sequence nodes: free CRIT Rate, Energy Regen, Spectro & Liberation DMG Bonus. This only affects their own damage though. What's most relevant is their S4 and S6. Their S4 allows them to heal the entire party after casting Ultimate, and the S6 provides 10% Spectro RES Shred to all enemies hit by their Skill/Forte Skill. The healing is particularly important as it allows them to trigger the Rejuvenating Glow set for free, allowing them to act as a Spectro Frazzle-applying/RES shredding Support.",
+          "Finally, for their rotation, the only relevant combo to charge up some Forte is their Basic 2-3/Heavy Attack into Resonance & Aftertune. Those are special Heavy/Basic Attacks activated sequentially, Aftertune itself grants almost half of a Forte gauge. Half is what needs to be spent in order to cast a Forte Skill, and you get there with the Forte generated by a Basic 2-3 or a Heavy Attack.",
+          "These Forte Skills can also be followed up with a special Basic Attack called Resonating Echoes. In some rotations, this allows you to get enough Concerto quite quickly to trigger another character's Intro if they need it, even if Spectro Rover's own Outro is practically useless. And that's really all there is to say about their rotation."
+        ]
       },
       {
-        "description": "Rover's Energy Regen is increased by 20%.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "When casting Resonance Liberation Echoing Resonance, Rover continuously restores HP for all team members: HP equal to 20% of Rover's ATK will be restored every second for 5s.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "Rover's Resonance Liberation DMG Bonus is increased by 40%.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "Resonance Skill Resonating Slashes and Resonance Skill Resonating Spin reduces the target's Spectro DMG RES by 10% on hit for 20s.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Compared to say, a Verina or a Shorekeeper, in a Spectro Frazzle team, Spectro Rover has some clear advantages. Spectro RES shred and Spectro Frazzle application are both great additional resources that our 2 available Spectro Frazzle DPS, Zani and Phoebe make great use of.",
+          "However, Spectro Rover's damage buffing profile is very low, and their main utility is personal damage, Quickswap-friendliness and most important of all, Spectro Frazzle application. Through it, DPS Phoebe is enabled as Spectro Rover's Spectro Frazzle application is a necessity for her to do meaningful damage with her Starflash heavies.",
+          "Meanwhile, Zani's Spectro Frazzle application is already covered by Phoebe herself in Confession mode. Where Spectro Rover comes in is to provide even more fuel to Zani's Ultimate, as they're able to restore her Blaze bar mid-rotation through Quickswap in order to get her to do 1 or even 2 more Nightfalls depending on your rotation. This is highly significant for more advanced Zani rotations, and the Zani/Phoebe/Spectro Rover team played in Quickswap is the only reason why Zani is still meta relevant in the right hands today.",
+          "However, outside of these use cases, let's be honest - neither Phoebe nor Zani are meta-relevant units to begin with as things stand. If that wasn't enough, DPS Phoebe cannot be optimized enough to really keep up with the rest of the meta. Besides, Spectro Rover's own rotation is so slow and clunky outside of Quickswap that it's not even worth finishing all the way, at which point general Supports like Shorekeeper and Verina are simply better ideas.",
+          "In conclusion, Spectro Rover is a practically Quickswap-only unit for very specific teams that have long since dwindled in meta relevancy for most players. That is, Spectro Frazzle. Alongside both Zani and Phoebe in Quickswap rotations, Spectro Rover can prove quite strong as Zani's additional source of Blaze generation to execute more of her most powerful attacks. Outside of that use case, it's safe to say Spectro Rover is not a recommended investment in the current meta."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Spectro Rover is a 5-star Spectro Sword character who is the only free-to-play Spectro Frazzle applier. Their kit focuses on applying Spectro Frazzle for their allies to take advantage of, and they act mostly as a sort of 3rd slot Support, but they're particular as they have almost no inherent kit buffs and effectively no Outro Skill."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "Spectro Rover is an especially dated 1.0 character that has a more unique design philosophy, the same way a lot of characters from the game's release do. A lot of characters had no identity on release, and Spectro Rover was one of those. However, in 2.0, they gained the following abilities that define their meta use case:",
-            "Their Ultimate applies 6 stacks of Spectro Frazzle to enemies hit;",
-            "Their Forte Skill applies 2 stacks of Spectro Frazzle and Shimmer to enemies hit, which prevents Spectro Frazzle counts from decreasing for 9s (they still deal their normal damage, but the stacks don't deplete upon dealing that damage as they normally would).",
-            "In total, to complete their rotation, they'll at least need to cast that Ultimate and 2 Forte Skills, which is a minimum of 10 Spectro Frazzle stacks applied per rotation. They may, however, do more than this in Quickswap.",
-            "Indeed, Spectro Rover has no inherent kit buffs that expire on Swap. Most characters in Spectro Rover's intended role have an Outro Skill that provides an amount of DMG Amplification to the next character, and it expires on swap. This is not their case, as their Outro just generates a field around themselves that slow enemies down to a crawl. Practically speaking, aside from adding some rotation consistency against more aggressive enemies, this is quite useless.",
-            "Most of their actual buffs are found in their Sequence nodes: free CRIT Rate, Energy Regen, Spectro & Liberation DMG Bonus. This only affects their own damage though. What's most relevant is their S4 and S6. Their S4 allows them to heal the entire party after casting Ultimate, and the S6 provides 10% Spectro RES Shred to all enemies hit by their Skill/Forte Skill. The healing is particularly important as it allows them to trigger the Rejuvenating Glow set for free, allowing them to act as a Spectro Frazzle-applying/RES shredding Support.",
-            "Finally, for their rotation, the only relevant combo to charge up some Forte is their Basic 2-3/Heavy Attack into Resonance & Aftertune. Those are special Heavy/Basic Attacks activated sequentially, Aftertune itself grants almost half of a Forte gauge. Half is what needs to be spent in order to cast a Forte Skill, and you get there with the Forte generated by a Basic 2-3 or a Heavy Attack.",
-            "These Forte Skills can also be followed up with a special Basic Attack called Resonating Echoes. In some rotations, this allows you to get enough Concerto quite quickly to trigger another character's Intro if they need it, even if Spectro Rover's own Outro is practically useless. And that's really all there is to say about their rotation."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Compared to say, a Verina or a Shorekeeper, in a Spectro Frazzle team, Spectro Rover has some clear advantages. Spectro RES shred and Spectro Frazzle application are both great additional resources that our 2 available Spectro Frazzle DPS, Zani and Phoebe make great use of.",
-            "However, Spectro Rover's damage buffing profile is very low, and their main utility is personal damage, Quickswap-friendliness and most important of all, Spectro Frazzle application. Through it, DPS Phoebe is enabled as Spectro Rover's Spectro Frazzle application is a necessity for her to do meaningful damage with her Starflash heavies.",
-            "Meanwhile, Zani's Spectro Frazzle application is already covered by Phoebe herself in Confession mode. Where Spectro Rover comes in is to provide even more fuel to Zani's Ultimate, as they're able to restore her Blaze bar mid-rotation through Quickswap in order to get her to do 1 or even 2 more Nightfalls depending on your rotation. This is highly significant for more advanced Zani rotations, and the Zani/Phoebe/Spectro Rover team played in Quickswap is the only reason why Zani is still meta relevant in the right hands today.",
-            "However, outside of these use cases, let's be honest - neither Phoebe nor Zani are meta-relevant units to begin with as things stand. If that wasn't enough, DPS Phoebe cannot be optimized enough to really keep up with the rest of the meta. Besides, Spectro Rover's own rotation is so slow and clunky outside of Quickswap that it's not even worth finishing all the way, at which point general Supports like Shorekeeper and Verina are simply better ideas.",
-            "In conclusion, Spectro Rover is a practically Quickswap-only unit for very specific teams that have long since dwindled in meta relevancy for most players. That is, Spectro Frazzle. Alongside both Zani and Phoebe in Quickswap rotations, Spectro Rover can prove quite strong as Zani's additional source of Blaze generation to execute more of her most powerful attacks. Outside of that use case, it's safe to say Spectro Rover is not a recommended investment in the current meta."
-          ]
-        }
-      ],
-      "summary": "Spectro Rover is a 5-star Spectro Sword character who is the only free-to-play Spectro Frazzle applier. Their kit focuses on applying Spectro Frazzle for their allies to take advantage of, and they act mostly as a sort of 3rd slot Support, but they're particular as they have almost no inherent kit buffs and effectively no Outro Skill."
-    },
+    "summary": "Spectro Rover is a 5-star Spectro Sword character who is the only free-to-play Spectro Frazzle applier. Their kit focuses on applying Spectro Frazzle for their allies to take advantage of, and they act mostly as a sort of 3rd slot Support, but they're particular as they have almost no inherent kit buffs and effectively no Outro Skill."
+  },
+  "rotations": {
+    "overview": "Spectro Rover's rotation goal is to get off Forte Skills quickly in order to apply Spectro Frazzle, deal some damage, restore a high amount of Concerto, and shred enemies' Spectro RES. Their Ultimate can be fired off at any time once their self-buffs from S1 and S6 are active, in order to further contribute to those same goals and trigger 5P Rejuvenating Glow for the whole party.",
     "rotations": [
       {
-        "rotation_name": "Opener Rotation",
+        "description": "Use Fallacy of No Return right before their Ultimate outside of Quickswap. In Quickswap, try to time it as close as you can to the start of Zani's rotation (from her Intro) so she can fully benefit.\n\nIn the rotations below, we tried to rotate with the minimum amount of Quickswap. Hence, they only serve as baseline recommendations, not the most optimized route possible.",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "Since Spectro Rover is the first character to rotate in their teams as a 3rd slot Support-type character, they'll rotate without an Intro in the first rotation. Note their Intro can always be skipped if you deem Double Intro rotations more advantageous.\n\n—> Wait for skill cooldown by performing part of another character's rotation\n\nWhile Resonating Echoes is not necessary to the rotation, it allows for some Concerto to be carried over into the next rotation, which saves time over having to wait its full animation on the following rotation. It can be skipped in the last rotation to save a bit of time if need be.",
+        "name": "Opener Rotation",
         "steps": [
           "Switch-in from any other character in combat",
           "Basic 2",
@@ -413,7 +544,8 @@
         ]
       },
       {
-        "rotation_name": "Loop Rotation",
+        "description": "Used when Spectro Rover has an intro available.\n\n—> Wait for skill cooldown by performing part of another character's rotation\n\nWhile Resonating Echoes is not necessary to the rotation, it allows for some Concerto to be carried over into the next rotation, which saves time over having to wait its full animation on the following rotation. It can be skipped in the last rotation to save a bit of time if need be.",
+        "name": "Loop Rotation",
         "steps": [
           "Intro",
           "Skill: Resonating Spin",
@@ -430,7 +562,21 @@
         ]
       }
     ],
-    "skill_upgrade_priority": {
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "Spectro Rover is an exceptionally Quickswap-friendly character. They have a shorter Ultimate cooldown than average, attacks that don't have specific unlock conditions to be executed, and no buffs that expire on Swap, let alone a good Intro or Outro Skill. This means they have some of the highest rotation flexibility in the game when you want to take Quickswap team rotations a bit further.",
+          "In a lot of team rotations like Zani Phoebe Spectro Rover, Spectro Rover can and does find themselves executing more than the 2 Forte Skills we noted above per rotation. It depends on how many Swap windows you're willing to take advantage of, and how you go about it. Overall, saving their Ultimate to execute it during one of Zani's Nightfall attacks can save a significant amount of time as the animation will play out partially while time is still stopped. Plus, it can restore Blaze mid-rotation for Zani to perform extra Nightfalls with.",
+          "Lastly, doing regular Heavy Attack combos instead of Basic 2-3 to chain into Resonance and Aftertune can prove more consistent than the above Basic 2-3 combos, that are theoretically slightly faster and slightly higher-damaging. Use what you have the most consistency with - if you're willing to practice the Basic combo, it's more optimal, otherwise stick to the Heavy Attack one."
+        ]
+      }
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "",
       "order": [
         "Res. Liberation",
@@ -438,541 +584,1029 @@
         "Basic Attack",
         "Res. Skill",
         "Intro Skill"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackRover casts up to 4 consecutive attacks, dealing Spectro DMG.Heavy AttackRover consumes Stamina, dealing Spectro DMG.Heavy Attack: ResonanceAfter Basic Attack III or Heavy Attack, press the Basic Attack button at the right time to perform Heavy Attack Resonance, dealing Spectro DMG. Heavy Attack: AftertuneAfter Heavy Attack Resonance or Dodge Counter hits a target, press the Basic Attack button to perform Heavy Attack Aftertune, dealing Spectro DMG. Mid-air AttackRover consumes Stamina to perform a Mid-Air Plunging Attack, dealing Spectro DMG.Dodge CounterUse Basic Attack after a successful Dodge to attack the target, dealing Spectro DMG.",
-        "multipliers": [
-          {
-            "Lv1": "29.75%",
-            "Lv10": "59.15%",
-            "Lv2": "32.19%",
-            "Lv3": "34.63%",
-            "Lv4": "38.05%",
-            "Lv5": "40.49%",
-            "Lv6": "43.29%",
-            "Lv7": "47.20%",
-            "Lv8": "51.10%",
-            "Lv9": "55.00%",
-            "Name": "Part 1 Damage"
-          },
-          {
-            "Lv1": "38.25%",
-            "Lv10": "76.05%",
-            "Lv2": "41.39%",
-            "Lv3": "44.53%",
-            "Lv4": "48.92%",
-            "Lv5": "52.06%",
-            "Lv6": "55.66%",
-            "Lv7": "60.68%",
-            "Lv8": "65.70%",
-            "Lv9": "70.72%",
-            "Name": "Part 2 Damage"
-          },
-          {
-            "Lv1": "7.65%*5",
-            "Lv10": "15.21%*5",
-            "Lv2": "8.28%*5",
-            "Lv3": "8.91%*5",
-            "Lv4": "9.79%*5",
-            "Lv5": "10.42%*5",
-            "Lv6": "11.14%*5",
-            "Lv7": "12.14%*5",
-            "Lv8": "13.14%*5",
-            "Lv9": "14.15%*5",
-            "Name": "Part 3 Damage"
-          },
-          {
-            "Lv1": "65.45%",
-            "Lv10": "130.13%",
-            "Lv2": "70.82%",
-            "Lv3": "76.19%",
-            "Lv4": "83.70%",
-            "Lv5": "89.07%",
-            "Lv6": "95.24%",
-            "Lv7": "103.83%",
-            "Lv8": "112.42%",
-            "Lv9": "121.00%",
-            "Name": "Part 4 Damage"
-          },
-          {
-            "Lv1": "98.25%",
-            "Lv10": "195.34%",
-            "Lv2": "106.31%",
-            "Lv3": "114.37%",
-            "Lv4": "125.65%",
-            "Lv5": "133.70%",
-            "Lv6": "142.97%",
-            "Lv7": "155.86%",
-            "Lv8": "168.75%",
-            "Lv9": "181.64%",
-            "Name": "Dodge Counter Damage"
-          },
-          {
-            "Lv1": "9.69%*5",
-            "Lv10": "19.27%*5",
-            "Lv2": "10.49%*5",
-            "Lv3": "11.28%*5",
-            "Lv4": "12.40%*5",
-            "Lv5": "13.19%*5",
-            "Lv6": "14.10%*5",
-            "Lv7": "15.38%*5",
-            "Lv8": "16.65%*5",
-            "Lv9": "17.92%*5",
-            "Name": "Heavy Attack Damage"
-          },
-          {
-            "Lv1": "38.25%",
-            "Lv10": "76.05%",
-            "Lv2": "41.39%",
-            "Lv3": "44.53%",
-            "Lv4": "48.92%",
-            "Lv5": "52.06%",
-            "Lv6": "55.66%",
-            "Lv7": "60.68%",
-            "Lv8": "65.70%",
-            "Lv9": "70.72%",
-            "Name": "HA: Resonance Damage"
-          },
-          {
-            "Lv1": "63.75%",
-            "Lv10": "126.75%",
-            "Lv2": "68.98%",
-            "Lv3": "74.21%",
-            "Lv4": "81.53%",
-            "Lv5": "86.76%",
-            "Lv6": "92.77%",
-            "Lv7": "101.13%",
-            "Lv8": "109.50%",
-            "Lv9": "117.86%",
-            "Name": "HA: Aftertune Damage"
-          },
-          {
-            "Lv1": "52.70%",
-            "Lv10": "104.78%",
-            "Lv2": "57.03%",
-            "Lv3": "61.35%",
-            "Lv4": "67.40%",
-            "Lv5": "71.72%",
-            "Lv6": "76.69%",
-            "Lv7": "83.60%",
-            "Lv8": "90.52%",
-            "Lv9": "97.43%",
-            "Name": "Mid-Air Attack Damage"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack Stamina Consumption"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-Air Attack Stamina Consumption"
-          }
-        ],
-        "name": "Vibration Manifestation",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Rover launches an attack forward, dealing Spectro DMG.",
-        "multipliers": [
-          {
-            "Lv1": "118.80%",
-            "Lv10": "236.19%",
-            "Lv2": "128.55%",
-            "Lv3": "138.29%",
-            "Lv4": "151.93%",
-            "Lv5": "161.67%",
-            "Lv6": "172.87%",
-            "Lv7": "188.46%",
-            "Lv8": "204.04%",
-            "Lv9": "219.63%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "6",
-            "Lv10": "6",
-            "Lv2": "6",
-            "Lv3": "6",
-            "Lv4": "6",
-            "Lv5": "6",
-            "Lv6": "6",
-            "Lv7": "6",
-            "Lv8": "6",
-            "Lv9": "6",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Resonating Slashes",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Channel Spectro energy to attack the target area, causing a blast after a short delay, dealing Spectro DMG and applying 6 stack(s) of Spectro Frazzle.",
-        "multipliers": [
-          {
-            "Lv1": "100.00%+340.00%",
-            "Lv10": "198.81%+675.96%",
-            "Lv2": "108.20%+367.88%",
-            "Lv3": "116.40%+395.76%",
-            "Lv4": "127.88%+434.80%",
-            "Lv5": "136.08%+462.68%",
-            "Lv6": "145.51%+494.74%",
-            "Lv7": "158.63%+539.35%",
-            "Lv8": "171.75%+583.95%",
-            "Lv9": "184.87%+628.56%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Res. Energy Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Echoing Orchestra",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Resonance Skill: Resonating SpinIf \"Diminutive Sound\" exceeds 50 when Resonance Skill is used, Rover consumes 50 \"Diminutive Sound\" to cast Resonating Spin, dealing Spectro DMG. This damage is considered as Resonance Skill DMG and applies 2 stack(s) of Spectro Frazzle along with Shimmer.ShimmerShimmer prevents Spectro Frazzle stacks from reducing over time.Resonance Skill: Resonating EchoesAfter Resonance Skill Resonating Spin ends, Rover performs Resonance Skill Resonating Echoes upon pressing the Basic Attack button. Rover performs attacks forward, dealing Spectro DMG considered as Resonance Skill DMG.Diminutive SoundRover can hold up to 100 \"Diminutive Sounds\". Rover obtains \"Diminutive Sound\" for every Normal Attack Vibration Manifestation on hit. Rover obtains \"Diminutive Sound\" for every Heavy Attack aftertune on hit. Rover obtains \"Diminutive Sound\" upon casting Intro Skill Waveshock.",
-        "multipliers": [
-          {
-            "Lv1": "64.93%*2",
-            "Lv10": "129.08%*2",
-            "Lv2": "70.25%*2",
-            "Lv3": "75.58%*2",
-            "Lv4": "83.03%*2",
-            "Lv5": "88.35%*2",
-            "Lv6": "94.48%*2",
-            "Lv7": "103.00%*2",
-            "Lv8": "111.51%*2",
-            "Lv9": "120.03%*2",
-            "Name": "Resonating Spin Damage"
-          },
-          {
-            "Lv1": "20.00%",
-            "Lv10": "39.77%",
-            "Lv2": "21.64%",
-            "Lv3": "23.28%",
-            "Lv4": "25.58%",
-            "Lv5": "27.22%",
-            "Lv6": "29.11%",
-            "Lv7": "31.73%",
-            "Lv8": "34.35%",
-            "Lv9": "36.98%",
-            "Name": "Resonating Whirl Damage"
-          },
-          {
-            "Lv1": "40.00%",
-            "Lv10": "79.53%",
-            "Lv2": "43.28%",
-            "Lv3": "46.56%",
-            "Lv4": "51.16%",
-            "Lv5": "54.44%",
-            "Lv6": "58.21%",
-            "Lv7": "63.46%",
-            "Lv8": "68.70%",
-            "Lv9": "73.95%",
-            "Name": "Resonating Echoes Part 1 Damage"
-          },
-          {
-            "Lv1": "80.00%",
-            "Lv10": "159.05%",
-            "Lv2": "86.56%",
-            "Lv3": "93.12%",
-            "Lv4": "102.31%",
-            "Lv5": "108.87%",
-            "Lv6": "116.41%",
-            "Lv7": "126.91%",
-            "Lv8": "137.40%",
-            "Lv9": "147.90%",
-            "Name": "Resonating Echoes Part 2 Damage"
-          },
-          {
-            "Lv1": "9s",
-            "Lv10": "9s",
-            "Lv2": "9s",
-            "Lv3": "9s",
-            "Lv4": "9s",
-            "Lv5": "9s",
-            "Lv6": "9s",
-            "Lv7": "9s",
-            "Lv8": "9s",
-            "Lv9": "9s",
-            "Name": "Shimmer Duration"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Resonating Spin Con. Energy Regen"
-          },
-          {
-            "Lv1": "8",
-            "Lv10": "8",
-            "Lv2": "8",
-            "Lv3": "8",
-            "Lv4": "8",
-            "Lv5": "8",
-            "Lv6": "8",
-            "Lv7": "8",
-            "Lv8": "8",
-            "Lv9": "8",
-            "Name": "Resonating Echoes Con. Energy Regen"
-          }
-        ],
-        "name": "World in a Grain of Sand",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "Damage dealt by Rover's Resonance Skill Resonating Echoes is increased by 60%.",
-        "multipliers": [],
-        "name": "Reticence",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "Rover's ATK is increased by 15% for 5s upon casting Heavy Attack Resonance.",
-        "multipliers": [],
-        "name": "Silent Listener",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Rover attacks the target, dealing Spectro DMG.",
-        "multipliers": [
-          {
-            "Lv1": "85.00%",
-            "Lv10": "168.99%",
-            "Lv2": "91.97%",
-            "Lv3": "98.94%",
-            "Lv4": "108.70%",
-            "Lv5": "115.67%",
-            "Lv6": "123.69%",
-            "Lv7": "134.84%",
-            "Lv8": "145.99%",
-            "Lv9": "157.14%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Con. Energy Regen"
-          }
-        ],
-        "name": "Waveshock",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Rover generates an area of stasis surrounding the next character (or other characters on a nearby team that activates an Outro Skill) over 3s.",
-        "multipliers": [],
-        "name": "Instant",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "phoebe"
-        ],
-        "commentary": "Absolution Phoebe needs a Spectro Frazzle applier to function, Spectro Rover being one of the main options to consider. This is because Spectro Rover's S6 Spectro RES Shred contributes to higher damage, and as their Ultimate has healing included, they can comfortably run both Rejuvenating Glow and Moonlit Clouds Echoes to adjust to Phoebe's teams, allowing for various teammate choices. Other than that, they work fantastically as a Support to the Phoebe-Zani team for Confession Phoebe as well."
-      },
-      {
-        "characters": [
-          "zani"
-        ],
-        "commentary": "Spectro Rover is an amazing pairing to Zani as a Support alongside Phoebe due to their Spectro RES Shred, Spectro Frazzle application, good personal damage and ability to trigger the Rejuvenating Glow set effect with their Ultimate. They can also act as a replacement for Phoebe if you don't own her, however they're problematic for a few reasons. While they do provide 10% Spectro RES Shred via their S6, their skill cooldowns are an issue to their rotations. Plus, they do not give any Frazzle DMG Amplify that Phoebe applies in ridiculous amounts, and they lack the Frazzle application for Zani to exploit her full combos. While the duo works together, Phoebe is a big upgrade, but worry not about clearing endgame content with Spectro Rover on the team — it's perfectly viable!"
-      },
-      {
-        "characters": [
-          "ciaccona"
-        ],
-        "commentary": "Spectro Rover is a great choice for Ciaccona in Spectro Frazzle teams, as they are able to apply Spectro Frazzle together quickly and efficiently, which allows them to match Confession Phoebe's level of application. Additionally, Ciaccona has the edge in multi-wave content as she is able to apply Spectro Frazzle off-field. This makes the duo hold a legitimate niche in Spectro Frazzle-based teams."
-      },
-      {
-        "characters": [
-          "verina"
-        ],
-        "commentary": "One of the usual Healing Support options that can slot into any team. Use her on Rejuvenating Glow with a Moonlit Clouds Spectro Rover. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
-      },
-      {
-        "characters": [
-          "the-shorekeeper"
-        ],
-        "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. Use her on Rejuvenating Glow with a Moonlit Clouds Spectro Rover. One of the best but also easy to use characters in the game."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nRover casts up to 4 consecutive attacks, dealing Spectro DMG.\n\nHeavy Attack\n\nRover consumes Stamina, dealing Spectro DMG.\n\nHeavy Attack: Resonance\n\nAfter Basic Attack III or Heavy Attack, press the Basic Attack button at the right time to perform Heavy Attack Resonance, dealing Spectro DMG.\n\nHeavy Attack: Aftertune\n\nAfter Heavy Attack Resonance or Dodge Counter hits a target, press the Basic Attack button to perform Heavy Attack Aftertune, dealing Spectro DMG.\n\nMid-air Attack\n\nRover consumes Stamina to perform a Mid-Air Plunging Attack, dealing Spectro DMG.\n\nDodge Counter\n\nUse Basic Attack after a successful Dodge to attack the target, dealing Spectro DMG.",
+      "multipliers": [
         {
-          "material_name": "Pecok Flower",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "29.75%",
+            "10": "59.15%",
+            "2": "32.19%",
+            "3": "34.63%",
+            "4": "38.05%",
+            "5": "40.49%",
+            "6": "43.29%",
+            "7": "47.20%",
+            "8": "51.10%",
+            "9": "55.00%"
+          },
+          "name": "Part 1 Damage"
         },
         {
-          "material_name": "Mysterious Code",
-          "quantity": 5,
-          "rarity": "specialty"
+          "levels": {
+            "1": "38.25%",
+            "10": "76.05%",
+            "2": "41.39%",
+            "3": "44.53%",
+            "4": "48.92%",
+            "5": "52.06%",
+            "6": "55.66%",
+            "7": "60.68%",
+            "8": "65.70%",
+            "9": "70.72%"
+          },
+          "name": "Part 2 Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "7.65%*5",
+            "10": "15.21%*5",
+            "2": "8.28%*5",
+            "3": "8.91%*5",
+            "4": "9.79%*5",
+            "5": "10.42%*5",
+            "6": "11.14%*5",
+            "7": "12.14%*5",
+            "8": "13.14%*5",
+            "9": "14.15%*5"
+          },
+          "name": "Part 3 Damage"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "65.45%",
+            "10": "130.13%",
+            "2": "70.82%",
+            "3": "76.19%",
+            "4": "83.70%",
+            "5": "89.07%",
+            "6": "95.24%",
+            "7": "103.83%",
+            "8": "112.42%",
+            "9": "121.00%"
+          },
+          "name": "Part 4 Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "98.25%",
+            "10": "195.34%",
+            "2": "106.31%",
+            "3": "114.37%",
+            "4": "125.65%",
+            "5": "133.70%",
+            "6": "142.97%",
+            "7": "155.86%",
+            "8": "168.75%",
+            "9": "181.64%"
+          },
+          "name": "Dodge Counter Damage"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "9.69%*5",
+            "10": "19.27%*5",
+            "2": "10.49%*5",
+            "3": "11.28%*5",
+            "4": "12.40%*5",
+            "5": "13.19%*5",
+            "6": "14.10%*5",
+            "7": "15.38%*5",
+            "8": "16.65%*5",
+            "9": "17.92%*5"
+          },
+          "name": "Heavy Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "38.25%",
+            "10": "76.05%",
+            "2": "41.39%",
+            "3": "44.53%",
+            "4": "48.92%",
+            "5": "52.06%",
+            "6": "55.66%",
+            "7": "60.68%",
+            "8": "65.70%",
+            "9": "70.72%"
+          },
+          "name": "HA: Resonance Damage"
+        },
+        {
+          "levels": {
+            "1": "63.75%",
+            "10": "126.75%",
+            "2": "68.98%",
+            "3": "74.21%",
+            "4": "81.53%",
+            "5": "86.76%",
+            "6": "92.77%",
+            "7": "101.13%",
+            "8": "109.50%",
+            "9": "117.86%"
+          },
+          "name": "HA: Aftertune Damage"
+        },
+        {
+          "levels": {
+            "1": "52.70%",
+            "10": "104.78%",
+            "2": "57.03%",
+            "3": "61.35%",
+            "4": "67.40%",
+            "5": "71.72%",
+            "6": "76.69%",
+            "7": "83.60%",
+            "8": "90.52%",
+            "9": "97.43%"
+          },
+          "name": "Mid-Air Attack Damage"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack Stamina Consumption"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-Air Attack Stamina Consumption"
         }
       ],
-      "skill_upgrades": [
+      "name": "Vibration Manifestation",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Rover launches an attack forward, dealing Spectro DMG.",
+      "multipliers": [
         {
-          "material_name": "Unending Destruction",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "118.80%",
+            "10": "236.19%",
+            "2": "128.55%",
+            "3": "138.29%",
+            "4": "151.93%",
+            "5": "161.67%",
+            "6": "172.87%",
+            "7": "188.46%",
+            "8": "204.04%",
+            "9": "219.63%"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "LF Whisperin Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "6",
+            "10": "6",
+            "2": "6",
+            "3": "6",
+            "4": "6",
+            "5": "6",
+            "6": "6",
+            "7": "6",
+            "8": "6",
+            "9": "6"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "MF Whisperin Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Resonating Slashes",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Channel Spectro energy to attack the target area, causing a blast after a short delay, dealing Spectro DMG and applying 6 stack(s) of Spectro Frazzle.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "100.00%+340.00%",
+            "10": "198.81%+675.96%",
+            "2": "108.20%+367.88%",
+            "3": "116.40%+395.76%",
+            "4": "127.88%+434.80%",
+            "5": "136.08%+462.68%",
+            "6": "145.51%+494.74%",
+            "7": "158.63%+539.35%",
+            "8": "171.75%+583.95%",
+            "9": "184.87%+628.56%"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "HF Whisperin Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "FF Whisperin Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Res. Energy Cost"
         },
         {
-          "material_name": "Inert Metallic Drip",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Echoing Orchestra",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Resonance Skill: Resonating Spin\n\nIf \"Diminutive Sound\" exceeds 50 when Resonance Skill is used, Rover consumes 50 \"Diminutive Sound\" to cast Resonating Spin, dealing Spectro DMG. This damage is considered as Resonance Skill DMG and applies 2 stack(s) of Spectro Frazzle along with Shimmer.\n\nShimmer\n\nShimmer prevents Spectro Frazzle stacks from reducing over time.\n\nResonance Skill: Resonating Echoes\n\nAfter Resonance Skill Resonating Spin ends, Rover performs Resonance Skill Resonating Echoes upon pressing the Basic Attack button. Rover performs attacks forward, dealing Spectro DMG considered as Resonance Skill DMG.\n\nDiminutive Sound\n\nRover can hold up to 100 \"Diminutive Sounds\". Rover obtains \"Diminutive Sound\" for every Normal Attack Vibration Manifestation on hit. Rover obtains \"Diminutive Sound\" for every Heavy Attack aftertune on hit. Rover obtains \"Diminutive Sound\" upon casting Intro Skill Waveshock.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "64.93%*2",
+            "10": "129.08%*2",
+            "2": "70.25%*2",
+            "3": "75.58%*2",
+            "4": "83.03%*2",
+            "5": "88.35%*2",
+            "6": "94.48%*2",
+            "7": "103.00%*2",
+            "8": "111.51%*2",
+            "9": "120.03%*2"
+          },
+          "name": "Resonating Spin Damage"
         },
         {
-          "material_name": "Reactive Metallic Drip",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20.00%",
+            "10": "39.77%",
+            "2": "21.64%",
+            "3": "23.28%",
+            "4": "25.58%",
+            "5": "27.22%",
+            "6": "29.11%",
+            "7": "31.73%",
+            "8": "34.35%",
+            "9": "36.98%"
+          },
+          "name": "Resonating Whirl Damage"
         },
         {
-          "material_name": "Polarized Metallic Drip",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "40.00%",
+            "10": "79.53%",
+            "2": "43.28%",
+            "3": "46.56%",
+            "4": "51.16%",
+            "5": "54.44%",
+            "6": "58.21%",
+            "7": "63.46%",
+            "8": "68.70%",
+            "9": "73.95%"
+          },
+          "name": "Resonating Echoes Part 1 Damage"
         },
         {
-          "material_name": "Heterized Metallic Drip",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "80.00%",
+            "10": "159.05%",
+            "2": "86.56%",
+            "3": "93.12%",
+            "4": "102.31%",
+            "5": "108.87%",
+            "6": "116.41%",
+            "7": "126.91%",
+            "8": "137.40%",
+            "9": "147.90%"
+          },
+          "name": "Resonating Echoes Part 2 Damage"
+        },
+        {
+          "levels": {
+            "1": "9s",
+            "10": "9s",
+            "2": "9s",
+            "3": "9s",
+            "4": "9s",
+            "5": "9s",
+            "6": "9s",
+            "7": "9s",
+            "8": "9s",
+            "9": "9s"
+          },
+          "name": "Shimmer Duration"
+        },
+        {
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Resonating Spin Con. Energy Regen"
+        },
+        {
+          "levels": {
+            "1": "8",
+            "10": "8",
+            "2": "8",
+            "3": "8",
+            "4": "8",
+            "5": "8",
+            "6": "8",
+            "7": "8",
+            "8": "8",
+            "9": "8"
+          },
+          "name": "Resonating Echoes Con. Energy Regen"
+        }
+      ],
+      "name": "World in a Grain of Sand",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "Damage dealt by Rover's Resonance Skill Resonating Echoes is increased by 60%.",
+      "multipliers": [],
+      "name": "Reticence",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "Rover's ATK is increased by 15% for 5s upon casting Heavy Attack Resonance.",
+      "multipliers": [],
+      "name": "Silent Listener",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Rover attacks the target, dealing Spectro DMG.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "85.00%",
+            "10": "168.99%",
+            "2": "91.97%",
+            "3": "98.94%",
+            "4": "108.70%",
+            "5": "115.67%",
+            "6": "123.69%",
+            "7": "134.84%",
+            "8": "145.99%",
+            "9": "157.14%"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Con. Energy Regen"
+        }
+      ],
+      "name": "Waveshock",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Rover generates an area of stasis surrounding the next character (or other characters on a nearby team that activates an Outro Skill) over 3s.",
+      "multipliers": [],
+      "name": "Instant",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "rover-spectro",
+  "source": {
+    "last_major_build_patch": "3.7",
+    "last_review_patch": "3.7",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/rover-spectro"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Phoebe",
+          "slug": "phoebe"
+        }
+      ],
+      "commentary": "Absolution Phoebe needs a Spectro Frazzle applier to function, Spectro Rover being one of the main options to consider. This is because Spectro Rover's S6 Spectro RES Shred contributes to higher damage, and as their Ultimate has healing included, they can comfortably run both Rejuvenating Glow and Moonlit Clouds Echoes to adjust to Phoebe's teams, allowing for various teammate choices. Other than that, they work fantastically as a Support to the Phoebe-Zani team for Confession Phoebe as well."
+    },
+    {
+      "characters": [
+        {
+          "name": "Zani",
+          "slug": "zani"
+        }
+      ],
+      "commentary": "Spectro Rover is an amazing pairing to Zani as a Support alongside Phoebe due to their Spectro RES Shred, Spectro Frazzle application, good personal damage and ability to trigger the Rejuvenating Glow set effect with their Ultimate. They can also act as a replacement for Phoebe if you don't own her, however they're problematic for a few reasons. While they do provide 10% Spectro RES Shred via their S6, their skill cooldowns are an issue to their rotations. Plus, they do not give any Frazzle DMG Amplify that Phoebe applies in ridiculous amounts, and they lack the Frazzle application for Zani to exploit her full combos. While the duo works together, Phoebe is a big upgrade, but worry not about clearing endgame content with Spectro Rover on the team — it's perfectly viable!"
+    },
+    {
+      "characters": [
+        {
+          "name": "Ciaccona",
+          "slug": "ciaccona"
+        }
+      ],
+      "commentary": "Spectro Rover is a great choice for Ciaccona in Spectro Frazzle teams, as they are able to apply Spectro Frazzle together quickly and efficiently, which allows them to match Confession Phoebe's level of application. Additionally, Ciaccona has the edge in multi-wave content as she is able to apply Spectro Frazzle off-field. This makes the duo hold a legitimate niche in Spectro Frazzle-based teams."
+    },
+    {
+      "characters": [
+        {
+          "name": "Verina",
+          "slug": "verina"
+        }
+      ],
+      "commentary": "One of the usual Healing Support options that can slot into any team. Use her on Rejuvenating Glow with a Moonlit Clouds Spectro Rover. Super easy to use, provides amazing team-wide ATK% buffs and 15% DMG Amplify with one of the fastest rotations in the game. Enjoy."
+    },
+    {
+      "characters": [
+        {
+          "name": "The Shorekeeper",
+          "slug": "the-shorekeeper"
+        }
+      ],
+      "commentary": "Similar to Verina, a premium Healing Support option who can not only slot into any team, but also provide insane 12.5% Crit Rate, 25% Crit DMG, 25% ATK and 15% DMG Amplify buffs to your whole team. Use her on Rejuvenating Glow with a Moonlit Clouds Spectro Rover. One of the best but also easy to use characters in the game."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Best Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Zani",
+            "slug": "zani"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "Du QingQing / Ma Yang",
-      "eng": "Jane Jackson / Chase Brown",
-      "jpn": " Tanaka Minami / Toshiki Masuda",
-      "kr": "Song Ha Rim /  Kim Sin Woo"
+    {
+      "name": "Premium Phoebe Teams",
+      "notes": "Ciaccona is the best and only partner for Absolution Phoebe in Whimpering Wastes, and in that mode in specific she is best used with Shorekeeper!",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Phrolova",
+              "slug": "phrolova"
+            },
+            {
+              "name": "Ciaccona",
+              "slug": "ciaccona"
+            }
+          ],
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "F2P Phoebe Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Sanhua",
+              "slug": "sanhua"
+            }
+          ],
+          "character": {
+            "name": "Mortefi",
+            "slug": "mortefi"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Quickswap Phoebe Team",
+      "notes": "Only use this team if you have a lot of quickswap experience, else consider other teams.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Changli",
+            "slug": "changli"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Phoebe Triple Spectro Team",
+      "notes": "Make sure Spectro Rover is wielding the Moonlit Clouds set here.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Phoebe",
+            "slug": "phoebe"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Rover (Spectro)",
+            "slug": "rover-spectro"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Verina",
+              "slug": "verina"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "1",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Pecok Flower",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Mysterious Code",
+        "quantity": 5
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "Unending Destruction",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Whisperin Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Whisperin Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Whisperin Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Whisperin Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Inert Metallic Drip",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Reactive Metallic Drip",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Polarized Metallic Drip",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Heterized Metallic Drip",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": "Du QingQing / Ma Yang",
+    "en": "Jane Jackson / Chase Brown",
+    "jp": "Tanaka Minami / Toshiki Masuda",
+    "kr": "Song Ha Rim / Kim Sin Woo"
+  },
+  "weapon_type": "Sword",
+  "weapons": [
+    {
+      "commentary": "Changli's signature weapon that's not only fantastic for her but also usable on all damage-focused Sword users who have a large portion of their damage originating from Resonance Skill damage. Offers a huge main stat of CRIT DMG% granting excellent scaling, 12% permanent ATK% and up to 56% increased Resonance Skill DMG% which should be at or close to full power during the bulk of your rotation when opening with one or two resonance skills.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "ATK increased by 12%. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives 4% additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack.",
+        "template": "ATK increased by {0}. The equipper gains 1 stack of Searing Feather upon dealing damage, which can be triggered once every 0.5s, and gains 5 stacks of the same effect upon casting Resonance Skill. Each stack of Searing Feather gives {1} additional Resonance Skill DMG Bonus for up to 14 stacks. All stacks will be removed within 12s after reaching the max stack."
+      },
+      "id": "21020016",
+      "name": "Blazing Brilliance",
+      "performance": [
+        {
+          "pct": 107.85,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "blazing-brilliance",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Outstanding Sword choice, offering significantly higher base damage due to its 5★ rarity, as well as a stackable ATK% buff almost every character can effortlessly get 1 stack of (but with 2 also being easily achievable by most when played correctly). Additionally has a good amount of Energy Regen, which on most characters will allow one sub-stat of Energy Regen to be allocated elsewhere to increase damage even further. Best Sword choice across the board with only S5 4★ Swords having a chance to compete with it.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "6%",
+            "7.5%",
+            "9%",
+            "10.5%",
+            "12%"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When Resonance Skill is released, increases ATK by 6%, stacking up to 2 time(s). This effect lasts for 10s.",
+        "template": "Increases Energy Regen by {0}. When Resonance Skill is released, increases ATK by {1}, stacking up to 2 time(s). This effect lasts for 10s."
+      },
+      "id": "21020015",
+      "name": "Emerald of Genesis",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "emerald-of-genesis",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Powerful sword for Resonators spending minimal time on the field - the shorter the better. Best for Hybrid characters executing their rotation fast and infrequently, but less powerful on Main DPS characters that aim to spend extended time on field.",
+      "effect": {
+        "refinement_values": [
+          [
+            "2%",
+            "2.5%",
+            "3%",
+            "3.5%",
+            "4%"
+          ]
+        ],
+        "rendered": "Equipped Resonator gains 6 stack(s) of Oath upon entering the battlefield. Each stack increases ATK by 4%, up to 6 stacks. This effect can be triggered 1 time(s) every 12s. Oath reduces by 1 stack(s) every 2s. Equipped Resonator gains an additional 6 stack(s) of Oath upon defeating an enemy.",
+        "template": "Equipped Resonator gains 6 stack(s) of Oath upon entering the battlefield. Each stack increases ATK by {0}, up to 6 stacks. This effect can be triggered 1 time(s) every 12s. Oath reduces by 1 stack(s) every 2s. Equipped Resonator gains an additional 6 stack(s) of Oath upon defeating an enemy."
+      },
+      "id": "21020064",
+      "name": "Lunar Cutter",
+      "performance": [
+        {
+          "pct": 86.05,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "lunar-cutter",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Often inferior to Commando of Conviction for DPS, this sword is still a great F2P 4* option for characters who need the energy boost. Realistically however, only consider this option over Commando of Conviction if you have energy problems on your character.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21020084",
+      "name": "Endless Collapse",
+      "performance": [
+        {
+          "pct": 85.72,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "endless-collapse",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Exceptional all-around generic Sword gaining its bonus close to unconditionally as most Resonators almost always aim to make use of their Intro skill and very few characters spend more than 15 seconds on field during their duration.",
+      "effect": {
+        "refinement_values": [
+          [
+            "15%",
+            "18.75%",
+            "22.5%",
+            "26.25%",
+            "30%"
+          ],
+          [
+            "15",
+            "15",
+            "15",
+            "15",
+            "15"
+          ]
+        ],
+        "rendered": "When Intro Skill is released, increases ATK by 30%, lasting for 15.",
+        "template": "When Intro Skill is released, increases ATK by {0}, lasting for {1}."
+      },
+      "id": "21020044",
+      "name": "Commando of Conviction",
+      "performance": [
+        {
+          "pct": 85.47,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "commando-of-conviction",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Sword"
+    },
+    {
+      "commentary": "Sword option for Heavy and Basic ATK users with an easy to trigger passive - with the only downside being its 10 second time limit. For characters that use their Skill multiple times per rotation, this downside is a non-issue but for Main DPS characters who take up a lot of field time and don't use their skill often this sword can lose value.",
+      "effect": {
+        "refinement_values": [
+          [
+            "20%",
+            "31%",
+            "42%",
+            "53%",
+            "64%"
+          ]
+        ],
+        "rendered": "When Resonance Skill is released, increases Basic Attack DMG and Heavy Attack DMG by 64%, stacking up to 1 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s.",
+        "template": "When Resonance Skill is released, increases Basic Attack DMG and Heavy Attack DMG by {0}, stacking up to 1 time(s). This effect lasts for 10s and can be triggered 1 time(s) every 1s."
+      },
+      "id": "21020074",
+      "name": "Lumingloss",
+      "performance": [
+        {
+          "pct": 82.99,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "lumingloss",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 387,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Sword"
+    }
+  ]
 }

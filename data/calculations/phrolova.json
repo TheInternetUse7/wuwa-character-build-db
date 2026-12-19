@@ -1,0 +1,109 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 17301,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 414513,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 0,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 866765,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Hecate",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Havoc DMG",
+            "Havoc DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Dream of the Lost",
+          "Havoc Eclipse"
+        ],
+        "substats": "Energy Regen (9.2%) ATK (25.8%), CRIT Rate (40.4%), CRIT DMG (80.7%), Resonance Skill DMG Bonus (17.2%)",
+        "weapon": "Lethean Elegy",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Phrolova",
+        "slug": "phrolova"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 1298578,
+          "S1": 1399248,
+          "S2": 1708595,
+          "S3": 2264185,
+          "S4": 2427767,
+          "S5": 2427767,
+          "S6": 3410170
+        },
+        "dps": {
+          "S0": 132778,
+          "S1": 143072,
+          "S2": 174702,
+          "S3": 231511,
+          "S4": 248237,
+          "S5": 248237,
+          "S6": 348688
+        },
+        "time_seconds": 9.78
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lucilla",
+            "slug": "lucilla"
+          },
+          "echo_set": "Dream of the Lost, Reel of Spliced Memories",
+          "main_echo": "Voidwing Moth",
+          "slot": 1,
+          "weapon": "Freeze Frame"
+        },
+        {
+          "character": {
+            "name": "Qiuyuan",
+            "slug": "qiuyuan"
+          },
+          "echo_set": "Law of Harmony, Moonlit Clouds",
+          "main_echo": "Bell-Borne Geochelone",
+          "slot": 2,
+          "weapon": "Emerald Sentence"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "phrolova"
+}

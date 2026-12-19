@@ -1,447 +1,416 @@
 {
-  "data": {
-    "base_stats_lvl_90": {
+  "base_stats": {
+    "available": true,
+    "level_1": {
       "atk": 31,
-      "crit_dmg": "150%",
-      "crit_rate": "13%",
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
       "def": 97,
-      "elemental_dmg_bonus": "0%",
-      "healing_bonus": "0%",
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
       "hp": 953,
       "max_energy": 125
     },
-    "best_echo_sets": [
-      {
-        "commentary": "Increases Fusion DMG Bonus by 10% unconditionally and gives all party members 15% Fusion DMG Bonus when casting Ultimate on top of giving the equipper 20% Liberation DMG Bonus, all of these effects lasting 35s (which means they can be permanently applicable if maintained). Lupa's dedicated Echo set is expectedly her best thanks to its ability to increase her primary damage type immediately as she uses her Resonance Liberation at the beginning of her rotation, all the while providing a party-wide Fusion DMG Bonus increase as she typically is paired with a Fusion DPS, which offers the best mix of damage increase to herself and supportive capabilities for her teammates.",
-        "main_echo_options": [
-          {
-            "echo_commentary": "A great summon-type Echo for Lupa that does a good chunk of damage on cast (it can be used at any point in her rotation as well) all the while increasing Fusion DMG and Resonance Liberation DMG by 12% each just for being equipped in the main slot, making it her best choice.",
-            "echo_name": "Lioness of Glory"
-          }
-        ],
-        "percentage_performance": "100.00%",
-        "set_name": "Flaming Clawprint"
-      }
-    ],
-    "best_echo_stats": {
-      "main_stats": {
-        "cost_1": [
-          "ATK%",
-          "ATK%"
-        ],
-        "cost_3": [
-          "Fusion DMG",
-          "Fusion DMG > ATK%"
-        ],
-        "cost_4": [
-          "CRIT Rate / CRIT DMG"
-        ]
+    "level_90": {
+      "atk": 388,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 5,
+      "def": 1186,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 11913,
+      "max_energy": 125
+    },
+    "level_90_with_minor_fortes": {
+      "atk": 434.56,
+      "crit_dmg_pct": 150,
+      "crit_rate_pct": 13,
+      "def": 1186,
+      "elemental_dmg_bonus_pct": 0,
+      "healing_bonus_pct": 0,
+      "hp": 11913,
+      "max_energy": 125
+    }
+  },
+  "build_available": true,
+  "echo_sets": [
+    {
+      "aliases": null,
+      "alternative_sets": [],
+      "bonuses": {
+        "five_piece": "Casting Resonance Liberation grants all Resonators in the team 15% Fusion DMG Bonus and the caster 20% Resonance Liberation DMG Bonus, lasting for 35s.",
+        "three_piece": null,
+        "two_piece": "Fusion DMG + 10%."
       },
-      "substats_priority": [
-        "Energy Regen (Until Satisfied)",
-        "CRIT Rate  CRIT DMG",
+      "commentary": "Increases Fusion DMG Bonus by 10% unconditionally and gives all party members 15% Fusion DMG Bonus when casting Ultimate on top of giving the equipper 20% Liberation DMG Bonus, all of these effects lasting 35s (which means they can be permanently applicable if maintained). Lupa's dedicated Echo set is expectedly her best thanks to its ability to increase her primary damage type immediately as she uses her Resonance Liberation at the beginning of her rotation, all the while providing a party-wide Fusion DMG Bonus increase as she typically is paired with a Fusion DPS, which offers the best mix of damage increase to herself and supportive capabilities for her teammates.",
+      "icon_url": "https://cdn.prydwen.gg/images/wuthering-waves/icons/set_16.webp",
+      "main_echoes": [
+        {
+          "commentary": "A great summon-type Echo for Lupa that does a good chunk of damage on cast (it can be used at any point in her rotation as well) all the while increasing Fusion DMG and Resonance Liberation DMG by 12% each just for being equipped in the main slot, making it her best choice.",
+          "id": "6000114",
+          "name": "Lioness of Glory",
+          "rarity": 2,
+          "skill": {
+            "scaling": {
+              "1": [
+                "0"
+              ],
+              "2": [
+                "54.72%",
+                "127.68%"
+              ],
+              "3": [
+                "63.84%",
+                "148.96%"
+              ],
+              "4": [
+                "72.96%",
+                "170.24%"
+              ],
+              "5": [
+                "82.08%",
+                "191.52%"
+              ]
+            },
+            "template": "Summon the Halberd of Glory to crush an area, dealing {0} Fusion DMG to nearby targets, and then blast off after a short delay, dealing {1} Fusion DMG. The Resonator with this Echo equipped in the main slot gains 12.00% Fusion DMG Bonus and 12.00% Resonance Liberation DMG Bonus.\n\nCD: 20s."
+          },
+          "slug": "lioness-of-glory",
+          "sonata_groups": [
+            16
+          ]
+        }
+      ],
+      "performance_pct": 100.0,
+      "set_id": 16,
+      "set_name": "Flaming Clawprint",
+      "set_slug": "flaming-clawprint",
+      "set_type": "standard",
+      "type": "best"
+    }
+  ],
+  "echo_stats": {
+    "commentary": "",
+    "format": "43311",
+    "main_stats": {
+      "cost_1": [
         "ATK%",
-        "ATK",
-        "Liberation ATK DMG%"
+        "ATK%"
+      ],
+      "cost_3": [
+        "Fusion DMG",
+        "Fusion DMG > ATK%"
+      ],
+      "cost_4": [
+        "CRIT Rate / CRIT DMG"
       ]
     },
-    "best_weapons": [
-      {
-        "commentary_details": "High Base ATK and CRIT DMG, and a Resonance Liberation DMG Bonus buff as well as a team-wide 24% DMG buff make Lupa's Signature expectedly her best weapon bar none.",
-        "dupe_rank": "R1",
-        "percentage_performance": "100.00%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Performing Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 6s. Dealing Heavy Attack DMG extends this effect by 4s, up to 1 time. Each successful extension gives {1} Fusion DMG Bonus to all Resonators in the team for 30s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Wildfire Mark"
-      },
-      {
-        "commentary_details": "Mostly a CRIT Rate and Base ATK stat stick for Lupa. She is fully able to take advantage of this weapon's effect, but in practice it only buffs the Foebreaker Resonance Skill after her Ultimate which only represents 1/8 of her damage. So while it remains a great option, it's not the strongest.",
-        "dupe_rank": "R1",
-        "percentage_performance": "87.80%",
-        "weapon_base_info": {
-          "effect_description": "Grants {0} Attribute DMG Bonus. Casting Intro Skill gives the equipper Ageless Marking, which grants {1} Resonance Skill DMG Bonus for 12s. Casting Resonance Skill gives the equipper Ethereal Endowment, which grants {1} Resonance Skill DMG Bonus for 12s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 24.3,
-          "source": "Gacha"
-        },
-        "weapon_name": "Ages of Harvest"
-      },
-      {
-        "commentary_details": "Chisa's Signature provides Lupa with a very small amount of Liberation DMG on Intro, and a huge chunk of CRIT Rate at the cost of slightly lower Base ATK than other 5-stars. Its stat totals (due to lower Base ATK) don't make it better than Ages of Harvest but do make it a good alternative if you don't own her Signature weapon.",
-        "dupe_rank": "R1",
-        "percentage_performance": "87.30%",
-        "weapon_base_info": {
-          "effect_description": "ATK is increased by {0}. When the wielder casts Intro Skill or inflicts Negative Statuses, they gain {1} Resonance Liberation DMG Bonus, stacking up to 3 times for 15s. At max stacks, when Resonators in the team inflict Negative Statuses, they gain  {2} All-Attribute DMG Bonus for 15s. Effects of the same name cannot be stacked.",
-          "primary_stat_val": 500,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 36,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Kumokiri"
-      },
-      {
-        "commentary_details": "Mostly a CRIT DMG and Base ATK stat stick for Lupa. She is fully able to take advantage of this weapon's effect, but in practice it only buffs her Wolf's Claw Heavy Attack which only represents 1/16 of her damage, so while it remains a great option, it's not the strongest.",
-        "dupe_rank": "R1",
-        "percentage_performance": "85.40%",
-        "weapon_base_info": {
-          "effect_description": "Increases the DMG Bonus of all Resonance Attributes by {0}. Every time Intro Skill or Resonance Liberation is cast, increases Heavy Attack DMG Bonus by {1}, stacking up to 2 time(s). This effect lasts for 14s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Limited"
-        },
-        "weapon_name": "Verdant Summit"
-      },
-      {
-        "commentary_details": "The best permanently available option for Lupa which acts as a nice ATK and CRIT DMG stat-stick for her.",
-        "dupe_rank": "R1",
-        "percentage_performance": "84.10%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Dealing damage to targets under Tune Strain: Interfered grants {1} Resonance Liberation Bonus for 3s. Retriggering the effect resets its duration.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 48.6,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Radiance Cleaver"
-      },
-      {
-        "commentary_details": "Simple ATK and CRIT Rate stat-stick for Lupa who does not benefit from this weapon's Heavy Attack DMG-focused effects.",
-        "dupe_rank": "R1",
-        "percentage_performance": "83.60%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0}. Casting Intro Skill or Resonance Skill increases Heavy Attack DMG by {1} for 15s. Obtaining Shield allows Heavy Attack DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s",
-          "primary_stat_val": 675,
-          "rarity": 5,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 12.1,
-          "source": "Rate-up"
-        },
-        "weapon_name": "Thunderflare Dominion"
-      },
-      {
-        "commentary_details": "The Standard Banner Broadblade is for once a great option on Lupa. In spite of its secondary stat being ATK% which is often less preferable, as Lupa gives herself a ton of DMG bonus and this weapon's effect increases Resonance Liberation DMG even further on top of giving her much-needed Energy Regen, this weapon's stats end up being quite desirable on Lupa which makes it a perfectly suitable choice for her.",
-        "dupe_rank": "R1",
-        "percentage_performance": "78.10%",
-        "weapon_base_info": {
-          "effect_description": "Increases Energy Regen by {0}. When Resonance Skill is released, increases Resonance Liberation DMG by {1}, stacking up to {2} times. This effect lasts for {3}s.",
-          "primary_stat_val": 587,
-          "rarity": 5,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 36.4,
-          "source": "Permanent Convene"
-        },
-        "weapon_name": "Lustrous Razor"
-      },
-      {
-        "commentary_details": "The best 4-star option on Lupa thanks to its solid Base ATK, ATK-increasing effects, and ability to restore flat Energy when Resonance Skill is cast, which eases Lupa's build requirements as she tends to require a good chunk of Energy Regen.",
-        "dupe_rank": "R5",
-        "percentage_performance": "75.40%",
-        "weapon_base_info": {
-          "effect_description": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Gacha"
-        },
-        "weapon_name": "Waning Redshift"
-      },
-      {
-        "commentary_details": "This Battle Pass exclusive provides Lupa with a quickly accessed ATK increase after casting Ultimate, but also a nice CRIT DMG secondary stat. As she barely benefits from the Heavy Attack DMG increase this weapon provides, and its Base ATK is rather low, it ranks lower than above options.",
-        "dupe_rank": "R5",
-        "percentage_performance": "74.00%",
-        "weapon_base_info": {
-          "effect_description": "Casting Resonance Liberation increases ATK by {0} and grants {1} Heavy Attack DMG Bonus for 15s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT DMG",
-          "secondary_stat_val": 40.5,
-          "source": "Battle Pass"
-        },
-        "weapon_name": "Aureate Zenith"
-      },
-      {
-        "commentary_details": "This Battle Pass exclusive is solid on Lupa thanks to its easily accessed CRIT Rate and ATK-increasing effects, but its passive is difficult to stack on her because she mostly deals Liberation DMG so it falls behind other 4-star choices.",
-        "dupe_rank": "R5",
-        "percentage_performance": "72.30%",
-        "weapon_base_info": {
-          "effect_description": "Increases ATK by {0} upon dealing Basic Attack DMG or Heavy Attack DMG, stacking up to 5 time(s). This effect lasts for 7s and can be triggered 1 time(s) every 1s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "CRIT Rate",
-          "secondary_stat_val": 20.2,
-          "source": "Pioneer Podcast"
-        },
-        "weapon_name": "Autumntrace"
-      },
-      {
-        "commentary_details": "While Lupa is unable to fully access this Broadblade's stackable ATK buff when using Resonance Skill, this weapon remains better than any 3-star choices as it does give a good chunk of ATK.",
-        "dupe_rank": "R5",
-        "percentage_performance": "68.90%",
-        "weapon_base_info": {
-          "effect_description": "Within {0}s after Resonance Skill is cast, increases ATK by {2} every 2s, stacking up to 4 time(s). This effect can be triggered 1 time(s) every 12s. When the number of stacks reaches 4, all stacks will be reset within 6s.",
-          "primary_stat_val": 412,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 30.3,
-          "source": ""
-        },
-        "weapon_name": "Helios Cleaver"
-      },
-      {
-        "commentary_details": "The best option that's fully F2P-accessible. It's strongly recommended to pull for Lustrous Razor if this weapon is all you have access to, but its ATK main stats are good enough to last you until Lustrous Razor becomes accessible.",
-        "dupe_rank": "R5",
-        "percentage_performance": "66.60%",
-        "weapon_base_info": {
-          "effect_description": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
-          "primary_stat_val": 462,
-          "rarity": 4,
-          "secondary_stat_name": "ATK",
-          "secondary_stat_val": 18.2,
-          "source": "Crafting"
-        },
-        "weapon_name": "Meditations on Mercy"
-      }
-    ],
-    "character_metadata": {
-      "breadcrumb": [
-        "Wuthering Waves",
-        "Characters",
-        "Lupa"
+    "substats": {
+      "phases": [
+        {
+          "priorities": [
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": "Until Satisfied",
+                  "name": "Energy Regen"
+                }
+              ]
+            },
+            {
+              "comparison": "=",
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "CRIT Rate"
+                },
+                {
+                  "condition": null,
+                  "name": "CRIT DMG"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK%"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "ATK"
+                }
+              ]
+            },
+            {
+              "comparison": null,
+              "stats": [
+                {
+                  "condition": null,
+                  "name": "Liberation ATK DMG%"
+                }
+              ]
+            }
+          ]
+        }
       ],
-      "element": "Fusion",
-      "name": "Lupa",
-      "rarity_stars": 5,
-      "slug": "lupa",
-      "updates": {
-        "last_major_build_patch": "3",
-        "last_profile_update": "12/November/2026",
-        "last_review_patch": "3.7",
-        "last_updated": "12/November/2026"
-      },
-      "weapon_type": "Broadblade"
+      "raw": "Energy Regen (Until Satisfied) > CRIT Rate = CRIT DMG > ATK% > ATK > Liberation ATK DMG%"
+    }
+  },
+  "element": "Fusion",
+  "endgame_stat_notes": [],
+  "endgame_stat_targets": [
+    {
+      "max": null,
+      "min": 16000,
+      "note": null,
+      "raw": "16000+",
+      "stat": "HP"
     },
-    "example_teams": [
+    {
+      "max": null,
+      "min": 1100,
+      "note": null,
+      "raw": "1100+",
+      "stat": "DEF"
+    },
+    {
+      "max": 2500,
+      "min": 1800,
+      "note": null,
+      "raw": "1800-2500+",
+      "stat": "ATK"
+    },
+    {
+      "max": 80,
+      "min": 65,
+      "note": null,
+      "raw": "65-80%+",
+      "stat": "CRIT Rate"
+    },
+    {
+      "max": 260,
+      "min": 215,
+      "note": null,
+      "raw": "215-260%+",
+      "stat": "CRIT DMG"
+    },
+    {
+      "max": 130,
+      "min": 115,
+      "note": "Lower end was estimated in a team with Changli+Brant, higher end was estimated in a team with Encore+Shorekeeper.",
+      "raw": "115-130%+",
+      "stat": "Energy Regen"
+    },
+    {
+      "max": 80,
+      "min": 50,
+      "note": null,
+      "raw": "50-80%+",
+      "stat": "Fusion DMG Bonus"
+    }
+  ],
+  "game_id": "1207",
+  "is_new": false,
+  "links": {
+    "calculations": "calculations/lupa.json"
+  },
+  "minor_fortes": [
+    {
+      "stat": "CRIT Rate",
+      "unit": "pct",
+      "value": 8
+    },
+    {
+      "stat": "ATK%",
+      "unit": "pct",
+      "value": 12
+    }
+  ],
+  "name": "Lupa",
+  "notes": {
+    "build": null,
+    "calculations": "Important!\n\nIt is worth noting that these calculations assume Lupa is entering her 2nd rotation or beyond. Several of her buffs are not accessed on every ability until then, such as 5P Flaming Clawprint, Wildfire Mark weapon bonus effect, S2 Fusion DMG Bonus and S3 Fusion RES Shred. Additionally, Lupa is unable to cast her Enhanced Intro Skill, Nowhere to Run, on her first rotation, and S1 impacts the time saved on rotation differently (gaining very slightly more value on the first rotation).\n\nCalculations that cater more towards killing enemies in as few rotations as possible, instead of focusing on clearing endgame content (why we calculate Lupa this way), may see some variations in numbers, specifically with the value of all these abilities decreasing by a small amount. However, the order of priority in regards to the value of each of these upgrades to her build do not change from the calculations shown. With that being said, it is worth keeping in mind their value will get decreased by a certain amount (without changing what is most valuable to build).",
+    "synergy": null,
+    "teams": null
+  },
+  "profile": {
+    "card_image_url": "https://cdn.prydwen.gg/images/ww/characters/lupa_card.webp",
+    "full_image_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lupa_full.webp",
+    "icon_url": "https://cdn.prydwen.gg/images/ww/characters/lupa_icon.webp",
+    "introduction": null,
+    "videos": [
       {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "jingran, aemeath, galbrena"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "lupa"
-        },
-        "slot_3": {
-          "alternatives": [
-            "denia",
-            "mornye"
-          ],
-          "character_name": "mortefi"
-        },
-        "team_name": "Team #1: Best Team",
-        "team_notes": "Jingran should be Outro buffed by Mortefi using the Stonewall Bracer main Echo on Moonlit Clouds to make his best team, while Lupa should Outro buff both Aemeath and Galbrena for their best teams. All work with Lupa and Mornye (who can run the Spacetrek Explorer main Echo in Jingran teams), while Denia is exclusive to Aemeath in Fusion Burst mode, with Lupa running a Moonlit Clouds 5P set and Denia running a 5P Flaming Clawprint instead."
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "aemeath, changli, galbrena, encore"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "brant"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "lupa"
-        },
-        "team_name": "Team #2: Classic Mono Fusion",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "chixia"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "brant"
-        },
-        "slot_3": {
-          "alternatives": [],
-          "character_name": "lupa"
-        },
-        "team_name": "Team #3: Chixia Best Team",
-        "team_notes": ""
-      },
-      {
-        "slot_1": {
-          "alternatives": [],
-          "character_name": "encore"
-        },
-        "slot_2": {
-          "alternatives": [],
-          "character_name": "lupa"
-        },
-        "slot_3": {
-          "alternatives": [
-            "chixia"
-          ],
-          "character_name": "the-shorekeeper"
-        },
-        "team_name": "Team #4: Encore F2P Team",
-        "team_notes": "Rotate with Lupa first with Chixia, else rotate with Shorekeeper first."
+        "embed_url": "https://www.youtube.com/embed/Bl4ifiPyOXk",
+        "url": "https://www.youtube.com/watch?v=Bl4ifiPyOXk"
       }
+    ]
+  },
+  "pros_and_cons": {
+    "cons": [
+      "Pretty much locked into Mono Fusion exclusively (in terms of Basic DMG buffing, you're better off running Sanhua);",
+      "Has a 3x auto-dodge effect, which sounds good on paper but can definitely ruin some team rotations (for example when Brant's Anchor gets interrupted because of it);",
+      "Not Best in Slot in any teams since 2.x (can get close via her Quickswap ceiling though, so this con is negated for the most expert players)."
     ],
-    "media": {
-      "full_image_gallery_url": "https://cdn.prydwen.gg/images/wuthering-waves/characters/lupa_full.webp",
-      "youtube_guide_embed_url": "https://www.youtube.com/embed/Bl4ifiPyOXk",
-      "youtube_guide_full_url": "https://www.youtube.com/watch?v=Bl4ifiPyOXk"
-    },
-    "minor_fortes": [
+    "pros": [
+      "The enabler to an entire archetype, being Mono Fusion - as long as more general Fusion damage dealers release, she'll always get teammate upgrades;",
+      "Can be ran in both the 2nd and 3rd slot depending on her team thanks to her great Outro buff;",
+      "Super quickswap-friendly. Big ceiling for optimization."
+    ]
+  },
+  "prydwen_id": "cmoxpqeev00bzoau06qb8pt4k",
+  "rarity": 5,
+  "ratings": {
+    "roles": [
       {
-        "bonus_value": "+8%",
-        "stat_name": "CRIT Rate"
-      },
-      {
-        "bonus_value": "+12%",
-        "stat_name": "ATK%"
-      }
-    ],
-    "pros_and_cons": {
-      "cons": [
-        "Pretty much locked into Mono Fusion exclusively (in terms of Basic DMG buffing, you're better off running Sanhua);",
-        "Has a 3x auto-dodge effect, which sounds good on paper but can definitely ruin some team rotations (for example when Brant's Anchor gets interrupted because of it);",
-        "Not Best in Slot in any teams since 2.x (can get close via her Quickswap ceiling though, so this con is negated for the most expert players)."
-      ],
-      "pros": [
-        "The enabler to an entire archetype, being Mono Fusion - as long as more general Fusion damage dealers release, she'll always get teammate upgrades;",
-        "Can be ran in both the 2nd and 3rd slot depending on her team thanks to her great Outro buff;",
-        "Super quickswap-friendly. Big ceiling for optimization."
-      ]
-    },
-    "ratings": {
-      "dps_ratings": {
+        "role": "hybrid",
         "tower_of_adversity": {
+          "dupes": "S0",
+          "expert": true,
+          "expert_column": null,
+          "marks": [
+            "expert"
+          ],
+          "rating": 9,
+          "sequence_display": null,
           "tags": [
             "Expert +1"
           ],
           "tier": "T1"
+        },
+        "value": {
+          "marks": [
+            "expert"
+          ],
+          "rating": 7,
+          "role": "hybrid",
+          "tags": [
+            "Expert +1"
+          ],
+          "tier": "T2"
         },
         "whimpering_wastes": {
+          "dupes": "S0",
+          "expert": true,
+          "expert_column": null,
+          "marks": [
+            "expert"
+          ],
+          "rating": 9,
+          "sequence_display": null,
           "tags": [
             "Expert +1"
           ],
           "tier": "T1"
         }
-      },
-      "value_tier_ratings": {
-        "tower_of_adversity_value": {
-          "tier": "T1.5"
-        },
-        "whimpering_wastes_value": {
-          "tier": "T2"
-        }
       }
+    ]
+  },
+  "release_version": null,
+  "resonance_chain": [
+    {
+      "description": "Performing Resonance Liberation Fire-Kissed Glory recovers 10 Concerto Energy for Lupa and increases Lupa's Crit. Rate by 20% for 10s.\n\nGain immunity to interruption when casting Dance With the Wolf: Climax.",
+      "label": "S1",
+      "name": "Sequence Node 1",
+      "node": 1,
+      "review": null
     },
-    "recommended_endgame_stats_target": [
-      "HP: 16000+",
-      "DEF: 1100+",
-      "ATK: 1800-2500+",
-      "CRIT Rate: 65-80%+",
-      "CRIT DMG: 215-260%+",
-      "Energy Regen: 115-130%+Lower end was estimated in a team with Changli+Brant, higher end was estimated in a team with Encore+Shorekeeper.",
-      "Fusion DMG Bonus: 50-80%+"
-    ],
-    "resonance_chain_dupes": [
+    {
+      "description": "Performing Fire-Kissed Glory, Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike gives 20% Fusion DMG Bonus to all Resonators in the team for 30s, stacking up to 2 times.",
+      "label": "S2",
+      "name": "Sequence Node 2",
+      "node": 2,
+      "review": null
+    },
+    {
+      "description": "The DMG Multiplier of Intro Skill Nowhere to Run! increases by 100%.\n\nThe Pack Hunt effect of Resonance Liberation now no longer requires 3 Fusion Resonators\n\nThe Glory effect of Resonance Liberation is now modified as:\nCasting Resonance Liberation Fire-Kissed Glory additionally grants Glory: Resonators in the team ignore 15% Fusion RES of targets for 35s.",
+      "label": "S3",
+      "name": "Sequence Node 3",
+      "node": 3,
+      "review": null
+    },
+    {
+      "description": "The DMG Multiplier of Dance With the Wolf: Climax increases by 125%.",
+      "label": "S4",
+      "name": "Sequence Node 4",
+      "node": 4,
+      "review": null
+    },
+    {
+      "description": "Performing Intro Skill Try Focusing, Eh? or Nowhere to Run! gives 15% Resonance Liberation DMG Bonus for 10s.",
+      "label": "S5",
+      "name": "Sequence Node 5",
+      "node": 5,
+      "review": null
+    },
+    {
+      "description": "The damage dealt by Forte Circuit Dance With the Wolf: Climax, Resonance Liberation Fire-Kissed Glory, and Intro Skill Nowhere to Run! ignores 30% of the target's DEF.\n\nResonance Skill Feral Fang restores 100 points of Wolflame on hit, triggered once per 20s.\n\nForte Circuit Dance With the Wolf is replaced with Dance With the Wolf: Climax. Dance With the Wolf: Climax can be performed when Lupa is not in Burning Matchpoint state.\n\nCasting Intro Skill Nowhere to Run! no longer ends Pack Hunt and Glory.",
+      "label": "S6",
+      "name": "Sequence Node 6",
+      "node": 6,
+      "review": null
+    }
+  ],
+  "review": {
+    "sections": [
       {
-        "description": "Performing Resonance Liberation Fire-Kissed Glory recovers 10 Concerto Energy for Lupa and increases Lupa's Crit. Rate by 20% for 10s.Gain immunity to interruption when casting Dance With the Wolf: Climax.",
-        "name": "Sequence Node 1",
-        "node": "S1"
+        "heading": "Summary",
+        "paragraphs": [
+          "Lupa is a 5-star Fusion Broadblade buffer who created the entire team archetype of Mono Fusion. The majority of her most important buffs require you to run an all-Fusion party, being the only character where, in a game where elements don't matter much outside of temporary endgame buffs/enemy element resistances, she's a unique and standalone character. This has created a very unique meta niche for Lupa, where the more Fusion characters release, the better she becomes over time."
+        ]
       },
       {
-        "description": "Performing Fire-Kissed Glory, Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike gives 20% Fusion DMG Bonus to all Resonators in the team for 30s, stacking up to 2 times.",
-        "name": "Sequence Node 2",
-        "node": "S2"
+        "heading": "Key Mechanics & Rotation Concepts",
+        "paragraphs": [
+          "The most important element of Lupa's kit is her Ultimate. A notable aspect about it is it operates on a 20-second cooldown (unlike most characters at 25s), and that's important because it's the starter to all of her rotations.",
+          "When Lupa casts her Ultimate, it deals a good chunk of Fusion DMG and it directly interacts with her 2 Forte Circuit resources: \"Wolfaith\" and \"Wolflame\". Let's list their properties and what they're used for:",
+          "Lupa can store up to 100 Wolflame and 2 Wolfaith. Both are indicated by her Forte gauge, separated in two halves: Wolfaith is represented by a couple of wolf heads generated after certain actions, and Wolflame is the red bar that progressively fills up after certain actions;",
+          "Wolflame is restored after using Basic Attacks, Skill and Ultimate. Wolflame is fully restored when casting Ultimate, and she'll restore this bar once more through her Mid-Air Attacks;",
+          "Wolfaith is restored after using certain attacks that also consume 50 Wolflame (one half of her bar), including Lupa's Mid-air Attack 3 (called Firestrike) and Lupa's Enhanced Heavy Attack;",
+          "2 Wolfaith can be consumed to cast Lupa's Climax skill, generating a huge amount of Concerto and dealing a good burst of damage before ending her rotation.",
+          "Now, finally going back to Lupa's Ultimate. It gives the following buffs for 35s:",
+          "Pack Hunt: All characters in the team get 6% increased ATK against all targets and 10% Fusion DMG Bonus against boss enemies. It can be enhanced twice, after casting 2 characters' Intro Skills (where it becomes 12 to 18% ATK increase), and if the party is exclusively composed of Fusion characters, it becomes 20% Fusion DMG Bonus instead.",
+          "Additionally, if 2 other characters' Intros have been cast while in Pack Hunt, Lupa's next Intro will be enhanced to deal a much higher amount of damage than her regular Intro, while being very slightly faster.",
+          "Glory: Attacks of all characters in the team ignore 3-6-15% of the enemy's Fusion RES based on how many Fusion characters there are in the party (15% at full team). This is the biggest reason why Lupa wants to run Mono Fusion teams.",
+          "Due to the nature of their 35s duration, Pack Hunt and Glory can be considered as permanently active since full team rotations will never last longer. However, they will be reset when Lupa enters her next rotation due to casting her enhanced Intro.",
+          "Using Ultimate also allows Lupa to cast a special Skill called \"Foebreaker\" by pressing Basic Attack or Skill shortly after her Ultimate cast. This sends her up in the air and deals a good chunk of damage, setting herself up nicely for her Mid-Air Attacks, and consumes Wolflame fully but increases Wolflame generation by 500% (a buff that's basically necessary for her rotations, since it's necessary to cast this Skill before casting her Climax one).",
+          "After her full Mid-air Attack chain, Lupa then restores her Wolflame bar once more on top of 1 Wolfaith, and unlocks an enhanced Heavy Attack (pressing Basic Attack will still perform it outside of Quickswap though) called Wolf's Claw. It's responsible for generating her second Wolfaith stack. This enables us to cast her Climax Forte Skill.",
+          "This will generally end her rotation as it will generate enough Concerto Energy to activate her Outro, which amplifies the next character's Fusion and Basic DMG by 20% and 25% respectively for 14s, expiring upon Swap.",
+          "It should be noted however, that without the Concerto Energy from casting an Intro Skill, Lupa will lack Concerto Energy to end her rotation after her Forte Enhanced Skill. In this case, Lupa needs extra Concerto due to not having an Intro available, so casting 1 of her 2 base Resonance Skills before beginning her rotation is perfectly acceptable.",
+          "Finally, Lupa can perform a pseudo-coordinated attack (not considered as one, but similar in the sense it happens automatically off-field) whenever other characters cast their Ultimate within 8s after using her Forte Enhanced Skill. It groups enemies in its centre after the Ultimate animation occurs while dealing some low damage. Due to the nature of Lupa's Outro expiring on swap, outside of Quickswap teams only 1 instance of this attack will be activated, but 2 is possible via Quickswapping.",
+          "Finally, for some extra Fusion-related buffs, her Echo set Flaming Clawprint can give the team an extra 15%, and her Signature weapon an extra 24% if owned."
+        ]
       },
       {
-        "description": "The DMG Multiplier of Intro Skill Nowhere to Run! increases by 100%.The Pack Hunt effect of Resonance Liberation now no longer requires 3 Fusion ResonatorsThe Glory effect of Resonance Liberation is now modified as:\nCasting Resonance Liberation Fire-Kissed Glory additionally grants Glory: Resonators in the team ignore 15% Fusion RES of targets for 35s.",
-        "name": "Sequence Node 3",
-        "node": "S3"
-      },
-      {
-        "description": "The DMG Multiplier of Dance With the Wolf: Climax increases by 125%.",
-        "name": "Sequence Node 4",
-        "node": "S4"
-      },
-      {
-        "description": "Performing Intro Skill Try Focusing, Eh? or Nowhere to Run! gives 15% Resonance Liberation DMG Bonus for 10s.",
-        "name": "Sequence Node 5",
-        "node": "S5"
-      },
-      {
-        "description": "The damage dealt by Forte Circuit Dance With the Wolf: Climax, Resonance Liberation Fire-Kissed Glory, and Intro Skill Nowhere to Run! ignores 30% of the target's DEF.Resonance Skill Feral Fang restores 100 points of Wolflame on hit, triggered once per 20s.Forte Circuit Dance With the Wolf is replaced with Dance With the Wolf: Climax. Dance With the Wolf: Climax can be performed when Lupa is not in Burning Matchpoint state.Casting Intro Skill Nowhere to Run! no longer ends Pack Hunt and Glory.",
-        "name": "Sequence Node 6",
-        "node": "S6"
+        "heading": "Meta Position & Conclusion",
+        "paragraphs": [
+          "Lupa is one of the most unique characters because she has one of the more interesting teambuilding restrictions and buffing profiles in the game. She gives up to 59% Fusion DMG Bonus, 15% Fusion RES Ignore, 20% Fusion/25% Basic DMG Amplification, and up to 18% scaling ATK increase. All of this is party-wide aside from her Amplification buffs on her Outro that apply to the next character who Intros in. Fortunately for Lupa, only 6% ATK won't be given to the Main DPS of the team if she runs in the second slot. Thanks to her 20% Fusion DMG Amplification on Outro with an extra 25% for Basic DMG dealers, you have the possibility to run Lupa in the 2nd slot alongside a generalist Support in the 3rd slot, and this allows explicit synergy with one of the characters who ended up being a huge buff to her meta notoriety, Mornye.",
+          "Indeed, Mornye is essentially just a Fusion version of Verina for teams that aren't specifically revolving around Tune Rupture or Tune Strain. Considering Verina is a great generalist Support pick for F2P players that acts as a slightly weaker version of Shorekeeper, you end up pairing the equivalent of a good generalist Support with a good generalist secondary, being Lupa. Alongside a Fusion DPS, the two form a generalist Fusion buffing core that's capable of benefitting any Fusion DPS now and in the future. She doesn't even need her Signature weapon for this, while it does make her a bit stronger. The release of a strong permanent banner weapon in the form of Radiance Cleaver in 3.0 allows her to safely prove a good choice even at S0R0.",
+          "Lupa however doesn't limit herself to this use case. On release, she was a fantastic final teammate to the Changli/Brant duo, in the third slot. This was expanded upon shortly after her release with Galbrena, alongside Brant or Changli once again. In the second slot, she was already a perfect fit for DPS Brant (in Quickswap) and Encore, whom she remains best in slot for today. And those teams remain perfectly capable of clearing Tower and Matrix given the right amount of investment and/or good enough gameplay, while they struggle in Whimpering Wastes inevitably.",
+          "Lupa's only real issue is that she's only ever a generalist enabling an engine revolving around her, not around the DPS characters that she's paired with. In recent times, team compositions have started revolving around specific DPS character mechanics. To cite recent Fusion DPS characters, Aemeath revolves around Tune Rupture or Fusion Burst, and Jingran revolves around Shield stacking. Lupa forms their 2nd best teams, but never their best ones, as the best teams of those characters specialize in those mechanics. For example: Lynae or Denia for Aemeath lean into Tune Rupture or Fusion Burst, and Iuno leans into Shield stacking for Jingran. Lupa is only second to those options because she doesn't specialize in those aspects. Still, her amazing generalist buffs allow her to be best in slot for Galbrena despite not leaning into Echo Skill damage or Echo Skill casts at all, and that's quite the impressive feat. Her affinity for Quickswap, thanks to her many generous Swap Cancel windows, also allow her to shine for the most experienced players, even in teams like Aemeath's where you'd expect the best options to far exceed her, but that turns out to not be the case in the slightest for the players most willing to optimize.",
+          "In conclusion, Lupa is the enabler to an entire engine by herself, thanks to her amazing generalist buffing capabilities. She has many teams she can play in, thanks to her buffs being fully triggered under rather lenient conditions. Any Fusion DPS can make use of Lupa's generalist Fusion buffs, and that means she is likely to stay relevant in the meta as long as Fusion damage dealers release. She's unlikely to be best in slot in any future meta teams, however she will always be a strong alternative option that's likely to allow players to skip limited teammates they don't want to/can't get for their future Fusion DPS characters, particularly for those willing to optimize her through Quickswap. This makes her a good character in the meta to this day, while not being at the very top of the best teams."
+        ]
       }
     ],
-    "review": {
-      "sections": [
-        {
-          "heading": "Summary",
-          "paragraphs": [
-            "Lupa is a 5-star Fusion Broadblade buffer who created the entire team archetype of Mono Fusion. The majority of her most important buffs require you to run an all-Fusion party, being the only character where, in a game where elements don't matter much outside of temporary endgame buffs/enemy element resistances, she's a unique and standalone character. This has created a very unique meta niche for Lupa, where the more Fusion characters release, the better she becomes over time."
-          ]
-        },
-        {
-          "heading": "Key Mechanics & Rotation Concepts",
-          "paragraphs": [
-            "The most important element of Lupa's kit is her Ultimate. A notable aspect about it is it operates on a 20-second cooldown (unlike most characters at 25s), and that's important because it's the starter to all of her rotations.",
-            "When Lupa casts her Ultimate, it deals a good chunk of Fusion DMG and it directly interacts with her 2 Forte Circuit resources: \"Wolfaith\" and \"Wolflame\". Let's list their properties and what they're used for:",
-            "Lupa can store up to 100 Wolflame and 2 Wolfaith. Both are indicated by her Forte gauge, separated in two halves: Wolfaith is represented by a couple of wolf heads generated after certain actions, and Wolflame is the red bar that progressively fills up after certain actions;",
-            "Wolflame is restored after using Basic Attacks, Skill and Ultimate. Wolflame is fully restored when casting Ultimate, and she'll restore this bar once more through her Mid-Air Attacks;",
-            "Wolfaith is restored after using certain attacks that also consume 50 Wolflame (one half of her bar), including Lupa's Mid-air Attack 3 (called Firestrike) and Lupa's Enhanced Heavy Attack;",
-            "2 Wolfaith can be consumed to cast Lupa's Climax skill, generating a huge amount of Concerto and dealing a good burst of damage before ending her rotation.",
-            "Now, finally going back to Lupa's Ultimate. It gives the following buffs for 35s:",
-            "Pack Hunt: All characters in the team get 6% increased ATK against all targets and 10% Fusion DMG Bonus against boss enemies. It can be enhanced twice, after casting 2 characters' Intro Skills (where it becomes 12 to 18% ATK increase), and if the party is exclusively composed of Fusion characters, it becomes 20% Fusion DMG Bonus instead.",
-            "Additionally, if 2 other characters' Intros have been cast while in Pack Hunt, Lupa's next Intro will be enhanced to deal a much higher amount of damage than her regular Intro, while being very slightly faster.",
-            "Glory: Attacks of all characters in the team ignore 3-6-15% of the enemy's Fusion RES based on how many Fusion characters there are in the party (15% at full team). This is the biggest reason why Lupa wants to run Mono Fusion teams.",
-            "Due to the nature of their 35s duration, Pack Hunt and Glory can be considered as permanently active since full team rotations will never last longer. However, they will be reset when Lupa enters her next rotation due to casting her enhanced Intro.",
-            "Using Ultimate also allows Lupa to cast a special Skill called \"Foebreaker\" by pressing Basic Attack or Skill shortly after her Ultimate cast. This sends her up in the air and deals a good chunk of damage, setting herself up nicely for her Mid-Air Attacks, and consumes Wolflame fully but increases Wolflame generation by 500% (a buff that's basically necessary for her rotations, since it's necessary to cast this Skill before casting her Climax one).",
-            "After her full Mid-air Attack chain, Lupa then restores her Wolflame bar once more on top of 1 Wolfaith, and unlocks an enhanced Heavy Attack (pressing Basic Attack will still perform it outside of Quickswap though) called Wolf's Claw. It's responsible for generating her second Wolfaith stack. This enables us to cast her Climax Forte Skill.",
-            "This will generally end her rotation as it will generate enough Concerto Energy to activate her Outro, which amplifies the next character's Fusion and Basic DMG by 20% and 25% respectively for 14s, expiring upon Swap.",
-            "It should be noted however, that without the Concerto Energy from casting an Intro Skill, Lupa will lack Concerto Energy to end her rotation after her Forte Enhanced Skill. In this case, Lupa needs extra Concerto due to not having an Intro available, so casting 1 of her 2 base Resonance Skills before beginning her rotation is perfectly acceptable.",
-            "Finally, Lupa can perform a pseudo-coordinated attack (not considered as one, but similar in the sense it happens automatically off-field) whenever other characters cast their Ultimate within 8s after using her Forte Enhanced Skill. It groups enemies in its centre after the Ultimate animation occurs while dealing some low damage. Due to the nature of Lupa's Outro expiring on swap, outside of Quickswap teams only 1 instance of this attack will be activated, but 2 is possible via Quickswapping.",
-            "Finally, for some extra Fusion-related buffs, her Echo set Flaming Clawprint can give the team an extra 15%, and her Signature weapon an extra 24% if owned."
-          ]
-        },
-        {
-          "heading": "Meta Position & Conclusion",
-          "paragraphs": [
-            "Lupa is one of the most unique characters because she has one of the more interesting teambuilding restrictions and buffing profiles in the game. She gives up to 59% Fusion DMG Bonus, 15% Fusion RES Ignore, 20% Fusion/25% Basic DMG Amplification, and up to 18% scaling ATK increase. All of this is party-wide aside from her Amplification buffs on her Outro that apply to the next character who Intros in. Fortunately for Lupa, only 6% ATK won't be given to the Main DPS of the team if she runs in the second slot. Thanks to her 20% Fusion DMG Amplification on Outro with an extra 25% for Basic DMG dealers, you have the possibility to run Lupa in the 2nd slot alongside a generalist Support in the 3rd slot, and this allows explicit synergy with one of the characters who ended up being a huge buff to her meta notoriety, Mornye.",
-            "Indeed, Mornye is essentially just a Fusion version of Verina for teams that aren't specifically revolving around Tune Rupture or Tune Strain. Considering Verina is a great generalist Support pick for F2P players that acts as a slightly weaker version of Shorekeeper, you end up pairing the equivalent of a good generalist Support with a good generalist secondary, being Lupa. Alongside a Fusion DPS, the two form a generalist Fusion buffing core that's capable of benefitting any Fusion DPS now and in the future. She doesn't even need her Signature weapon for this, while it does make her a bit stronger. The release of a strong permanent banner weapon in the form of Radiance Cleaver in 3.0 allows her to safely prove a good choice even at S0R0.",
-            "Lupa however doesn't limit herself to this use case. On release, she was a fantastic final teammate to the Changli/Brant duo, in the third slot. This was expanded upon shortly after her release with Galbrena, alongside Brant or Changli once again. In the second slot, she was already a perfect fit for DPS Brant (in Quickswap) and Encore, whom she remains best in slot for today. And those teams remain perfectly capable of clearing Tower and Matrix given the right amount of investment and/or good enough gameplay, while they struggle in Whimpering Wastes inevitably.",
-            "Lupa's only real issue is that she's only ever a generalist enabling an engine revolving around her, not around the DPS characters that she's paired with. In recent times, team compositions have started revolving around specific DPS character mechanics. To cite recent Fusion DPS characters, Aemeath revolves around Tune Rupture or Fusion Burst, and Jingran revolves around Shield stacking. Lupa forms their 2nd best teams, but never their best ones, as the best teams of those characters specialize in those mechanics. For example: Lynae or Denia for Aemeath lean into Tune Rupture or Fusion Burst, and Iuno leans into Shield stacking for Jingran. Lupa is only second to those options because she doesn't specialize in those aspects. Still, her amazing generalist buffs allow her to be best in slot for Galbrena despite not leaning into Echo Skill damage or Echo Skill casts at all, and that's quite the impressive feat. Her affinity for Quickswap, thanks to her many generous Swap Cancel windows, also allow her to shine for the most experienced players, even in teams like Aemeath's where you'd expect the best options to far exceed her, but that turns out to not be the case in the slightest for the players most willing to optimize.",
-            "In conclusion, Lupa is the enabler to an entire engine by herself, thanks to her amazing generalist buffing capabilities. She has many teams she can play in, thanks to her buffs being fully triggered under rather lenient conditions. Any Fusion DPS can make use of Lupa's generalist Fusion buffs, and that means she is likely to stay relevant in the meta as long as Fusion damage dealers release. She's unlikely to be best in slot in any future meta teams, however she will always be a strong alternative option that's likely to allow players to skip limited teammates they don't want to/can't get for their future Fusion DPS characters, particularly for those willing to optimize her through Quickswap. This makes her a good character in the meta to this day, while not being at the very top of the best teams."
-          ]
-        }
-      ],
-      "summary": "Lupa is a 5-star Fusion Broadblade buffer who created the entire team archetype of Mono Fusion. The majority of her most important buffs require you to run an all-Fusion party, being the only character where, in a game where elements don't matter much outside of temporary endgame buffs/enemy element resistances, she's a unique and standalone character. This has created a very unique meta niche for Lupa, where the more Fusion characters release, the better she becomes over time."
-    },
+    "summary": "Lupa is a 5-star Fusion Broadblade buffer who created the entire team archetype of Mono Fusion. The majority of her most important buffs require you to run an all-Fusion party, being the only character where, in a game where elements don't matter much outside of temporary endgame buffs/enemy element resistances, she's a unique and standalone character. This has created a very unique meta niche for Lupa, where the more Fusion characters release, the better she becomes over time."
+  },
+  "rotations": {
+    "overview": "Lupa's key rotation goal is to cast her enhanced Skill, Dance with the Wolf - Climax as quickly as possible. By the time she activates this Skill, she'll have performed enough in her rotation to activate the full extent of her buffs - besides, it gives so much Concerto you'd want to build towards it anyway. To do so, Lupa has a pretty straightforward route, as follows:",
     "rotations": [
       {
-        "rotation_name": "Opener Rotation",
+        "description": "Lupa can cast Lioness of Glory at any point in her rotation after her final Mid-Air Attack has been cast (to ensure all her self-buffs are up).",
+        "name": "Echo Timing",
+        "steps": []
+      },
+      {
+        "description": "This is the rotation Lupa will use when an Intro isn't available. Unlike the loop rotation, we don't interrupt Wolf's Claw because we need the full concerto from it in order to rotate properly.",
+        "name": "Opener Rotation",
         "steps": [
           "Skill: Shewolf's Hunt (Cancel animation endlag via Ultimate)",
           "Ultimate",
@@ -455,7 +424,8 @@
         ]
       },
       {
-        "rotation_name": "Loop Rotation",
+        "description": "This rotation can be used with either of Lupa's Intros (the unenhanced Intro will be very slightly slower and deal slightly less damage, used in Lupa + Mornye compositions mostly). Thanks to the extra Concerto from the Intro, we can build a little extra through her Skill and interrupt Wolf's Claw to speed it up, like so:",
+        "name": "Loop Rotation",
         "steps": [
           "Intro: Nowhere to Run",
           "Skill: Shewolf's Hunt (Cancel animation endlag via Ultimate)",
@@ -467,16 +437,31 @@
           "Basic: Wolf's Claw (Instantly interrupt via Jump)",
           "Jump (Instantly interrupt via Skill)",
           "Skill: Dance With the Wolf: Climax",
-          "Outro",
+          "Outro"
+        ]
+      }
+    ],
+    "tips": [
+      {
+        "heading": "Additional Tips & Tricks",
+        "items": [
+          "A major amount of Lupa's skills each take around a second or more to cast, which means you're completely free to swap in and out of these skills with little to no consequences on field time. Your team's rotation can in fact benefit if you can pull off productive actions during Lupa's own field time, since Lupa's damage is mostly concentrated in her Intro and Ultimate which happen immediately in her rotation. Outro buffs that expire on Swap, like Changli's, hence aren't a big deal for Lupa to lose.",
+          "The abilities that make for reasonable swap windows throughout her rotations include the following:",
           "Basic: Foebreaker",
           "Mid-Air Attack 2",
           "Mid-Air Attack: Firestrike",
           "Basic: Wolf's Claw (Can also be triggered through Heavy if needed in some Quickswap rotations)",
-          "Skill: Dance With the Wolf - Climax"
+          "Skill: Dance With the Wolf - Climax",
+          "With a more quickswap-oriented playstyle, it's important is to ensure her Outro buffs your character's heavy-hitting attacks. Lupa needs to buff Aemeath/Galbrena (in Demon Hypostasis)/Jingran/Encore's entire rotations, while Brant is fine only having his Anchor Forte Skills buffed, and Changli's the same with the end of her rotation that goes Forte Heavy-Ultimate-Forte Heavy.",
+          "It's also worth noting you will be in mid-air after swapping out of Mid-Air Attack 2 and/or Firestrike, so you must plan your other characters' abilities accordingly. However, worry not about continuing Lupa's Mid-Air Attack chain as any progress made in the chain will not reset if interrupted by a swap or enemy attack, for example."
         ]
       }
-    ],
-    "skill_upgrade_priority": {
+    ]
+  },
+  "schema_version": 2,
+  "sequence_review": null,
+  "skill_priorities": [
+    {
       "commentary": "Skill can be skipped when levelling to save on resources at a minimal damage loss.",
       "order": [
         "Res. Liberation",
@@ -484,640 +469,1427 @@
         "Forte Circuit",
         "Basic Attack",
         "Res. Skill"
-      ]
-    },
-    "skills": [
-      {
-        "category": "Active",
-        "description": "Basic AttackPerform up to 4 consecutive attacks, dealing Fusion DMG.After Basic Attack Stage 3, press Normal Attack in the right time to cast Mid-air Attack Stage 1.After Dodge Counter, Basic Attack Starfall, Resonance Skill Shewolf's Hunt, or Resonance Skill Feral Fang, press Normal Attack in time to cast Basic Attack Stage 2.Heavy AttackConsume STA to attack the target, dealing Fusion DMG.Heavy Attack - Wolf's GnawingWhen Wolflame reaches 50 points, Heavy Attack will be replaced by Wolf's Gnawing, consuming STA to attack the target and dealing Fusion DMG.This attack does not restore Wolflame. Consume 50 points of Wolflame to perform this attack and gain 1 point of Wolfaith.Heavy Attack - Wolf's ClawWhen Wolflame reaches 50 points and Wolfaith reaches 1 point, Heavy Attack will be replaced by Wolf's Claw, consuming STA to attack the target and dealing Fusion DMG.If Wolflame reaches 50 points and Wolfaith reaches 1 point after performing Mid-air Attack - Firestrike or Heavy Attack - Wolf's Gnawing, press Normal Attack in time to perform Heavy Attack - Wolf's Claw.This attack does not restore Wolflame. Consume 50 points of Wolflame to perform this attack and gain 1 point of Wolfaith.Mid-air AttackConsume STA to perform up to 3 attacks in mid-air, dealing Fusion DMG. The Mid-air Attack cycle will not be reset.Mid-air Attack - FirestrikeWhen Wolflame reaches 50 points, Mid-air Attack Stage 3 will be replaced by Mid-air Attack - Firestrike, consuming STA to attack the target and dealing Fusion DMG (considered Heavy Attack DMG).This attack does not restore Wolflame. Consume 50 points of Wolflame to perform this attack and gain 1 point of Wolfaith.Plunging AttackHold Normal Attack while airborne to perform a Plunging Attack at the cost of STA, dealing Fusion DMG. After performing this attack, press Normal Attack in time to perform Basic Attack Starfall.If a Dodge is performed while casting Mid-air Attack Stage 3 or Mid-air Attack - Firestrike, press Normal Attack to perform Plunging Attack in time at the cost of STA.Basic Attack - StarfallAttack the target, dealing Fusion DMG.Dodge CounterPress Normal Attack after a successful Dodge to attack the target, dealing Fusion DMG.",
-        "multipliers": [
-          {
-            "Lv1": "11.33% + 11.33% + 22.66%",
-            "Lv10": "22.52% + 22.52% + 45.04%",
-            "Lv2": "12.26% + 12.26% + 24.52%",
-            "Lv3": "13.19% + 13.19% + 26.37%",
-            "Lv4": "14.49% + 14.49% + 28.97%",
-            "Lv5": "15.42% + 15.42% + 30.83%",
-            "Lv6": "16.49% + 16.49% + 32.97%",
-            "Lv7": "17.97% + 17.97% + 35.94%",
-            "Lv8": "19.46% + 19.46% + 38.91%",
-            "Lv9": "20.94% + 20.94% + 41.88%",
-            "Name": "Stage 1 DMG"
-          },
-          {
-            "Lv1": "45.31%",
-            "Lv10": "90.08%",
-            "Lv2": "49.03%",
-            "Lv3": "52.74%",
-            "Lv4": "57.94%",
-            "Lv5": "61.66%",
-            "Lv6": "65.93%",
-            "Lv7": "71.87%",
-            "Lv8": "77.82%",
-            "Lv9": "83.76%",
-            "Name": "Stage 2 DMG"
-          },
-          {
-            "Lv1": "39.66% + 6.61%*6",
-            "Lv10": "78.84% + 13.14%*6",
-            "Lv2": "42.91% + 7.16%*6",
-            "Lv3": "46.16% + 7.70%*6",
-            "Lv4": "50.71% + 8.46%*6",
-            "Lv5": "53.96% + 9.00%*6",
-            "Lv6": "57.70% + 9.62%*6",
-            "Lv7": "62.91% + 10.49%*6",
-            "Lv8": "68.11% + 11.36%*6",
-            "Lv9": "73.31% + 12.22%*6",
-            "Name": "Stage 3 DMG"
-          },
-          {
-            "Lv1": "37.16% + 37.16% + 24.77%*2",
-            "Lv10": "73.87% + 73.87% + 49.25%*2",
-            "Lv2": "40.21% + 40.21% + 26.81%*2",
-            "Lv3": "43.25% + 43.25% + 28.84%*2",
-            "Lv4": "47.52% + 47.52% + 31.68%*2",
-            "Lv5": "50.56% + 50.56% + 33.71%*2",
-            "Lv6": "54.07% + 54.07% + 36.05%*2",
-            "Lv7": "58.94% + 58.94% + 39.30%*2",
-            "Lv8": "63.82% + 63.82% + 42.55%*2",
-            "Lv9": "68.69% + 68.69% + 45.80%*2",
-            "Name": "Stage 4 DMG"
-          },
-          {
-            "Lv1": "28.35% + 28.35%",
-            "Lv10": "56.36% + 56.36%",
-            "Lv2": "30.68% + 30.68%",
-            "Lv3": "33.00% + 33.00%",
-            "Lv4": "36.26% + 36.26%",
-            "Lv5": "38.58% + 38.58%",
-            "Lv6": "41.25% + 41.25%",
-            "Lv7": "44.97% + 44.97%",
-            "Lv8": "48.69% + 48.69%",
-            "Lv9": "52.41% + 52.41%",
-            "Name": "Heavy Attack"
-          },
-          {
-            "Lv1": "28.22% + 28.22%",
-            "Lv10": "56.11% + 56.11%",
-            "Lv2": "30.54% + 30.54%",
-            "Lv3": "32.85% + 32.85%",
-            "Lv4": "36.09% + 36.09%",
-            "Lv5": "38.41% + 38.41%",
-            "Lv6": "41.07% + 41.07%",
-            "Lv7": "44.77% + 44.77%",
-            "Lv8": "48.47% + 48.47%",
-            "Lv9": "52.18% + 52.18%",
-            "Name": "Heavy Attack - Wolf's Gnawing DMG"
-          },
-          {
-            "Lv1": "36.29% + 9.08%*4 + 48.39%",
-            "Lv10": "72.15% + 18.04%*4 + 96.19%",
-            "Lv2": "39.27% + 9.82%*4 + 52.35%",
-            "Lv3": "42.24% + 10.56%*4 + 56.32%",
-            "Lv4": "46.41% + 11.61%*4 + 61.88%",
-            "Lv5": "49.38% + 12.35%*4 + 65.84%",
-            "Lv6": "52.81% + 13.21%*4 + 70.41%",
-            "Lv7": "57.57% + 14.40%*4 + 76.75%",
-            "Lv8": "62.33% + 15.59%*4 + 83.10%",
-            "Lv9": "67.09% + 16.78%*4 + 89.45%",
-            "Name": "Heavy Attack - Wolf's Claw DMG"
-          },
-          {
-            "Lv1": "38.59%",
-            "Lv10": "76.73%",
-            "Lv2": "41.76%",
-            "Lv3": "44.92%",
-            "Lv4": "49.35%",
-            "Lv5": "52.52%",
-            "Lv6": "56.16%",
-            "Lv7": "61.22%",
-            "Lv8": "66.28%",
-            "Lv9": "71.35%",
-            "Name": "Mid-air Attack Stage 1 DMG"
-          },
-          {
-            "Lv1": "38.85% + 9.72%*4",
-            "Lv10": "77.23% + 19.31%*4",
-            "Lv2": "42.04% + 10.51%*4",
-            "Lv3": "45.22% + 11.31%*4",
-            "Lv4": "49.68% + 12.42%*4",
-            "Lv5": "52.87% + 13.22%*4",
-            "Lv6": "56.53% + 14.14%*4",
-            "Lv7": "61.62% + 15.41%*4",
-            "Lv8": "66.72% + 16.68%*4",
-            "Lv9": "71.82% + 17.96%*4",
-            "Name": "Mid-air Attack Stage 2 DMG"
-          },
-          {
-            "Lv1": "14.33% + 14.33%",
-            "Lv10": "28.48% + 28.48%",
-            "Lv2": "15.50% + 15.50%",
-            "Lv3": "16.68% + 16.68%",
-            "Lv4": "18.32% + 18.32%",
-            "Lv5": "19.50% + 19.50%",
-            "Lv6": "20.85% + 20.85%",
-            "Lv7": "22.72% + 22.72%",
-            "Lv8": "24.60% + 24.60%",
-            "Lv9": "26.48% + 26.48%",
-            "Name": "Mid-air Attack Stage 3 DMG"
-          },
-          {
-            "Lv1": "14.33% + 14.33%",
-            "Lv10": "28.48% + 28.48%",
-            "Lv2": "15.50% + 15.50%",
-            "Lv3": "16.68% + 16.68%",
-            "Lv4": "18.32% + 18.32%",
-            "Lv5": "19.50% + 19.50%",
-            "Lv6": "20.85% + 20.85%",
-            "Lv7": "22.72% + 22.72%",
-            "Lv8": "24.60% + 24.60%",
-            "Lv9": "26.48% + 26.48%",
-            "Name": "Mid-air Attack - Firestrike DMG"
-          },
-          {
-            "Lv1": "13.18% + 26.35% + 13.18%",
-            "Lv10": "26.20% + 52.39% + 26.20%",
-            "Lv2": "14.26% + 28.52% + 14.26%",
-            "Lv3": "15.34% + 30.68% + 15.34%",
-            "Lv4": "16.85% + 33.70% + 16.85%",
-            "Lv5": "17.93% + 35.86% + 17.93%",
-            "Lv6": "19.18% + 38.35% + 19.18%",
-            "Lv7": "20.90% + 41.80% + 20.90%",
-            "Lv8": "22.63% + 45.26% + 22.63%",
-            "Lv9": "24.36% + 48.72% + 24.36%",
-            "Name": "Plunging Attack DMG"
-          },
-          {
-            "Lv1": "6.37%*4 + 59.39%",
-            "Lv10": "12.65%*4 + 118.06%",
-            "Lv2": "6.89%*4 + 64.26%",
-            "Lv3": "7.41%*4 + 69.12%",
-            "Lv4": "8.14%*4 + 75.94%",
-            "Lv5": "8.66%*4 + 80.81%",
-            "Lv6": "9.26%*4 + 86.41%",
-            "Lv7": "10.10%*4 + 94.20%",
-            "Lv8": "10.93%*4 + 101.99%",
-            "Lv9": "11.77%*4 + 109.78%",
-            "Name": "Basic Attack - Starfall DMG"
-          },
-          {
-            "Lv1": "17.20%*4 + 68.77%",
-            "Lv10": "34.18%*4 + 136.72%",
-            "Lv2": "18.61%*4 + 74.41%",
-            "Lv3": "20.02%*4 + 80.05%",
-            "Lv4": "21.99%*4 + 87.94%",
-            "Lv5": "23.40%*4 + 93.58%",
-            "Lv6": "25.02%*4 + 100.06%",
-            "Lv7": "27.28%*4 + 109.09%",
-            "Lv8": "29.53%*4 + 118.11%",
-            "Lv9": "31.79%*4 + 127.13%",
-            "Name": "Dodge Counter DMG"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack STA Cost"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack - Wolf's Gnawing STA Cost"
-          },
-          {
-            "Lv1": "25",
-            "Lv10": "25",
-            "Lv2": "25",
-            "Lv3": "25",
-            "Lv4": "25",
-            "Lv5": "25",
-            "Lv6": "25",
-            "Lv7": "25",
-            "Lv8": "25",
-            "Lv9": "25",
-            "Name": "Heavy Attack - Wolf's Claw STA Cost"
-          },
-          {
-            "Lv1": "5",
-            "Lv10": "5",
-            "Lv2": "5",
-            "Lv3": "5",
-            "Lv4": "5",
-            "Lv5": "5",
-            "Lv6": "5",
-            "Lv7": "5",
-            "Lv8": "5",
-            "Lv9": "5",
-            "Name": "Mid-air Attack STA Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Plunging Attack STA Cost"
-          },
-          {
-            "Lv1": "30",
-            "Lv10": "30",
-            "Lv2": "30",
-            "Lv3": "30",
-            "Lv4": "30",
-            "Lv5": "30",
-            "Lv6": "30",
-            "Lv7": "30",
-            "Lv8": "30",
-            "Lv9": "30",
-            "Name": "Mid-air Attack - Firestrike STA Cost"
-          }
-        ],
-        "name": "Flaming Star",
-        "skill_type": "Basic Attack"
-      },
-      {
-        "category": "Active",
-        "description": "Lupa hurls her Wildfire Banner at the target, dealing Fusion DMG and restoring 15 points of Wolflame. Mark the target for 8s. After performing Resonance Skill Shewolf's Hunt, Lupa can perform Feral Fang within a certain period of time.Can be performed in mid-air close to the ground.Hold Resonance Skill to leap into the air, then press Normal Attack in time to cast Mid-air Attack Stage 1.\n\nResonance Skill - Feral FangLupa locks onto a target, dealing Fusion DMG and restoring 15 points of Wolflame. The DMG Multiplier to marked targets is increased by 50%. Resonance Skill - Feral Fang enters cooldown if not cast in time or when Lupa is switched out.Can be performed in mid-air close to the ground.",
-        "multipliers": [
-          {
-            "Lv1": "70.81%",
-            "Lv10": "140.77%",
-            "Lv2": "76.62%",
-            "Lv3": "82.42%",
-            "Lv4": "90.55%",
-            "Lv5": "96.36%",
-            "Lv6": "103.03%",
-            "Lv7": "112.32%",
-            "Lv8": "121.61%",
-            "Lv9": "130.90%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "157.74%",
-            "Lv10": "313.61%",
-            "Lv2": "170.68%",
-            "Lv3": "183.61%",
-            "Lv4": "201.72%",
-            "Lv5": "214.66%",
-            "Lv6": "229.53%",
-            "Lv7": "250.23%",
-            "Lv8": "270.92%",
-            "Lv9": "291.62%",
-            "Name": "Feral Fang DMG"
-          },
-          {
-            "Lv1": "12",
-            "Lv10": "12",
-            "Lv2": "12",
-            "Lv3": "12",
-            "Lv4": "12",
-            "Lv5": "12",
-            "Lv6": "12",
-            "Lv7": "12",
-            "Lv8": "12",
-            "Lv9": "12",
-            "Name": "Cooldown"
-          }
-        ],
-        "name": "Shewolf's Hunt",
-        "skill_type": "Resonance Skill"
-      },
-      {
-        "category": "Active",
-        "description": "Attack the target and deal Fusion DMG. Performing this attack consumes all Wolfaith and restores 100 points of Wolflame. Use Basic Attack or Resonance Skill in time to cast Resonance Skill Foebreaker.Can be performed in mid-air close to the ground.Performing this skill strengthens all Resonators in the team. Within 35s:All Resonators in the team gain Pack Hunt effect.If the active Resonator is hit or launched into the air, they immediately recover and are considered to have successfully dodged the attack when they are on the ground. Can be triggered up to 3 times.Pack HuntResonators with Pack Hunt gain a 6% ATK increase, and 10% Fusion DMG Bonus when they attack Overlord Class or Calamity Class targets (Both are non-stackable). If there are 3 Fusion Resonators in the team, the Fusion DMG Bonus against Overlord Class or Calamity Class targets additionally increases by 10%. When the active Resonator casts Intro Skill, Pack Hunt is enhanced, granting an additional 6% ATK increase to all Resonators in the team, up to a maximum of 18%.If Lupa's Pack Hunt reaches its cap within its duration, she enters Wild Hunt and Intro Skill Nowhere to Run! becomes available. Wild Hunt can be triggered once per Pack Hunt.Resonance Skill - FoebreakerConsume all Wolflame to perform Foebreaker, dealing Fusion DMG and entering Burning Matchpoint state. Burning MatchpointNormal Attacks restore 500% more Wolflame on hit. Cannot perform Resonance Skill Shewolf's Hunt and Resonance Skill Feral Fang in this state.",
-        "multipliers": [
-          {
-            "Lv1": "412.68%",
-            "Lv10": "820.44%",
-            "Lv2": "446.52%",
-            "Lv3": "480.36%",
-            "Lv4": "527.73%",
-            "Lv5": "561.57%",
-            "Lv6": "600.48%",
-            "Lv7": "654.63%",
-            "Lv8": "708.77%",
-            "Lv9": "762.91%",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "153.14%",
-            "Lv10": "304.46%",
-            "Lv2": "165.70%",
-            "Lv3": "178.26%",
-            "Lv4": "195.84%",
-            "Lv5": "208.40%",
-            "Lv6": "222.84%",
-            "Lv7": "242.93%",
-            "Lv8": "263.02%",
-            "Lv9": "283.11%",
-            "Name": "Foebreaker DMG"
-          },
-          {
-            "Lv1": "12",
-            "Lv10": "12",
-            "Lv2": "12",
-            "Lv3": "12",
-            "Lv4": "12",
-            "Lv5": "12",
-            "Lv6": "12",
-            "Lv7": "12",
-            "Lv8": "12",
-            "Lv9": "12",
-            "Name": "Burning Matchpoint Duration"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Cooldown"
-          },
-          {
-            "Lv1": "125",
-            "Lv10": "125",
-            "Lv2": "125",
-            "Lv3": "125",
-            "Lv4": "125",
-            "Lv5": "125",
-            "Lv6": "125",
-            "Lv7": "125",
-            "Lv8": "125",
-            "Lv9": "125",
-            "Name": "Resonance Cost"
-          },
-          {
-            "Lv1": "20",
-            "Lv10": "20",
-            "Lv2": "20",
-            "Lv3": "20",
-            "Lv4": "20",
-            "Lv5": "20",
-            "Lv6": "20",
-            "Lv7": "20",
-            "Lv8": "20",
-            "Lv9": "20",
-            "Name": "Concerto Regen"
-          }
-        ],
-        "name": "Fire-Kissed Glory",
-        "skill_type": "Resonance Liberation"
-      },
-      {
-        "category": "Forte Circuit",
-        "description": "Wildfire BannerLupa's ATK is increased by 12% for 8s when performing the following actions:Casting Resonance Skill Feral Fang.Casting Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike.Casting Resonance Liberation Fire-Kissed Glory.Casting Dance With the Wolf and Dance With the Wolf: Climax.Resonance Skill - Dance With the WolfWhen Wolfaith reaches 2 points, Resonance Skill is replaced with Dance With the Wolf. Performing Dance With the Wolf consumes all Wolfaith, dealing Fusion DMG (considered Resonance Liberation DMG).Can be performed in mid-air close to the ground.Resonance Skill - Dance With the Wolf: ClimaxWhen Wolfaith reaches 2 points in the Burning Matchpoint state, Resonance Skill is replaced with Dance With the Wolf: Climax. Performing Dance With the Wolf: Climax consumes all Wolfaith, dealing Fusion DMG (considered Resonance Liberation DMG). Burning Matchpoint is removed when the skill ends.Can be performed in mid-air close to the ground.Resonance Skill - Set the Arena AblazeWithin 8s after performing Dance With the Wolf or Dance With the Wolf: Climax, Lupa will remain on the field after switching to another Resonator and back up the active Resonator when they perform Resonance Liberation, dealing Fusion DMG (considered Resonance Skill DMG). This effect can only be triggered once in its duration.WolflameLupa can hold up to 100 points of Wolflame.Restore Wolflame when Normal Attacks hit the target.Restore Wolflame while casting Resonance Skill.Restore Wolflame while casting Resonance Liberation.WolfaithLupa can hold up to 2 points of Wolfaith.Wolfaith lasts for 10s. The duration is reset when Wolfaith is restored. At the end of its duration, each remaining point of Wolfaith becomes 50 points of Wolflame.Restore 1 point of Wolfaith when casting Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike.",
-        "multipliers": [
-          {
-            "Lv1": "28.18% + 21.14%*4 + 169.06%",
-            "Lv10": "56.02% + 42.02%*4 + 336.11%",
-            "Lv2": "30.49% + 22.87%*4 + 182.93%",
-            "Lv3": "32.80% + 24.60%*4 + 196.79%",
-            "Lv4": "36.04% + 27.03%*4 + 216.20%",
-            "Lv5": "38.35% + 28.76%*4 + 230.06%",
-            "Lv6": "41.00% + 30.75%*4 + 246.00%",
-            "Lv7": "44.70% + 33.53%*4 + 268.18%",
-            "Lv8": "48.40% + 36.30%*4 + 290.36%",
-            "Lv9": "52.09% + 39.07%*4 + 312.54%",
-            "Name": "Dance With the Wolf DMG"
-          },
-          {
-            "Lv1": "38.04% + 28.53%*4 + 228.23%",
-            "Lv10": "75.63% + 56.72%*4 + 453.75%",
-            "Lv2": "41.16% + 30.87%*4 + 246.95%",
-            "Lv3": "44.28% + 33.21%*4 + 265.66%",
-            "Lv4": "48.65% + 36.49%*4 + 291.86%",
-            "Lv5": "51.77% + 38.83%*4 + 310.58%",
-            "Lv6": "55.35% + 41.52%*4 + 332.10%",
-            "Lv7": "60.34% + 45.26%*4 + 362.04%",
-            "Lv8": "65.34% + 49.00%*4 + 391.99%",
-            "Lv9": "70.33% + 52.75%*4 + 421.93%",
-            "Name": "Dance With the Wolf - Climax DMG"
-          },
-          {
-            "Lv1": "21.31% + 85.21%",
-            "Lv10": "42.35% + 169.40%",
-            "Lv2": "23.05% + 92.20%",
-            "Lv3": "24.80% + 99.18%",
-            "Lv4": "27.25% + 108.97%",
-            "Lv5": "28.99% + 115.95%",
-            "Lv6": "31.00% + 123.99%",
-            "Lv7": "33.80% + 135.17%",
-            "Lv8": "36.59% + 146.34%",
-            "Lv9": "39.38% + 157.52%",
-            "Name": "Set the Arena Ablaze DMG"
-          }
-        ],
-        "name": "Ignis Lupa",
-        "skill_type": "Forte Circuit"
-      },
-      {
-        "category": "Inherent",
-        "description": "After dashing for 2.5s, Lupa enters Sprint state. The next Basic Attack is replaced with Basic Attack - Starfall.Gain increased resistance to interruptions while casting Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, and Mid-air Attack - Firestrike.",
-        "multipliers": [],
-        "name": "Remember My Name",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Inherent",
-        "description": "Defeating a marked target resets the cooldown of Resonance Skill Shewolf's Hunt.Resonance Liberation - GloryCasting Resonance Liberation Fire-Kissed Glory grants Glory. Within 35s:Attacks of all Resonators in the team ignore 3% of the target's Fusion RES. For each Fusion Resonator in the team other than Lupa, this effect increases by 3%, up to the maximum of 9%. When there are 3 Fusion Resonators in the team, Resonators' attacks further ignore 6% Fusion RES.",
-        "multipliers": [],
-        "name": "Applause of Victory",
-        "skill_type": "Inherent Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "Attack the target, dealing Fusion DMG. Press Normal Attack following Intro Skill Try Focusing, Eh? to cast Mid-air Attack Stage 3.Nowhere to Run!When Lupa enters the Wild Hunt state, her next Intro Skill is replaced with Nowhere to Run!. Casting Nowhere to Run! removes the Pack Hunt and Glory effects on all Resonators in the team, dealing Fusion DMG (considered Resonance Liberation DMG).",
-        "multipliers": [
-          {
-            "Lv1": "14.97% + 21.21%*4",
-            "Lv10": "29.76% + 42.16%*4",
-            "Lv2": "16.20% + 22.95%*4",
-            "Lv3": "17.43% + 24.69%*4",
-            "Lv4": "19.15% + 27.12%*4",
-            "Lv5": "20.37% + 28.86%*4",
-            "Lv6": "21.79% + 30.86%*4",
-            "Lv7": "23.75% + 33.64%*4",
-            "Lv8": "25.71% + 36.43%*4",
-            "Lv9": "27.68% + 39.21%*4",
-            "Name": "Skill Damage"
-          },
-          {
-            "Lv1": "399.16% + 24.95%*4",
-            "Lv10": "793.57% + 49.60%*4",
-            "Lv2": "431.90% + 27.00%*4",
-            "Lv3": "464.63% + 29.04%*4",
-            "Lv4": "510.45% + 31.91%*4",
-            "Lv5": "543.18% + 33.95%*4",
-            "Lv6": "580.82% + 36.31%*4",
-            "Lv7": "633.19% + 39.58%*4",
-            "Lv8": "685.56% + 42.85%*4",
-            "Lv9": "737.93% + 46.13%*4",
-            "Name": "Nowhere to Run! DMG"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Concerto Regen"
-          },
-          {
-            "Lv1": "10",
-            "Lv10": "10",
-            "Lv2": "10",
-            "Lv3": "10",
-            "Lv4": "10",
-            "Lv5": "10",
-            "Lv6": "10",
-            "Lv7": "10",
-            "Lv8": "10",
-            "Lv9": "10",
-            "Name": "Nowhere to Run! Concerto Regen"
-          }
-        ],
-        "name": "Try Focusing, Eh?",
-        "skill_type": "Intro Skill"
-      },
-      {
-        "category": "Transition",
-        "description": "The incoming Resonator will have their Fusion DMG Amplified by 20% and Basic Attack DMG Amplified by 25% for 14s or until the Resonator is switched out.",
-        "multipliers": [],
-        "name": "Stand by Me, Warrior",
-        "skill_type": "Outro Skill"
-      }
-    ],
-    "synergies": [
-      {
-        "characters": [
-          "jingran",
-          "aemeath",
-          "mornye",
-          "galbrena",
-          "brant",
-          "changli",
-          "encore"
-        ],
-        "commentary": "Lupa's best team members are all Fusion damage dealers since she is a dedicated Fusion buffer, however she works well with all of them. Lupa and Mornye are both generalist Fusion buffers that when paired together can buff any Fusion DPS in the entire game and elevate them to the highest level if they have good baseline damage. Jingran and Aemeath have the highest baseline damage of all Fusion damage dealers, Galbrena not being too far behind. However Lupa doesn't limit herself to that; Brant and Encore are able to fully leverage her Outro buffs, and Changli can buff Lupa or Aemeath with her own Outro buff which makes a lot of Mono Fusion teams work very well, Lupa being the enabler and centrepiece to all of them."
-      }
-    ],
-    "upgrade_materials": {
-      "character_ascension": [
+      ],
+      "role": null
+    }
+  ],
+  "skills": [
+    {
+      "category": "Active",
+      "description": "Basic Attack\n\nPerform up to 4 consecutive attacks, dealing Fusion DMG.\n\nAfter Basic Attack Stage 3, press Normal Attack in the right time to cast Mid-air Attack Stage 1.\n\nAfter Dodge Counter, Basic Attack Starfall, Resonance Skill Shewolf's Hunt, or Resonance Skill Feral Fang, press Normal Attack in time to cast Basic Attack Stage 2.\n\nHeavy Attack\n\nConsume STA to attack the target, dealing Fusion DMG.\n\nHeavy Attack - Wolf's Gnawing\n\nWhen Wolflame reaches 50 points, Heavy Attack will be replaced by Wolf's Gnawing, consuming STA to attack the target and dealing Fusion DMG.\n\nThis attack does not restore Wolflame. Consume 50 points of Wolflame to perform this attack and gain 1 point of Wolfaith.\n\nHeavy Attack - Wolf's Claw\n\nWhen Wolflame reaches 50 points and Wolfaith reaches 1 point, Heavy Attack will be replaced by Wolf's Claw, consuming STA to attack the target and dealing Fusion DMG.\n\nIf Wolflame reaches 50 points and Wolfaith reaches 1 point after performing Mid-air Attack - Firestrike or Heavy Attack - Wolf's Gnawing, press Normal Attack in time to perform Heavy Attack - Wolf's Claw.\n\nThis attack does not restore Wolflame. Consume 50 points of Wolflame to perform this attack and gain 1 point of Wolfaith.\n\nMid-air Attack\n\nConsume STA to perform up to 3 attacks in mid-air, dealing Fusion DMG. The Mid-air Attack cycle will not be reset.\n\nMid-air Attack - Firestrike\n\nWhen Wolflame reaches 50 points, Mid-air Attack Stage 3 will be replaced by Mid-air Attack - Firestrike, consuming STA to attack the target and dealing Fusion DMG (considered Heavy Attack DMG).\n\nThis attack does not restore Wolflame. Consume 50 points of Wolflame to perform this attack and gain 1 point of Wolfaith.\n\nPlunging Attack\n\nHold Normal Attack while airborne to perform a Plunging Attack at the cost of STA, dealing Fusion DMG. After performing this attack, press Normal Attack in time to perform Basic Attack Starfall.\n\nIf a Dodge is performed while casting Mid-air Attack Stage 3 or Mid-air Attack - Firestrike, press Normal Attack to perform Plunging Attack in time at the cost of STA.\n\nBasic Attack - Starfall\n\nAttack the target, dealing Fusion DMG.\n\nDodge Counter\n\nPress Normal Attack after a successful Dodge to attack the target, dealing Fusion DMG.",
+      "multipliers": [
         {
-          "material_name": "Bloodleaf Viburnum",
-          "quantity": 60,
-          "rarity": "boss"
+          "levels": {
+            "1": "11.33% + 11.33% + 22.66%",
+            "10": "22.52% + 22.52% + 45.04%",
+            "2": "12.26% + 12.26% + 24.52%",
+            "3": "13.19% + 13.19% + 26.37%",
+            "4": "14.49% + 14.49% + 28.97%",
+            "5": "15.42% + 15.42% + 30.83%",
+            "6": "16.49% + 16.49% + 32.97%",
+            "7": "17.97% + 17.97% + 35.94%",
+            "8": "19.46% + 19.46% + 38.91%",
+            "9": "20.94% + 20.94% + 41.88%"
+          },
+          "name": "Stage 1 DMG"
         },
         {
-          "material_name": "Unfading Glory",
-          "quantity": 46,
-          "rarity": "specialty"
+          "levels": {
+            "1": "45.31%",
+            "10": "90.08%",
+            "2": "49.03%",
+            "3": "52.74%",
+            "4": "57.94%",
+            "5": "61.66%",
+            "6": "65.93%",
+            "7": "71.87%",
+            "8": "77.82%",
+            "9": "83.76%"
+          },
+          "name": "Stage 2 DMG"
         },
         {
-          "material_name": "LF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "39.66% + 6.61%*6",
+            "10": "78.84% + 13.14%*6",
+            "2": "42.91% + 7.16%*6",
+            "3": "46.16% + 7.70%*6",
+            "4": "50.71% + 8.46%*6",
+            "5": "53.96% + 9.00%*6",
+            "6": "57.70% + 9.62%*6",
+            "7": "62.91% + 10.49%*6",
+            "8": "68.11% + 11.36%*6",
+            "9": "73.31% + 12.22%*6"
+          },
+          "name": "Stage 3 DMG"
         },
         {
-          "material_name": "MF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "37.16% + 37.16% + 24.77%*2",
+            "10": "73.87% + 73.87% + 49.25%*2",
+            "2": "40.21% + 40.21% + 26.81%*2",
+            "3": "43.25% + 43.25% + 28.84%*2",
+            "4": "47.52% + 47.52% + 31.68%*2",
+            "5": "50.56% + 50.56% + 33.71%*2",
+            "6": "54.07% + 54.07% + 36.05%*2",
+            "7": "58.94% + 58.94% + 39.30%*2",
+            "8": "63.82% + 63.82% + 42.55%*2",
+            "9": "68.69% + 68.69% + 45.80%*2"
+          },
+          "name": "Stage 4 DMG"
         },
         {
-          "material_name": "HF Howler Core",
-          "quantity": 12,
-          "rarity": "common"
+          "levels": {
+            "1": "28.35% + 28.35%",
+            "10": "56.36% + 56.36%",
+            "2": "30.68% + 30.68%",
+            "3": "33.00% + 33.00%",
+            "4": "36.26% + 36.26%",
+            "5": "38.58% + 38.58%",
+            "6": "41.25% + 41.25%",
+            "7": "44.97% + 44.97%",
+            "8": "48.69% + 48.69%",
+            "9": "52.41% + 52.41%"
+          },
+          "name": "Heavy Attack"
         },
         {
-          "material_name": "FF Howler Core",
-          "quantity": 4,
-          "rarity": "common"
+          "levels": {
+            "1": "28.22% + 28.22%",
+            "10": "56.11% + 56.11%",
+            "2": "30.54% + 30.54%",
+            "3": "32.85% + 32.85%",
+            "4": "36.09% + 36.09%",
+            "5": "38.41% + 38.41%",
+            "6": "41.07% + 41.07%",
+            "7": "44.77% + 44.77%",
+            "8": "48.47% + 48.47%",
+            "9": "52.18% + 52.18%"
+          },
+          "name": "Heavy Attack - Wolf's Gnawing DMG"
+        },
+        {
+          "levels": {
+            "1": "36.29% + 9.08%*4 + 48.39%",
+            "10": "72.15% + 18.04%*4 + 96.19%",
+            "2": "39.27% + 9.82%*4 + 52.35%",
+            "3": "42.24% + 10.56%*4 + 56.32%",
+            "4": "46.41% + 11.61%*4 + 61.88%",
+            "5": "49.38% + 12.35%*4 + 65.84%",
+            "6": "52.81% + 13.21%*4 + 70.41%",
+            "7": "57.57% + 14.40%*4 + 76.75%",
+            "8": "62.33% + 15.59%*4 + 83.10%",
+            "9": "67.09% + 16.78%*4 + 89.45%"
+          },
+          "name": "Heavy Attack - Wolf's Claw DMG"
+        },
+        {
+          "levels": {
+            "1": "38.59%",
+            "10": "76.73%",
+            "2": "41.76%",
+            "3": "44.92%",
+            "4": "49.35%",
+            "5": "52.52%",
+            "6": "56.16%",
+            "7": "61.22%",
+            "8": "66.28%",
+            "9": "71.35%"
+          },
+          "name": "Mid-air Attack Stage 1 DMG"
+        },
+        {
+          "levels": {
+            "1": "38.85% + 9.72%*4",
+            "10": "77.23% + 19.31%*4",
+            "2": "42.04% + 10.51%*4",
+            "3": "45.22% + 11.31%*4",
+            "4": "49.68% + 12.42%*4",
+            "5": "52.87% + 13.22%*4",
+            "6": "56.53% + 14.14%*4",
+            "7": "61.62% + 15.41%*4",
+            "8": "66.72% + 16.68%*4",
+            "9": "71.82% + 17.96%*4"
+          },
+          "name": "Mid-air Attack Stage 2 DMG"
+        },
+        {
+          "levels": {
+            "1": "14.33% + 14.33%",
+            "10": "28.48% + 28.48%",
+            "2": "15.50% + 15.50%",
+            "3": "16.68% + 16.68%",
+            "4": "18.32% + 18.32%",
+            "5": "19.50% + 19.50%",
+            "6": "20.85% + 20.85%",
+            "7": "22.72% + 22.72%",
+            "8": "24.60% + 24.60%",
+            "9": "26.48% + 26.48%"
+          },
+          "name": "Mid-air Attack Stage 3 DMG"
+        },
+        {
+          "levels": {
+            "1": "14.33% + 14.33%",
+            "10": "28.48% + 28.48%",
+            "2": "15.50% + 15.50%",
+            "3": "16.68% + 16.68%",
+            "4": "18.32% + 18.32%",
+            "5": "19.50% + 19.50%",
+            "6": "20.85% + 20.85%",
+            "7": "22.72% + 22.72%",
+            "8": "24.60% + 24.60%",
+            "9": "26.48% + 26.48%"
+          },
+          "name": "Mid-air Attack - Firestrike DMG"
+        },
+        {
+          "levels": {
+            "1": "13.18% + 26.35% + 13.18%",
+            "10": "26.20% + 52.39% + 26.20%",
+            "2": "14.26% + 28.52% + 14.26%",
+            "3": "15.34% + 30.68% + 15.34%",
+            "4": "16.85% + 33.70% + 16.85%",
+            "5": "17.93% + 35.86% + 17.93%",
+            "6": "19.18% + 38.35% + 19.18%",
+            "7": "20.90% + 41.80% + 20.90%",
+            "8": "22.63% + 45.26% + 22.63%",
+            "9": "24.36% + 48.72% + 24.36%"
+          },
+          "name": "Plunging Attack DMG"
+        },
+        {
+          "levels": {
+            "1": "6.37%*4 + 59.39%",
+            "10": "12.65%*4 + 118.06%",
+            "2": "6.89%*4 + 64.26%",
+            "3": "7.41%*4 + 69.12%",
+            "4": "8.14%*4 + 75.94%",
+            "5": "8.66%*4 + 80.81%",
+            "6": "9.26%*4 + 86.41%",
+            "7": "10.10%*4 + 94.20%",
+            "8": "10.93%*4 + 101.99%",
+            "9": "11.77%*4 + 109.78%"
+          },
+          "name": "Basic Attack - Starfall DMG"
+        },
+        {
+          "levels": {
+            "1": "17.20%*4 + 68.77%",
+            "10": "34.18%*4 + 136.72%",
+            "2": "18.61%*4 + 74.41%",
+            "3": "20.02%*4 + 80.05%",
+            "4": "21.99%*4 + 87.94%",
+            "5": "23.40%*4 + 93.58%",
+            "6": "25.02%*4 + 100.06%",
+            "7": "27.28%*4 + 109.09%",
+            "8": "29.53%*4 + 118.11%",
+            "9": "31.79%*4 + 127.13%"
+          },
+          "name": "Dodge Counter DMG"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack STA Cost"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack - Wolf's Gnawing STA Cost"
+        },
+        {
+          "levels": {
+            "1": "25",
+            "10": "25",
+            "2": "25",
+            "3": "25",
+            "4": "25",
+            "5": "25",
+            "6": "25",
+            "7": "25",
+            "8": "25",
+            "9": "25"
+          },
+          "name": "Heavy Attack - Wolf's Claw STA Cost"
+        },
+        {
+          "levels": {
+            "1": "5",
+            "10": "5",
+            "2": "5",
+            "3": "5",
+            "4": "5",
+            "5": "5",
+            "6": "5",
+            "7": "5",
+            "8": "5",
+            "9": "5"
+          },
+          "name": "Mid-air Attack STA Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Plunging Attack STA Cost"
+        },
+        {
+          "levels": {
+            "1": "30",
+            "10": "30",
+            "2": "30",
+            "3": "30",
+            "4": "30",
+            "5": "30",
+            "6": "30",
+            "7": "30",
+            "8": "30",
+            "9": "30"
+          },
+          "name": "Mid-air Attack - Firestrike STA Cost"
         }
       ],
-      "skill_upgrades": [
+      "name": "Flaming Star",
+      "type": "Basic Attack"
+    },
+    {
+      "category": "Active",
+      "description": "Lupa hurls her Wildfire Banner at the target, dealing Fusion DMG and restoring 15 points of Wolflame. Mark the target for 8s. After performing Resonance Skill Shewolf's Hunt, Lupa can perform Feral Fang within a certain period of time.\n\nCan be performed in mid-air close to the ground.\n\nHold Resonance Skill to leap into the air, then press Normal Attack in time to cast Mid-air Attack Stage 1.\n\nResonance Skill - Feral Fang\n\nLupa locks onto a target, dealing Fusion DMG and restoring 15 points of Wolflame. The DMG Multiplier to marked targets is increased by 50%. Resonance Skill - Feral Fang enters cooldown if not cast in time or when Lupa is switched out.\n\nCan be performed in mid-air close to the ground.",
+      "multipliers": [
         {
-          "material_name": "The Netherworld's Stare",
-          "quantity": 26,
-          "rarity": "weekly_boss"
+          "levels": {
+            "1": "70.81%",
+            "10": "140.77%",
+            "2": "76.62%",
+            "3": "82.42%",
+            "4": "90.55%",
+            "5": "96.36%",
+            "6": "103.03%",
+            "7": "112.32%",
+            "8": "121.61%",
+            "9": "130.90%"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "LF Howler Core",
-          "quantity": 25,
-          "rarity": "common"
+          "levels": {
+            "1": "157.74%",
+            "10": "313.61%",
+            "2": "170.68%",
+            "3": "183.61%",
+            "4": "201.72%",
+            "5": "214.66%",
+            "6": "229.53%",
+            "7": "250.23%",
+            "8": "270.92%",
+            "9": "291.62%"
+          },
+          "name": "Feral Fang DMG"
         },
         {
-          "material_name": "MF Howler Core",
-          "quantity": 28,
-          "rarity": "common"
+          "levels": {
+            "1": "12",
+            "10": "12",
+            "2": "12",
+            "3": "12",
+            "4": "12",
+            "5": "12",
+            "6": "12",
+            "7": "12",
+            "8": "12",
+            "9": "12"
+          },
+          "name": "Cooldown"
+        }
+      ],
+      "name": "Shewolf's Hunt",
+      "type": "Resonance Skill"
+    },
+    {
+      "category": "Active",
+      "description": "Attack the target and deal Fusion DMG. Performing this attack consumes all Wolfaith and restores 100 points of Wolflame. Use Basic Attack or Resonance Skill in time to cast Resonance Skill Foebreaker.\n\nCan be performed in mid-air close to the ground.\n\nPerforming this skill strengthens all Resonators in the team. Within 35s:\n\nAll Resonators in the team gain Pack Hunt effect.\n\nIf the active Resonator is hit or launched into the air, they immediately recover and are considered to have successfully dodged the attack when they are on the ground. Can be triggered up to 3 times.\n\nPack Hunt\n\nResonators with Pack Hunt gain a 6% ATK increase, and 10% Fusion DMG Bonus when they attack Overlord Class or Calamity Class targets (Both are non-stackable). If there are 3 Fusion Resonators in the team, the Fusion DMG Bonus against Overlord Class or Calamity Class targets additionally increases by 10%. When the active Resonator casts Intro Skill, Pack Hunt is enhanced, granting an additional 6% ATK increase to all Resonators in the team, up to a maximum of 18%.\n\nIf Lupa's Pack Hunt reaches its cap within its duration, she enters Wild Hunt and Intro Skill Nowhere to Run! becomes available. Wild Hunt can be triggered once per Pack Hunt.\n\nResonance Skill - Foebreaker\n\nConsume all Wolflame to perform Foebreaker, dealing Fusion DMG and entering Burning Matchpoint state.\n\nBurning Matchpoint\n\nNormal Attacks restore 500% more Wolflame on hit. Cannot perform Resonance Skill Shewolf's Hunt and Resonance Skill Feral Fang in this state.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "412.68%",
+            "10": "820.44%",
+            "2": "446.52%",
+            "3": "480.36%",
+            "4": "527.73%",
+            "5": "561.57%",
+            "6": "600.48%",
+            "7": "654.63%",
+            "8": "708.77%",
+            "9": "762.91%"
+          },
+          "name": "Skill Damage"
         },
         {
-          "material_name": "HF Howler Core",
-          "quantity": 40,
-          "rarity": "common"
+          "levels": {
+            "1": "153.14%",
+            "10": "304.46%",
+            "2": "165.70%",
+            "3": "178.26%",
+            "4": "195.84%",
+            "5": "208.40%",
+            "6": "222.84%",
+            "7": "242.93%",
+            "8": "263.02%",
+            "9": "283.11%"
+          },
+          "name": "Foebreaker DMG"
         },
         {
-          "material_name": "FF Howler Core",
-          "quantity": 57,
-          "rarity": "common"
+          "levels": {
+            "1": "12",
+            "10": "12",
+            "2": "12",
+            "3": "12",
+            "4": "12",
+            "5": "12",
+            "6": "12",
+            "7": "12",
+            "8": "12",
+            "9": "12"
+          },
+          "name": "Burning Matchpoint Duration"
         },
         {
-          "material_name": "Waveworn Residue 210",
-          "quantity": 25,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Cooldown"
         },
         {
-          "material_name": "Waveworn Residue 226",
-          "quantity": 28,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "125",
+            "10": "125",
+            "2": "125",
+            "3": "125",
+            "4": "125",
+            "5": "125",
+            "6": "125",
+            "7": "125",
+            "8": "125",
+            "9": "125"
+          },
+          "name": "Resonance Cost"
         },
         {
-          "material_name": "Waveworn Residue 235",
-          "quantity": 55,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "20",
+            "10": "20",
+            "2": "20",
+            "3": "20",
+            "4": "20",
+            "5": "20",
+            "6": "20",
+            "7": "20",
+            "8": "20",
+            "9": "20"
+          },
+          "name": "Concerto Regen"
+        }
+      ],
+      "name": "Fire-Kissed Glory",
+      "type": "Resonance Liberation"
+    },
+    {
+      "category": "Forte Circuit",
+      "description": "Wildfire Banner\n\nLupa's ATK is increased by 12% for 8s when performing the following actions:\n\nCasting Resonance Skill Feral Fang.\n\nCasting Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike.\n\nCasting Resonance Liberation Fire-Kissed Glory.\n\nCasting Dance With the Wolf and Dance With the Wolf: Climax.\n\nResonance Skill - Dance With the Wolf\n\nWhen Wolfaith reaches 2 points, Resonance Skill is replaced with Dance With the Wolf. Performing Dance With the Wolf consumes all Wolfaith, dealing Fusion DMG (considered Resonance Liberation DMG).\n\nCan be performed in mid-air close to the ground.\n\nResonance Skill - Dance With the Wolf: Climax\n\nWhen Wolfaith reaches 2 points in the Burning Matchpoint state, Resonance Skill is replaced with Dance With the Wolf: Climax. Performing Dance With the Wolf: Climax consumes all Wolfaith, dealing Fusion DMG (considered Resonance Liberation DMG). Burning Matchpoint is removed when the skill ends.\n\nCan be performed in mid-air close to the ground.\n\nResonance Skill - Set the Arena Ablaze\n\nWithin 8s after performing Dance With the Wolf or Dance With the Wolf: Climax, Lupa will remain on the field after switching to another Resonator and back up the active Resonator when they perform Resonance Liberation, dealing Fusion DMG (considered Resonance Skill DMG). This effect can only be triggered once in its duration.\n\nWolflame\n\nLupa can hold up to 100 points of Wolflame.\n\nRestore Wolflame when Normal Attacks hit the target.\n\nRestore Wolflame while casting Resonance Skill.\n\nRestore Wolflame while casting Resonance Liberation.\n\nWolfaith\n\nLupa can hold up to 2 points of Wolfaith.\n\nWolfaith lasts for 10s. The duration is reset when Wolfaith is restored. At the end of its duration, each remaining point of Wolfaith becomes 50 points of Wolflame.\n\nRestore 1 point of Wolfaith when casting Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, or Mid-air Attack - Firestrike.",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "28.18% + 21.14%*4 + 169.06%",
+            "10": "56.02% + 42.02%*4 + 336.11%",
+            "2": "30.49% + 22.87%*4 + 182.93%",
+            "3": "32.80% + 24.60%*4 + 196.79%",
+            "4": "36.04% + 27.03%*4 + 216.20%",
+            "5": "38.35% + 28.76%*4 + 230.06%",
+            "6": "41.00% + 30.75%*4 + 246.00%",
+            "7": "44.70% + 33.53%*4 + 268.18%",
+            "8": "48.40% + 36.30%*4 + 290.36%",
+            "9": "52.09% + 39.07%*4 + 312.54%"
+          },
+          "name": "Dance With the Wolf DMG"
         },
         {
-          "material_name": "Waveworn Residue 239",
-          "quantity": 67,
-          "rarity": "skill_material"
+          "levels": {
+            "1": "38.04% + 28.53%*4 + 228.23%",
+            "10": "75.63% + 56.72%*4 + 453.75%",
+            "2": "41.16% + 30.87%*4 + 246.95%",
+            "3": "44.28% + 33.21%*4 + 265.66%",
+            "4": "48.65% + 36.49%*4 + 291.86%",
+            "5": "51.77% + 38.83%*4 + 310.58%",
+            "6": "55.35% + 41.52%*4 + 332.10%",
+            "7": "60.34% + 45.26%*4 + 362.04%",
+            "8": "65.34% + 49.00%*4 + 391.99%",
+            "9": "70.33% + 52.75%*4 + 421.93%"
+          },
+          "name": "Dance With the Wolf - Climax DMG"
+        },
+        {
+          "levels": {
+            "1": "21.31% + 85.21%",
+            "10": "42.35% + 169.40%",
+            "2": "23.05% + 92.20%",
+            "3": "24.80% + 99.18%",
+            "4": "27.25% + 108.97%",
+            "5": "28.99% + 115.95%",
+            "6": "31.00% + 123.99%",
+            "7": "33.80% + 135.17%",
+            "8": "36.59% + 146.34%",
+            "9": "39.38% + 157.52%"
+          },
+          "name": "Set the Arena Ablaze DMG"
+        }
+      ],
+      "name": "Ignis Lupa",
+      "type": "Forte Circuit"
+    },
+    {
+      "category": "Inherent",
+      "description": "After dashing for 2.5s, Lupa enters Sprint state. The next Basic Attack is replaced with Basic Attack - Starfall.\n\nGain increased resistance to interruptions while casting Heavy Attack - Wolf's Gnawing, Heavy Attack - Wolf's Claw, and Mid-air Attack - Firestrike.",
+      "multipliers": [],
+      "name": "Remember My Name",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Inherent",
+      "description": "Defeating a marked target resets the cooldown of Resonance Skill Shewolf's Hunt.\n\nResonance Liberation - Glory\n\nCasting Resonance Liberation Fire-Kissed Glory grants Glory. Within 35s:\n\nAttacks of all Resonators in the team ignore 3% of the target's Fusion RES. For each Fusion Resonator in the team other than Lupa, this effect increases by 3%, up to the maximum of 9%. When there are 3 Fusion Resonators in the team, Resonators' attacks further ignore 6% Fusion RES.",
+      "multipliers": [],
+      "name": "Applause of Victory",
+      "type": "Inherent Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "Attack the target, dealing Fusion DMG. Press Normal Attack following Intro Skill Try Focusing, Eh? to cast Mid-air Attack Stage 3.\n\nNowhere to Run!\n\nWhen Lupa enters the Wild Hunt state, her next Intro Skill is replaced with Nowhere to Run!. Casting Nowhere to Run! removes the Pack Hunt and Glory effects on all Resonators in the team, dealing Fusion DMG (considered Resonance Liberation DMG).",
+      "multipliers": [
+        {
+          "levels": {
+            "1": "14.97% + 21.21%*4",
+            "10": "29.76% + 42.16%*4",
+            "2": "16.20% + 22.95%*4",
+            "3": "17.43% + 24.69%*4",
+            "4": "19.15% + 27.12%*4",
+            "5": "20.37% + 28.86%*4",
+            "6": "21.79% + 30.86%*4",
+            "7": "23.75% + 33.64%*4",
+            "8": "25.71% + 36.43%*4",
+            "9": "27.68% + 39.21%*4"
+          },
+          "name": "Skill Damage"
+        },
+        {
+          "levels": {
+            "1": "399.16% + 24.95%*4",
+            "10": "793.57% + 49.60%*4",
+            "2": "431.90% + 27.00%*4",
+            "3": "464.63% + 29.04%*4",
+            "4": "510.45% + 31.91%*4",
+            "5": "543.18% + 33.95%*4",
+            "6": "580.82% + 36.31%*4",
+            "7": "633.19% + 39.58%*4",
+            "8": "685.56% + 42.85%*4",
+            "9": "737.93% + 46.13%*4"
+          },
+          "name": "Nowhere to Run! DMG"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Concerto Regen"
+        },
+        {
+          "levels": {
+            "1": "10",
+            "10": "10",
+            "2": "10",
+            "3": "10",
+            "4": "10",
+            "5": "10",
+            "6": "10",
+            "7": "10",
+            "8": "10",
+            "9": "10"
+          },
+          "name": "Nowhere to Run! Concerto Regen"
+        }
+      ],
+      "name": "Try Focusing, Eh?",
+      "type": "Intro Skill"
+    },
+    {
+      "category": "Transition",
+      "description": "The incoming Resonator will have their Fusion DMG Amplified by 20% and Basic Attack DMG Amplified by 25% for 14s or until the Resonator is switched out.",
+      "multipliers": [],
+      "name": "Stand by Me, Warrior",
+      "type": "Outro Skill"
+    }
+  ],
+  "slug": "lupa",
+  "source": {
+    "last_major_build_patch": "3",
+    "last_review_patch": "3.7",
+    "profile_updated_at": "2026-11-12",
+    "url": "https://www.prydwen.gg/wuthering-waves/characters/lupa"
+  },
+  "synergies": [
+    {
+      "characters": [
+        {
+          "name": "Jingran",
+          "slug": "jingran"
+        },
+        {
+          "name": "Aemeath",
+          "slug": "aemeath"
+        },
+        {
+          "name": "Mornye",
+          "slug": "mornye"
+        },
+        {
+          "name": "Galbrena",
+          "slug": "galbrena"
+        },
+        {
+          "name": "Brant",
+          "slug": "brant"
+        },
+        {
+          "name": "Changli",
+          "slug": "changli"
+        },
+        {
+          "name": "Encore",
+          "slug": "encore"
+        }
+      ],
+      "commentary": "Lupa's best team members are all Fusion damage dealers since she is a dedicated Fusion buffer, however she works well with all of them. Lupa and Mornye are both generalist Fusion buffers that when paired together can buff any Fusion DPS in the entire game and elevate them to the highest level if they have good baseline damage. Jingran and Aemeath have the highest baseline damage of all Fusion damage dealers, Galbrena not being too far behind. However Lupa doesn't limit herself to that; Brant and Encore are able to fully leverage her Outro buffs, and Changli can buff Lupa or Aemeath with her own Outro buff which makes a lot of Mono Fusion teams work very well, Lupa being the enabler and centrepiece to all of them."
+    }
+  ],
+  "teams": [
+    {
+      "name": "Team #1: Best Team",
+      "notes": "Jingran should be Outro buffed by Mortefi using the Stonewall Bracer main Echo on Moonlit Clouds to make his best team, while Lupa should Outro buff both Aemeath and Galbrena for their best teams. All work with Lupa and Mornye (who can run the Spacetrek Explorer main Echo in Jingran teams), while Denia is exclusive to Aemeath in Fusion Burst mode, with Lupa running a Moonlit Clouds 5P set and Denia running a 5P Flaming Clawprint instead.",
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Aemeath",
+              "slug": "aemeath"
+            },
+            {
+              "name": "Galbrena",
+              "slug": "galbrena"
+            }
+          ],
+          "character": {
+            "name": "Jingran",
+            "slug": "jingran"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Denia",
+              "slug": "denia"
+            },
+            {
+              "name": "Mornye",
+              "slug": "mornye"
+            }
+          ],
+          "character": {
+            "name": "Mortefi",
+            "slug": "mortefi"
+          },
+          "slot": 3
         }
       ]
     },
-    "voice_actors": {
-      "cn": "",
-      "eng": "",
-      "jpn": "",
-      "kr": ""
+    {
+      "name": "Team #2: Classic Mono Fusion",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [
+            {
+              "name": "Changli",
+              "slug": "changli"
+            },
+            {
+              "name": "Galbrena",
+              "slug": "galbrena"
+            },
+            {
+              "name": "Encore",
+              "slug": "encore"
+            }
+          ],
+          "character": {
+            "name": "Aemeath",
+            "slug": "aemeath"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Brant",
+            "slug": "brant"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #3: Chixia Best Team",
+      "notes": "",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Chixia",
+            "slug": "chixia"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Brant",
+            "slug": "brant"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 3
+        }
+      ]
+    },
+    {
+      "name": "Team #4: Encore F2P Team",
+      "notes": "Rotate with Lupa first with Chixia, else rotate with Shorekeeper first.",
+      "slots": [
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Encore",
+            "slug": "encore"
+          },
+          "slot": 1
+        },
+        {
+          "alternatives": [],
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "slot": 2
+        },
+        {
+          "alternatives": [
+            {
+              "name": "Chixia",
+              "slug": "chixia"
+            }
+          ],
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "slot": 3
+        }
+      ]
     }
+  ],
+  "unit_id": "36",
+  "upcoming": false,
+  "upgrade_materials": {
+    "character_ascension": [
+      {
+        "kind": "boss",
+        "name": "Bloodleaf Viburnum",
+        "quantity": 60
+      },
+      {
+        "kind": "specialty",
+        "name": "Unfading Glory",
+        "quantity": 46
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 4
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 12
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 4
+      }
+    ],
+    "shell_credits": {
+      "ascension": 170000,
+      "skill_upgrades": 2030000
+    },
+    "skill_upgrades": [
+      {
+        "kind": "weekly_boss",
+        "name": "The Netherworld's Stare",
+        "quantity": 26
+      },
+      {
+        "kind": "common",
+        "name": "LF Howler Core",
+        "quantity": 25
+      },
+      {
+        "kind": "common",
+        "name": "MF Howler Core",
+        "quantity": 28
+      },
+      {
+        "kind": "common",
+        "name": "HF Howler Core",
+        "quantity": 40
+      },
+      {
+        "kind": "common",
+        "name": "FF Howler Core",
+        "quantity": 57
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 210",
+        "quantity": 25
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 226",
+        "quantity": 28
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 235",
+        "quantity": 55
+      },
+      {
+        "kind": "skill_material",
+        "name": "Waveworn Residue 239",
+        "quantity": 67
+      }
+    ]
   },
-  "status": "success"
+  "voice_actors": {
+    "cn": null,
+    "en": null,
+    "jp": null,
+    "kr": null
+  },
+  "weapon_type": "Broadblade",
+  "weapons": [
+    {
+      "commentary": "High Base ATK and CRIT DMG, and a Resonance Liberation DMG Bonus buff as well as a team-wide 24% DMG buff make Lupa's Signature expectedly her best weapon bar none.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Performing Intro Skill or Resonance Liberation increases Resonance Liberation DMG by 24% for 6s. Dealing Heavy Attack DMG extends this effect by 4s, up to 1 time. Each successful extension gives 24% Fusion DMG Bonus to all Resonators in the team for 30s. Effects of the same name cannot be stacked.",
+        "template": "Increases ATK by {0}. Performing Intro Skill or Resonance Liberation increases Resonance Liberation DMG by {1} for 6s. Dealing Heavy Attack DMG extends this effect by 4s, up to 1 time. Each successful extension gives {1} Fusion DMG Bonus to all Resonators in the team for 30s. Effects of the same name cannot be stacked."
+      },
+      "id": "21010036",
+      "name": "Wildfire Mark",
+      "performance": [
+        {
+          "pct": 100.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "wildfire-mark",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Mostly a CRIT Rate and Base ATK stat stick for Lupa. She is fully able to take advantage of this weapon's effect, but in practice it only buffs the Foebreaker Resonance Skill after her Ultimate which only represents 1/8 of her damage. So while it remains a great option, it's not the strongest.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ]
+        ],
+        "rendered": "Grants 12% Attribute DMG Bonus. Casting Intro Skill gives the equipper Ageless Marking, which grants 24% Resonance Skill DMG Bonus for 12s. Casting Resonance Skill gives the equipper Ethereal Endowment, which grants 24% Resonance Skill DMG Bonus for 12s.",
+        "template": "Grants {0} Attribute DMG Bonus. Casting Intro Skill gives the equipper Ageless Marking, which grants {1} Resonance Skill DMG Bonus for 12s. Casting Resonance Skill gives the equipper Ethereal Endowment, which grants {1} Resonance Skill DMG Bonus for 12s."
+      },
+      "id": "21010026",
+      "name": "Ages of Harvest",
+      "performance": [
+        {
+          "pct": 87.8,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "ages-of-harvest",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 24.3
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Chisa's Signature provides Lupa with a very small amount of Liberation DMG on Intro, and a huge chunk of CRIT Rate at the cost of slightly lower Base ATK than other 5-stars. Its stat totals (due to lower Base ATK) don't make it better than Ages of Harvest but do make it a good alternative if you don't own her Signature weapon.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "8%",
+            "10%",
+            "12%",
+            "14%",
+            "16%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ]
+        ],
+        "rendered": "ATK is increased by 12%. When the wielder casts Intro Skill or inflicts Negative Statuses, they gain 8% Resonance Liberation DMG Bonus, stacking up to 3 times for 15s. At max stacks, when Resonators in the team inflict Negative Statuses, they gain 24% All-Attribute DMG Bonus for 15s. Effects of the same name cannot be stacked.",
+        "template": "ATK is increased by {0}. When the wielder casts Intro Skill or inflicts Negative Statuses, they gain {1} Resonance Liberation DMG Bonus, stacking up to 3 times for 15s. At max stacks, when Resonators in the team inflict Negative Statuses, they gain {2} All-Attribute DMG Bonus for 15s. Effects of the same name cannot be stacked."
+      },
+      "id": "21010056",
+      "name": "Kumokiri",
+      "performance": [
+        {
+          "pct": 87.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "kumokiri",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 500,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 36
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Mostly a CRIT DMG and Base ATK stat stick for Lupa. She is fully able to take advantage of this weapon's effect, but in practice it only buffs her Wolf's Claw Heavy Attack which only represents 1/16 of her damage, so while it remains a great option, it's not the strongest.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "30%",
+            "36%",
+            "42%",
+            "48%"
+          ]
+        ],
+        "rendered": "Increases the DMG Bonus of all Resonance Attributes by 12%. Every time Intro Skill or Resonance Liberation is cast, increases Heavy Attack DMG Bonus by 24%, stacking up to 2 time(s). This effect lasts for 14s.",
+        "template": "Increases the DMG Bonus of all Resonance Attributes by {0}. Every time Intro Skill or Resonance Liberation is cast, increases Heavy Attack DMG Bonus by {1}, stacking up to 2 time(s). This effect lasts for 14s."
+      },
+      "id": "21010016",
+      "name": "Verdant Summit",
+      "performance": [
+        {
+          "pct": 85.4,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "verdant-summit",
+      "source": "Limited",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "The best permanently available option for Lupa which acts as a nice ATK and CRIT DMG stat-stick for her.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "24%",
+            "27%",
+            "30%",
+            "33%",
+            "36%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Dealing damage to targets under Tune Strain: Interfered grants 24% Resonance Liberation Bonus for 3s. Retriggering the effect resets its duration.",
+        "template": "Increases ATK by {0}. Dealing damage to targets under Tune Strain: Interfered grants {1} Resonance Liberation Bonus for 3s. Retriggering the effect resets its duration."
+      },
+      "id": "21010045",
+      "name": "Radiance Cleaver",
+      "performance": [
+        {
+          "pct": 84.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "radiance-cleaver",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 48.6
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "Simple ATK and CRIT Rate stat-stick for Lupa who does not benefit from this weapon's Heavy Attack DMG-focused effects.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12%",
+            "15%",
+            "18%",
+            "21%",
+            "24%"
+          ],
+          [
+            "20%",
+            "25%",
+            "30%",
+            "35%",
+            "40%"
+          ],
+          [
+            "7.2%",
+            "8.4%",
+            "9.6%",
+            "10.8%",
+            "12%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12%. Casting Intro Skill or Resonance Skill increases Heavy Attack DMG by 20% for 15s. Obtaining Shield allows Heavy Attack DMG to ignore 7.2% of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s",
+        "template": "Increases ATK by {0}. Casting Intro Skill or Resonance Skill increases Heavy Attack DMG by {1} for 15s. Obtaining Shield allows Heavy Attack DMG to ignore {2} of the target's DEF for 7s, stacking up to 5 times. This effect is triggered once every 0.5s"
+      },
+      "id": "21010046",
+      "name": "Thunderflare Dominion",
+      "performance": [
+        {
+          "pct": 83.6,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "thunderflare-dominion",
+      "source": "Rate-up",
+      "stats": {
+        "base_atk": 675,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 12.1
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "The Standard Banner Broadblade is for once a great option on Lupa. In spite of its secondary stat being ATK% which is often less preferable, as Lupa gives herself a ton of DMG bonus and this weapon's effect increases Resonance Liberation DMG even further on top of giving her much-needed Energy Regen, this weapon's stats end up being quite desirable on Lupa which makes it a perfectly suitable choice for her.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12.8%",
+            "16%",
+            "19.2%",
+            "22.4%",
+            "25.6%"
+          ],
+          [
+            "7%",
+            "8.75%",
+            "10.5%",
+            "12.5%",
+            "14%"
+          ],
+          [
+            "3",
+            "3",
+            "3",
+            "3",
+            "3"
+          ],
+          [
+            "12",
+            "12",
+            "12",
+            "12",
+            "12"
+          ]
+        ],
+        "rendered": "Increases Energy Regen by 12.8%. When Resonance Skill is released, increases Resonance Liberation DMG by 7%, stacking up to 3 times. This effect lasts for 12s.",
+        "template": "Increases Energy Regen by {0}. When Resonance Skill is released, increases Resonance Liberation DMG by {1}, stacking up to {2} times. This effect lasts for {3}s."
+      },
+      "id": "21010015",
+      "name": "Lustrous Razor",
+      "performance": [
+        {
+          "pct": 78.1,
+          "scenario": null
+        }
+      ],
+      "rarity": 5,
+      "refinement_rank": 1,
+      "slug": "lustrous-razor",
+      "source": "Permanent Convene",
+      "stats": {
+        "base_atk": 587,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 36.4
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "The best 4-star option on Lupa thanks to its solid Base ATK, ATK-increasing effects, and ability to restore flat Energy when Resonance Skill is cast, which eases Lupa's build requirements as she tends to require a good chunk of Energy Regen.",
+      "effect": {
+        "refinement_values": [
+          [
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          [
+            "10%",
+            "12.5%",
+            "15%",
+            "17.5%",
+            "20%"
+          ]
+        ],
+        "rendered": "Casting the Resonance Skill grants 10 Resonance Energy and increases ATK by 20%, lasting for 16s. This effect can be triggered once every 20s.",
+        "template": "Casting the Resonance Skill grants {0} Resonance Energy and increases ATK by {1}, lasting for 16s. This effect can be triggered once every 20s."
+      },
+      "id": "21010084",
+      "name": "Waning Redshift",
+      "performance": [
+        {
+          "pct": 75.4,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "waning-redshift",
+      "source": "Gacha",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "This Battle Pass exclusive provides Lupa with a quickly accessed ATK increase after casting Ultimate, but also a nice CRIT DMG secondary stat. As she barely benefits from the Heavy Attack DMG increase this weapon provides, and its Base ATK is rather low, it ranks lower than above options.",
+      "effect": {
+        "refinement_values": [
+          [
+            "7.2%",
+            "11.1%",
+            "15.1%",
+            "19%",
+            "23%"
+          ],
+          [
+            "10.8%",
+            "16.7%",
+            "22.6%",
+            "28.6%",
+            "34.5%"
+          ]
+        ],
+        "rendered": "Casting Resonance Liberation increases ATK by 23% and grants 34.5% Heavy Attack DMG Bonus for 15s.",
+        "template": "Casting Resonance Liberation increases ATK by {0} and grants {1} Heavy Attack DMG Bonus for 15s."
+      },
+      "id": "21010104",
+      "name": "Aureate Zenith",
+      "performance": [
+        {
+          "pct": 74.0,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "aureate-zenith",
+      "source": "Battle Pass",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT DMG",
+        "secondary_stat_value": 40.5
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "This Battle Pass exclusive is solid on Lupa thanks to its easily accessed CRIT Rate and ATK-increasing effects, but its passive is difficult to stack on her because she mostly deals Liberation DMG so it falls behind other 4-star choices.",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "6%",
+            "8.4%",
+            "10.6%",
+            "12.8%"
+          ]
+        ],
+        "rendered": "Increases ATK by 12.8% upon dealing Basic Attack DMG or Heavy Attack DMG, stacking up to 5 time(s). This effect lasts for 7s and can be triggered 1 time(s) every 1s.",
+        "template": "Increases ATK by {0} upon dealing Basic Attack DMG or Heavy Attack DMG, stacking up to 5 time(s). This effect lasts for 7s and can be triggered 1 time(s) every 1s."
+      },
+      "id": "21010074",
+      "name": "Autumntrace",
+      "performance": [
+        {
+          "pct": 72.3,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "autumntrace",
+      "source": "Pioneer Podcast",
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "CRIT Rate",
+        "secondary_stat_value": 20.2
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "While Lupa is unable to fully access this Broadblade's stackable ATK buff when using Resonance Skill, this weapon remains better than any 3-star choices as it does give a good chunk of ATK.",
+      "effect": {
+        "refinement_values": [
+          [
+            "12",
+            "12",
+            "12",
+            "12",
+            "12"
+          ],
+          [
+            "2",
+            "2",
+            "2",
+            "2",
+            "2"
+          ],
+          [
+            "3%",
+            "3.75%",
+            "4.5%",
+            "5.25%",
+            "6%"
+          ],
+          [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        ],
+        "rendered": "Within 12s after Resonance Skill is cast, increases ATK by 6% every 2s, stacking up to 4 time(s). This effect can be triggered 1 time(s) every 12s. When the number of stacks reaches 4, all stacks will be reset within 6s.",
+        "template": "Within {0}s after Resonance Skill is cast, increases ATK by {2} every 2s, stacking up to 4 time(s). This effect can be triggered 1 time(s) every 12s. When the number of stacks reaches 4, all stacks will be reset within 6s."
+      },
+      "id": "21010064",
+      "name": "Helios Cleaver",
+      "performance": [
+        {
+          "pct": 68.9,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "helios-cleaver",
+      "source": null,
+      "stats": {
+        "base_atk": 412,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 30.3
+      },
+      "type": "Broadblade"
+    },
+    {
+      "commentary": "The best option that's fully F2P-accessible. It's strongly recommended to pull for Lustrous Razor if this weapon is all you have access to, but its ATK main stats are good enough to last you until Lustrous Razor becomes accessible.",
+      "effect": {
+        "refinement_values": [
+          [
+            "4%",
+            "5%",
+            "6%",
+            "7%",
+            "8%"
+          ]
+        ],
+        "rendered": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by 8% for 10s. This effect can be triggered 1 time per second, stackable up to 4 times.",
+        "template": "Dealing DMG to enemies with Negative Statuses increases the wielder's ATK by {0} for 10s. This effect can be triggered 1 time per second, stackable up to 4 times."
+      },
+      "id": "21010094",
+      "name": "Meditations on Mercy",
+      "performance": [
+        {
+          "pct": 66.6,
+          "scenario": null
+        }
+      ],
+      "rarity": 4,
+      "refinement_rank": 5,
+      "slug": "meditations-on-mercy",
+      "source": "Crafting",
+      "stats": {
+        "base_atk": 462,
+        "secondary_stat": "ATK",
+        "secondary_stat_value": 18.2
+      },
+      "type": "Broadblade"
+    }
+  ]
 }

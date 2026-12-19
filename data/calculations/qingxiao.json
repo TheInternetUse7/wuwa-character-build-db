@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 478778,
+      "source": "Basic"
+    },
+    {
+      "damage": 655423,
+      "source": "Heavy"
+    },
+    {
+      "damage": 29769,
+      "source": "Skill"
+    },
+    {
+      "damage": 598089,
+      "source": "Liberation"
+    },
+    {
+      "damage": 27461,
+      "source": "Intro"
+    },
+    {
+      "damage": 226377,
+      "source": "Outro"
+    },
+    {
+      "damage": 86103,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Calamity Effigy",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Aero DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Heart of Evil's Purge"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Heavy Attack DMG Bonus (8.6%)",
+        "weapon": "Glint of Clouds",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Qingxiao",
+        "slug": "qingxiao"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 2102001,
+          "S1": 2419957,
+          "S2": 2793993,
+          "S3": 3387020,
+          "S4": 3600338,
+          "S5": 3636042,
+          "S6": 4898041
+        },
+        "dps": {
+          "S0": 169516,
+          "S1": 195156,
+          "S2": 225322,
+          "S3": 273146,
+          "S4": 290349,
+          "S5": 293229,
+          "S6": 395003
+        },
+        "time_seconds": 12.4
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Denia",
+            "slug": "denia"
+          },
+          "echo_set": "Reel of Spliced Memories",
+          "main_echo": "Voidwing Moth",
+          "slot": 1,
+          "weapon": "Forged Dwarf Star"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "qingxiao"
+}

@@ -1,0 +1,112 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 19512,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 108419,
+      "source": "Skill"
+    },
+    {
+      "damage": 1056770,
+      "source": "Liberation"
+    },
+    {
+      "damage": 0,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 49026,
+      "source": "Echo"
+    },
+    {
+      "damage": 395010,
+      "source": "Glacio Bite"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Reminiscence: Threnodian - Voidborne Construct",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Glacio DMG",
+            "Glacio DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Wishes of Quiet Snowfall"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Liberation DMG Bonus (8.6%)",
+        "weapon": "Frostburn",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Hiyuki",
+        "slug": "hiyuki"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 1619679,
+          "S1": 1836013,
+          "S2": 2199705,
+          "S3": 2893971,
+          "S4": 3052567,
+          "S5": 3179379,
+          "S6": 4216407
+        },
+        "dps": {
+          "S0": 162781,
+          "S1": 184523,
+          "S2": 221075,
+          "S3": 290851,
+          "S4": 306790,
+          "S5": 319535,
+          "S6": 423759
+        },
+        "time_seconds": 10.5
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Lucilla",
+            "slug": "lucilla"
+          },
+          "echo_set": "Wishes of Quiet Snowfall",
+          "main_echo": "Glommoth",
+          "slot": 1,
+          "weapon": "Freeze Frame"
+        },
+        {
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "echo_set": "Song of Feathered Trace",
+          "main_echo": "Forbidden Bastion",
+          "slot": 2,
+          "weapon": "Firstlight's Herald"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "hiyuki"
+}

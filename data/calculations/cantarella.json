@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 144413,
+      "source": "Basic"
+    },
+    {
+      "damage": 4884,
+      "source": "Heavy"
+    },
+    {
+      "damage": 14966,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 6775,
+      "source": "Intro"
+    },
+    {
+      "damage": 20510,
+      "source": "Outro"
+    },
+    {
+      "damage": 17305,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Lorelei",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Havoc DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Midnight Veil"
+        ],
+        "substats": "Energy Regen (27.5%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (17.2%), Basic Attack DMG Bonus (8.6%)",
+        "weapon": "Whispers of Sirens",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Cantarella",
+        "slug": "cantarella"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 284912,
+          "S1": 336958,
+          "S2": 445751,
+          "S3": 525031,
+          "S4": 525031,
+          "S5": 529796,
+          "S6": 651898
+        },
+        "dps": {
+          "S0": 40355,
+          "S1": 47727,
+          "S2": 63137,
+          "S3": 74367,
+          "S4": 74367,
+          "S5": 75041,
+          "S6": 92336
+        },
+        "time_seconds": 7.06
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Phrolova",
+            "slug": "phrolova"
+          },
+          "echo_set": "Dream of the Lost, Havoc Eclipse",
+          "main_echo": "Nightmare: Hecate",
+          "slot": 1,
+          "weapon": "Lethean Elegy"
+        },
+        {
+          "character": {
+            "name": "Qiuyuan",
+            "slug": "qiuyuan"
+          },
+          "echo_set": "Law of Harmony, Moonlit Clouds",
+          "main_echo": "Bell-Borne Geochelone",
+          "slot": 2,
+          "weapon": "Emerald Sentence"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "cantarella"
+}

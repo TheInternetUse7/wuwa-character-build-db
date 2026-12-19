@@ -1,0 +1,113 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 51998,
+      "source": "Basic"
+    },
+    {
+      "damage": 1014155,
+      "source": "Heavy"
+    },
+    {
+      "damage": 30112,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 18074,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 45249,
+      "source": "Echo"
+    },
+    {
+      "damage": 152527,
+      "source": "Hack"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Reminiscence - Nightmare: Adam Smasher",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Spectro DMG",
+            "Spectro DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Shadow of Shattered Dreams",
+          "Pact of Neonlight Leap"
+        ],
+        "substats": "Energy Regen (27.5%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (17.2%), Heavy Attack DMG Bonus (8.6%)",
+        "weapon": "Spectral Trigger",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Lucy",
+        "slug": "lucy"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 1235587,
+          "S1": 1303813,
+          "S2": 1621912,
+          "S3": 2202140,
+          "S4": 2321654,
+          "S5": 2321654,
+          "S6": 3239735
+        },
+        "dps": {
+          "S0": 104445,
+          "S1": 110212,
+          "S2": 137101,
+          "S3": 186148,
+          "S4": 196251,
+          "S5": 196251,
+          "S6": 273857
+        },
+        "time_seconds": 11.83
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Rebecca",
+            "slug": "rebecca"
+          },
+          "echo_set": "Moonlit Clouds",
+          "main_echo": "Bell-Borne Geochelone",
+          "slot": 1,
+          "weapon": "Skull Thrasher"
+        },
+        {
+          "character": {
+            "name": "Mornye",
+            "slug": "mornye"
+          },
+          "echo_set": "Halo of Starry Radiance",
+          "main_echo": "Reactor Husk",
+          "slot": 2,
+          "weapon": "Starfield Calibrator"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "lucy"
+}

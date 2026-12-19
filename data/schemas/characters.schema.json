@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/TheInternetUse7/wuwa-character-build-db/main/data/schemas/characters.schema.json",
+  "title": "Wuthering Waves Character Index v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "count", "characters"],
+  "properties": {
+    "schema_version": { "const": 2 },
+    "count": { "type": "integer", "minimum": 0 },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "slug",
+          "name",
+          "rarity",
+          "element",
+          "weapon_type",
+          "release_version",
+          "is_new",
+          "upcoming",
+          "build_available",
+          "prydwen_id",
+          "unit_id",
+          "game_id",
+          "icon_url",
+          "card_image_url",
+          "profile_updated_at",
+          "build_path",
+          "calculations_path",
+          "ratings_summary"
+        ],
+        "properties": {
+          "slug": { "type": "string", "minLength": 1 },
+          "name": { "type": "string" },
+          "rarity": { "type": "integer" },
+          "element": { "type": "string" },
+          "weapon_type": { "type": "string" },
+          "release_version": { "$ref": "#/$defs/nullableString" },
+          "is_new": { "type": "boolean" },
+          "upcoming": { "type": "boolean" },
+          "build_available": { "type": "boolean" },
+          "prydwen_id": { "$ref": "#/$defs/nullableString" },
+          "unit_id": { "$ref": "#/$defs/nullableString" },
+          "game_id": { "$ref": "#/$defs/nullableString" },
+          "icon_url": { "$ref": "#/$defs/nullableString" },
+          "card_image_url": { "$ref": "#/$defs/nullableString" },
+          "profile_updated_at": { "$ref": "#/$defs/nullableString" },
+          "build_path": { "$ref": "#/$defs/nullableString" },
+          "calculations_path": { "$ref": "#/$defs/nullableString" },
+          "ratings_summary": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "role",
+                "tower_of_adversity_tier",
+                "whimpering_wastes_tier",
+                "value_tier"
+              ],
+              "properties": {
+                "role": { "type": "string" },
+                "tower_of_adversity_tier": { "$ref": "#/$defs/nullableString" },
+                "whimpering_wastes_tier": { "$ref": "#/$defs/nullableString" },
+                "value_tier": { "$ref": "#/$defs/nullableString" }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "nullableString": { "type": ["string", "null"] }
+  }
+}

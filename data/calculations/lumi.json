@@ -1,0 +1,87 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 56023,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 40993,
+      "source": "Skill"
+    },
+    {
+      "damage": 46190,
+      "source": "Liberation"
+    },
+    {
+      "damage": 5502,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 7089,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Impermanence Heron",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Electro DMG",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT Rate"
+        },
+        "sets": [
+          "Moonlit Clouds"
+        ],
+        "substats": "ATK (18%), CRIT Rate (42%), CRIT DMG (84%), Energy Regen (38.4%)",
+        "weapon": "Lustrous Razor",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Lumi",
+        "slug": "lumi"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 133574,
+          "S1": 133574,
+          "S2": 137769,
+          "S3": 143594,
+          "S4": 151813,
+          "S5": 151813,
+          "S6": 155798
+        },
+        "dps": {
+          "S0": 10762,
+          "S1": 10762,
+          "S2": 11100,
+          "S3": 11569,
+          "S4": 12231,
+          "S5": 12231,
+          "S6": 12552
+        },
+        "time_seconds": 12.41
+      },
+      "team_members": []
+    }
+  ],
+  "schema_version": 2,
+  "slug": "lumi"
+}

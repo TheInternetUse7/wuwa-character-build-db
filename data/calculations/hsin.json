@@ -1,0 +1,242 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 167358,
+      "source": "Basic"
+    },
+    {
+      "damage": 0,
+      "source": "Heavy"
+    },
+    {
+      "damage": 1898785,
+      "source": "Skill"
+    },
+    {
+      "damage": 47276,
+      "source": "Liberation"
+    },
+    {
+      "damage": 0,
+      "source": "Intro"
+    },
+    {
+      "damage": 38596,
+      "source": "Outro"
+    },
+    {
+      "damage": 58080,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Reminiscence: Suhsin the Inevitable",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Electro DMG",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Heart of Sworn Vigil"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Skill DMG Bonus (8.6%)",
+        "weapon": "Blooming Jadehaven",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Hsin",
+        "slug": "hsin"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 167358,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 1898785,
+          "source": "Skill"
+        },
+        {
+          "damage": 47276,
+          "source": "Liberation"
+        },
+        {
+          "damage": 0,
+          "source": "Intro"
+        },
+        {
+          "damage": 38596,
+          "source": "Outro"
+        },
+        {
+          "damage": 58080,
+          "source": "Echo"
+        }
+      ],
+      "name": "Unison",
+      "result": {
+        "damage": {
+          "S0": 2282115,
+          "S1": 2484695,
+          "S2": 2935472,
+          "S3": 3631053,
+          "S4": 3845365,
+          "S5": 3845365,
+          "S6": 6142886
+        },
+        "dps": {
+          "S0": 215294,
+          "S1": 234405,
+          "S2": 276931,
+          "S3": 342552,
+          "S4": 362770,
+          "S5": 362770,
+          "S6": 579518
+        },
+        "time_seconds": 10.6
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Suoming",
+            "slug": "suoming"
+          },
+          "echo_set": "Moonlit Clouds",
+          "main_echo": "Impermanence Heron",
+          "slot": 1,
+          "weapon": "Unspoken Rue"
+        },
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Stellar Symphony"
+        }
+      ]
+    },
+    {
+      "assumptions": {
+        "echo_main": "Reminiscence: Suhsin the Inevitable",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Electro DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Heart of Sworn Vigil"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Skill DMG Bonus (8.6%)",
+        "weapon": "Blooming Jadehaven",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Hsin",
+        "slug": "hsin"
+      },
+      "comments": "",
+      "damage_distribution": [
+        {
+          "damage": 142398,
+          "source": "Basic"
+        },
+        {
+          "damage": 0,
+          "source": "Heavy"
+        },
+        {
+          "damage": 1367851,
+          "source": "Skill"
+        },
+        {
+          "damage": 48278,
+          "source": "Liberation"
+        },
+        {
+          "damage": 31004,
+          "source": "Intro"
+        },
+        {
+          "damage": 19680,
+          "source": "Outro"
+        },
+        {
+          "damage": 59229,
+          "source": "Echo"
+        },
+        {
+          "damage": 252231,
+          "source": "Electro Flare"
+        }
+      ],
+      "name": "Electro Flare",
+      "result": {
+        "damage": {
+          "S0": 1920672,
+          "S1": 1994956,
+          "S2": 2344432,
+          "S3": 2930493,
+          "S4": 3080166,
+          "S5": 3080166,
+          "S6": 4711608
+        },
+        "dps": {
+          "S0": 160860,
+          "S1": 167082,
+          "S2": 196351,
+          "S3": 245435,
+          "S4": 257970,
+          "S5": 257970,
+          "S6": 394607
+        },
+        "time_seconds": 11.94
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Rover (Electro)",
+            "slug": "rover-electro"
+          },
+          "echo_set": "Flash of Electric Reflection",
+          "main_echo": "Soulfrayer",
+          "slot": 1,
+          "weapon": "Blazing Brilliance"
+        },
+        {
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "echo_set": "Song of Feathered Trace",
+          "main_echo": "Forbidden Bastion",
+          "slot": 2,
+          "weapon": "Firstlight's Herald"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "hsin"
+}

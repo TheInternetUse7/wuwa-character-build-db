@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 69828,
+      "source": "Basic"
+    },
+    {
+      "damage": 2052386,
+      "source": "Heavy"
+    },
+    {
+      "damage": 0,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 18059,
+      "source": "Intro"
+    },
+    {
+      "damage": 65024,
+      "source": "Outro"
+    },
+    {
+      "damage": 59302,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Thousand-Puppet Pavilion",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "Havoc DMG",
+            "Havoc DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Song of Feathered Trace"
+        ],
+        "substats": "Energy Regen (9.2%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Heavy Attack DMG Bonus (17.2%)",
+        "weapon": "Azure Oath",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Yangyang Xuanling",
+        "slug": "yangyang-xuanling"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 2226400,
+          "S1": 2502363,
+          "S2": 2893265,
+          "S3": 3522196,
+          "S4": 3736590,
+          "S5": 3736590,
+          "S6": 6085680
+        },
+        "dps": {
+          "S0": 198998,
+          "S1": 219891,
+          "S2": 254241,
+          "S3": 309507,
+          "S4": 328347,
+          "S5": 328347,
+          "S6": 545789
+        },
+        "time_seconds": 11.38
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Chisa",
+            "slug": "chisa"
+          },
+          "echo_set": "Moonlit Clouds",
+          "main_echo": "Impermanence Heron",
+          "slot": 1,
+          "weapon": "Kumokiri"
+        },
+        {
+          "character": {
+            "name": "Suisui",
+            "slug": "suisui"
+          },
+          "echo_set": "Song of Feathered Trace",
+          "main_echo": "Forbidden Bastion",
+          "slot": 2,
+          "weapon": "Firstlight's Herald"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "yangyang-xuanling"
+}

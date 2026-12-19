@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 12257,
+      "source": "Basic"
+    },
+    {
+      "damage": 11783,
+      "source": "Heavy"
+    },
+    {
+      "damage": 459031,
+      "source": "Skill"
+    },
+    {
+      "damage": 131917,
+      "source": "Liberation"
+    },
+    {
+      "damage": 13318,
+      "source": "Intro"
+    },
+    {
+      "damage": 0,
+      "source": "Outro"
+    },
+    {
+      "damage": 39711,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Nightmare: Inferno Rider",
+        "echo_main_stats": {
+          "cost_1": [
+            "ATK%",
+            "ATK%"
+          ],
+          "cost_3": [
+            "ATK%",
+            "Fusion DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Molten Rift"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), ATK (25.8%), Resonance Skill DMG Bonus (8.6%)",
+        "weapon": "Blazing Brilliance",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Changli",
+        "slug": "changli"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 668016,
+          "S1": 669917,
+          "S2": 785804,
+          "S3": 832304,
+          "S4": 892564,
+          "S5": 1099401,
+          "S6": 1379316
+        },
+        "dps": {
+          "S0": 68304,
+          "S1": 68498,
+          "S2": 80348,
+          "S3": 85102,
+          "S4": 91264,
+          "S5": 112413,
+          "S6": 141034
+        },
+        "time_seconds": 9.78
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Brant",
+            "slug": "brant"
+          },
+          "echo_set": "Tidebreaking Courage",
+          "main_echo": "Dragon of Dirge",
+          "slot": 1,
+          "weapon": "Unflickering Valor"
+        },
+        {
+          "character": {
+            "name": "Lupa",
+            "slug": "lupa"
+          },
+          "echo_set": "Flaming Clawprint",
+          "main_echo": "Lioness of Glory",
+          "slot": 2,
+          "weapon": "Wildfire Mark"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "changli"
+}

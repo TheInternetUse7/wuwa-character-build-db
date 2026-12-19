@@ -1,0 +1,108 @@
+{
+  "damage_distribution": [
+    {
+      "damage": 16152,
+      "source": "Basic"
+    },
+    {
+      "damage": 1880888,
+      "source": "Heavy"
+    },
+    {
+      "damage": 80463,
+      "source": "Skill"
+    },
+    {
+      "damage": 0,
+      "source": "Liberation"
+    },
+    {
+      "damage": 28614,
+      "source": "Intro"
+    },
+    {
+      "damage": 187461,
+      "source": "Outro"
+    },
+    {
+      "damage": 43624,
+      "source": "Echo"
+    }
+  ],
+  "scenarios": [
+    {
+      "assumptions": {
+        "echo_main": "Myriad Snare: Rustfire Chassis",
+        "echo_main_stats": {
+          "cost_1": [
+            "HP%",
+            "HP%"
+          ],
+          "cost_3": [
+            "HP%",
+            "CRIT DMG"
+          ],
+          "cost_4": "CRIT DMG"
+        },
+        "sets": [
+          "Lamp of Nether Road"
+        ],
+        "substats": "Energy Regen (18.3%), CRIT Rate (40.4%), CRIT DMG (80.7%), HP(17.2%), ATK (8.6%), Heavy Attack DMG Bonus (17.2%)",
+        "weapon": "Thousandfold Deliverance",
+        "weapon_refinement": 1
+      },
+      "character": {
+        "name": "Jingran",
+        "slug": "jingran"
+      },
+      "comments": "",
+      "damage_distribution": [],
+      "name": null,
+      "result": {
+        "damage": {
+          "S0": 2237202,
+          "S1": 2403618,
+          "S2": 3008182,
+          "S3": 3622890,
+          "S4": 3819947,
+          "S5": 3819947,
+          "S6": 6129163
+        },
+        "dps": {
+          "S0": 167329,
+          "S1": 179776,
+          "S2": 241043,
+          "S3": 278255,
+          "S4": 293390,
+          "S5": 293390,
+          "S6": 470749
+        },
+        "time_seconds": 13.37
+      },
+      "team_members": [
+        {
+          "character": {
+            "name": "Iuno",
+            "slug": "iuno"
+          },
+          "echo_set": "Moonlit Clouds",
+          "main_echo": "Bell-Borne Geochelone",
+          "slot": 1,
+          "weapon": "Moongazer's Sigil"
+        },
+        {
+          "character": {
+            "name": "The Shorekeeper",
+            "slug": "the-shorekeeper"
+          },
+          "echo_set": "Rejuvenating Glow",
+          "main_echo": "Fallacy of No Return",
+          "slot": 2,
+          "weapon": "Stellar Symphony"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "slug": "jingran"
+}
